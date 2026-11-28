@@ -1,16 +1,16 @@
 {
   "schema": "abyss-version-v1",
-  "versionName": "0.10.10",
-  "versionCode": 56,
-  "tag": "v0.10.10",
-  "publishedAt": "2026-11-28T16:11:20Z",
+  "versionName": "0.10.11",
+  "versionCode": 57,
+  "tag": "v0.10.11",
+  "publishedAt": "2026-11-28T16:28:03Z",
   "channel": "stable",
-  "notes": "# v0.10.10 发布要点\n## ✨ 新功能（N-PRV-001 隐私守卫占位转正）\n- **防截屏 FLAG_SECURE（零授权）**：隐私守卫页 / 设置页「权限」分区双入口开关，状态持久化（SettingsRepository）；MainActivity 窗口首帧即按开关生效，切换即时重算窗口 flag —— 系统截图 / 录屏 / 最近任务缩略图无法捕获本 App 内容。\n- **敏感操作时序监控（appops query-op 记账差分）**：一次采集 5 项敏感 op（相机 / 麦克风 / 精确定位 / 粗定位 / 剪贴板）记账快照，与上次差分出「新记账 / 模式变化 / 条目消失」三类事件；时序仅落本地（内存上限 200 条 + 诊断日志本地滚动文件），页内显式声明「仅存本机，不上传」。\n- **敏感权限审计复用**：按包名查询 dumpsys 危险权限声明与授予态 —— 解析层直接复用 feature:syspower 的 `PermissionAuditCommands` / `SensitiveOpsCommands`（FR-003 不重复实现）。\n## 🔧 变更\n- 新增 `feature:privacyguard` 模块（Compose UI + 纯 JVM 时序引擎 + 9 例单测）；`settings.gradle.kts` / `app` 依赖 / `AbyssRoot` 路由三处同步。\n- `ToolCatalog`：privacy-guard 由 FRAMEWORK 占位转正 BUILT_IN（FR-004），access 三模式（防护开关零权限 / 权限审计与时序监控需 Shizuku）。\n- 规格 N-PRV-001 状态转「已实现（v0.10.10）」；QA-008 追溯矩阵 + SPEC-INDEX 同步。\n## ✅ 验收\n- 纯 JVM 单测 `PrivacyGuardCommandsTest` 9 例：差分三类事件、首次采集零事件、容量截断、采集命令与 QUERY_OPS 对齐、注入门禁（非法 op 名 fail-closed 抛出）。\n- 开关重启持久；`ui_text_budget` 通过（页内短文案无长文本标点）。\n- 本地 `--jvm` 四道门禁全绿；编译验证走 GitHub Actions CI。",
+  "notes": "- fix(privilege): 移除 root 能力 —— 本应用免 Root，档位与门禁不含 root\n- 本版未附 docs/release-notes/v0.10.11.md 详细说明 —— 变更明细见主仓提交历史与 CHANGELOG\n- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）",
   "download": {
-    "url": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/download/v0.10.10/abyss-tools-v0.10.10.apk",
+    "url": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/download/v0.10.11/abyss-tools-v0.10.11.apk",
     "sizeBytes": 14930705,
-    "sha256": "1a74e21d066026cd2ca814058e536595177768eb443958d089fa83c85d8c7daa"
+    "sha256": "745cc6ca21d402e62feece7bd1675c6e88c68ca1f774aa0e69254c4a9f1e311e"
   },
   "patch": null,
-  "commitSha": "4a502f48b69ade383cf88326d7ec0d8ec5ce5276"
+  "commitSha": "bed02cf2b717098e775d372c91742d6fa0e8bce4"
 }
