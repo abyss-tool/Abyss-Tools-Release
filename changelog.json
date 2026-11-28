@@ -1,31 +1,45 @@
 {
   "schema": "abyss-changelog-v1",
-  "generatedAt": "2026-11-28T16:11:20Z",
+  "generatedAt": "2026-11-28T16:28:03Z",
   "latest": {
-    "versionName": "0.10.10",
-    "versionCode": 56,
-    "tag": "v0.10.10",
+    "versionName": "0.10.11",
+    "versionCode": 57,
+    "tag": "v0.10.11",
     "date": "2026-11-28",
-    "title": "v0.10.10 —— # v0.10.10 发布要点",
+    "title": "v0.10.11 —— - fix(privilege): 移除 root 能力 —— 本应用免 Root，档位与门禁不含 root",
     "notes": [
-      "# v0.10.10 发布要点",
-      "## ✨ 新功能（N-PRV-001 隐私守卫占位转正）",
-      "- **防截屏 FLAG_SECURE（零授权）**：隐私守卫页 / 设置页「权限」分区双入口开关，状态持久化（SettingsRepository）；MainActivity 窗口首帧即按开关生效，切换即时重算窗口 flag —— 系统截图 / 录屏 / 最近任务缩略图无法捕获本 App 内容。",
-      "- **敏感操作时序监控（appops query-op 记账差分）**：一次采集 5 项敏感 op（相机 / 麦克风 / 精确定位 / 粗定位 / 剪贴板）记账快照，与上次差分出「新记账 / 模式变化 / 条目消失」三类事件；时序仅落本地（内存上限 200 条 + 诊断日志本地滚动文件），页内显式声明「仅存本机，不上传」。",
-      "- **敏感权限审计复用**：按包名查询 dumpsys 危险权限声明与授予态 —— 解析层直接复用 feature:syspower 的 `PermissionAuditCommands` / `SensitiveOpsCommands`（FR-003 不重复实现）。",
-      "## 🔧 变更",
-      "- 新增 `feature:privacyguard` 模块（Compose UI + 纯 JVM 时序引擎 + 9 例单测）；`settings.gradle.kts` / `app` 依赖 / `AbyssRoot` 路由三处同步。",
-      "- `ToolCatalog`：privacy-guard 由 FRAMEWORK 占位转正 BUILT_IN（FR-004），access 三模式（防护开关零权限 / 权限审计与时序监控需 Shizuku）。",
-      "- 规格 N-PRV-001 状态转「已实现（v0.10.10）」；QA-008 追溯矩阵 + SPEC-INDEX 同步。",
-      "## ✅ 验收",
-      "- 纯 JVM 单测 `PrivacyGuardCommandsTest` 9 例：差分三类事件、首次采集零事件、容量截断、采集命令与 QUERY_OPS 对齐、注入门禁（非法 op 名 fail-closed 抛出）。",
-      "- 开关重启持久；`ui_text_budget` 通过（页内短文案无长文本标点）。",
-      "- 本地 `--jvm` 四道门禁全绿；编译验证走 GitHub Actions CI。"
+      "- fix(privilege): 移除 root 能力 —— 本应用免 Root，档位与门禁不含 root",
+      "- 本版未附 docs/release-notes/v0.10.11.md 详细说明 —— 变更明细见主仓提交历史与 CHANGELOG",
+      "- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）"
     ],
-    "markdown": "- # v0.10.10 发布要点\n- ## ✨ 新功能（N-PRV-001 隐私守卫占位转正）\n- **防截屏 FLAG_SECURE（零授权）**：隐私守卫页 / 设置页「权限」分区双入口开关，状态持久化（SettingsRepository）；MainActivity 窗口首帧即按开关生效，切换即时重算窗口 flag —— 系统截图 / 录屏 / 最近任务缩略图无法捕获本 App 内容。\n- **敏感操作时序监控（appops query-op 记账差分）**：一次采集 5 项敏感 op（相机 / 麦克风 / 精确定位 / 粗定位 / 剪贴板）记账快照，与上次差分出「新记账 / 模式变化 / 条目消失」三类事件；时序仅落本地（内存上限 200 条 + 诊断日志本地滚动文件），页内显式声明「仅存本机，不上传」。\n- **敏感权限审计复用**：按包名查询 dumpsys 危险权限声明与授予态 —— 解析层直接复用 feature:syspower 的 `PermissionAuditCommands` / `SensitiveOpsCommands`（FR-003 不重复实现）。\n- ## 🔧 变更\n- 新增 `feature:privacyguard` 模块（Compose UI + 纯 JVM 时序引擎 + 9 例单测）；`settings.gradle.kts` / `app` 依赖 / `AbyssRoot` 路由三处同步。\n- `ToolCatalog`：privacy-guard 由 FRAMEWORK 占位转正 BUILT_IN（FR-004），access 三模式（防护开关零权限 / 权限审计与时序监控需 Shizuku）。\n- 规格 N-PRV-001 状态转「已实现（v0.10.10）」；QA-008 追溯矩阵 + SPEC-INDEX 同步。\n- ## ✅ 验收\n- 纯 JVM 单测 `PrivacyGuardCommandsTest` 9 例：差分三类事件、首次采集零事件、容量截断、采集命令与 QUERY_OPS 对齐、注入门禁（非法 op 名 fail-closed 抛出）。\n- 开关重启持久；`ui_text_budget` 通过（页内短文案无长文本标点）。\n- 本地 `--jvm` 四道门禁全绿；编译验证走 GitHub Actions CI。",
-    "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.10.10"
+    "markdown": "- fix(privilege): 移除 root 能力 —— 本应用免 Root，档位与门禁不含 root\n- 本版未附 docs/release-notes/v0.10.11.md 详细说明 —— 变更明细见主仓提交历史与 CHANGELOG\n- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）",
+    "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.10.11"
   },
   "history": [
+    {
+      "versionName": "0.10.10",
+      "versionCode": 56,
+      "tag": "v0.10.10",
+      "date": "2026-11-28",
+      "title": "v0.10.10 —— # v0.10.10 发布要点",
+      "notes": [
+        "# v0.10.10 发布要点",
+        "## ✨ 新功能（N-PRV-001 隐私守卫占位转正）",
+        "- **防截屏 FLAG_SECURE（零授权）**：隐私守卫页 / 设置页「权限」分区双入口开关，状态持久化（SettingsRepository）；MainActivity 窗口首帧即按开关生效，切换即时重算窗口 flag —— 系统截图 / 录屏 / 最近任务缩略图无法捕获本 App 内容。",
+        "- **敏感操作时序监控（appops query-op 记账差分）**：一次采集 5 项敏感 op（相机 / 麦克风 / 精确定位 / 粗定位 / 剪贴板）记账快照，与上次差分出「新记账 / 模式变化 / 条目消失」三类事件；时序仅落本地（内存上限 200 条 + 诊断日志本地滚动文件），页内显式声明「仅存本机，不上传」。",
+        "- **敏感权限审计复用**：按包名查询 dumpsys 危险权限声明与授予态 —— 解析层直接复用 feature:syspower 的 `PermissionAuditCommands` / `SensitiveOpsCommands`（FR-003 不重复实现）。",
+        "## 🔧 变更",
+        "- 新增 `feature:privacyguard` 模块（Compose UI + 纯 JVM 时序引擎 + 9 例单测）；`settings.gradle.kts` / `app` 依赖 / `AbyssRoot` 路由三处同步。",
+        "- `ToolCatalog`：privacy-guard 由 FRAMEWORK 占位转正 BUILT_IN（FR-004），access 三模式（防护开关零权限 / 权限审计与时序监控需 Shizuku）。",
+        "- 规格 N-PRV-001 状态转「已实现（v0.10.10）」；QA-008 追溯矩阵 + SPEC-INDEX 同步。",
+        "## ✅ 验收",
+        "- 纯 JVM 单测 `PrivacyGuardCommandsTest` 9 例：差分三类事件、首次采集零事件、容量截断、采集命令与 QUERY_OPS 对齐、注入门禁（非法 op 名 fail-closed 抛出）。",
+        "- 开关重启持久；`ui_text_budget` 通过（页内短文案无长文本标点）。",
+        "- 本地 `--jvm` 四道门禁全绿；编译验证走 GitHub Actions CI。"
+      ],
+      "markdown": "- # v0.10.10 发布要点\n- ## ✨ 新功能（N-PRV-001 隐私守卫占位转正）\n- **防截屏 FLAG_SECURE（零授权）**：隐私守卫页 / 设置页「权限」分区双入口开关，状态持久化（SettingsRepository）；MainActivity 窗口首帧即按开关生效，切换即时重算窗口 flag —— 系统截图 / 录屏 / 最近任务缩略图无法捕获本 App 内容。\n- **敏感操作时序监控（appops query-op 记账差分）**：一次采集 5 项敏感 op（相机 / 麦克风 / 精确定位 / 粗定位 / 剪贴板）记账快照，与上次差分出「新记账 / 模式变化 / 条目消失」三类事件；时序仅落本地（内存上限 200 条 + 诊断日志本地滚动文件），页内显式声明「仅存本机，不上传」。\n- **敏感权限审计复用**：按包名查询 dumpsys 危险权限声明与授予态 —— 解析层直接复用 feature:syspower 的 `PermissionAuditCommands` / `SensitiveOpsCommands`（FR-003 不重复实现）。\n- ## 🔧 变更\n- 新增 `feature:privacyguard` 模块（Compose UI + 纯 JVM 时序引擎 + 9 例单测）；`settings.gradle.kts` / `app` 依赖 / `AbyssRoot` 路由三处同步。\n- `ToolCatalog`：privacy-guard 由 FRAMEWORK 占位转正 BUILT_IN（FR-004），access 三模式（防护开关零权限 / 权限审计与时序监控需 Shizuku）。\n- 规格 N-PRV-001 状态转「已实现（v0.10.10）」；QA-008 追溯矩阵 + SPEC-INDEX 同步。\n- ## ✅ 验收\n- 纯 JVM 单测 `PrivacyGuardCommandsTest` 9 例：差分三类事件、首次采集零事件、容量截断、采集命令与 QUERY_OPS 对齐、注入门禁（非法 op 名 fail-closed 抛出）。\n- 开关重启持久；`ui_text_budget` 通过（页内短文案无长文本标点）。\n- 本地 `--jvm` 四道门禁全绿；编译验证走 GitHub Actions CI。",
+      "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.10.10"
+    },
     {
       "versionName": "0.10.9",
       "versionCode": 55,
@@ -479,18 +493,6 @@
       ],
       "markdown": "- # v0.9.13 发布要点\n- ## ✨ 新功能\n- - **FEAT-034 底栏四 tab · 插件独立入口**：底部玻璃导航栏 3→4 tab（仪表盘 / 功能 / 插件 / 设置）——插件中心升为顶层 tab（无返回箭头、标题与 tab 文案一致、底栏第 3 格高亮），旋转 / 进程重建后 tab 恢复；功能页插件分类 / 门面卡 / 插件中心工具行整体移除，分类统计 11→10 数据驱动；仪表盘插件入口统一切到「插件」tab，全 app 单一插件中心深度；`selectTab` 非法索引 fail-closed 直接 return（替代旧 `else -> Settings` 猜测）；新手引导文案同步「四个 tab / 插件（独立 tab）」。\n- - **FEAT-033 滑动指示器双样式切换**：设置 → 外观新增「滑动指示器样式」二选一 —— **霜面液滴**（默认，v0.9.10 现状参数逐字冻结零回归）与**清透玻璃**（零模糊：`blurEnabled = false` 整段跳过 vibrancy + blur，背景 100% 清晰透出；静态玻璃高光：光带冻结中心 + rim 增益 1.45 + 四角镜面点光 + 相对侧轻暗边；边缘带保留 AGSL lens 折射与色散）。当前帧即时生效、无需重启；切换不重建 `AbyssLiquidMotion`，拖拽 / 弹簧 / 动量外推完全一致；偏好持久化 `abyss_settings`，未知值 fail-closed 回退；API 31–32 渐变降级档改静态三段式（上缘亮线 + 下缘暗边 + 左右渐隐），静止零常驻 invalidate。\n- ## 🔧 变更\n- - 升版 v0.9.13 / versionCode 36。\n- - 修订规格：`ARC-004`（四 tab 索引映射）、`ARC-005`（Clear 档渲染契约）、`ARC-010`（11 分类）、`FEAT-001/002/003/005`、`SRS-004`、`SPEC-INDEX` 新增 FEAT-033/034 行（状态「已实现（v0.9.13）」）、`README` / `docs/ARCHITECTURE.md` / `深渊工具_整体增强方案.md` 同步。\n- ## ✅ 验收\n- - 纯 JVM 单测：`AbyssIndicatorStyle.from` 六例（null / 空串 / 大写 / 未知 / frosted / clear）+ `ToolCatalogTest`（11 分类、`byId(\"plugin-hub\") == null`、id 唯一、PLUGIN.pluginId 非空）。\n- - 无新增外部依赖；不新增 `Color(0x…)` 业务侧硬编码（Clear 档色值全部进 `AbyssGlassPalette`）。",
       "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.9.13"
-    },
-    {
-      "versionName": "0.9.11",
-      "versionCode": 34,
-      "tag": "v0.9.11",
-      "date": "2026-11-22",
-      "title": "v0.9.11 —— feat(app): 应用主图标更换为像素风深渊之眼 —— adaptive 前景换 PNG，昼夜双背景资源保留",
-      "notes": [
-        "feat(app): 应用主图标更换为像素风深渊之眼 —— adaptive 前景换 PNG，昼夜双背景资源保留"
-      ],
-      "markdown": "- feat(app): 应用主图标更换为像素风深渊之眼 —— adaptive 前景换 PNG，昼夜双背景资源保留",
-      "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.9.11"
     }
   ]
 }
