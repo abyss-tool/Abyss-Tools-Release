@@ -1,16 +1,16 @@
 {
   "schema": "abyss-version-v1",
-  "versionName": "0.10.11",
-  "versionCode": 57,
-  "tag": "v0.10.11",
-  "publishedAt": "2026-11-28T16:28:03Z",
+  "versionName": "0.10.12",
+  "versionCode": 58,
+  "tag": "v0.10.12",
+  "publishedAt": "2026-11-28T16:45:46Z",
   "channel": "stable",
-  "notes": "- fix(privilege): 移除 root 能力 —— 本应用免 Root，档位与门禁不含 root\n- 本版未附 docs/release-notes/v0.10.11.md 详细说明 —— 变更明细见主仓提交历史与 CHANGELOG\n- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）",
+  "notes": "- ci: 新增 pr-guard PR 红线扫描(diff 新增行门禁)\n- 本版未附 docs/release-notes/v0.10.12.md 详细说明 —— 变更明细见主仓提交历史与 CHANGELOG\n- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）",
   "download": {
-    "url": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/download/v0.10.11/abyss-tools-v0.10.11.apk",
+    "url": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/download/v0.10.12/abyss-tools-v0.10.12.apk",
     "sizeBytes": 14930705,
-    "sha256": "745cc6ca21d402e62feece7bd1675c6e88c68ca1f774aa0e69254c4a9f1e311e"
+    "sha256": "c76ea4a6cdbfdba33e9816968a8d7de94c3683678a7758e4ebf1cf1a8b031aa0"
   },
   "patch": null,
-  "commitSha": "bed02cf2b717098e775d372c91742d6fa0e8bce4"
+  "commitSha": "5bcb03329b8d3914957193268637b24769cb1250"
 }
