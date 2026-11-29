@@ -1,21 +1,35 @@
 {
   "schema": "abyss-changelog-v1",
-  "generatedAt": "2026-11-29T04:04:41Z",
+  "generatedAt": "2026-11-29T04:08:42Z",
   "latest": {
-    "versionName": "0.10.16",
-    "versionCode": 62,
-    "tag": "v0.10.16",
+    "versionName": "0.10.17",
+    "versionCode": 63,
+    "tag": "v0.10.17",
     "date": "2026-11-29",
-    "title": "v0.10.16 —— - feat(feature:settings): 启动器图标扩至五档（默认少女，可切少年） (#47)",
+    "title": "v0.10.17 —— - chore(tools): 剩余两 FRAMEWORK 占位下线并做能力映射（FEAT-041，v0.10.16） (#45)",
     "notes": [
-      "- feat(feature:settings): 启动器图标扩至五档（默认少女，可切少年） (#47)",
-      "- 本版未附 docs/release-notes/v0.10.16.md 详细说明 —— 变更明细见主仓提交历史与 CHANGELOG",
+      "- chore(tools): 剩余两 FRAMEWORK 占位下线并做能力映射（FEAT-041，v0.10.16） (#45)",
+      "- 本版未附 docs/release-notes/v0.10.17.md 详细说明 —— 变更明细见主仓提交历史与 CHANGELOG",
       "- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）"
     ],
-    "markdown": "- feat(feature:settings): 启动器图标扩至五档（默认少女，可切少年） (#47)\n- 本版未附 docs/release-notes/v0.10.16.md 详细说明 —— 变更明细见主仓提交历史与 CHANGELOG\n- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）",
-    "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.10.16"
+    "markdown": "- chore(tools): 剩余两 FRAMEWORK 占位下线并做能力映射（FEAT-041，v0.10.16） (#45)\n- 本版未附 docs/release-notes/v0.10.17.md 详细说明 —— 变更明细见主仓提交历史与 CHANGELOG\n- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）",
+    "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.10.17"
   },
   "history": [
+    {
+      "versionName": "0.10.16",
+      "versionCode": 62,
+      "tag": "v0.10.16",
+      "date": "2026-11-29",
+      "title": "v0.10.16 —— - feat(feature:settings): 启动器图标扩至五档（默认少女，可切少年） (#47)",
+      "notes": [
+        "- feat(feature:settings): 启动器图标扩至五档（默认少女，可切少年） (#47)",
+        "- 本版未附 docs/release-notes/v0.10.16.md 详细说明 —— 变更明细见主仓提交历史与 CHANGELOG",
+        "- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）"
+      ],
+      "markdown": "- feat(feature:settings): 启动器图标扩至五档（默认少女，可切少年） (#47)\n- 本版未附 docs/release-notes/v0.10.16.md 详细说明 —— 变更明细见主仓提交历史与 CHANGELOG\n- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）",
+      "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.10.16"
+    },
     {
       "versionName": "0.10.15",
       "versionCode": 61,
@@ -423,18 +437,6 @@
       ],
       "markdown": "- docs(spec): M1 收尾 — N-APP-001/002/003 构建器生态规格同步到已实现 (v0.9.19)",
       "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.9.20"
-    },
-    {
-      "versionName": "0.9.19",
-      "versionCode": 42,
-      "tag": "v0.9.19",
-      "date": "2026-11-27",
-      "title": "v0.9.19 —— Merge pull request #21 from abyss-tool/fix/p0-hotfix-b04-b08",
-      "notes": [
-        "Merge pull request #21 from abyss-tool/fix/p0-hotfix-b04-b08"
-      ],
-      "markdown": "- Merge pull request #21 from abyss-tool/fix/p0-hotfix-b04-b08",
-      "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.9.19"
     }
   ]
 }
