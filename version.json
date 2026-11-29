@@ -1,16 +1,16 @@
 {
   "schema": "abyss-version-v1",
-  "versionName": "0.10.19",
-  "versionCode": 65,
-  "tag": "v0.10.19",
-  "publishedAt": "2026-11-29T07:20:20Z",
+  "versionName": "0.10.20",
+  "versionCode": 66,
+  "tag": "v0.10.20",
+  "publishedAt": "2026-11-29T07:31:45Z",
   "channel": "stable",
-  "notes": "- fix(feature:settings): 角色款图标改回原图直用 + 白底（不裁切不描边） (#50)\n- 本版未附 docs/release-notes/v0.10.19.md 详细说明 —— 变更明细见主仓提交历史与 CHANGELOG\n- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）",
+  "notes": "- feat(syspower): N-DO-001 设备管理器能力面板 —— 官方 DPM 通道独立工具页 + 风险分级确认 + 14 例单测（v0.10.19） (#51)\n- 本版未附 docs/release-notes/v0.10.20.md 详细说明 —— 变更明细见主仓提交历史与 CHANGELOG\n- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）",
   "download": {
-    "url": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/download/v0.10.19/abyss-tools-v0.10.19.apk",
-    "sizeBytes": 15424581,
-    "sha256": "a3eb7c7fc5f7766ed43d4485dd83d063fb2e1b2057d01b311c1af6a106d8902c"
+    "url": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/download/v0.10.20/abyss-tools-v0.10.20.apk",
+    "sizeBytes": 15457349,
+    "sha256": "be65ed3b61a336776d22a122cbbd55d71e17ed88d7b5dcdae908eddfd88ef665"
   },
   "patch": null,
-  "commitSha": "fe9603bca2e34788641c57e647a5a7e4eecf369a"
+  "commitSha": "d0cedc67f93465f154e038f02f119bd1e8333af6"
 }
