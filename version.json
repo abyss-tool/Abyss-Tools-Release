@@ -1,16 +1,16 @@
 {
   "schema": "abyss-version-v1",
-  "versionName": "0.10.16",
-  "versionCode": 62,
-  "tag": "v0.10.16",
-  "publishedAt": "2026-11-29T04:04:41Z",
+  "versionName": "0.10.17",
+  "versionCode": 63,
+  "tag": "v0.10.17",
+  "publishedAt": "2026-11-29T04:08:42Z",
   "channel": "stable",
-  "notes": "- feat(feature:settings): 启动器图标扩至五档（默认少女，可切少年） (#47)\n- 本版未附 docs/release-notes/v0.10.16.md 详细说明 —— 变更明细见主仓提交历史与 CHANGELOG\n- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）",
+  "notes": "- chore(tools): 剩余两 FRAMEWORK 占位下线并做能力映射（FEAT-041，v0.10.16） (#45)\n- 本版未附 docs/release-notes/v0.10.17.md 详细说明 —— 变更明细见主仓提交历史与 CHANGELOG\n- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）",
   "download": {
-    "url": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/download/v0.10.16/abyss-tools-v0.10.16.apk",
+    "url": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/download/v0.10.17/abyss-tools-v0.10.17.apk",
     "sizeBytes": 15321825,
-    "sha256": "6f85529d49c814c087c25d17af7e357758e4843bd1a5ec4a838c8e65004dd799"
+    "sha256": "a4829444052ec8f5e3217c08592a14c47316969ebfef852dc17347265efae161"
   },
   "patch": null,
-  "commitSha": "03ae1b0ed16bed62f94709bfba70e4b73cd98a59"
+  "commitSha": "cc5ff9803fd4b4146d70030dcfe37570d1a64776"
 }
