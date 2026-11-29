@@ -1,16 +1,16 @@
 {
   "schema": "abyss-version-v1",
-  "versionName": "0.10.18",
-  "versionCode": 64,
-  "tag": "v0.10.18",
-  "publishedAt": "2026-11-29T04:12:57Z",
+  "versionName": "0.10.19",
+  "versionCode": 65,
+  "tag": "v0.10.19",
+  "publishedAt": "2026-11-29T07:20:20Z",
   "channel": "stable",
-  "notes": "# v0.10.18 发布要点\n## ✨ 新功能（FEAT-042 液态玻璃精调三参）\n- **折射色散开关**：一键关闭 lens 的彩虹边缘（模糊与折射不受影响）—— 与件级样式取与，霜面液滴的件级关闭语义保持。\n- **边缘光泽滑杆（0~100%）**：乘进玻璃描边高光 alpha —— 0% 无光泽（OLED 纯黑背景压发光），100% 默认观感。\n- **玻璃膜浓度滑杆（10~100%）**：缩放整栏 135° 对角渐变白膜/黑膜的 alpha —— 极透玻璃到标准玻璃连续可调，不影响模糊 / 折射 / 描边。\n## 🔧 变更\n- 三参全部经 CompositionLocal 单向数据流（`LocalGlassChromatic` / `LocalGlassEdgeGlow` / `LocalGlassTintOpacity`），AbyssRoot 单点接线，玻璃件零改动继承；实时生效、重启保持（SharedPreferences 持久化，setter 范围夹取）。\n- 规格 FEAT-042 入仓 + SPEC-INDEX 同步（249 规格）；发布于 FEAT-041 占位处置收尾（v0.10.16）与 NB-35 补丁链 BFS（v0.10.17）之后。",
+  "notes": "- fix(feature:settings): 角色款图标改回原图直用 + 白底（不裁切不描边） (#50)\n- 本版未附 docs/release-notes/v0.10.19.md 详细说明 —— 变更明细见主仓提交历史与 CHANGELOG\n- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）",
   "download": {
-    "url": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/download/v0.10.18/abyss-tools-v0.10.18.apk",
-    "sizeBytes": 15321829,
-    "sha256": "96adec837b55353b04da226ae97c364834a6c81a5f95492e12ecbc8f47466dec"
+    "url": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/download/v0.10.19/abyss-tools-v0.10.19.apk",
+    "sizeBytes": 15424581,
+    "sha256": "a3eb7c7fc5f7766ed43d4485dd83d063fb2e1b2057d01b311c1af6a106d8902c"
   },
   "patch": null,
-  "commitSha": "12cbd902b8721db9e0147510577a82b484df6efb"
+  "commitSha": "fe9603bca2e34788641c57e647a5a7e4eecf369a"
 }
