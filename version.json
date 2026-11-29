@@ -1,16 +1,16 @@
 {
   "schema": "abyss-version-v1",
-  "versionName": "0.10.13",
-  "versionCode": 59,
-  "tag": "v0.10.13",
-  "publishedAt": "2026-11-29T03:33:58Z",
+  "versionName": "0.10.14",
+  "versionCode": 60,
+  "tag": "v0.10.14",
+  "publishedAt": "2026-11-29T03:52:02Z",
   "channel": "stable",
-  "notes": "- fix(plugin): 移除插件权限词典的 Root Shell 条目 (#43)\n- 本版未附 docs/release-notes/v0.10.13.md 详细说明 —— 变更明细见主仓提交历史与 CHANGELOG\n- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）",
+  "notes": "- feat(m2): N-UPD-001 客户端核心 —— VCDIFF 解码器 + 双重校验合成引擎 (#39)\n- 本版未附 docs/release-notes/v0.10.14.md 详细说明 —— 变更明细见主仓提交历史与 CHANGELOG\n- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）",
   "download": {
-    "url": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/download/v0.10.13/abyss-tools-v0.10.13.apk",
-    "sizeBytes": 14930705,
-    "sha256": "37d28d09c46bd6c5ca970c1fc704f2b73a2cdee136a006c2240e5009b101be24"
+    "url": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/download/v0.10.14/abyss-tools-v0.10.14.apk",
+    "sizeBytes": 14996241,
+    "sha256": "3a0f322de6e7e0e26e03fd7077fcc462e38d1c55daafe48561007fcedab96a09"
   },
   "patch": null,
-  "commitSha": "47bb84bc4815da02e998e54f6e6f8415cf66e5c6"
+  "commitSha": "054fc082e9c9246dc8d05ba3ebd2c113b753a21a"
 }
