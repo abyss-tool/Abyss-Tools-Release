@@ -1,16 +1,16 @@
 {
   "schema": "abyss-version-v1",
-  "versionName": "0.10.15",
-  "versionCode": 61,
-  "tag": "v0.10.15",
-  "publishedAt": "2026-11-29T03:55:18Z",
+  "versionName": "0.10.16",
+  "versionCode": 62,
+  "tag": "v0.10.16",
+  "publishedAt": "2026-11-29T04:04:41Z",
   "channel": "stable",
-  "notes": "- feat(battery): N-BAT-001 电池与性能占位转正（v0.10.11） (#44)\n- 本版未附 docs/release-notes/v0.10.15.md 详细说明 —— 变更明细见主仓提交历史与 CHANGELOG\n- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）",
+  "notes": "- feat(feature:settings): 启动器图标扩至五档（默认少女，可切少年） (#47)\n- 本版未附 docs/release-notes/v0.10.16.md 详细说明 —— 变更明细见主仓提交历史与 CHANGELOG\n- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）",
   "download": {
-    "url": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/download/v0.10.15/abyss-tools-v0.10.15.apk",
-    "sizeBytes": 15029009,
-    "sha256": "9ef5c02d1cb7f32a173a80a1fe2f7c4bf59dcce2fa1f577fd7f94679c8cc1a32"
+    "url": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/download/v0.10.16/abyss-tools-v0.10.16.apk",
+    "sizeBytes": 15321825,
+    "sha256": "6f85529d49c814c087c25d17af7e357758e4843bd1a5ec4a838c8e65004dd799"
   },
   "patch": null,
-  "commitSha": "49be38ca0e0ad9e6ab4965e2357736427eb9aa11"
+  "commitSha": "03ae1b0ed16bed62f94709bfba70e4b73cd98a59"
 }
