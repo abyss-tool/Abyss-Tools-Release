@@ -1,16 +1,16 @@
 {
   "schema": "abyss-version-v1",
-  "versionName": "0.10.14",
-  "versionCode": 60,
-  "tag": "v0.10.14",
-  "publishedAt": "2026-11-29T03:52:02Z",
+  "versionName": "0.10.15",
+  "versionCode": 61,
+  "tag": "v0.10.15",
+  "publishedAt": "2026-11-29T03:55:18Z",
   "channel": "stable",
-  "notes": "- feat(m2): N-UPD-001 客户端核心 —— VCDIFF 解码器 + 双重校验合成引擎 (#39)\n- 本版未附 docs/release-notes/v0.10.14.md 详细说明 —— 变更明细见主仓提交历史与 CHANGELOG\n- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）",
+  "notes": "- feat(battery): N-BAT-001 电池与性能占位转正（v0.10.11） (#44)\n- 本版未附 docs/release-notes/v0.10.15.md 详细说明 —— 变更明细见主仓提交历史与 CHANGELOG\n- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）",
   "download": {
-    "url": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/download/v0.10.14/abyss-tools-v0.10.14.apk",
-    "sizeBytes": 14996241,
-    "sha256": "3a0f322de6e7e0e26e03fd7077fcc462e38d1c55daafe48561007fcedab96a09"
+    "url": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/download/v0.10.15/abyss-tools-v0.10.15.apk",
+    "sizeBytes": 15029009,
+    "sha256": "9ef5c02d1cb7f32a173a80a1fe2f7c4bf59dcce2fa1f577fd7f94679c8cc1a32"
   },
   "patch": null,
-  "commitSha": "054fc082e9c9246dc8d05ba3ebd2c113b753a21a"
+  "commitSha": "49be38ca0e0ad9e6ab4965e2357736427eb9aa11"
 }
