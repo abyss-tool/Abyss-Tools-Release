@@ -1,21 +1,35 @@
 {
   "schema": "abyss-changelog-v1",
-  "generatedAt": "2026-12-05T04:11:20Z",
+  "generatedAt": "2026-12-05T04:17:40Z",
   "latest": {
-    "versionName": "0.11.3",
-    "versionCode": 77,
-    "tag": "v0.11.3",
+    "versionName": "0.11.4",
+    "versionCode": 78,
+    "tag": "v0.11.4",
     "date": "2026-12-05",
-    "title": "v0.11.3 —— - chore(ci): bump actions/checkout from 4 to 7 (#75)",
+    "title": "v0.11.4 —— - chore(deps): bump org.jetbrains.kotlinx:kotlinx-serialization-json (#79)",
     "notes": [
-      "- chore(ci): bump actions/checkout from 4 to 7 (#75)",
-      "- 本版未附 docs/release-notes/v0.11.3.md 详细说明 —— 变更明细见主仓提交历史与 CHANGELOG",
+      "- chore(deps): bump org.jetbrains.kotlinx:kotlinx-serialization-json (#79)",
+      "- 本版未附 docs/release-notes/v0.11.4.md 详细说明 —— 变更明细见主仓提交历史与 CHANGELOG",
       "- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）"
     ],
-    "markdown": "- chore(ci): bump actions/checkout from 4 to 7 (#75)\n- 本版未附 docs/release-notes/v0.11.3.md 详细说明 —— 变更明细见主仓提交历史与 CHANGELOG\n- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）",
-    "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.11.3"
+    "markdown": "- chore(deps): bump org.jetbrains.kotlinx:kotlinx-serialization-json (#79)\n- 本版未附 docs/release-notes/v0.11.4.md 详细说明 —— 变更明细见主仓提交历史与 CHANGELOG\n- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）",
+    "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.11.4"
   },
   "history": [
+    {
+      "versionName": "0.11.3",
+      "versionCode": 77,
+      "tag": "v0.11.3",
+      "date": "2026-12-05",
+      "title": "v0.11.3 —— - chore(ci): bump actions/checkout from 4 to 7 (#75)",
+      "notes": [
+        "- chore(ci): bump actions/checkout from 4 to 7 (#75)",
+        "- 本版未附 docs/release-notes/v0.11.3.md 详细说明 —— 变更明细见主仓提交历史与 CHANGELOG",
+        "- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）"
+      ],
+      "markdown": "- chore(ci): bump actions/checkout from 4 to 7 (#75)\n- 本版未附 docs/release-notes/v0.11.3.md 详细说明 —— 变更明细见主仓提交历史与 CHANGELOG\n- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）",
+      "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.11.3"
+    },
     {
       "versionName": "0.11.2",
       "versionCode": 76,
@@ -317,30 +331,6 @@
       ],
       "markdown": "- fix(privilege): 移除 root 能力 —— 本应用免 Root，档位与门禁不含 root\n- 本版未附 docs/release-notes/v0.10.11.md 详细说明 —— 变更明细见主仓提交历史与 CHANGELOG\n- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）",
       "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.10.11"
-    },
-    {
-      "versionName": "0.10.10",
-      "versionCode": 56,
-      "tag": "v0.10.10",
-      "date": "2026-11-28",
-      "title": "v0.10.10 —— # v0.10.10 发布要点",
-      "notes": [
-        "# v0.10.10 发布要点",
-        "## ✨ 新功能（N-PRV-001 隐私守卫占位转正）",
-        "- **防截屏 FLAG_SECURE（零授权）**：隐私守卫页 / 设置页「权限」分区双入口开关，状态持久化（SettingsRepository）；MainActivity 窗口首帧即按开关生效，切换即时重算窗口 flag —— 系统截图 / 录屏 / 最近任务缩略图无法捕获本 App 内容。",
-        "- **敏感操作时序监控（appops query-op 记账差分）**：一次采集 5 项敏感 op（相机 / 麦克风 / 精确定位 / 粗定位 / 剪贴板）记账快照，与上次差分出「新记账 / 模式变化 / 条目消失」三类事件；时序仅落本地（内存上限 200 条 + 诊断日志本地滚动文件），页内显式声明「仅存本机，不上传」。",
-        "- **敏感权限审计复用**：按包名查询 dumpsys 危险权限声明与授予态 —— 解析层直接复用 feature:syspower 的 `PermissionAuditCommands` / `SensitiveOpsCommands`（FR-003 不重复实现）。",
-        "## 🔧 变更",
-        "- 新增 `feature:privacyguard` 模块（Compose UI + 纯 JVM 时序引擎 + 9 例单测）；`settings.gradle.kts` / `app` 依赖 / `AbyssRoot` 路由三处同步。",
-        "- `ToolCatalog`：privacy-guard 由 FRAMEWORK 占位转正 BUILT_IN（FR-004），access 三模式（防护开关零权限 / 权限审计与时序监控需 Shizuku）。",
-        "- 规格 N-PRV-001 状态转「已实现（v0.10.10）」；QA-008 追溯矩阵 + SPEC-INDEX 同步。",
-        "## ✅ 验收",
-        "- 纯 JVM 单测 `PrivacyGuardCommandsTest` 9 例：差分三类事件、首次采集零事件、容量截断、采集命令与 QUERY_OPS 对齐、注入门禁（非法 op 名 fail-closed 抛出）。",
-        "- 开关重启持久；`ui_text_budget` 通过（页内短文案无长文本标点）。",
-        "- 本地 `--jvm` 四道门禁全绿；编译验证走 GitHub Actions CI。"
-      ],
-      "markdown": "- # v0.10.10 发布要点\n- ## ✨ 新功能（N-PRV-001 隐私守卫占位转正）\n- **防截屏 FLAG_SECURE（零授权）**：隐私守卫页 / 设置页「权限」分区双入口开关，状态持久化（SettingsRepository）；MainActivity 窗口首帧即按开关生效，切换即时重算窗口 flag —— 系统截图 / 录屏 / 最近任务缩略图无法捕获本 App 内容。\n- **敏感操作时序监控（appops query-op 记账差分）**：一次采集 5 项敏感 op（相机 / 麦克风 / 精确定位 / 粗定位 / 剪贴板）记账快照，与上次差分出「新记账 / 模式变化 / 条目消失」三类事件；时序仅落本地（内存上限 200 条 + 诊断日志本地滚动文件），页内显式声明「仅存本机，不上传」。\n- **敏感权限审计复用**：按包名查询 dumpsys 危险权限声明与授予态 —— 解析层直接复用 feature:syspower 的 `PermissionAuditCommands` / `SensitiveOpsCommands`（FR-003 不重复实现）。\n- ## 🔧 变更\n- 新增 `feature:privacyguard` 模块（Compose UI + 纯 JVM 时序引擎 + 9 例单测）；`settings.gradle.kts` / `app` 依赖 / `AbyssRoot` 路由三处同步。\n- `ToolCatalog`：privacy-guard 由 FRAMEWORK 占位转正 BUILT_IN（FR-004），access 三模式（防护开关零权限 / 权限审计与时序监控需 Shizuku）。\n- 规格 N-PRV-001 状态转「已实现（v0.10.10）」；QA-008 追溯矩阵 + SPEC-INDEX 同步。\n- ## ✅ 验收\n- 纯 JVM 单测 `PrivacyGuardCommandsTest` 9 例：差分三类事件、首次采集零事件、容量截断、采集命令与 QUERY_OPS 对齐、注入门禁（非法 op 名 fail-closed 抛出）。\n- 开关重启持久；`ui_text_budget` 通过（页内短文案无长文本标点）。\n- 本地 `--jvm` 四道门禁全绿；编译验证走 GitHub Actions CI。",
-      "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.10.10"
     }
   ]
 }
