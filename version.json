@@ -1,16 +1,16 @@
 {
   "schema": "abyss-version-v1",
-  "versionName": "0.11.19",
-  "versionCode": 93,
-  "tag": "v0.11.19",
-  "publishedAt": "2026-12-05T12:09:34Z",
+  "versionName": "0.11.20",
+  "versionCode": 94,
+  "tag": "v0.11.20",
+  "publishedAt": "2026-12-05T12:16:30Z",
   "channel": "stable",
-  "notes": "- fix(tools): 恢复被 f8bdeaaa 整目录覆盖回退的门禁层（7 文件 +672/−177）\n- 本版未附 docs/release-notes/v0.11.19.md 详细说明 —— 变更明细见主仓提交历史与 CHANGELOG\n- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）",
+  "notes": "- fix(tools): 资产 digest 缺失时回读字节校验 —— 移除静默跳过（fail-closed）\n- 本版未附 docs/release-notes/v0.11.20.md 详细说明 —— 变更明细见主仓提交历史与 CHANGELOG\n- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）",
   "download": {
-    "url": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/download/v0.11.19/abyss-tools-v0.11.19.apk",
+    "url": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/download/v0.11.20/abyss-tools-v0.11.20.apk",
     "sizeBytes": 15720293,
-    "sha256": "fccca0b8f62f09780614446c1e1c02eecc84c6afc26689b2efd8b14553526130"
+    "sha256": "0d4db2166ec34d9c5dac9899f7ebba3eb4c6a95c5584a397833a0c2645c319f9"
   },
   "patch": null,
-  "commitSha": "24c0bd75b4e8e6aafc6c51e491431d3271ff3217"
+  "commitSha": "8f8f11c6a1628769b996daf9e269fd8fdd9f5f22"
 }
