@@ -1,21 +1,35 @@
 {
   "schema": "abyss-changelog-v1",
-  "generatedAt": "2026-12-05T08:38:01Z",
+  "generatedAt": "2026-12-05T12:05:48Z",
   "latest": {
-    "versionName": "0.11.17",
-    "versionCode": 91,
-    "tag": "v0.11.17",
+    "versionName": "0.11.18",
+    "versionCode": 92,
+    "tag": "v0.11.18",
     "date": "2026-12-05",
-    "title": "v0.11.17 —— - feat(feature:disguise): SHL-008 Provider 能力探测页与 L1 阈值重放（含显示层策略三段） (#114)",
+    "title": "v0.11.18 —— - fix(ui:priv-center): 恢复被 #114 覆盖的权限中心改造 (#121)",
     "notes": [
-      "- feat(feature:disguise): SHL-008 Provider 能力探测页与 L1 阈值重放（含显示层策略三段） (#114)",
-      "- 本版未附 docs/release-notes/v0.11.17.md 详细说明 —— 变更明细见主仓提交历史与 CHANGELOG",
+      "- fix(ui:priv-center): 恢复被 #114 覆盖的权限中心改造 (#121)",
+      "- 本版未附 docs/release-notes/v0.11.18.md 详细说明 —— 变更明细见主仓提交历史与 CHANGELOG",
       "- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）"
     ],
-    "markdown": "- feat(feature:disguise): SHL-008 Provider 能力探测页与 L1 阈值重放（含显示层策略三段） (#114)\n- 本版未附 docs/release-notes/v0.11.17.md 详细说明 —— 变更明细见主仓提交历史与 CHANGELOG\n- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）",
-    "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.11.17"
+    "markdown": "- fix(ui:priv-center): 恢复被 #114 覆盖的权限中心改造 (#121)\n- 本版未附 docs/release-notes/v0.11.18.md 详细说明 —— 变更明细见主仓提交历史与 CHANGELOG\n- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）",
+    "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.11.18"
   },
   "history": [
+    {
+      "versionName": "0.11.17",
+      "versionCode": 91,
+      "tag": "v0.11.17",
+      "date": "2026-12-05",
+      "title": "v0.11.17 —— - feat(feature:disguise): SHL-008 Provider 能力探测页与 L1 阈值重放（含显示层策略三段） (#114)",
+      "notes": [
+        "- feat(feature:disguise): SHL-008 Provider 能力探测页与 L1 阈值重放（含显示层策略三段） (#114)",
+        "- 本版未附 docs/release-notes/v0.11.17.md 详细说明 —— 变更明细见主仓提交历史与 CHANGELOG",
+        "- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）"
+      ],
+      "markdown": "- feat(feature:disguise): SHL-008 Provider 能力探测页与 L1 阈值重放（含显示层策略三段） (#114)\n- 本版未附 docs/release-notes/v0.11.17.md 详细说明 —— 变更明细见主仓提交历史与 CHANGELOG\n- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）",
+      "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.11.17"
+    },
     {
       "versionName": "0.11.16",
       "versionCode": 90,
@@ -291,20 +305,6 @@
       ],
       "markdown": "- feat(blueprint): N-BP-002 触发器总线 —— 事件触发蓝图（v0.10.25） (#58)\n- 本版未附 docs/release-notes/v0.10.26.md 详细说明 —— 变更明细见主仓提交历史与 CHANGELOG\n- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）",
       "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.10.26"
-    },
-    {
-      "versionName": "0.10.25",
-      "versionCode": 71,
-      "tag": "v0.10.25",
-      "date": "2026-12-05",
-      "title": "v0.10.25 —— - fix(core:common): SemVer 超范围数值 fail-closed 拒绝，预发布数值段改 BigInteger 比较 (#68)",
-      "notes": [
-        "- fix(core:common): SemVer 超范围数值 fail-closed 拒绝，预发布数值段改 BigInteger 比较 (#68)",
-        "- 本版未附 docs/release-notes/v0.10.25.md 详细说明 —— 变更明细见主仓提交历史与 CHANGELOG",
-        "- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）"
-      ],
-      "markdown": "- fix(core:common): SemVer 超范围数值 fail-closed 拒绝，预发布数值段改 BigInteger 比较 (#68)\n- 本版未附 docs/release-notes/v0.10.25.md 详细说明 —— 变更明细见主仓提交历史与 CHANGELOG\n- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）",
-      "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.10.25"
     }
   ]
 }
