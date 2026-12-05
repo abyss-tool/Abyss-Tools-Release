@@ -1,21 +1,46 @@
 {
   "schema": "abyss-changelog-v1",
-  "generatedAt": "2026-12-05T14:43:55Z",
+  "generatedAt": "2026-12-05T15:45:10Z",
   "latest": {
-    "versionName": "0.11.22",
-    "versionCode": 96,
-    "tag": "v0.11.22",
+    "versionName": "0.11.23",
+    "versionCode": 97,
+    "tag": "v0.11.23",
     "date": "2026-12-05",
-    "title": "v0.11.22 —— - feat(app): 液态玻璃修复与深渊守护升级 (#124)",
+    "title": "v0.11.23 —— # v0.11.23 发布要点",
     "notes": [
+      "# v0.11.23 发布要点",
+      "本文件由 tools/gen_release_note.py 自动生成（v0.11.23 / versionCode 97）；要点取自本版提交历史。",
+      "- feat(ci:gate): 合并静默回退守卫 N-ENG-011（地标完整性） (#128)",
+      "- feat(ci:gate): 增加合并静默回退守卫 N-ENG-011（地标完整性）",
+      "- ci(release): 发布缺说明时自动落文件，缺口不再扩大 (issue #116) [skip release]",
       "- feat(app): 液态玻璃修复与深渊守护升级 (#124)",
-      "- 本版未附 docs/release-notes/v0.11.22.md 详细说明 —— 变更明细见主仓提交历史与 CHANGELOG",
-      "- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）"
+      "- fix(ui:priv-center): 恢复被 #114 覆盖的权限中心改造 (#121)",
+      "- fix(tools): 恢复被 f8bdeaaa 整目录覆盖回退的门禁层",
+      "- fix(ui:priv-center): 恢复被 #114 合并覆盖的权限中心改造",
+      "- fix(tools): Shell 模板门禁先判错误再判空跑，坏登记表不再被吞",
+      "- fix(tools): 资产 digest 缺失时回读字节校验，不再静默跳过",
+      "- docs(contributing): 建外部贡献通道 —— CONTRIBUTING + PR/Issue 模板 + #55 复盘 (#115) [skip release]",
+      "- feat(feature:disguise): SHL-008 Provider 能力探测页与 L1 阈值重放（含显示层策略三段） (#114)",
+      "- feat(core:shell): SHL-007 信号阈值覆盖 L1 高级实验（写后回读 + 存活监测 + 一键恢复） (#111)"
     ],
-    "markdown": "- feat(app): 液态玻璃修复与深渊守护升级 (#124)\n- 本版未附 docs/release-notes/v0.11.22.md 详细说明 —— 变更明细见主仓提交历史与 CHANGELOG\n- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）",
-    "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.11.22"
+    "markdown": "- # v0.11.23 发布要点\n- 本文件由 tools/gen_release_note.py 自动生成（v0.11.23 / versionCode 97）；要点取自本版提交历史。\n- feat(ci:gate): 合并静默回退守卫 N-ENG-011（地标完整性） (#128)\n- feat(ci:gate): 增加合并静默回退守卫 N-ENG-011（地标完整性）\n- ci(release): 发布缺说明时自动落文件，缺口不再扩大 (issue #116) [skip release]\n- feat(app): 液态玻璃修复与深渊守护升级 (#124)\n- fix(ui:priv-center): 恢复被 #114 覆盖的权限中心改造 (#121)\n- fix(tools): 恢复被 f8bdeaaa 整目录覆盖回退的门禁层\n- fix(ui:priv-center): 恢复被 #114 合并覆盖的权限中心改造\n- fix(tools): Shell 模板门禁先判错误再判空跑，坏登记表不再被吞\n- fix(tools): 资产 digest 缺失时回读字节校验，不再静默跳过\n- docs(contributing): 建外部贡献通道 —— CONTRIBUTING + PR/Issue 模板 + #55 复盘 (#115) [skip release]\n- feat(feature:disguise): SHL-008 Provider 能力探测页与 L1 阈值重放（含显示层策略三段） (#114)\n- feat(core:shell): SHL-007 信号阈值覆盖 L1 高级实验（写后回读 + 存活监测 + 一键恢复） (#111)",
+    "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.11.23"
   },
   "history": [
+    {
+      "versionName": "0.11.22",
+      "versionCode": 96,
+      "tag": "v0.11.22",
+      "date": "2026-12-05",
+      "title": "v0.11.22 —— - feat(app): 液态玻璃修复与深渊守护升级 (#124)",
+      "notes": [
+        "- feat(app): 液态玻璃修复与深渊守护升级 (#124)",
+        "- 本版未附 docs/release-notes/v0.11.22.md 详细说明 —— 变更明细见主仓提交历史与 CHANGELOG",
+        "- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）"
+      ],
+      "markdown": "- feat(app): 液态玻璃修复与深渊守护升级 (#124)\n- 本版未附 docs/release-notes/v0.11.22.md 详细说明 —— 变更明细见主仓提交历史与 CHANGELOG\n- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）",
+      "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.11.22"
+    },
     {
       "versionName": "0.11.21",
       "versionCode": 95,
@@ -281,20 +306,6 @@
       ],
       "markdown": "- chore(ci): bump actions/checkout from 4 to 7 (#75)\n- 本版未附 docs/release-notes/v0.11.3.md 详细说明 —— 变更明细见主仓提交历史与 CHANGELOG\n- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）",
       "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.11.3"
-    },
-    {
-      "versionName": "0.11.2",
-      "versionCode": 76,
-      "tag": "v0.11.2",
-      "date": "2026-12-05",
-      "title": "v0.11.2 —— - fix(core:common): 修正 AppInfo SDK 常量与 README 版本漂移，并补单一事实源门禁 (#74)",
-      "notes": [
-        "- fix(core:common): 修正 AppInfo SDK 常量与 README 版本漂移，并补单一事实源门禁 (#74)",
-        "- 本版未附 docs/release-notes/v0.11.2.md 详细说明 —— 变更明细见主仓提交历史与 CHANGELOG",
-        "- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）"
-      ],
-      "markdown": "- fix(core:common): 修正 AppInfo SDK 常量与 README 版本漂移，并补单一事实源门禁 (#74)\n- 本版未附 docs/release-notes/v0.11.2.md 详细说明 —— 变更明细见主仓提交历史与 CHANGELOG\n- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）",
-      "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.11.2"
     }
   ]
 }
