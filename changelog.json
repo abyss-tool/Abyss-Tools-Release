@@ -1,21 +1,35 @@
 {
   "schema": "abyss-changelog-v1",
-  "generatedAt": "2026-12-05T12:20:06Z",
+  "generatedAt": "2026-12-05T14:43:55Z",
   "latest": {
-    "versionName": "0.11.21",
-    "versionCode": 95,
-    "tag": "v0.11.21",
+    "versionName": "0.11.22",
+    "versionCode": 96,
+    "tag": "v0.11.22",
     "date": "2026-12-05",
-    "title": "v0.11.21 —— - fix(tools): Shell 模板门禁先判错误再判空跑（坏登记表不再被吞）",
+    "title": "v0.11.22 —— - feat(app): 液态玻璃修复与深渊守护升级 (#124)",
     "notes": [
-      "- fix(tools): Shell 模板门禁先判错误再判空跑（坏登记表不再被吞）",
-      "- 本版未附 docs/release-notes/v0.11.21.md 详细说明 —— 变更明细见主仓提交历史与 CHANGELOG",
+      "- feat(app): 液态玻璃修复与深渊守护升级 (#124)",
+      "- 本版未附 docs/release-notes/v0.11.22.md 详细说明 —— 变更明细见主仓提交历史与 CHANGELOG",
       "- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）"
     ],
-    "markdown": "- fix(tools): Shell 模板门禁先判错误再判空跑（坏登记表不再被吞）\n- 本版未附 docs/release-notes/v0.11.21.md 详细说明 —— 变更明细见主仓提交历史与 CHANGELOG\n- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）",
-    "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.11.21"
+    "markdown": "- feat(app): 液态玻璃修复与深渊守护升级 (#124)\n- 本版未附 docs/release-notes/v0.11.22.md 详细说明 —— 变更明细见主仓提交历史与 CHANGELOG\n- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）",
+    "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.11.22"
   },
   "history": [
+    {
+      "versionName": "0.11.21",
+      "versionCode": 95,
+      "tag": "v0.11.21",
+      "date": "2026-12-05",
+      "title": "v0.11.21 —— - fix(tools): Shell 模板门禁先判错误再判空跑（坏登记表不再被吞）",
+      "notes": [
+        "- fix(tools): Shell 模板门禁先判错误再判空跑（坏登记表不再被吞）",
+        "- 本版未附 docs/release-notes/v0.11.21.md 详细说明 —— 变更明细见主仓提交历史与 CHANGELOG",
+        "- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）"
+      ],
+      "markdown": "- fix(tools): Shell 模板门禁先判错误再判空跑（坏登记表不再被吞）\n- 本版未附 docs/release-notes/v0.11.21.md 详细说明 —— 变更明细见主仓提交历史与 CHANGELOG\n- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）",
+      "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.11.21"
+    },
     {
       "versionName": "0.11.20",
       "versionCode": 94,
@@ -281,20 +295,6 @@
       ],
       "markdown": "- fix(core:common): 修正 AppInfo SDK 常量与 README 版本漂移，并补单一事实源门禁 (#74)\n- 本版未附 docs/release-notes/v0.11.2.md 详细说明 —— 变更明细见主仓提交历史与 CHANGELOG\n- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）",
       "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.11.2"
-    },
-    {
-      "versionName": "0.11.1",
-      "versionCode": 75,
-      "tag": "v0.11.1",
-      "date": "2026-12-05",
-      "title": "v0.11.1 —— - chore(deps): 启用 GitHub 依赖机器人（Dependabot）—— Gradle 与 Actions 周更 (#72)",
-      "notes": [
-        "- chore(deps): 启用 GitHub 依赖机器人（Dependabot）—— Gradle 与 Actions 周更 (#72)",
-        "- 本版未附 docs/release-notes/v0.11.1.md 详细说明 —— 变更明细见主仓提交历史与 CHANGELOG",
-        "- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）"
-      ],
-      "markdown": "- chore(deps): 启用 GitHub 依赖机器人（Dependabot）—— Gradle 与 Actions 周更 (#72)\n- 本版未附 docs/release-notes/v0.11.1.md 详细说明 —— 变更明细见主仓提交历史与 CHANGELOG\n- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）",
-      "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.11.1"
     }
   ]
 }
