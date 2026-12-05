@@ -1,21 +1,35 @@
 {
   "schema": "abyss-changelog-v1",
-  "generatedAt": "2026-12-05T05:04:48Z",
+  "generatedAt": "2026-12-05T06:57:22Z",
   "latest": {
-    "versionName": "0.11.9",
-    "versionCode": 83,
-    "tag": "v0.11.9",
+    "versionName": "0.11.10",
+    "versionCode": 84,
+    "tag": "v0.11.10",
     "date": "2026-12-05",
-    "title": "v0.11.9 —— - chore(deps): bump io.github.iamr0s:Dhizuku-API from 2.5.3 to 2.8.0 (#89)",
+    "title": "v0.11.10 —— - fix(tools): 发布说明门禁合并消息检查覆盖全篇并剥列表前缀 (#92)",
     "notes": [
-      "- chore(deps): bump io.github.iamr0s:Dhizuku-API from 2.5.3 to 2.8.0 (#89)",
-      "- 本版未附 docs/release-notes/v0.11.9.md 详细说明 —— 变更明细见主仓提交历史与 CHANGELOG",
+      "- fix(tools): 发布说明门禁合并消息检查覆盖全篇并剥列表前缀 (#92)",
+      "- 本版未附 docs/release-notes/v0.11.10.md 详细说明 —— 变更明细见主仓提交历史与 CHANGELOG",
       "- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）"
     ],
-    "markdown": "- chore(deps): bump io.github.iamr0s:Dhizuku-API from 2.5.3 to 2.8.0 (#89)\n- 本版未附 docs/release-notes/v0.11.9.md 详细说明 —— 变更明细见主仓提交历史与 CHANGELOG\n- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）",
-    "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.11.9"
+    "markdown": "- fix(tools): 发布说明门禁合并消息检查覆盖全篇并剥列表前缀 (#92)\n- 本版未附 docs/release-notes/v0.11.10.md 详细说明 —— 变更明细见主仓提交历史与 CHANGELOG\n- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）",
+    "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.11.10"
   },
   "history": [
+    {
+      "versionName": "0.11.9",
+      "versionCode": 83,
+      "tag": "v0.11.9",
+      "date": "2026-12-05",
+      "title": "v0.11.9 —— - chore(deps): bump io.github.iamr0s:Dhizuku-API from 2.5.3 to 2.8.0 (#89)",
+      "notes": [
+        "- chore(deps): bump io.github.iamr0s:Dhizuku-API from 2.5.3 to 2.8.0 (#89)",
+        "- 本版未附 docs/release-notes/v0.11.9.md 详细说明 —— 变更明细见主仓提交历史与 CHANGELOG",
+        "- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）"
+      ],
+      "markdown": "- chore(deps): bump io.github.iamr0s:Dhizuku-API from 2.5.3 to 2.8.0 (#89)\n- 本版未附 docs/release-notes/v0.11.9.md 详细说明 —— 变更明细见主仓提交历史与 CHANGELOG\n- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）",
+      "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.11.9"
+    },
     {
       "versionName": "0.11.8",
       "versionCode": 82,
@@ -317,20 +331,6 @@
       ],
       "markdown": "- chore(tools): 剩余两 FRAMEWORK 占位下线并做能力映射（FEAT-041，v0.10.16） (#45)\n- 本版未附 docs/release-notes/v0.10.17.md 详细说明 —— 变更明细见主仓提交历史与 CHANGELOG\n- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）",
       "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.10.17"
-    },
-    {
-      "versionName": "0.10.16",
-      "versionCode": 62,
-      "tag": "v0.10.16",
-      "date": "2026-11-29",
-      "title": "v0.10.16 —— - feat(feature:settings): 启动器图标扩至五档（默认少女，可切少年） (#47)",
-      "notes": [
-        "- feat(feature:settings): 启动器图标扩至五档（默认少女，可切少年） (#47)",
-        "- 本版未附 docs/release-notes/v0.10.16.md 详细说明 —— 变更明细见主仓提交历史与 CHANGELOG",
-        "- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）"
-      ],
-      "markdown": "- feat(feature:settings): 启动器图标扩至五档（默认少女，可切少年） (#47)\n- 本版未附 docs/release-notes/v0.10.16.md 详细说明 —— 变更明细见主仓提交历史与 CHANGELOG\n- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）",
-      "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.10.16"
     }
   ]
 }
