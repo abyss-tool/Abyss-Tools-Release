@@ -1,21 +1,35 @@
 {
   "schema": "abyss-changelog-v1",
-  "generatedAt": "2026-12-05T04:41:22Z",
+  "generatedAt": "2026-12-05T04:48:07Z",
   "latest": {
-    "versionName": "0.11.5",
-    "versionCode": 79,
-    "tag": "v0.11.5",
+    "versionName": "0.11.6",
+    "versionCode": 80,
+    "tag": "v0.11.6",
     "date": "2026-12-05",
-    "title": "v0.11.5 —— - chore(ci): 依赖机器人工具链冻结 + 自动发布版本推进同步 README（修复 #74 门禁漂移） (#84)",
+    "title": "v0.11.6 —— - chore(deps): bump org.tukaani:xz from 1.9 to 1.12 (#82)",
     "notes": [
-      "- chore(ci): 依赖机器人工具链冻结 + 自动发布版本推进同步 README（修复 #74 门禁漂移） (#84)",
-      "- 本版未附 docs/release-notes/v0.11.5.md 详细说明 —— 变更明细见主仓提交历史与 CHANGELOG",
+      "- chore(deps): bump org.tukaani:xz from 1.9 to 1.12 (#82)",
+      "- 本版未附 docs/release-notes/v0.11.6.md 详细说明 —— 变更明细见主仓提交历史与 CHANGELOG",
       "- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）"
     ],
-    "markdown": "- chore(ci): 依赖机器人工具链冻结 + 自动发布版本推进同步 README（修复 #74 门禁漂移） (#84)\n- 本版未附 docs/release-notes/v0.11.5.md 详细说明 —— 变更明细见主仓提交历史与 CHANGELOG\n- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）",
-    "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.11.5"
+    "markdown": "- chore(deps): bump org.tukaani:xz from 1.9 to 1.12 (#82)\n- 本版未附 docs/release-notes/v0.11.6.md 详细说明 —— 变更明细见主仓提交历史与 CHANGELOG\n- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）",
+    "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.11.6"
   },
   "history": [
+    {
+      "versionName": "0.11.5",
+      "versionCode": 79,
+      "tag": "v0.11.5",
+      "date": "2026-12-05",
+      "title": "v0.11.5 —— - chore(ci): 依赖机器人工具链冻结 + 自动发布版本推进同步 README（修复 #74 门禁漂移） (#84)",
+      "notes": [
+        "- chore(ci): 依赖机器人工具链冻结 + 自动发布版本推进同步 README（修复 #74 门禁漂移） (#84)",
+        "- 本版未附 docs/release-notes/v0.11.5.md 详细说明 —— 变更明细见主仓提交历史与 CHANGELOG",
+        "- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）"
+      ],
+      "markdown": "- chore(ci): 依赖机器人工具链冻结 + 自动发布版本推进同步 README（修复 #74 门禁漂移） (#84)\n- 本版未附 docs/release-notes/v0.11.5.md 详细说明 —— 变更明细见主仓提交历史与 CHANGELOG\n- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）",
+      "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.11.5"
+    },
     {
       "versionName": "0.11.4",
       "versionCode": 78,
@@ -317,20 +331,6 @@
       ],
       "markdown": "- fix(plugin): 移除插件权限词典的 Root Shell 条目 (#43)\n- 本版未附 docs/release-notes/v0.10.13.md 详细说明 —— 变更明细见主仓提交历史与 CHANGELOG\n- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）",
       "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.10.13"
-    },
-    {
-      "versionName": "0.10.12",
-      "versionCode": 58,
-      "tag": "v0.10.12",
-      "date": "2026-11-28",
-      "title": "v0.10.12 —— - ci: 新增 pr-guard PR 红线扫描(diff 新增行门禁)",
-      "notes": [
-        "- ci: 新增 pr-guard PR 红线扫描(diff 新增行门禁)",
-        "- 本版未附 docs/release-notes/v0.10.12.md 详细说明 —— 变更明细见主仓提交历史与 CHANGELOG",
-        "- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）"
-      ],
-      "markdown": "- ci: 新增 pr-guard PR 红线扫描(diff 新增行门禁)\n- 本版未附 docs/release-notes/v0.10.12.md 详细说明 —— 变更明细见主仓提交历史与 CHANGELOG\n- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）",
-      "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.10.12"
     }
   ]
 }
