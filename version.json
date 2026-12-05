@@ -1,16 +1,16 @@
 {
   "schema": "abyss-version-v1",
-  "versionName": "0.11.17",
-  "versionCode": 91,
-  "tag": "v0.11.17",
-  "publishedAt": "2026-12-05T08:38:01Z",
+  "versionName": "0.11.18",
+  "versionCode": 92,
+  "tag": "v0.11.18",
+  "publishedAt": "2026-12-05T12:05:48Z",
   "channel": "stable",
-  "notes": "- feat(feature:disguise): SHL-008 Provider 能力探测页与 L1 阈值重放（含显示层策略三段） (#114)\n- 本版未附 docs/release-notes/v0.11.17.md 详细说明 —— 变更明细见主仓提交历史与 CHANGELOG\n- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）",
+  "notes": "- fix(ui:priv-center): 恢复被 #114 覆盖的权限中心改造 (#121)\n- 本版未附 docs/release-notes/v0.11.18.md 详细说明 —— 变更明细见主仓提交历史与 CHANGELOG\n- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）",
   "download": {
-    "url": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/download/v0.11.17/abyss-tools-v0.11.17.apk",
-    "sizeBytes": 15736677,
-    "sha256": "358a9f5c7aa5893038cc22bb1f006cd141de7c9a0f1d3dc6ccff3cbbeae88225"
+    "url": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/download/v0.11.18/abyss-tools-v0.11.18.apk",
+    "sizeBytes": 15720293,
+    "sha256": "14e9cc8d26bcf7b4661728bfc6cf6ab464727c78b75a3a2aa3b428a5b72c9c37"
   },
   "patch": null,
-  "commitSha": "287b0c0f174e772f11ced686762c89f9068844ce"
+  "commitSha": "af8189c4f3f8c25171f399ad7df4573c860157cd"
 }
