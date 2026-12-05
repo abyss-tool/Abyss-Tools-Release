@@ -1,21 +1,35 @@
 {
   "schema": "abyss-changelog-v1",
-  "generatedAt": "2026-12-05T12:05:48Z",
+  "generatedAt": "2026-12-05T12:09:34Z",
   "latest": {
-    "versionName": "0.11.18",
-    "versionCode": 92,
-    "tag": "v0.11.18",
+    "versionName": "0.11.19",
+    "versionCode": 93,
+    "tag": "v0.11.19",
     "date": "2026-12-05",
-    "title": "v0.11.18 —— - fix(ui:priv-center): 恢复被 #114 覆盖的权限中心改造 (#121)",
+    "title": "v0.11.19 —— - fix(tools): 恢复被 f8bdeaaa 整目录覆盖回退的门禁层（7 文件 +672/−177）",
     "notes": [
-      "- fix(ui:priv-center): 恢复被 #114 覆盖的权限中心改造 (#121)",
-      "- 本版未附 docs/release-notes/v0.11.18.md 详细说明 —— 变更明细见主仓提交历史与 CHANGELOG",
+      "- fix(tools): 恢复被 f8bdeaaa 整目录覆盖回退的门禁层（7 文件 +672/−177）",
+      "- 本版未附 docs/release-notes/v0.11.19.md 详细说明 —— 变更明细见主仓提交历史与 CHANGELOG",
       "- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）"
     ],
-    "markdown": "- fix(ui:priv-center): 恢复被 #114 覆盖的权限中心改造 (#121)\n- 本版未附 docs/release-notes/v0.11.18.md 详细说明 —— 变更明细见主仓提交历史与 CHANGELOG\n- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）",
-    "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.11.18"
+    "markdown": "- fix(tools): 恢复被 f8bdeaaa 整目录覆盖回退的门禁层（7 文件 +672/−177）\n- 本版未附 docs/release-notes/v0.11.19.md 详细说明 —— 变更明细见主仓提交历史与 CHANGELOG\n- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）",
+    "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.11.19"
   },
   "history": [
+    {
+      "versionName": "0.11.18",
+      "versionCode": 92,
+      "tag": "v0.11.18",
+      "date": "2026-12-05",
+      "title": "v0.11.18 —— - fix(ui:priv-center): 恢复被 #114 覆盖的权限中心改造 (#121)",
+      "notes": [
+        "- fix(ui:priv-center): 恢复被 #114 覆盖的权限中心改造 (#121)",
+        "- 本版未附 docs/release-notes/v0.11.18.md 详细说明 —— 变更明细见主仓提交历史与 CHANGELOG",
+        "- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）"
+      ],
+      "markdown": "- fix(ui:priv-center): 恢复被 #114 覆盖的权限中心改造 (#121)\n- 本版未附 docs/release-notes/v0.11.18.md 详细说明 —— 变更明细见主仓提交历史与 CHANGELOG\n- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）",
+      "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.11.18"
+    },
     {
       "versionName": "0.11.17",
       "versionCode": 91,
@@ -291,20 +305,6 @@
       ],
       "markdown": "- feat(virus): N-VIR-003 本地签名库与差量更新 —— 分片按需加载 + 差量链 fail-closed + 新鲜度提示（v0.10.26） (#69)\n- 本版未附 docs/release-notes/v0.10.27.md 详细说明 —— 变更明细见主仓提交历史与 CHANGELOG\n- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）",
       "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.10.27"
-    },
-    {
-      "versionName": "0.10.26",
-      "versionCode": 72,
-      "tag": "v0.10.26",
-      "date": "2026-12-05",
-      "title": "v0.10.26 —— - feat(blueprint): N-BP-002 触发器总线 —— 事件触发蓝图（v0.10.25） (#58)",
-      "notes": [
-        "- feat(blueprint): N-BP-002 触发器总线 —— 事件触发蓝图（v0.10.25） (#58)",
-        "- 本版未附 docs/release-notes/v0.10.26.md 详细说明 —— 变更明细见主仓提交历史与 CHANGELOG",
-        "- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）"
-      ],
-      "markdown": "- feat(blueprint): N-BP-002 触发器总线 —— 事件触发蓝图（v0.10.25） (#58)\n- 本版未附 docs/release-notes/v0.10.26.md 详细说明 —— 变更明细见主仓提交历史与 CHANGELOG\n- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）",
-      "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.10.26"
     }
   ]
 }
