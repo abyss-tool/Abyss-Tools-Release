@@ -1,16 +1,16 @@
 {
   "schema": "abyss-version-v1",
-  "versionName": "0.11.9",
-  "versionCode": 83,
-  "tag": "v0.11.9",
-  "publishedAt": "2026-12-05T05:04:48Z",
+  "versionName": "0.11.10",
+  "versionCode": 84,
+  "tag": "v0.11.10",
+  "publishedAt": "2026-12-05T06:57:22Z",
   "channel": "stable",
-  "notes": "- chore(deps): bump io.github.iamr0s:Dhizuku-API from 2.5.3 to 2.8.0 (#89)\n- 本版未附 docs/release-notes/v0.11.9.md 详细说明 —— 变更明细见主仓提交历史与 CHANGELOG\n- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）",
+  "notes": "- fix(tools): 发布说明门禁合并消息检查覆盖全篇并剥列表前缀 (#92)\n- 本版未附 docs/release-notes/v0.11.10.md 详细说明 —— 变更明细见主仓提交历史与 CHANGELOG\n- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）",
   "download": {
-    "url": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/download/v0.11.9/abyss-tools-v0.11.9.apk",
-    "sizeBytes": 15687453,
-    "sha256": "f046484998a0a34816aa70ffa1831d57cd900a328c8f13b5e1be82a8ae240399"
+    "url": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/download/v0.11.10/abyss-tools-v0.11.10.apk",
+    "sizeBytes": 15687461,
+    "sha256": "d408429c0f4c68d20fe2c83d7c0096b3072a041b3f6384c97ae5bb498abe2463"
   },
   "patch": null,
-  "commitSha": "c29a54bbb6fb1ce95f7c0ddb06ebe781449f9c4d"
+  "commitSha": "dbb3255b59157ea5a03ee71c67f7398dbff3cc16"
 }
