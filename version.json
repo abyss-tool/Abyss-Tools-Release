@@ -1,16 +1,16 @@
 {
   "schema": "abyss-version-v1",
-  "versionName": "0.11.14",
-  "versionCode": 88,
-  "tag": "v0.11.14",
-  "publishedAt": "2026-12-05T08:01:31Z",
+  "versionName": "0.11.15",
+  "versionCode": 89,
+  "tag": "v0.11.15",
+  "publishedAt": "2026-12-05T08:25:56Z",
   "channel": "stable",
-  "notes": "- feat(ui:dashboard): 权限中心改造 —— 授权集中一处，功能页去棕色引导卡 (#102)\n- 本版未附 docs/release-notes/v0.11.14.md 详细说明 —— 变更明细见主仓提交历史与 CHANGELOG\n- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）",
+  "notes": "- feat(core:shell): SHL-006 PrivilegedProvider 抽象与 Provider 探测（含 Stellar / AxManager 变体） (#110)\n- 本版未附 docs/release-notes/v0.11.15.md 详细说明 —— 变更明细见主仓提交历史与 CHANGELOG\n- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）",
   "download": {
-    "url": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/download/v0.11.14/abyss-tools-v0.11.14.apk",
-    "sizeBytes": 15687461,
-    "sha256": "70a160f38266c591ecd42be4b3d64bddf5e3617b225ced9600f1a979ba3a8504"
+    "url": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/download/v0.11.15/abyss-tools-v0.11.15.apk",
+    "sizeBytes": 15687525,
+    "sha256": "012f5b98e92d29c1416af8f45c17e27604e13c8c982609e4f5c2841979e3097b"
   },
   "patch": null,
-  "commitSha": "9e44814dcbe6c0b8aa174582d182a36bd7e1851a"
+  "commitSha": "72d7b4dfad6fc1d0bfcb4b6ede2e39e8a6dbbb4f"
 }
