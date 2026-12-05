@@ -1,16 +1,16 @@
 {
   "schema": "abyss-version-v1",
-  "versionName": "0.11.21",
-  "versionCode": 95,
-  "tag": "v0.11.21",
-  "publishedAt": "2026-12-05T12:20:06Z",
+  "versionName": "0.11.22",
+  "versionCode": 96,
+  "tag": "v0.11.22",
+  "publishedAt": "2026-12-05T14:43:55Z",
   "channel": "stable",
-  "notes": "- fix(tools): Shell 模板门禁先判错误再判空跑（坏登记表不再被吞）\n- 本版未附 docs/release-notes/v0.11.21.md 详细说明 —— 变更明细见主仓提交历史与 CHANGELOG\n- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）",
+  "notes": "- feat(app): 液态玻璃修复与深渊守护升级 (#124)\n- 本版未附 docs/release-notes/v0.11.22.md 详细说明 —— 变更明细见主仓提交历史与 CHANGELOG\n- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）",
   "download": {
-    "url": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/download/v0.11.21/abyss-tools-v0.11.21.apk",
-    "sizeBytes": 15720293,
-    "sha256": "1461e2839aff5ac56f3f65bcfd997557214341f7886fcba45931f4b4039b5d79"
+    "url": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/download/v0.11.22/abyss-tools-v0.11.22.apk",
+    "sizeBytes": 15736677,
+    "sha256": "52e05ab33dc308ab5bb5299af8e01d004c1a28a8d2c9527c2a96fe20085bb45b"
   },
   "patch": null,
-  "commitSha": "9152671b7311a144b4d5bfb9adbb7228eb134805"
+  "commitSha": "06c4ac0ce7401aa4e9618ddd70dce5c4db9eb8eb"
 }
