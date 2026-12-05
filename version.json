@@ -1,16 +1,16 @@
 {
   "schema": "abyss-version-v1",
-  "versionName": "0.11.8",
-  "versionCode": 82,
-  "tag": "v0.11.8",
-  "publishedAt": "2026-12-05T04:56:55Z",
+  "versionName": "0.11.9",
+  "versionCode": 83,
+  "tag": "v0.11.9",
+  "publishedAt": "2026-12-05T05:04:48Z",
   "channel": "stable",
-  "notes": "- chore(deps): 依赖机器人冻结规则补 Gradle wrapper —— 工具链 8.14 不单独升降 (#88)\n- 本版未附 docs/release-notes/v0.11.8.md 详细说明 —— 变更明细见主仓提交历史与 CHANGELOG\n- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）",
+  "notes": "- chore(deps): bump io.github.iamr0s:Dhizuku-API from 2.5.3 to 2.8.0 (#89)\n- 本版未附 docs/release-notes/v0.11.9.md 详细说明 —— 变更明细见主仓提交历史与 CHANGELOG\n- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）",
   "download": {
-    "url": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/download/v0.11.8/abyss-tools-v0.11.8.apk",
-    "sizeBytes": 15687421,
-    "sha256": "b184712f056da9f566e785dac5e2bd200a82287733667c3116c76718a9c2c657"
+    "url": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/download/v0.11.9/abyss-tools-v0.11.9.apk",
+    "sizeBytes": 15687453,
+    "sha256": "f046484998a0a34816aa70ffa1831d57cd900a328c8f13b5e1be82a8ae240399"
   },
   "patch": null,
-  "commitSha": "564ceaa1a1a0c82f173500a98996c503e78c60ee"
+  "commitSha": "c29a54bbb6fb1ce95f7c0ddb06ebe781449f9c4d"
 }
