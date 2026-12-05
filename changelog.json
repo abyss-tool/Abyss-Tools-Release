@@ -1,21 +1,35 @@
 {
   "schema": "abyss-changelog-v1",
-  "generatedAt": "2026-12-05T04:52:11Z",
+  "generatedAt": "2026-12-05T04:56:55Z",
   "latest": {
-    "versionName": "0.11.7",
-    "versionCode": 81,
-    "tag": "v0.11.7",
+    "versionName": "0.11.8",
+    "versionCode": 82,
+    "tag": "v0.11.8",
     "date": "2026-12-05",
-    "title": "v0.11.7 —— - chore(deps): bump coroutines from 1.10.2 to 1.11.0 (#86)",
+    "title": "v0.11.8 —— - chore(deps): 依赖机器人冻结规则补 Gradle wrapper —— 工具链 8.14 不单独升降 (#88)",
     "notes": [
-      "- chore(deps): bump coroutines from 1.10.2 to 1.11.0 (#86)",
-      "- 本版未附 docs/release-notes/v0.11.7.md 详细说明 —— 变更明细见主仓提交历史与 CHANGELOG",
+      "- chore(deps): 依赖机器人冻结规则补 Gradle wrapper —— 工具链 8.14 不单独升降 (#88)",
+      "- 本版未附 docs/release-notes/v0.11.8.md 详细说明 —— 变更明细见主仓提交历史与 CHANGELOG",
       "- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）"
     ],
-    "markdown": "- chore(deps): bump coroutines from 1.10.2 to 1.11.0 (#86)\n- 本版未附 docs/release-notes/v0.11.7.md 详细说明 —— 变更明细见主仓提交历史与 CHANGELOG\n- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）",
-    "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.11.7"
+    "markdown": "- chore(deps): 依赖机器人冻结规则补 Gradle wrapper —— 工具链 8.14 不单独升降 (#88)\n- 本版未附 docs/release-notes/v0.11.8.md 详细说明 —— 变更明细见主仓提交历史与 CHANGELOG\n- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）",
+    "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.11.8"
   },
   "history": [
+    {
+      "versionName": "0.11.7",
+      "versionCode": 81,
+      "tag": "v0.11.7",
+      "date": "2026-12-05",
+      "title": "v0.11.7 —— - chore(deps): bump coroutines from 1.10.2 to 1.11.0 (#86)",
+      "notes": [
+        "- chore(deps): bump coroutines from 1.10.2 to 1.11.0 (#86)",
+        "- 本版未附 docs/release-notes/v0.11.7.md 详细说明 —— 变更明细见主仓提交历史与 CHANGELOG",
+        "- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）"
+      ],
+      "markdown": "- chore(deps): bump coroutines from 1.10.2 to 1.11.0 (#86)\n- 本版未附 docs/release-notes/v0.11.7.md 详细说明 —— 变更明细见主仓提交历史与 CHANGELOG\n- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）",
+      "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.11.7"
+    },
     {
       "versionName": "0.11.6",
       "versionCode": 80,
@@ -317,20 +331,6 @@
       ],
       "markdown": "- feat(battery): N-BAT-001 电池与性能占位转正（v0.10.11） (#44)\n- 本版未附 docs/release-notes/v0.10.15.md 详细说明 —— 变更明细见主仓提交历史与 CHANGELOG\n- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）",
       "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.10.15"
-    },
-    {
-      "versionName": "0.10.14",
-      "versionCode": 60,
-      "tag": "v0.10.14",
-      "date": "2026-11-29",
-      "title": "v0.10.14 —— - feat(m2): N-UPD-001 客户端核心 —— VCDIFF 解码器 + 双重校验合成引擎 (#39)",
-      "notes": [
-        "- feat(m2): N-UPD-001 客户端核心 —— VCDIFF 解码器 + 双重校验合成引擎 (#39)",
-        "- 本版未附 docs/release-notes/v0.10.14.md 详细说明 —— 变更明细见主仓提交历史与 CHANGELOG",
-        "- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）"
-      ],
-      "markdown": "- feat(m2): N-UPD-001 客户端核心 —— VCDIFF 解码器 + 双重校验合成引擎 (#39)\n- 本版未附 docs/release-notes/v0.10.14.md 详细说明 —— 变更明细见主仓提交历史与 CHANGELOG\n- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）",
-      "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.10.14"
     }
   ]
 }
