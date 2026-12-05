@@ -1,16 +1,16 @@
 {
   "schema": "abyss-version-v1",
-  "versionName": "0.11.16",
-  "versionCode": 90,
-  "tag": "v0.11.16",
-  "publishedAt": "2026-12-05T08:30:43Z",
+  "versionName": "0.11.17",
+  "versionCode": 91,
+  "tag": "v0.11.17",
+  "publishedAt": "2026-12-05T08:38:01Z",
   "channel": "stable",
-  "notes": "- feat(core:shell): SHL-007 信号阈值覆盖 L1 高级实验（写后回读 + 存活监测 + 一键恢复） (#111)\n- 本版未附 docs/release-notes/v0.11.16.md 详细说明 —— 变更明细见主仓提交历史与 CHANGELOG\n- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）",
+  "notes": "- feat(feature:disguise): SHL-008 Provider 能力探测页与 L1 阈值重放（含显示层策略三段） (#114)\n- 本版未附 docs/release-notes/v0.11.17.md 详细说明 —— 变更明细见主仓提交历史与 CHANGELOG\n- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）",
   "download": {
-    "url": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/download/v0.11.16/abyss-tools-v0.11.16.apk",
-    "sizeBytes": 15703909,
-    "sha256": "adfe848f9d4924eb5ac12eb0e94fafd3afbce86cddb81ceab86f9044f6ed43a7"
+    "url": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/download/v0.11.17/abyss-tools-v0.11.17.apk",
+    "sizeBytes": 15736677,
+    "sha256": "358a9f5c7aa5893038cc22bb1f006cd141de7c9a0f1d3dc6ccff3cbbeae88225"
   },
   "patch": null,
-  "commitSha": "dfc359359bd5606525abe29b6dca18bd0c16b2a1"
+  "commitSha": "287b0c0f174e772f11ced686762c89f9068844ce"
 }
