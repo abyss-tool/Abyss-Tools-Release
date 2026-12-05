@@ -1,21 +1,35 @@
 {
   "schema": "abyss-changelog-v1",
-  "generatedAt": "2026-12-05T07:04:44Z",
+  "generatedAt": "2026-12-05T07:39:44Z",
   "latest": {
-    "versionName": "0.11.12",
-    "versionCode": 86,
-    "tag": "v0.11.12",
+    "versionName": "0.11.13",
+    "versionCode": 87,
+    "tag": "v0.11.13",
     "date": "2026-12-05",
-    "title": "v0.11.12 —— - fix(tools): 发布说明门禁占位符大小写不敏感且不误杀词内出现 (#97)",
+    "title": "v0.11.13 —— - fix(designsystem): 补边缘渐变光总开关并校准液滴图标副本位置 (#103)",
     "notes": [
-      "- fix(tools): 发布说明门禁占位符大小写不敏感且不误杀词内出现 (#97)",
-      "- 本版未附 docs/release-notes/v0.11.12.md 详细说明 —— 变更明细见主仓提交历史与 CHANGELOG",
+      "- fix(designsystem): 补边缘渐变光总开关并校准液滴图标副本位置 (#103)",
+      "- 本版未附 docs/release-notes/v0.11.13.md 详细说明 —— 变更明细见主仓提交历史与 CHANGELOG",
       "- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）"
     ],
-    "markdown": "- fix(tools): 发布说明门禁占位符大小写不敏感且不误杀词内出现 (#97)\n- 本版未附 docs/release-notes/v0.11.12.md 详细说明 —— 变更明细见主仓提交历史与 CHANGELOG\n- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）",
-    "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.11.12"
+    "markdown": "- fix(designsystem): 补边缘渐变光总开关并校准液滴图标副本位置 (#103)\n- 本版未附 docs/release-notes/v0.11.13.md 详细说明 —— 变更明细见主仓提交历史与 CHANGELOG\n- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）",
+    "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.11.13"
   },
   "history": [
+    {
+      "versionName": "0.11.12",
+      "versionCode": 86,
+      "tag": "v0.11.12",
+      "date": "2026-12-05",
+      "title": "v0.11.12 —— - fix(tools): 发布说明门禁占位符大小写不敏感且不误杀词内出现 (#97)",
+      "notes": [
+        "- fix(tools): 发布说明门禁占位符大小写不敏感且不误杀词内出现 (#97)",
+        "- 本版未附 docs/release-notes/v0.11.12.md 详细说明 —— 变更明细见主仓提交历史与 CHANGELOG",
+        "- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）"
+      ],
+      "markdown": "- fix(tools): 发布说明门禁占位符大小写不敏感且不误杀词内出现 (#97)\n- 本版未附 docs/release-notes/v0.11.12.md 详细说明 —— 变更明细见主仓提交历史与 CHANGELOG\n- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）",
+      "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.11.12"
+    },
     {
       "versionName": "0.11.11",
       "versionCode": 85,
@@ -312,20 +326,6 @@
       ],
       "markdown": "- feat(syspower): N-DO-001 设备管理器能力面板 —— 官方 DPM 通道独立工具页 + 风险分级确认 + 14 例单测（v0.10.19） (#51)\n- 本版未附 docs/release-notes/v0.10.20.md 详细说明 —— 变更明细见主仓提交历史与 CHANGELOG\n- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）",
       "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.10.20"
-    },
-    {
-      "versionName": "0.10.19",
-      "versionCode": 65,
-      "tag": "v0.10.19",
-      "date": "2026-11-29",
-      "title": "v0.10.19 —— - fix(feature:settings): 角色款图标改回原图直用 + 白底（不裁切不描边） (#50)",
-      "notes": [
-        "- fix(feature:settings): 角色款图标改回原图直用 + 白底（不裁切不描边） (#50)",
-        "- 本版未附 docs/release-notes/v0.10.19.md 详细说明 —— 变更明细见主仓提交历史与 CHANGELOG",
-        "- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）"
-      ],
-      "markdown": "- fix(feature:settings): 角色款图标改回原图直用 + 白底（不裁切不描边） (#50)\n- 本版未附 docs/release-notes/v0.10.19.md 详细说明 —— 变更明细见主仓提交历史与 CHANGELOG\n- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）",
-      "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.10.19"
     }
   ]
 }
