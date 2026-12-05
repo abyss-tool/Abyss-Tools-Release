@@ -1,16 +1,16 @@
 {
   "schema": "abyss-version-v1",
-  "versionName": "0.10.26",
-  "versionCode": 72,
-  "tag": "v0.10.26",
-  "publishedAt": "2026-12-05T03:31:45Z",
+  "versionName": "0.10.27",
+  "versionCode": 73,
+  "tag": "v0.10.27",
+  "publishedAt": "2026-12-05T03:36:41Z",
   "channel": "stable",
-  "notes": "- feat(blueprint): N-BP-002 触发器总线 —— 事件触发蓝图（v0.10.25） (#58)\n- 本版未附 docs/release-notes/v0.10.26.md 详细说明 —— 变更明细见主仓提交历史与 CHANGELOG\n- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）",
+  "notes": "- feat(virus): N-VIR-003 本地签名库与差量更新 —— 分片按需加载 + 差量链 fail-closed + 新鲜度提示（v0.10.26） (#69)\n- 本版未附 docs/release-notes/v0.10.27.md 详细说明 —— 变更明细见主仓提交历史与 CHANGELOG\n- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）",
   "download": {
-    "url": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/download/v0.10.26/abyss-tools-v0.10.26.apk",
+    "url": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/download/v0.10.27/abyss-tools-v0.10.27.apk",
     "sizeBytes": 15572685,
-    "sha256": "9df40bbaa88cc26a3afb6835e368c40b2d9e22972aecc96ccd2ca239a8998e81"
+    "sha256": "9fc355c1be79e9cecd25338f6886c92e044fa377f9c47df4a56a067462df16cf"
   },
   "patch": null,
-  "commitSha": "1cf99c702439d091798015a4169790b7b62dd60b"
+  "commitSha": "dfc6739a98694640a260842cbe4db14d5b7abddd"
 }
