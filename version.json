@@ -1,16 +1,16 @@
 {
   "schema": "abyss-version-v1",
-  "versionName": "0.11.3",
-  "versionCode": 77,
-  "tag": "v0.11.3",
-  "publishedAt": "2026-12-05T04:11:20Z",
+  "versionName": "0.11.4",
+  "versionCode": 78,
+  "tag": "v0.11.4",
+  "publishedAt": "2026-12-05T04:17:40Z",
   "channel": "stable",
-  "notes": "- chore(ci): bump actions/checkout from 4 to 7 (#75)\n- 本版未附 docs/release-notes/v0.11.3.md 详细说明 —— 变更明细见主仓提交历史与 CHANGELOG\n- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）",
+  "notes": "- chore(deps): bump org.jetbrains.kotlinx:kotlinx-serialization-json (#79)\n- 本版未附 docs/release-notes/v0.11.4.md 详细说明 —— 变更明细见主仓提交历史与 CHANGELOG\n- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）",
   "download": {
-    "url": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/download/v0.11.3/abyss-tools-v0.11.3.apk",
-    "sizeBytes": 15605505,
-    "sha256": "cad052b2397f4bea1131f153079b8e2d0f004b644e70aa3405abb494f6b9de65"
+    "url": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/download/v0.11.4/abyss-tools-v0.11.4.apk",
+    "sizeBytes": 15638273,
+    "sha256": "4e97d1e8193dc27ca0a2dfb7728226365efaa3759f64881424a1fea2f7b736c8"
   },
   "patch": null,
-  "commitSha": "a1ea35b9e6a53341f0a7cbc2c3b548e8fea14e3b"
+  "commitSha": "22c373d83139bc60f74b9b28ad3c324b479f9f80"
 }
