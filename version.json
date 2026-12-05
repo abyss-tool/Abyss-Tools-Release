@@ -1,16 +1,16 @@
 {
   "schema": "abyss-version-v1",
-  "versionName": "0.11.2",
-  "versionCode": 76,
-  "tag": "v0.11.2",
-  "publishedAt": "2026-12-05T04:06:33Z",
+  "versionName": "0.11.3",
+  "versionCode": 77,
+  "tag": "v0.11.3",
+  "publishedAt": "2026-12-05T04:11:20Z",
   "channel": "stable",
-  "notes": "- fix(core:common): 修正 AppInfo SDK 常量与 README 版本漂移，并补单一事实源门禁 (#74)\n- 本版未附 docs/release-notes/v0.11.2.md 详细说明 —— 变更明细见主仓提交历史与 CHANGELOG\n- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）",
+  "notes": "- chore(ci): bump actions/checkout from 4 to 7 (#75)\n- 本版未附 docs/release-notes/v0.11.3.md 详细说明 —— 变更明细见主仓提交历史与 CHANGELOG\n- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）",
   "download": {
-    "url": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/download/v0.11.2/abyss-tools-v0.11.2.apk",
+    "url": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/download/v0.11.3/abyss-tools-v0.11.3.apk",
     "sizeBytes": 15605505,
-    "sha256": "4e4af8fc8d93123924dab818fc26269496dc8509c4e4c9be50c173fc76ed51e2"
+    "sha256": "cad052b2397f4bea1131f153079b8e2d0f004b644e70aa3405abb494f6b9de65"
   },
   "patch": null,
-  "commitSha": "54a9ca5238002c84f4a36881831f76efbaace8e3"
+  "commitSha": "a1ea35b9e6a53341f0a7cbc2c3b548e8fea14e3b"
 }
