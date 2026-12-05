@@ -1,16 +1,16 @@
 {
   "schema": "abyss-version-v1",
-  "versionName": "0.11.13",
-  "versionCode": 87,
-  "tag": "v0.11.13",
-  "publishedAt": "2026-12-05T07:39:44Z",
+  "versionName": "0.11.14",
+  "versionCode": 88,
+  "tag": "v0.11.14",
+  "publishedAt": "2026-12-05T08:01:31Z",
   "channel": "stable",
-  "notes": "- fix(designsystem): 补边缘渐变光总开关并校准液滴图标副本位置 (#103)\n- 本版未附 docs/release-notes/v0.11.13.md 详细说明 —— 变更明细见主仓提交历史与 CHANGELOG\n- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）",
+  "notes": "- feat(ui:dashboard): 权限中心改造 —— 授权集中一处，功能页去棕色引导卡 (#102)\n- 本版未附 docs/release-notes/v0.11.14.md 详细说明 —— 变更明细见主仓提交历史与 CHANGELOG\n- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）",
   "download": {
-    "url": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/download/v0.11.13/abyss-tools-v0.11.13.apk",
-    "sizeBytes": 15687457,
-    "sha256": "fe95f306cb250c1f00d880eeababcbaf9b6248cd0b136232f3f06361a4e20f49"
+    "url": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/download/v0.11.14/abyss-tools-v0.11.14.apk",
+    "sizeBytes": 15687461,
+    "sha256": "70a160f38266c591ecd42be4b3d64bddf5e3617b225ced9600f1a979ba3a8504"
   },
   "patch": null,
-  "commitSha": "930fa19887a5a3d3fdadebb255922a1d88ea87e5"
+  "commitSha": "9e44814dcbe6c0b8aa174582d182a36bd7e1851a"
 }
