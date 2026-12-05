@@ -1,16 +1,16 @@
 {
   "schema": "abyss-version-v1",
-  "versionName": "0.11.7",
-  "versionCode": 81,
-  "tag": "v0.11.7",
-  "publishedAt": "2026-12-05T04:52:11Z",
+  "versionName": "0.11.8",
+  "versionCode": 82,
+  "tag": "v0.11.8",
+  "publishedAt": "2026-12-05T04:56:55Z",
   "channel": "stable",
-  "notes": "- chore(deps): bump coroutines from 1.10.2 to 1.11.0 (#86)\n- 本版未附 docs/release-notes/v0.11.7.md 详细说明 —— 变更明细见主仓提交历史与 CHANGELOG\n- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）",
+  "notes": "- chore(deps): 依赖机器人冻结规则补 Gradle wrapper —— 工具链 8.14 不单独升降 (#88)\n- 本版未附 docs/release-notes/v0.11.8.md 详细说明 —— 变更明细见主仓提交历史与 CHANGELOG\n- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）",
   "download": {
-    "url": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/download/v0.11.7/abyss-tools-v0.11.7.apk",
+    "url": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/download/v0.11.8/abyss-tools-v0.11.8.apk",
     "sizeBytes": 15687421,
-    "sha256": "8c501d39f760cdbab3bdfc2ddcf5ebc2c4d1e3312eecb2d7bc30be5e08a3960e"
+    "sha256": "b184712f056da9f566e785dac5e2bd200a82287733667c3116c76718a9c2c657"
   },
   "patch": null,
-  "commitSha": "aaed110314b0af1e0f9be45fe9b7ede5c260524d"
+  "commitSha": "564ceaa1a1a0c82f173500a98996c503e78c60ee"
 }
