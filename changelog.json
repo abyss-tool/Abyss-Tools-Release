@@ -1,21 +1,35 @@
 {
   "schema": "abyss-changelog-v1",
-  "generatedAt": "2026-12-05T06:57:22Z",
+  "generatedAt": "2026-12-05T07:00:42Z",
   "latest": {
-    "versionName": "0.11.10",
-    "versionCode": 84,
-    "tag": "v0.11.10",
+    "versionName": "0.11.11",
+    "versionCode": 85,
+    "tag": "v0.11.11",
     "date": "2026-12-05",
-    "title": "v0.11.10 —— - fix(tools): 发布说明门禁合并消息检查覆盖全篇并剥列表前缀 (#92)",
+    "title": "v0.11.11 —— - fix(auto-release): 通道清单改走 API 直读，修掉同版本二次发布 (#95)",
     "notes": [
-      "- fix(tools): 发布说明门禁合并消息检查覆盖全篇并剥列表前缀 (#92)",
-      "- 本版未附 docs/release-notes/v0.11.10.md 详细说明 —— 变更明细见主仓提交历史与 CHANGELOG",
+      "- fix(auto-release): 通道清单改走 API 直读，修掉同版本二次发布 (#95)",
+      "- 本版未附 docs/release-notes/v0.11.11.md 详细说明 —— 变更明细见主仓提交历史与 CHANGELOG",
       "- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）"
     ],
-    "markdown": "- fix(tools): 发布说明门禁合并消息检查覆盖全篇并剥列表前缀 (#92)\n- 本版未附 docs/release-notes/v0.11.10.md 详细说明 —— 变更明细见主仓提交历史与 CHANGELOG\n- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）",
-    "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.11.10"
+    "markdown": "- fix(auto-release): 通道清单改走 API 直读，修掉同版本二次发布 (#95)\n- 本版未附 docs/release-notes/v0.11.11.md 详细说明 —— 变更明细见主仓提交历史与 CHANGELOG\n- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）",
+    "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.11.11"
   },
   "history": [
+    {
+      "versionName": "0.11.10",
+      "versionCode": 84,
+      "tag": "v0.11.10",
+      "date": "2026-12-05",
+      "title": "v0.11.10 —— - fix(tools): 发布说明门禁合并消息检查覆盖全篇并剥列表前缀 (#92)",
+      "notes": [
+        "- fix(tools): 发布说明门禁合并消息检查覆盖全篇并剥列表前缀 (#92)",
+        "- 本版未附 docs/release-notes/v0.11.10.md 详细说明 —— 变更明细见主仓提交历史与 CHANGELOG",
+        "- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）"
+      ],
+      "markdown": "- fix(tools): 发布说明门禁合并消息检查覆盖全篇并剥列表前缀 (#92)\n- 本版未附 docs/release-notes/v0.11.10.md 详细说明 —— 变更明细见主仓提交历史与 CHANGELOG\n- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）",
+      "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.11.10"
+    },
     {
       "versionName": "0.11.9",
       "versionCode": 83,
@@ -317,20 +331,6 @@
       ],
       "markdown": "- # v0.10.18 发布要点\n- ## ✨ 新功能（FEAT-042 液态玻璃精调三参）\n- **折射色散开关**：一键关闭 lens 的彩虹边缘（模糊与折射不受影响）—— 与件级样式取与，霜面液滴的件级关闭语义保持。\n- **边缘光泽滑杆（0~100%）**：乘进玻璃描边高光 alpha —— 0% 无光泽（OLED 纯黑背景压发光），100% 默认观感。\n- **玻璃膜浓度滑杆（10~100%）**：缩放整栏 135° 对角渐变白膜/黑膜的 alpha —— 极透玻璃到标准玻璃连续可调，不影响模糊 / 折射 / 描边。\n- ## 🔧 变更\n- 三参全部经 CompositionLocal 单向数据流（`LocalGlassChromatic` / `LocalGlassEdgeGlow` / `LocalGlassTintOpacity`），AbyssRoot 单点接线，玻璃件零改动继承；实时生效、重启保持（SharedPreferences 持久化，setter 范围夹取）。\n- 规格 FEAT-042 入仓 + SPEC-INDEX 同步（249 规格）；发布于 FEAT-041 占位处置收尾（v0.10.16）与 NB-35 补丁链 BFS（v0.10.17）之后。",
       "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.10.18"
-    },
-    {
-      "versionName": "0.10.17",
-      "versionCode": 63,
-      "tag": "v0.10.17",
-      "date": "2026-11-29",
-      "title": "v0.10.17 —— - chore(tools): 剩余两 FRAMEWORK 占位下线并做能力映射（FEAT-041，v0.10.16） (#45)",
-      "notes": [
-        "- chore(tools): 剩余两 FRAMEWORK 占位下线并做能力映射（FEAT-041，v0.10.16） (#45)",
-        "- 本版未附 docs/release-notes/v0.10.17.md 详细说明 —— 变更明细见主仓提交历史与 CHANGELOG",
-        "- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）"
-      ],
-      "markdown": "- chore(tools): 剩余两 FRAMEWORK 占位下线并做能力映射（FEAT-041，v0.10.16） (#45)\n- 本版未附 docs/release-notes/v0.10.17.md 详细说明 —— 变更明细见主仓提交历史与 CHANGELOG\n- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）",
-      "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.10.17"
     }
   ]
 }
