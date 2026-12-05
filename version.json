@@ -1,16 +1,16 @@
 {
   "schema": "abyss-version-v1",
-  "versionName": "0.11.22",
-  "versionCode": 96,
-  "tag": "v0.11.22",
-  "publishedAt": "2026-12-05T14:43:55Z",
+  "versionName": "0.11.23",
+  "versionCode": 97,
+  "tag": "v0.11.23",
+  "publishedAt": "2026-12-05T15:45:10Z",
   "channel": "stable",
-  "notes": "- feat(app): 液态玻璃修复与深渊守护升级 (#124)\n- 本版未附 docs/release-notes/v0.11.22.md 详细说明 —— 变更明细见主仓提交历史与 CHANGELOG\n- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）",
+  "notes": "# v0.11.23 发布要点\n本文件由 tools/gen_release_note.py 自动生成（v0.11.23 / versionCode 97）；要点取自本版提交历史。\n- feat(ci:gate): 合并静默回退守卫 N-ENG-011（地标完整性） (#128)\n- feat(ci:gate): 增加合并静默回退守卫 N-ENG-011（地标完整性）\n- ci(release): 发布缺说明时自动落文件，缺口不再扩大 (issue #116) [skip release]\n- feat(app): 液态玻璃修复与深渊守护升级 (#124)\n- fix(ui:priv-center): 恢复被 #114 覆盖的权限中心改造 (#121)\n- fix(tools): 恢复被 f8bdeaaa 整目录覆盖回退的门禁层\n- fix(ui:priv-center): 恢复被 #114 合并覆盖的权限中心改造\n- fix(tools): Shell 模板门禁先判错误再判空跑，坏登记表不再被吞\n- fix(tools): 资产 digest 缺失时回读字节校验，不再静默跳过\n- docs(contributing): 建外部贡献通道 —— CONTRIBUTING + PR/Issue 模板 + #55 复盘 (#115) [skip release]\n- feat(feature:disguise): SHL-008 Provider 能力探测页与 L1 阈值重放（含显示层策略三段） (#114)\n- feat(core:shell): SHL-007 信号阈值覆盖 L1 高级实验（写后回读 + 存活监测 + 一键恢复） (#111)",
   "download": {
-    "url": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/download/v0.11.22/abyss-tools-v0.11.22.apk",
-    "sizeBytes": 15736677,
-    "sha256": "52e05ab33dc308ab5bb5299af8e01d004c1a28a8d2c9527c2a96fe20085bb45b"
+    "url": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/download/v0.11.23/abyss-tools-v0.11.23.apk",
+    "sizeBytes": 15736681,
+    "sha256": "00374629743ed7d2d99d9daa1c63069f3406756522b4f39c9c0c80a750609484"
   },
   "patch": null,
-  "commitSha": "06c4ac0ce7401aa4e9618ddd70dce5c4db9eb8eb"
+  "commitSha": "a3c90543434395681a7b4c0afeff4e279a5a52f7"
 }
