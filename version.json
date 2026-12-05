@@ -1,16 +1,16 @@
 {
   "schema": "abyss-version-v1",
-  "versionName": "0.11.1",
-  "versionCode": 75,
-  "tag": "v0.11.1",
-  "publishedAt": "2026-12-05T04:02:43Z",
+  "versionName": "0.11.2",
+  "versionCode": 76,
+  "tag": "v0.11.2",
+  "publishedAt": "2026-12-05T04:06:33Z",
   "channel": "stable",
-  "notes": "- chore(deps): 启用 GitHub 依赖机器人（Dependabot）—— Gradle 与 Actions 周更 (#72)\n- 本版未附 docs/release-notes/v0.11.1.md 详细说明 —— 变更明细见主仓提交历史与 CHANGELOG\n- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）",
+  "notes": "- fix(core:common): 修正 AppInfo SDK 常量与 README 版本漂移，并补单一事实源门禁 (#74)\n- 本版未附 docs/release-notes/v0.11.2.md 详细说明 —— 变更明细见主仓提交历史与 CHANGELOG\n- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）",
   "download": {
-    "url": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/download/v0.11.1/abyss-tools-v0.11.1.apk",
+    "url": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/download/v0.11.2/abyss-tools-v0.11.2.apk",
     "sizeBytes": 15605505,
-    "sha256": "2ee0ff6d73b6ee0509e491211bb50f2fa0abe1fca8dd3b5d7576ed427bbf3ddc"
+    "sha256": "4e4af8fc8d93123924dab818fc26269496dc8509c4e4c9be50c173fc76ed51e2"
   },
   "patch": null,
-  "commitSha": "b980bf171932e22ef570c17692137b6b56a4ff11"
+  "commitSha": "54a9ca5238002c84f4a36881831f76efbaace8e3"
 }
