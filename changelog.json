@@ -1,21 +1,35 @@
 {
   "schema": "abyss-changelog-v1",
-  "generatedAt": "2026-12-05T04:48:07Z",
+  "generatedAt": "2026-12-05T04:52:11Z",
   "latest": {
-    "versionName": "0.11.6",
-    "versionCode": 80,
-    "tag": "v0.11.6",
+    "versionName": "0.11.7",
+    "versionCode": 81,
+    "tag": "v0.11.7",
     "date": "2026-12-05",
-    "title": "v0.11.6 —— - chore(deps): bump org.tukaani:xz from 1.9 to 1.12 (#82)",
+    "title": "v0.11.7 —— - chore(deps): bump coroutines from 1.10.2 to 1.11.0 (#86)",
     "notes": [
-      "- chore(deps): bump org.tukaani:xz from 1.9 to 1.12 (#82)",
-      "- 本版未附 docs/release-notes/v0.11.6.md 详细说明 —— 变更明细见主仓提交历史与 CHANGELOG",
+      "- chore(deps): bump coroutines from 1.10.2 to 1.11.0 (#86)",
+      "- 本版未附 docs/release-notes/v0.11.7.md 详细说明 —— 变更明细见主仓提交历史与 CHANGELOG",
       "- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）"
     ],
-    "markdown": "- chore(deps): bump org.tukaani:xz from 1.9 to 1.12 (#82)\n- 本版未附 docs/release-notes/v0.11.6.md 详细说明 —— 变更明细见主仓提交历史与 CHANGELOG\n- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）",
-    "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.11.6"
+    "markdown": "- chore(deps): bump coroutines from 1.10.2 to 1.11.0 (#86)\n- 本版未附 docs/release-notes/v0.11.7.md 详细说明 —— 变更明细见主仓提交历史与 CHANGELOG\n- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）",
+    "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.11.7"
   },
   "history": [
+    {
+      "versionName": "0.11.6",
+      "versionCode": 80,
+      "tag": "v0.11.6",
+      "date": "2026-12-05",
+      "title": "v0.11.6 —— - chore(deps): bump org.tukaani:xz from 1.9 to 1.12 (#82)",
+      "notes": [
+        "- chore(deps): bump org.tukaani:xz from 1.9 to 1.12 (#82)",
+        "- 本版未附 docs/release-notes/v0.11.6.md 详细说明 —— 变更明细见主仓提交历史与 CHANGELOG",
+        "- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）"
+      ],
+      "markdown": "- chore(deps): bump org.tukaani:xz from 1.9 to 1.12 (#82)\n- 本版未附 docs/release-notes/v0.11.6.md 详细说明 —— 变更明细见主仓提交历史与 CHANGELOG\n- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）",
+      "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.11.6"
+    },
     {
       "versionName": "0.11.5",
       "versionCode": 79,
@@ -317,20 +331,6 @@
       ],
       "markdown": "- feat(m2): N-UPD-001 客户端核心 —— VCDIFF 解码器 + 双重校验合成引擎 (#39)\n- 本版未附 docs/release-notes/v0.10.14.md 详细说明 —— 变更明细见主仓提交历史与 CHANGELOG\n- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）",
       "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.10.14"
-    },
-    {
-      "versionName": "0.10.13",
-      "versionCode": 59,
-      "tag": "v0.10.13",
-      "date": "2026-11-29",
-      "title": "v0.10.13 —— - fix(plugin): 移除插件权限词典的 Root Shell 条目 (#43)",
-      "notes": [
-        "- fix(plugin): 移除插件权限词典的 Root Shell 条目 (#43)",
-        "- 本版未附 docs/release-notes/v0.10.13.md 详细说明 —— 变更明细见主仓提交历史与 CHANGELOG",
-        "- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）"
-      ],
-      "markdown": "- fix(plugin): 移除插件权限词典的 Root Shell 条目 (#43)\n- 本版未附 docs/release-notes/v0.10.13.md 详细说明 —— 变更明细见主仓提交历史与 CHANGELOG\n- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）",
-      "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.10.13"
     }
   ]
 }
