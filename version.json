@@ -1,16 +1,16 @@
 {
   "schema": "abyss-version-v1",
-  "versionName": "0.10.25",
-  "versionCode": 71,
-  "tag": "v0.10.25",
-  "publishedAt": "2026-12-05T03:28:49Z",
+  "versionName": "0.10.26",
+  "versionCode": 72,
+  "tag": "v0.10.26",
+  "publishedAt": "2026-12-05T03:31:45Z",
   "channel": "stable",
-  "notes": "- fix(core:common): SemVer 超范围数值 fail-closed 拒绝，预发布数值段改 BigInteger 比较 (#68)\n- 本版未附 docs/release-notes/v0.10.25.md 详细说明 —— 变更明细见主仓提交历史与 CHANGELOG\n- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）",
+  "notes": "- feat(blueprint): N-BP-002 触发器总线 —— 事件触发蓝图（v0.10.25） (#58)\n- 本版未附 docs/release-notes/v0.10.26.md 详细说明 —— 变更明细见主仓提交历史与 CHANGELOG\n- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）",
   "download": {
-    "url": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/download/v0.10.25/abyss-tools-v0.10.25.apk",
-    "sizeBytes": 15506745,
-    "sha256": "6157560e832b92e97609fdfc009d412c51e2e61e7e7a03f6617c43a159ada45c"
+    "url": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/download/v0.10.26/abyss-tools-v0.10.26.apk",
+    "sizeBytes": 15572685,
+    "sha256": "9df40bbaa88cc26a3afb6835e368c40b2d9e22972aecc96ccd2ca239a8998e81"
   },
   "patch": null,
-  "commitSha": "e086b548b96a844e3a650da8762fc879a53b77a6"
+  "commitSha": "1cf99c702439d091798015a4169790b7b62dd60b"
 }
