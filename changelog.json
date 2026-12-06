@@ -1,15 +1,18 @@
 {
   "schema": "abyss-changelog-v1",
-  "generatedAt": "2026-12-05T16:39:41Z",
+  "generatedAt": "2026-12-06T04:00:50Z",
   "latest": {
-    "versionName": "0.11.24",
-    "versionCode": 98,
-    "tag": "v0.11.24",
-    "date": "2026-12-05",
-    "title": "v0.11.24 —— # v0.11.24 发布要点",
+    "versionName": "0.11.25",
+    "versionCode": 99,
+    "tag": "v0.11.25",
+    "date": "2026-12-06",
+    "title": "v0.11.25 —— # v0.11.25 发布要点",
     "notes": [
-      "# v0.11.24 发布要点",
-      "本文件由 tools/gen_release_note.py 自动生成（v0.11.24 / versionCode 98）；要点取自本版提交历史。",
+      "# v0.11.25 发布要点",
+      "本文件由 tools/gen_release_note.py 自动生成（v0.11.25 / versionCode 99）；要点取自本版提交历史。",
+      "- fix(plugin:channel): repo 末段必须逐字等于 id (#126) (#138)",
+      "- test(plugin): 单测名去掉 `->`（Kotlin 反引号名不允许 `>`）",
+      "- fix(plugin:channel): repo 末段必须逐字等于插件 id (#126)",
       "- feat(sdk:plugin-api): 落地 N-LANG-002 第一切片 —— 纯 Java 契约 + ABI 快照 (#133)",
       "- fix(sdk:plugin-api): Java 契约落到 api.spi 子包，避开 Kotlin 同名接口",
       "- feat(sdk:plugin-api): 落地 N-LANG-002 第一切片 —— 纯 Java 契约 + ABI 快照",
@@ -18,15 +21,37 @@
       "- ci(release): 发布缺说明时自动落文件，缺口不再扩大 (issue #116) [skip release]",
       "- feat(app): 液态玻璃修复与深渊守护升级 (#124)",
       "- fix(ui:priv-center): 恢复被 #114 覆盖的权限中心改造 (#121)",
-      "- fix(tools): 恢复被 f8bdeaaa 整目录覆盖回退的门禁层",
-      "- fix(ui:priv-center): 恢复被 #114 合并覆盖的权限中心改造",
-      "- fix(tools): Shell 模板门禁先判错误再判空跑，坏登记表不再被吞",
-      "- fix(tools): 资产 digest 缺失时回读字节校验，不再静默跳过"
+      "- fix(tools): 恢复被 f8bdeaaa 整目录覆盖回退的门禁层"
     ],
-    "markdown": "- # v0.11.24 发布要点\n- 本文件由 tools/gen_release_note.py 自动生成（v0.11.24 / versionCode 98）；要点取自本版提交历史。\n- feat(sdk:plugin-api): 落地 N-LANG-002 第一切片 —— 纯 Java 契约 + ABI 快照 (#133)\n- fix(sdk:plugin-api): Java 契约落到 api.spi 子包，避开 Kotlin 同名接口\n- feat(sdk:plugin-api): 落地 N-LANG-002 第一切片 —— 纯 Java 契约 + ABI 快照\n- feat(ci:gate): 合并静默回退守卫 N-ENG-011（地标完整性） (#128)\n- feat(ci:gate): 增加合并静默回退守卫 N-ENG-011（地标完整性）\n- ci(release): 发布缺说明时自动落文件，缺口不再扩大 (issue #116) [skip release]\n- feat(app): 液态玻璃修复与深渊守护升级 (#124)\n- fix(ui:priv-center): 恢复被 #114 覆盖的权限中心改造 (#121)\n- fix(tools): 恢复被 f8bdeaaa 整目录覆盖回退的门禁层\n- fix(ui:priv-center): 恢复被 #114 合并覆盖的权限中心改造\n- fix(tools): Shell 模板门禁先判错误再判空跑，坏登记表不再被吞\n- fix(tools): 资产 digest 缺失时回读字节校验，不再静默跳过",
-    "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.11.24"
+    "markdown": "- # v0.11.25 发布要点\n- 本文件由 tools/gen_release_note.py 自动生成（v0.11.25 / versionCode 99）；要点取自本版提交历史。\n- fix(plugin:channel): repo 末段必须逐字等于 id (#126) (#138)\n- test(plugin): 单测名去掉 `->`（Kotlin 反引号名不允许 `>`）\n- fix(plugin:channel): repo 末段必须逐字等于插件 id (#126)\n- feat(sdk:plugin-api): 落地 N-LANG-002 第一切片 —— 纯 Java 契约 + ABI 快照 (#133)\n- fix(sdk:plugin-api): Java 契约落到 api.spi 子包，避开 Kotlin 同名接口\n- feat(sdk:plugin-api): 落地 N-LANG-002 第一切片 —— 纯 Java 契约 + ABI 快照\n- feat(ci:gate): 合并静默回退守卫 N-ENG-011（地标完整性） (#128)\n- feat(ci:gate): 增加合并静默回退守卫 N-ENG-011（地标完整性）\n- ci(release): 发布缺说明时自动落文件，缺口不再扩大 (issue #116) [skip release]\n- feat(app): 液态玻璃修复与深渊守护升级 (#124)\n- fix(ui:priv-center): 恢复被 #114 覆盖的权限中心改造 (#121)\n- fix(tools): 恢复被 f8bdeaaa 整目录覆盖回退的门禁层",
+    "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.11.25"
   },
   "history": [
+    {
+      "versionName": "0.11.24",
+      "versionCode": 98,
+      "tag": "v0.11.24",
+      "date": "2026-12-05",
+      "title": "v0.11.24 —— # v0.11.24 发布要点",
+      "notes": [
+        "# v0.11.24 发布要点",
+        "本文件由 tools/gen_release_note.py 自动生成（v0.11.24 / versionCode 98）；要点取自本版提交历史。",
+        "- feat(sdk:plugin-api): 落地 N-LANG-002 第一切片 —— 纯 Java 契约 + ABI 快照 (#133)",
+        "- fix(sdk:plugin-api): Java 契约落到 api.spi 子包，避开 Kotlin 同名接口",
+        "- feat(sdk:plugin-api): 落地 N-LANG-002 第一切片 —— 纯 Java 契约 + ABI 快照",
+        "- feat(ci:gate): 合并静默回退守卫 N-ENG-011（地标完整性） (#128)",
+        "- feat(ci:gate): 增加合并静默回退守卫 N-ENG-011（地标完整性）",
+        "- ci(release): 发布缺说明时自动落文件，缺口不再扩大 (issue #116) [skip release]",
+        "- feat(app): 液态玻璃修复与深渊守护升级 (#124)",
+        "- fix(ui:priv-center): 恢复被 #114 覆盖的权限中心改造 (#121)",
+        "- fix(tools): 恢复被 f8bdeaaa 整目录覆盖回退的门禁层",
+        "- fix(ui:priv-center): 恢复被 #114 合并覆盖的权限中心改造",
+        "- fix(tools): Shell 模板门禁先判错误再判空跑，坏登记表不再被吞",
+        "- fix(tools): 资产 digest 缺失时回读字节校验，不再静默跳过"
+      ],
+      "markdown": "- # v0.11.24 发布要点\n- 本文件由 tools/gen_release_note.py 自动生成（v0.11.24 / versionCode 98）；要点取自本版提交历史。\n- feat(sdk:plugin-api): 落地 N-LANG-002 第一切片 —— 纯 Java 契约 + ABI 快照 (#133)\n- fix(sdk:plugin-api): Java 契约落到 api.spi 子包，避开 Kotlin 同名接口\n- feat(sdk:plugin-api): 落地 N-LANG-002 第一切片 —— 纯 Java 契约 + ABI 快照\n- feat(ci:gate): 合并静默回退守卫 N-ENG-011（地标完整性） (#128)\n- feat(ci:gate): 增加合并静默回退守卫 N-ENG-011（地标完整性）\n- ci(release): 发布缺说明时自动落文件，缺口不再扩大 (issue #116) [skip release]\n- feat(app): 液态玻璃修复与深渊守护升级 (#124)\n- fix(ui:priv-center): 恢复被 #114 覆盖的权限中心改造 (#121)\n- fix(tools): 恢复被 f8bdeaaa 整目录覆盖回退的门禁层\n- fix(ui:priv-center): 恢复被 #114 合并覆盖的权限中心改造\n- fix(tools): Shell 模板门禁先判错误再判空跑，坏登记表不再被吞\n- fix(tools): 资产 digest 缺失时回读字节校验，不再静默跳过",
+      "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.11.24"
+    },
     {
       "versionName": "0.11.23",
       "versionCode": 97,
@@ -303,20 +328,6 @@
       ],
       "markdown": "- chore(ci): 依赖机器人工具链冻结 + 自动发布版本推进同步 README（修复 #74 门禁漂移） (#84)\n- 本版未附 docs/release-notes/v0.11.5.md 详细说明 —— 变更明细见主仓提交历史与 CHANGELOG\n- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）",
       "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.11.5"
-    },
-    {
-      "versionName": "0.11.4",
-      "versionCode": 78,
-      "tag": "v0.11.4",
-      "date": "2026-12-05",
-      "title": "v0.11.4 —— - chore(deps): bump org.jetbrains.kotlinx:kotlinx-serialization-json (#79)",
-      "notes": [
-        "- chore(deps): bump org.jetbrains.kotlinx:kotlinx-serialization-json (#79)",
-        "- 本版未附 docs/release-notes/v0.11.4.md 详细说明 —— 变更明细见主仓提交历史与 CHANGELOG",
-        "- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）"
-      ],
-      "markdown": "- chore(deps): bump org.jetbrains.kotlinx:kotlinx-serialization-json (#79)\n- 本版未附 docs/release-notes/v0.11.4.md 详细说明 —— 变更明细见主仓提交历史与 CHANGELOG\n- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）",
-      "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.11.4"
     }
   ]
 }
