@@ -1,16 +1,16 @@
 {
   "schema": "abyss-version-v1",
-  "versionName": "0.11.38",
-  "versionCode": 112,
-  "tag": "v0.11.38",
-  "publishedAt": "2026-12-06T19:19:51Z",
+  "versionName": "0.11.39",
+  "versionCode": 113,
+  "tag": "v0.11.39",
+  "publishedAt": "2026-12-06T19:24:18Z",
   "channel": "stable",
-  "notes": "# v0.11.38 发布要点\n本文件由 tools/gen_release_note.py 自动生成（v0.11.38 / versionCode 112）；要点取自本版提交历史。\n- feat(core:appearance): 自定义背景与静态高斯模糊 —— 新增 appearance 模块 / 设置分区 / 背景层（ARC-013 / ADR-013） (#155)\n- feat(plugins): 插件中心单色档适配与布局重排 —— 页头健康态 / 镜像折叠 / SHA 弹层 / 时间本地化（ARC-013） (#154)\n- fix(plugins): 插件中心 P0 显示缺陷修复 —— 镜像区重影 / 筛选死点击 / 文字不可见 / 动画残留（N-UI-001） (#153)\n- fix(core:designsystem): MonoSkeleton 动画 import 修正——animateColor 扩展在 animation 包而非 core（CI run 47665115614 实证）\n- docs(abyss-specs): ARC-012 单色设计系统规范落盘，登记 SPEC-INDEX 与 QA-008 追溯\n- feat(feature:settings): 单色界面开关与 theme_mono_v1 灰度入口（ARC-012 D-8）\n- feat(feature:dashboard): 数据概览四态取值与快捷工具 2×2 网格（ARC-012 D-5/§7.4）\n- feat(core:designsystem): PrivilegeHeroCard 换 8 段能力条与动态主按钮，权限行降级描边按钮（ARC-012 D-1~D-4）\n- feat(core:designsystem): 新增单色 Mono 主题档——中性 token 层、玻璃色板与底栏实底分支（ARC-012 D-6/D-7/D-8）\n- revert(feature:disguise): 撤销 FEAT-027 FR-002 一键恢复全部伪装（回退 #150） (#151)\n- feat(feature:disguise): FEAT-027 FR-002 一键恢复全部伪装 —— 决策内核 / 逐项编排 / 四件套共用卡 (#150)\n- build: U0 四修——pluginManagement 放开 google() 过滤（CI #427 实证）",
+  "notes": "# v0.11.39 发布要点\n本文件由 tools/gen_release_note.py 自动生成（v0.11.39 / versionCode 113）；要点取自本版提交历史。\n- build(tools): 新增 ui_contrast_lint 文本显式取色门禁并接入 local_gate [12/12]（ARC-013 §7.2） (#157)\n- feat(core:appearance): 自定义背景与静态高斯模糊 —— 新增 appearance 模块 / 设置分区 / 背景层（ARC-013 / ADR-013） (#155)\n- feat(plugins): 插件中心单色档适配与布局重排 —— 页头健康态 / 镜像折叠 / SHA 弹层 / 时间本地化（ARC-013） (#154)\n- fix(plugins): 插件中心 P0 显示缺陷修复 —— 镜像区重影 / 筛选死点击 / 文字不可见 / 动画残留（N-UI-001） (#153)\n- fix(core:designsystem): MonoSkeleton 动画 import 修正——animateColor 扩展在 animation 包而非 core（CI run 47665115614 实证）\n- docs(abyss-specs): ARC-012 单色设计系统规范落盘，登记 SPEC-INDEX 与 QA-008 追溯\n- feat(feature:settings): 单色界面开关与 theme_mono_v1 灰度入口（ARC-012 D-8）\n- feat(feature:dashboard): 数据概览四态取值与快捷工具 2×2 网格（ARC-012 D-5/§7.4）\n- feat(core:designsystem): PrivilegeHeroCard 换 8 段能力条与动态主按钮，权限行降级描边按钮（ARC-012 D-1~D-4）\n- feat(core:designsystem): 新增单色 Mono 主题档——中性 token 层、玻璃色板与底栏实底分支（ARC-012 D-6/D-7/D-8）\n- revert(feature:disguise): 撤销 FEAT-027 FR-002 一键恢复全部伪装（回退 #150） (#151)\n- feat(feature:disguise): FEAT-027 FR-002 一键恢复全部伪装 —— 决策内核 / 逐项编排 / 四件套共用卡 (#150)",
   "download": {
-    "url": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/download/v0.11.38/abyss-tools-v0.11.38.apk",
-    "sizeBytes": 16989645,
-    "sha256": "ec7a7993c3c9dd9d3296673a12ae12150882203c65b7774a3318e174b9ac4ed8"
+    "url": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/download/v0.11.39/abyss-tools-v0.11.39.apk",
+    "sizeBytes": 16989649,
+    "sha256": "cf4177753dbe96288b2262fcba31fa04d2a62cade97fc1e21e5502e5ba2ccd51"
   },
   "patch": null,
-  "commitSha": "24d85027e159dca72459499e41ed5c4a6e005a58"
+  "commitSha": "ac023ab35e5de56bc8163de01107fd63169b95c3"
 }
