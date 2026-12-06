@@ -1,15 +1,16 @@
 {
   "schema": "abyss-changelog-v1",
-  "generatedAt": "2026-12-06T13:25:29Z",
+  "generatedAt": "2026-12-06T15:02:01Z",
   "latest": {
-    "versionName": "0.11.33",
-    "versionCode": 107,
-    "tag": "v0.11.33",
+    "versionName": "0.11.34",
+    "versionCode": 108,
+    "tag": "v0.11.34",
     "date": "2026-12-06",
-    "title": "v0.11.33 —— # v0.11.33 发布要点",
+    "title": "v0.11.34 —— # v0.11.34 发布要点",
     "notes": [
-      "# v0.11.33 发布要点",
-      "本文件由 tools/gen_release_note.py 自动生成（v0.11.33 / versionCode 107）；要点取自本版提交历史。",
+      "# v0.11.34 发布要点",
+      "本文件由 tools/gen_release_note.py 自动生成（v0.11.34 / versionCode 108）；要点取自本版提交历史。",
+      "- revert(feature:disguise): 撤销 FEAT-027 FR-002 一键恢复全部伪装（回退 #150） (#151)",
       "- feat(feature:disguise): FEAT-027 FR-002 一键恢复全部伪装 —— 决策内核 / 逐项编排 / 四件套共用卡 (#150)",
       "- build: U0 四修——pluginManagement 放开 google() 过滤（CI #427 实证）",
       "- test(shell): EffectStateStoreTest 补 expect 判定（CI #426 实证）",
@@ -20,13 +21,37 @@
       "- test(gate): U4——ui_token_lint / ui_state_matrix 门禁 + ARC-006 v0.2 修订（M3E 改版 §10）",
       "- feat(core): U2+U3——EffectBadge 四通道冗余 + EffectStateStore 生效态概览（M3E 改版）",
       "- build: U0 二修——AGP 9.1.1 + Gradle 9.3.1 整组联动 + backdrop nativePaint 修正（CI #421 实证）",
-      "- build: U0 修复——compileSdk 37 整组联动 + backdrop asFrameworkPaint 迁移（CI #420 实证）",
-      "- feat(designsystem): U1 Token 层——十级形状 / MotionScheme 动效收敛 / ChipTone 语义化（M3E 改版）"
+      "- build: U0 修复——compileSdk 37 整组联动 + backdrop asFrameworkPaint 迁移（CI #420 实证）"
     ],
-    "markdown": "- # v0.11.33 发布要点\n- 本文件由 tools/gen_release_note.py 自动生成（v0.11.33 / versionCode 107）；要点取自本版提交历史。\n- feat(feature:disguise): FEAT-027 FR-002 一键恢复全部伪装 —— 决策内核 / 逐项编排 / 四件套共用卡 (#150)\n- build: U0 四修——pluginManagement 放开 google() 过滤（CI #427 实证）\n- test(shell): EffectStateStoreTest 补 expect 判定（CI #426 实证）\n- fix(dashboard): 补 badgeIcon 扩展函数 import（CI #425 实证）\n- fix(dashboard): 概览行图标改走 EffectBadge.badgeIcon 单一事实源（CI #424 实证）\n- fix(designsystem): U1 编译修复——Shapes.full 属性语义化 + MotionScheme 泛型显式（CI #423 实证）\n- build: U0 三修——AGP 9 内建 Kotlin 迁移：移除 27 模块 kotlin-android 插件（CI #422 实证）\n- test(gate): U4——ui_token_lint / ui_state_matrix 门禁 + ARC-006 v0.2 修订（M3E 改版 §10）\n- feat(core): U2+U3——EffectBadge 四通道冗余 + EffectStateStore 生效态概览（M3E 改版）\n- build: U0 二修——AGP 9.1.1 + Gradle 9.3.1 整组联动 + backdrop nativePaint 修正（CI #421 实证）\n- build: U0 修复——compileSdk 37 整组联动 + backdrop asFrameworkPaint 迁移（CI #420 实证）\n- feat(designsystem): U1 Token 层——十级形状 / MotionScheme 动效收敛 / ChipTone 语义化（M3E 改版）",
-    "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.11.33"
+    "markdown": "- # v0.11.34 发布要点\n- 本文件由 tools/gen_release_note.py 自动生成（v0.11.34 / versionCode 108）；要点取自本版提交历史。\n- revert(feature:disguise): 撤销 FEAT-027 FR-002 一键恢复全部伪装（回退 #150） (#151)\n- feat(feature:disguise): FEAT-027 FR-002 一键恢复全部伪装 —— 决策内核 / 逐项编排 / 四件套共用卡 (#150)\n- build: U0 四修——pluginManagement 放开 google() 过滤（CI #427 实证）\n- test(shell): EffectStateStoreTest 补 expect 判定（CI #426 实证）\n- fix(dashboard): 补 badgeIcon 扩展函数 import（CI #425 实证）\n- fix(dashboard): 概览行图标改走 EffectBadge.badgeIcon 单一事实源（CI #424 实证）\n- fix(designsystem): U1 编译修复——Shapes.full 属性语义化 + MotionScheme 泛型显式（CI #423 实证）\n- build: U0 三修——AGP 9 内建 Kotlin 迁移：移除 27 模块 kotlin-android 插件（CI #422 实证）\n- test(gate): U4——ui_token_lint / ui_state_matrix 门禁 + ARC-006 v0.2 修订（M3E 改版 §10）\n- feat(core): U2+U3——EffectBadge 四通道冗余 + EffectStateStore 生效态概览（M3E 改版）\n- build: U0 二修——AGP 9.1.1 + Gradle 9.3.1 整组联动 + backdrop nativePaint 修正（CI #421 实证）\n- build: U0 修复——compileSdk 37 整组联动 + backdrop asFrameworkPaint 迁移（CI #420 实证）",
+    "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.11.34"
   },
   "history": [
+    {
+      "versionName": "0.11.33",
+      "versionCode": 107,
+      "tag": "v0.11.33",
+      "date": "2026-12-06",
+      "title": "v0.11.33 —— # v0.11.33 发布要点",
+      "notes": [
+        "# v0.11.33 发布要点",
+        "本文件由 tools/gen_release_note.py 自动生成（v0.11.33 / versionCode 107）；要点取自本版提交历史。",
+        "- feat(feature:disguise): FEAT-027 FR-002 一键恢复全部伪装 —— 决策内核 / 逐项编排 / 四件套共用卡 (#150)",
+        "- build: U0 四修——pluginManagement 放开 google() 过滤（CI #427 实证）",
+        "- test(shell): EffectStateStoreTest 补 expect 判定（CI #426 实证）",
+        "- fix(dashboard): 补 badgeIcon 扩展函数 import（CI #425 实证）",
+        "- fix(dashboard): 概览行图标改走 EffectBadge.badgeIcon 单一事实源（CI #424 实证）",
+        "- fix(designsystem): U1 编译修复——Shapes.full 属性语义化 + MotionScheme 泛型显式（CI #423 实证）",
+        "- build: U0 三修——AGP 9 内建 Kotlin 迁移：移除 27 模块 kotlin-android 插件（CI #422 实证）",
+        "- test(gate): U4——ui_token_lint / ui_state_matrix 门禁 + ARC-006 v0.2 修订（M3E 改版 §10）",
+        "- feat(core): U2+U3——EffectBadge 四通道冗余 + EffectStateStore 生效态概览（M3E 改版）",
+        "- build: U0 二修——AGP 9.1.1 + Gradle 9.3.1 整组联动 + backdrop nativePaint 修正（CI #421 实证）",
+        "- build: U0 修复——compileSdk 37 整组联动 + backdrop asFrameworkPaint 迁移（CI #420 实证）",
+        "- feat(designsystem): U1 Token 层——十级形状 / MotionScheme 动效收敛 / ChipTone 语义化（M3E 改版）"
+      ],
+      "markdown": "- # v0.11.33 发布要点\n- 本文件由 tools/gen_release_note.py 自动生成（v0.11.33 / versionCode 107）；要点取自本版提交历史。\n- feat(feature:disguise): FEAT-027 FR-002 一键恢复全部伪装 —— 决策内核 / 逐项编排 / 四件套共用卡 (#150)\n- build: U0 四修——pluginManagement 放开 google() 过滤（CI #427 实证）\n- test(shell): EffectStateStoreTest 补 expect 判定（CI #426 实证）\n- fix(dashboard): 补 badgeIcon 扩展函数 import（CI #425 实证）\n- fix(dashboard): 概览行图标改走 EffectBadge.badgeIcon 单一事实源（CI #424 实证）\n- fix(designsystem): U1 编译修复——Shapes.full 属性语义化 + MotionScheme 泛型显式（CI #423 实证）\n- build: U0 三修——AGP 9 内建 Kotlin 迁移：移除 27 模块 kotlin-android 插件（CI #422 实证）\n- test(gate): U4——ui_token_lint / ui_state_matrix 门禁 + ARC-006 v0.2 修订（M3E 改版 §10）\n- feat(core): U2+U3——EffectBadge 四通道冗余 + EffectStateStore 生效态概览（M3E 改版）\n- build: U0 二修——AGP 9.1.1 + Gradle 9.3.1 整组联动 + backdrop nativePaint 修正（CI #421 实证）\n- build: U0 修复——compileSdk 37 整组联动 + backdrop asFrameworkPaint 迁移（CI #420 实证）\n- feat(designsystem): U1 Token 层——十级形状 / MotionScheme 动效收敛 / ChipTone 语义化（M3E 改版）",
+      "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.11.33"
+    },
     {
       "versionName": "0.11.32",
       "versionCode": 106,
@@ -396,20 +421,6 @@
       ],
       "markdown": "- feat(ui:dashboard): 权限中心改造 —— 授权集中一处，功能页去棕色引导卡 (#102)\n- 本版未附 docs/release-notes/v0.11.14.md 详细说明 —— 变更明细见主仓提交历史与 CHANGELOG\n- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）",
       "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.11.14"
-    },
-    {
-      "versionName": "0.11.13",
-      "versionCode": 87,
-      "tag": "v0.11.13",
-      "date": "2026-12-05",
-      "title": "v0.11.13 —— - fix(designsystem): 补边缘渐变光总开关并校准液滴图标副本位置 (#103)",
-      "notes": [
-        "- fix(designsystem): 补边缘渐变光总开关并校准液滴图标副本位置 (#103)",
-        "- 本版未附 docs/release-notes/v0.11.13.md 详细说明 —— 变更明细见主仓提交历史与 CHANGELOG",
-        "- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）"
-      ],
-      "markdown": "- fix(designsystem): 补边缘渐变光总开关并校准液滴图标副本位置 (#103)\n- 本版未附 docs/release-notes/v0.11.13.md 详细说明 —— 变更明细见主仓提交历史与 CHANGELOG\n- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）",
-      "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.11.13"
     }
   ]
 }
