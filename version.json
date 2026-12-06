@@ -1,16 +1,16 @@
 {
   "schema": "abyss-version-v1",
-  "versionName": "0.11.24",
-  "versionCode": 98,
-  "tag": "v0.11.24",
-  "publishedAt": "2026-12-05T16:39:41Z",
+  "versionName": "0.11.25",
+  "versionCode": 99,
+  "tag": "v0.11.25",
+  "publishedAt": "2026-12-06T04:00:50Z",
   "channel": "stable",
-  "notes": "# v0.11.24 发布要点\n本文件由 tools/gen_release_note.py 自动生成（v0.11.24 / versionCode 98）；要点取自本版提交历史。\n- feat(sdk:plugin-api): 落地 N-LANG-002 第一切片 —— 纯 Java 契约 + ABI 快照 (#133)\n- fix(sdk:plugin-api): Java 契约落到 api.spi 子包，避开 Kotlin 同名接口\n- feat(sdk:plugin-api): 落地 N-LANG-002 第一切片 —— 纯 Java 契约 + ABI 快照\n- feat(ci:gate): 合并静默回退守卫 N-ENG-011（地标完整性） (#128)\n- feat(ci:gate): 增加合并静默回退守卫 N-ENG-011（地标完整性）\n- ci(release): 发布缺说明时自动落文件，缺口不再扩大 (issue #116) [skip release]\n- feat(app): 液态玻璃修复与深渊守护升级 (#124)\n- fix(ui:priv-center): 恢复被 #114 覆盖的权限中心改造 (#121)\n- fix(tools): 恢复被 f8bdeaaa 整目录覆盖回退的门禁层\n- fix(ui:priv-center): 恢复被 #114 合并覆盖的权限中心改造\n- fix(tools): Shell 模板门禁先判错误再判空跑，坏登记表不再被吞\n- fix(tools): 资产 digest 缺失时回读字节校验，不再静默跳过",
+  "notes": "# v0.11.25 发布要点\n本文件由 tools/gen_release_note.py 自动生成（v0.11.25 / versionCode 99）；要点取自本版提交历史。\n- fix(plugin:channel): repo 末段必须逐字等于 id (#126) (#138)\n- test(plugin): 单测名去掉 `->`（Kotlin 反引号名不允许 `>`）\n- fix(plugin:channel): repo 末段必须逐字等于插件 id (#126)\n- feat(sdk:plugin-api): 落地 N-LANG-002 第一切片 —— 纯 Java 契约 + ABI 快照 (#133)\n- fix(sdk:plugin-api): Java 契约落到 api.spi 子包，避开 Kotlin 同名接口\n- feat(sdk:plugin-api): 落地 N-LANG-002 第一切片 —— 纯 Java 契约 + ABI 快照\n- feat(ci:gate): 合并静默回退守卫 N-ENG-011（地标完整性） (#128)\n- feat(ci:gate): 增加合并静默回退守卫 N-ENG-011（地标完整性）\n- ci(release): 发布缺说明时自动落文件，缺口不再扩大 (issue #116) [skip release]\n- feat(app): 液态玻璃修复与深渊守护升级 (#124)\n- fix(ui:priv-center): 恢复被 #114 覆盖的权限中心改造 (#121)\n- fix(tools): 恢复被 f8bdeaaa 整目录覆盖回退的门禁层",
   "download": {
-    "url": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/download/v0.11.24/abyss-tools-v0.11.24.apk",
+    "url": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/download/v0.11.25/abyss-tools-v0.11.25.apk",
     "sizeBytes": 15736677,
-    "sha256": "f12b33fb409761a8616f005b59c60e38bb7d42a0b8cb3966b568bb66b7c24fde"
+    "sha256": "11d1033ac34c41e378d11c4608d963a9314b27b5629e1f5505d56f30ec84d4fb"
   },
   "patch": null,
-  "commitSha": "c3dd29621a01b142ee2939aff7620c5864fa04c5"
+  "commitSha": "8f85c9f332283f15b2f68f77a74061d52f40bc16"
 }
