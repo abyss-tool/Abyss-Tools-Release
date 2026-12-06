@@ -1,16 +1,16 @@
 {
   "schema": "abyss-version-v1",
-  "versionName": "0.11.26",
-  "versionCode": 100,
-  "tag": "v0.11.26",
-  "publishedAt": "2026-12-06T06:14:30Z",
+  "versionName": "0.11.27",
+  "versionCode": 101,
+  "tag": "v0.11.27",
+  "publishedAt": "2026-12-06T06:18:16Z",
   "channel": "stable",
-  "notes": "# v0.11.26 发布要点\n本文件由 tools/gen_release_note.py 自动生成（v0.11.26 / versionCode 100）；要点取自本版提交历史。\n- fix(plugin:channel): repo 末段必须逐字等于 id (#126) (#138)\n- test(plugin): 单测名去掉 `->`（Kotlin 反引号名不允许 `>`）\n- fix(plugin:channel): repo 末段必须逐字等于插件 id (#126)\n- feat(syspower): 控制中心页壳重做（状态带 + 可横滑域签）\n- feat(sdk:plugin-api): 落地 N-LANG-002 第一切片 —— 纯 Java 契约 + ABI 快照 (#133)\n- fix(sdk:plugin-api): Java 契约落到 api.spi 子包，避开 Kotlin 同名接口\n- feat(sdk:plugin-api): 落地 N-LANG-002 第一切片 —— 纯 Java 契约 + ABI 快照\n- fix(rebase): 补回三个省电文件（上一提交误用空 blob）\n- chore(rebase): 重放到 main（地标守卫 / v0.11.23）之上\n- feat(ci:gate): 合并静默回退守卫 N-ENG-011（地标完整性） (#128)\n- feat(ci:gate): 增加合并静默回退守卫 N-ENG-011（地标完整性）\n- ci(release): 发布缺说明时自动落文件，缺口不再扩大 (issue #116) [skip release]",
+  "notes": "# v0.11.27 发布要点\n本文件由 tools/gen_release_note.py 自动生成（v0.11.27 / versionCode 101）；要点取自本版提交历史。\n- fix(plugin:channel): repo 末段必须逐字等于 id (#126) (#138)\n- test(plugin): 单测名去掉 `->`（Kotlin 反引号名不允许 `>`）\n- fix(plugin:channel): repo 末段必须逐字等于插件 id (#126)\n- feat(syspower): 控制中心页壳重做（状态带 + 可横滑域签）\n- feat(sdk:plugin-api): 落地 N-LANG-002 第一切片 —— 纯 Java 契约 + ABI 快照 (#133)\n- fix(sdk:plugin-api): Java 契约落到 api.spi 子包，避开 Kotlin 同名接口\n- fix(ci): 移除已并入 pr_guard 的独立门禁步骤（首次 CI 自查抓到）\n- feat(sdk:plugin-api): 落地 N-LANG-002 第一切片 —— 纯 Java 契约 + ABI 快照\n- fix(tools): PR 守卫新增 R6 —— 工具链覆盖式回退守卫\n- fix(tools): R1 死点击补跨行前瞻，堵住换行空体绕过\n- fix(rebase): 补回三个省电文件（上一提交误用空 blob）\n- chore(rebase): 重放到 main（地标守卫 / v0.11.23）之上",
   "download": {
-    "url": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/download/v0.11.26/abyss-tools-v0.11.26.apk",
-    "sizeBytes": 15818601,
-    "sha256": "f0cce2aa193f77c970fd92a8000f5dd1a37840226b70a54f60fb59f47595a51b"
+    "url": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/download/v0.11.27/abyss-tools-v0.11.27.apk",
+    "sizeBytes": 15818593,
+    "sha256": "add07d0ea2ee2c61f3499fc9d4bdaf676d61b5bf1164140ccdf818266994a97c"
   },
   "patch": null,
-  "commitSha": "13169febfe73f82d61d896621d742e6faa6b35ba"
+  "commitSha": "7b600ea6bcd73ec17ff5ad8d7c8e025c5f583a95"
 }
