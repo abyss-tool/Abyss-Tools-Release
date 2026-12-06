@@ -1,16 +1,16 @@
 {
   "schema": "abyss-version-v1",
-  "versionName": "0.11.34",
-  "versionCode": 108,
-  "tag": "v0.11.34",
-  "publishedAt": "2026-12-06T15:02:01Z",
+  "versionName": "0.11.35",
+  "versionCode": 109,
+  "tag": "v0.11.35",
+  "publishedAt": "2026-12-06T15:23:57Z",
   "channel": "stable",
-  "notes": "# v0.11.34 发布要点\n本文件由 tools/gen_release_note.py 自动生成（v0.11.34 / versionCode 108）；要点取自本版提交历史。\n- revert(feature:disguise): 撤销 FEAT-027 FR-002 一键恢复全部伪装（回退 #150） (#151)\n- feat(feature:disguise): FEAT-027 FR-002 一键恢复全部伪装 —— 决策内核 / 逐项编排 / 四件套共用卡 (#150)\n- build: U0 四修——pluginManagement 放开 google() 过滤（CI #427 实证）\n- test(shell): EffectStateStoreTest 补 expect 判定（CI #426 实证）\n- fix(dashboard): 补 badgeIcon 扩展函数 import（CI #425 实证）\n- fix(dashboard): 概览行图标改走 EffectBadge.badgeIcon 单一事实源（CI #424 实证）\n- fix(designsystem): U1 编译修复——Shapes.full 属性语义化 + MotionScheme 泛型显式（CI #423 实证）\n- build: U0 三修——AGP 9 内建 Kotlin 迁移：移除 27 模块 kotlin-android 插件（CI #422 实证）\n- test(gate): U4——ui_token_lint / ui_state_matrix 门禁 + ARC-006 v0.2 修订（M3E 改版 §10）\n- feat(core): U2+U3——EffectBadge 四通道冗余 + EffectStateStore 生效态概览（M3E 改版）\n- build: U0 二修——AGP 9.1.1 + Gradle 9.3.1 整组联动 + backdrop nativePaint 修正（CI #421 实证）\n- build: U0 修复——compileSdk 37 整组联动 + backdrop asFrameworkPaint 迁移（CI #420 实证）",
+  "notes": "# v0.11.35 发布要点\n本文件由 tools/gen_release_note.py 自动生成（v0.11.35 / versionCode 109）；要点取自本版提交历史。\n- fix(core:designsystem): MonoSkeleton 动画 import 修正——animateColor 扩展在 animation 包而非 core（CI run 47665115614 实证）\n- docs(abyss-specs): ARC-012 单色设计系统规范落盘，登记 SPEC-INDEX 与 QA-008 追溯\n- feat(feature:settings): 单色界面开关与 theme_mono_v1 灰度入口（ARC-012 D-8）\n- feat(feature:dashboard): 数据概览四态取值与快捷工具 2×2 网格（ARC-012 D-5/§7.4）\n- feat(core:designsystem): PrivilegeHeroCard 换 8 段能力条与动态主按钮，权限行降级描边按钮（ARC-012 D-1~D-4）\n- feat(core:designsystem): 新增单色 Mono 主题档——中性 token 层、玻璃色板与底栏实底分支（ARC-012 D-6/D-7/D-8）\n- revert(feature:disguise): 撤销 FEAT-027 FR-002 一键恢复全部伪装（回退 #150） (#151)\n- feat(feature:disguise): FEAT-027 FR-002 一键恢复全部伪装 —— 决策内核 / 逐项编排 / 四件套共用卡 (#150)\n- build: U0 四修——pluginManagement 放开 google() 过滤（CI #427 实证）\n- test(shell): EffectStateStoreTest 补 expect 判定（CI #426 实证）\n- fix(dashboard): 补 badgeIcon 扩展函数 import（CI #425 实证）\n- fix(dashboard): 概览行图标改走 EffectBadge.badgeIcon 单一事实源（CI #424 实证）",
   "download": {
-    "url": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/download/v0.11.34/abyss-tools-v0.11.34.apk",
-    "sizeBytes": 16940489,
-    "sha256": "a8a95e19ae568791ddca6a0b119c3b18965ae494aff292f44160a9aa8a380e28"
+    "url": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/download/v0.11.35/abyss-tools-v0.11.35.apk",
+    "sizeBytes": 16956873,
+    "sha256": "768ec6f6de475595a9a0b2ada049f7273aeb91fe09e2dd98502962100281f79a"
   },
   "patch": null,
-  "commitSha": "b63809529448e7cadfa88b2bbbf9fbbfc6c759e4"
+  "commitSha": "865b6dde36ab62ec0e81673e5e6d8658d76dbc40"
 }
