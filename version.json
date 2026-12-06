@@ -1,16 +1,16 @@
 {
   "schema": "abyss-version-v1",
-  "versionName": "0.11.33",
-  "versionCode": 107,
-  "tag": "v0.11.33",
-  "publishedAt": "2026-12-06T13:25:29Z",
+  "versionName": "0.11.34",
+  "versionCode": 108,
+  "tag": "v0.11.34",
+  "publishedAt": "2026-12-06T15:02:01Z",
   "channel": "stable",
-  "notes": "# v0.11.33 发布要点\n本文件由 tools/gen_release_note.py 自动生成（v0.11.33 / versionCode 107）；要点取自本版提交历史。\n- feat(feature:disguise): FEAT-027 FR-002 一键恢复全部伪装 —— 决策内核 / 逐项编排 / 四件套共用卡 (#150)\n- build: U0 四修——pluginManagement 放开 google() 过滤（CI #427 实证）\n- test(shell): EffectStateStoreTest 补 expect 判定（CI #426 实证）\n- fix(dashboard): 补 badgeIcon 扩展函数 import（CI #425 实证）\n- fix(dashboard): 概览行图标改走 EffectBadge.badgeIcon 单一事实源（CI #424 实证）\n- fix(designsystem): U1 编译修复——Shapes.full 属性语义化 + MotionScheme 泛型显式（CI #423 实证）\n- build: U0 三修——AGP 9 内建 Kotlin 迁移：移除 27 模块 kotlin-android 插件（CI #422 实证）\n- test(gate): U4——ui_token_lint / ui_state_matrix 门禁 + ARC-006 v0.2 修订（M3E 改版 §10）\n- feat(core): U2+U3——EffectBadge 四通道冗余 + EffectStateStore 生效态概览（M3E 改版）\n- build: U0 二修——AGP 9.1.1 + Gradle 9.3.1 整组联动 + backdrop nativePaint 修正（CI #421 实证）\n- build: U0 修复——compileSdk 37 整组联动 + backdrop asFrameworkPaint 迁移（CI #420 实证）\n- feat(designsystem): U1 Token 层——十级形状 / MotionScheme 动效收敛 / ChipTone 语义化（M3E 改版）",
+  "notes": "# v0.11.34 发布要点\n本文件由 tools/gen_release_note.py 自动生成（v0.11.34 / versionCode 108）；要点取自本版提交历史。\n- revert(feature:disguise): 撤销 FEAT-027 FR-002 一键恢复全部伪装（回退 #150） (#151)\n- feat(feature:disguise): FEAT-027 FR-002 一键恢复全部伪装 —— 决策内核 / 逐项编排 / 四件套共用卡 (#150)\n- build: U0 四修——pluginManagement 放开 google() 过滤（CI #427 实证）\n- test(shell): EffectStateStoreTest 补 expect 判定（CI #426 实证）\n- fix(dashboard): 补 badgeIcon 扩展函数 import（CI #425 实证）\n- fix(dashboard): 概览行图标改走 EffectBadge.badgeIcon 单一事实源（CI #424 实证）\n- fix(designsystem): U1 编译修复——Shapes.full 属性语义化 + MotionScheme 泛型显式（CI #423 实证）\n- build: U0 三修——AGP 9 内建 Kotlin 迁移：移除 27 模块 kotlin-android 插件（CI #422 实证）\n- test(gate): U4——ui_token_lint / ui_state_matrix 门禁 + ARC-006 v0.2 修订（M3E 改版 §10）\n- feat(core): U2+U3——EffectBadge 四通道冗余 + EffectStateStore 生效态概览（M3E 改版）\n- build: U0 二修——AGP 9.1.1 + Gradle 9.3.1 整组联动 + backdrop nativePaint 修正（CI #421 实证）\n- build: U0 修复——compileSdk 37 整组联动 + backdrop asFrameworkPaint 迁移（CI #420 实证）",
   "download": {
-    "url": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/download/v0.11.33/abyss-tools-v0.11.33.apk",
-    "sizeBytes": 16956873,
-    "sha256": "d8f7b370c6189c7c6b5476c3582a1911cdcab015a7a13b8c97cfdf750af3f87b"
+    "url": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/download/v0.11.34/abyss-tools-v0.11.34.apk",
+    "sizeBytes": 16940489,
+    "sha256": "a8a95e19ae568791ddca6a0b119c3b18965ae494aff292f44160a9aa8a380e28"
   },
   "patch": null,
-  "commitSha": "2e27c5691b9f3c6cbdaf1948625cb74daca12bdb"
+  "commitSha": "b63809529448e7cadfa88b2bbbf9fbbfc6c759e4"
 }
