@@ -1,32 +1,57 @@
 {
   "schema": "abyss-changelog-v1",
-  "generatedAt": "2026-12-06T07:48:39Z",
+  "generatedAt": "2026-12-06T10:04:34Z",
   "latest": {
-    "versionName": "0.11.31",
-    "versionCode": 105,
-    "tag": "v0.11.31",
+    "versionName": "0.11.32",
+    "versionCode": 106,
+    "tag": "v0.11.32",
     "date": "2026-12-06",
-    "title": "v0.11.31 —— # v0.11.31 发布要点",
+    "title": "v0.11.32 —— # v0.11.32 发布要点",
     "notes": [
-      "# v0.11.31 发布要点",
-      "本文件由 tools/gen_release_note.py 自动生成（v0.11.31 / versionCode 105）；要点取自本版提交历史。",
-      "- docs(readme): 全面重排 README —— 生态仓库矩阵与能力全景 (#148)",
-      "- feat(syspower): 授权总管卡状态先行（计数徽章 + 行尾箭头）（#143）",
-      "- feat(syspower): 电源卡状态先行（大字 + 徽章 + 分组动作）（#141）",
-      "- feat(core:shell): SHL-009 生效态断言层 —— 读回断言 / 自动回滚 / 生效范围上屏（方案 P0）(#134)",
-      "- fix(plugin:channel): repo 末段必须逐字等于 id (#126) (#138)",
-      "- test(plugin): 单测名去掉 `->`（Kotlin 反引号名不允许 `>`）",
-      "- fix(plugin:channel): repo 末段必须逐字等于插件 id (#126)",
-      "- feat(syspower): 控制中心页壳重做（状态带 + 可横滑域签）",
-      "- feat(sdk:plugin-api): 落地 N-LANG-002 第一切片 —— 纯 Java 契约 + ABI 快照 (#133)",
-      "- fix(sdk:plugin-api): Java 契约落到 api.spi 子包，避开 Kotlin 同名接口",
-      "- fix(ci): 移除已并入 pr_guard 的独立门禁步骤（首次 CI 自查抓到）",
-      "- feat(sdk:plugin-api): 落地 N-LANG-002 第一切片 —— 纯 Java 契约 + ABI 快照"
+      "# v0.11.32 发布要点",
+      "本文件由 tools/gen_release_note.py 自动生成（v0.11.32 / versionCode 106）；要点取自本版提交历史。",
+      "- build: U0 四修——pluginManagement 放开 google() 过滤（CI #427 实证）",
+      "- test(shell): EffectStateStoreTest 补 expect 判定（CI #426 实证）",
+      "- fix(dashboard): 补 badgeIcon 扩展函数 import（CI #425 实证）",
+      "- fix(dashboard): 概览行图标改走 EffectBadge.badgeIcon 单一事实源（CI #424 实证）",
+      "- fix(designsystem): U1 编译修复——Shapes.full 属性语义化 + MotionScheme 泛型显式（CI #423 实证）",
+      "- build: U0 三修——AGP 9 内建 Kotlin 迁移：移除 27 模块 kotlin-android 插件（CI #422 实证）",
+      "- test(gate): U4——ui_token_lint / ui_state_matrix 门禁 + ARC-006 v0.2 修订（M3E 改版 §10）",
+      "- feat(core): U2+U3——EffectBadge 四通道冗余 + EffectStateStore 生效态概览（M3E 改版）",
+      "- build: U0 二修——AGP 9.1.1 + Gradle 9.3.1 整组联动 + backdrop nativePaint 修正（CI #421 实证）",
+      "- build: U0 修复——compileSdk 37 整组联动 + backdrop asFrameworkPaint 迁移（CI #420 实证）",
+      "- feat(designsystem): U1 Token 层——十级形状 / MotionScheme 动效收敛 / ChipTone 语义化（M3E 改版）",
+      "- build(designsystem): 升级 Compose BOM 2026.02.00 → 2026.12.00（material3 1.5.0 / Compose 1.13.1）"
     ],
-    "markdown": "- # v0.11.31 发布要点\n- 本文件由 tools/gen_release_note.py 自动生成（v0.11.31 / versionCode 105）；要点取自本版提交历史。\n- docs(readme): 全面重排 README —— 生态仓库矩阵与能力全景 (#148)\n- feat(syspower): 授权总管卡状态先行（计数徽章 + 行尾箭头）（#143）\n- feat(syspower): 电源卡状态先行（大字 + 徽章 + 分组动作）（#141）\n- feat(core:shell): SHL-009 生效态断言层 —— 读回断言 / 自动回滚 / 生效范围上屏（方案 P0）(#134)\n- fix(plugin:channel): repo 末段必须逐字等于 id (#126) (#138)\n- test(plugin): 单测名去掉 `->`（Kotlin 反引号名不允许 `>`）\n- fix(plugin:channel): repo 末段必须逐字等于插件 id (#126)\n- feat(syspower): 控制中心页壳重做（状态带 + 可横滑域签）\n- feat(sdk:plugin-api): 落地 N-LANG-002 第一切片 —— 纯 Java 契约 + ABI 快照 (#133)\n- fix(sdk:plugin-api): Java 契约落到 api.spi 子包，避开 Kotlin 同名接口\n- fix(ci): 移除已并入 pr_guard 的独立门禁步骤（首次 CI 自查抓到）\n- feat(sdk:plugin-api): 落地 N-LANG-002 第一切片 —— 纯 Java 契约 + ABI 快照",
-    "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.11.31"
+    "markdown": "- # v0.11.32 发布要点\n- 本文件由 tools/gen_release_note.py 自动生成（v0.11.32 / versionCode 106）；要点取自本版提交历史。\n- build: U0 四修——pluginManagement 放开 google() 过滤（CI #427 实证）\n- test(shell): EffectStateStoreTest 补 expect 判定（CI #426 实证）\n- fix(dashboard): 补 badgeIcon 扩展函数 import（CI #425 实证）\n- fix(dashboard): 概览行图标改走 EffectBadge.badgeIcon 单一事实源（CI #424 实证）\n- fix(designsystem): U1 编译修复——Shapes.full 属性语义化 + MotionScheme 泛型显式（CI #423 实证）\n- build: U0 三修——AGP 9 内建 Kotlin 迁移：移除 27 模块 kotlin-android 插件（CI #422 实证）\n- test(gate): U4——ui_token_lint / ui_state_matrix 门禁 + ARC-006 v0.2 修订（M3E 改版 §10）\n- feat(core): U2+U3——EffectBadge 四通道冗余 + EffectStateStore 生效态概览（M3E 改版）\n- build: U0 二修——AGP 9.1.1 + Gradle 9.3.1 整组联动 + backdrop nativePaint 修正（CI #421 实证）\n- build: U0 修复——compileSdk 37 整组联动 + backdrop asFrameworkPaint 迁移（CI #420 实证）\n- feat(designsystem): U1 Token 层——十级形状 / MotionScheme 动效收敛 / ChipTone 语义化（M3E 改版）\n- build(designsystem): 升级 Compose BOM 2026.02.00 → 2026.12.00（material3 1.5.0 / Compose 1.13.1）",
+    "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.11.32"
   },
   "history": [
+    {
+      "versionName": "0.11.31",
+      "versionCode": 105,
+      "tag": "v0.11.31",
+      "date": "2026-12-06",
+      "title": "v0.11.31 —— # v0.11.31 发布要点",
+      "notes": [
+        "# v0.11.31 发布要点",
+        "本文件由 tools/gen_release_note.py 自动生成（v0.11.31 / versionCode 105）；要点取自本版提交历史。",
+        "- docs(readme): 全面重排 README —— 生态仓库矩阵与能力全景 (#148)",
+        "- feat(syspower): 授权总管卡状态先行（计数徽章 + 行尾箭头）（#143）",
+        "- feat(syspower): 电源卡状态先行（大字 + 徽章 + 分组动作）（#141）",
+        "- feat(core:shell): SHL-009 生效态断言层 —— 读回断言 / 自动回滚 / 生效范围上屏（方案 P0）(#134)",
+        "- fix(plugin:channel): repo 末段必须逐字等于 id (#126) (#138)",
+        "- test(plugin): 单测名去掉 `->`（Kotlin 反引号名不允许 `>`）",
+        "- fix(plugin:channel): repo 末段必须逐字等于插件 id (#126)",
+        "- feat(syspower): 控制中心页壳重做（状态带 + 可横滑域签）",
+        "- feat(sdk:plugin-api): 落地 N-LANG-002 第一切片 —— 纯 Java 契约 + ABI 快照 (#133)",
+        "- fix(sdk:plugin-api): Java 契约落到 api.spi 子包，避开 Kotlin 同名接口",
+        "- fix(ci): 移除已并入 pr_guard 的独立门禁步骤（首次 CI 自查抓到）",
+        "- feat(sdk:plugin-api): 落地 N-LANG-002 第一切片 —— 纯 Java 契约 + ABI 快照"
+      ],
+      "markdown": "- # v0.11.31 发布要点\n- 本文件由 tools/gen_release_note.py 自动生成（v0.11.31 / versionCode 105）；要点取自本版提交历史。\n- docs(readme): 全面重排 README —— 生态仓库矩阵与能力全景 (#148)\n- feat(syspower): 授权总管卡状态先行（计数徽章 + 行尾箭头）（#143）\n- feat(syspower): 电源卡状态先行（大字 + 徽章 + 分组动作）（#141）\n- feat(core:shell): SHL-009 生效态断言层 —— 读回断言 / 自动回滚 / 生效范围上屏（方案 P0）(#134)\n- fix(plugin:channel): repo 末段必须逐字等于 id (#126) (#138)\n- test(plugin): 单测名去掉 `->`（Kotlin 反引号名不允许 `>`）\n- fix(plugin:channel): repo 末段必须逐字等于插件 id (#126)\n- feat(syspower): 控制中心页壳重做（状态带 + 可横滑域签）\n- feat(sdk:plugin-api): 落地 N-LANG-002 第一切片 —— 纯 Java 契约 + ABI 快照 (#133)\n- fix(sdk:plugin-api): Java 契约落到 api.spi 子包，避开 Kotlin 同名接口\n- fix(ci): 移除已并入 pr_guard 的独立门禁步骤（首次 CI 自查抓到）\n- feat(sdk:plugin-api): 落地 N-LANG-002 第一切片 —— 纯 Java 契约 + ABI 快照",
+      "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.11.31"
+    },
     {
       "versionName": "0.11.30",
       "versionCode": 104,
@@ -374,20 +399,6 @@
       ],
       "markdown": "- fix(tools): 发布说明门禁占位符大小写不敏感且不误杀词内出现 (#97)\n- 本版未附 docs/release-notes/v0.11.12.md 详细说明 —— 变更明细见主仓提交历史与 CHANGELOG\n- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）",
       "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.11.12"
-    },
-    {
-      "versionName": "0.11.11",
-      "versionCode": 85,
-      "tag": "v0.11.11",
-      "date": "2026-12-05",
-      "title": "v0.11.11 —— - fix(auto-release): 通道清单改走 API 直读，修掉同版本二次发布 (#95)",
-      "notes": [
-        "- fix(auto-release): 通道清单改走 API 直读，修掉同版本二次发布 (#95)",
-        "- 本版未附 docs/release-notes/v0.11.11.md 详细说明 —— 变更明细见主仓提交历史与 CHANGELOG",
-        "- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）"
-      ],
-      "markdown": "- fix(auto-release): 通道清单改走 API 直读，修掉同版本二次发布 (#95)\n- 本版未附 docs/release-notes/v0.11.11.md 详细说明 —— 变更明细见主仓提交历史与 CHANGELOG\n- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）",
-      "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.11.11"
     }
   ]
 }
