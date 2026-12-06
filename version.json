@@ -1,16 +1,16 @@
 {
   "schema": "abyss-version-v1",
-  "versionName": "0.11.29",
-  "versionCode": 103,
-  "tag": "v0.11.29",
-  "publishedAt": "2026-12-06T07:39:01Z",
+  "versionName": "0.11.30",
+  "versionCode": 104,
+  "tag": "v0.11.30",
+  "publishedAt": "2026-12-06T07:42:35Z",
   "channel": "stable",
-  "notes": "# v0.11.29 发布要点\n本文件由 tools/gen_release_note.py 自动生成（v0.11.29 / versionCode 103）；要点取自本版提交历史。\n- feat(syspower): 电源卡状态先行（大字 + 徽章 + 分组动作）（#141）\n- feat(core:shell): SHL-009 生效态断言层 —— 读回断言 / 自动回滚 / 生效范围上屏（方案 P0）(#134)\n- fix(plugin:channel): repo 末段必须逐字等于 id (#126) (#138)\n- test(plugin): 单测名去掉 `->`（Kotlin 反引号名不允许 `>`）\n- fix(plugin:channel): repo 末段必须逐字等于插件 id (#126)\n- feat(syspower): 控制中心页壳重做（状态带 + 可横滑域签）\n- feat(sdk:plugin-api): 落地 N-LANG-002 第一切片 —— 纯 Java 契约 + ABI 快照 (#133)\n- fix(sdk:plugin-api): Java 契约落到 api.spi 子包，避开 Kotlin 同名接口\n- fix(ci): 移除已并入 pr_guard 的独立门禁步骤（首次 CI 自查抓到）\n- feat(sdk:plugin-api): 落地 N-LANG-002 第一切片 —— 纯 Java 契约 + ABI 快照\n- fix(tools): PR 守卫新增 R6 —— 工具链覆盖式回退守卫\n- fix(tools): R1 死点击补跨行前瞻，堵住换行空体绕过",
+  "notes": "# v0.11.30 发布要点\n本文件由 tools/gen_release_note.py 自动生成（v0.11.30 / versionCode 104）；要点取自本版提交历史。\n- feat(syspower): 授权总管卡状态先行（计数徽章 + 行尾箭头）（#143）\n- feat(syspower): 电源卡状态先行（大字 + 徽章 + 分组动作）（#141）\n- feat(core:shell): SHL-009 生效态断言层 —— 读回断言 / 自动回滚 / 生效范围上屏（方案 P0）(#134)\n- fix(plugin:channel): repo 末段必须逐字等于 id (#126) (#138)\n- test(plugin): 单测名去掉 `->`（Kotlin 反引号名不允许 `>`）\n- fix(plugin:channel): repo 末段必须逐字等于插件 id (#126)\n- feat(syspower): 控制中心页壳重做（状态带 + 可横滑域签）\n- feat(sdk:plugin-api): 落地 N-LANG-002 第一切片 —— 纯 Java 契约 + ABI 快照 (#133)\n- fix(sdk:plugin-api): Java 契约落到 api.spi 子包，避开 Kotlin 同名接口\n- fix(ci): 移除已并入 pr_guard 的独立门禁步骤（首次 CI 自查抓到）\n- feat(sdk:plugin-api): 落地 N-LANG-002 第一切片 —— 纯 Java 契约 + ABI 快照\n- fix(tools): PR 守卫新增 R6 —— 工具链覆盖式回退守卫",
   "download": {
-    "url": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/download/v0.11.29/abyss-tools-v0.11.29.apk",
+    "url": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/download/v0.11.30/abyss-tools-v0.11.30.apk",
     "sizeBytes": 15851369,
-    "sha256": "78e00e78a5cce0ca1179159a63657e5d0f41cf88b717705ab949a3e842b6cde8"
+    "sha256": "70a58a2df32f3fe26920d124fb9869dbf62c27277a2ec271d5a1d1a44876030f"
   },
   "patch": null,
-  "commitSha": "3e2725d815f8da91fa3db957d8085ae3e0a492c1"
+  "commitSha": "2eeddd7c189e7baa8684b36b05fa7715ae1a9d46"
 }
