@@ -1,15 +1,16 @@
 {
   "schema": "abyss-changelog-v1",
-  "generatedAt": "2026-12-07T14:51:37Z",
+  "generatedAt": "2026-12-07T15:40:33Z",
   "latest": {
-    "versionName": "0.11.48",
-    "versionCode": 122,
-    "tag": "v0.11.48",
+    "versionName": "0.11.49",
+    "versionCode": 123,
+    "tag": "v0.11.49",
     "date": "2026-12-07",
-    "title": "v0.11.48 —— # v0.11.48 发布要点",
+    "title": "v0.11.49 —— # v0.11.49 发布要点",
     "notes": [
-      "# v0.11.48 发布要点",
-      "本文件由 tools/gen_release_note.py 自动生成（v0.11.48 / versionCode 122）；要点取自本版提交历史。",
+      "# v0.11.49 发布要点",
+      "本文件由 tools/gen_release_note.py 自动生成（v0.11.49 / versionCode 123）；要点取自本版提交历史。",
+      "- feat(background): N-BG-006 mpkg 真实容器 PKGM 解码与只读内容浏览器 (#167)",
       "- chore(gates): N-UI-002 PR-6 门禁收口——追溯登记与 14 步制核对 (#166)",
       "- feat(ui): N-UI-002 PR-5 美化与外壳动效迁移与白名单清零（island/wallpaper/qrcraft/widgets/AbyssRoot） (#165)",
       "- feat(ui): N-UI-002 PR-4 伪装与数据域七页显式取色与色值语义派生（disguise/blueprint/backup/sandbox/privacyguard/netaudit/media） (#164)",
@@ -20,13 +21,37 @@
       "- docs(abyss-specs): 落盘 N-UI-002 M3 风格全量界面优化与兼容性治理规格（PR-0） (#159)",
       "- feat(background): 自定义动态背景与液态玻璃兼容（N-BG-001~005 / DC-014）(#158)",
       "- build(tools): 新增 ui_contrast_lint 文本显式取色门禁并接入 local_gate [12/12]（ARC-013 §7.2） (#157)",
-      "- feat(core:appearance): 自定义背景与静态高斯模糊 —— 新增 appearance 模块 / 设置分区 / 背景层（ARC-013 / ADR-013） (#155)",
-      "- feat(plugins): 插件中心单色档适配与布局重排 —— 页头健康态 / 镜像折叠 / SHA 弹层 / 时间本地化（ARC-013） (#154)"
+      "- feat(core:appearance): 自定义背景与静态高斯模糊 —— 新增 appearance 模块 / 设置分区 / 背景层（ARC-013 / ADR-013） (#155)"
     ],
-    "markdown": "- # v0.11.48 发布要点\n- 本文件由 tools/gen_release_note.py 自动生成（v0.11.48 / versionCode 122）；要点取自本版提交历史。\n- chore(gates): N-UI-002 PR-6 门禁收口——追溯登记与 14 步制核对 (#166)\n- feat(ui): N-UI-002 PR-5 美化与外壳动效迁移与白名单清零（island/wallpaper/qrcraft/widgets/AbyssRoot） (#165)\n- feat(ui): N-UI-002 PR-4 伪装与数据域七页显式取色与色值语义派生（disguise/blueprint/backup/sandbox/privacyguard/netaudit/media） (#164)\n- feat(m2): 方案落地 —— 无障碍降级 / 统一会话撤销中心 / 签名脚本仓库 / 权限策略模板（N-ACC-001 · N-EXP-002 · N-SCR-001 · N-POL-001） (#162)\n- feat(ui): N-UI-002 PR-3 系统工具域七页显式取色与动效迁移（syspower/shizukukit/battery/guard/terminal/scriptlab/appmgr） (#163)\n- feat(ui): N-UI-002 PR-2 门面五页显式取色与动效迁移（dashboard/navhub/plugins/settings/onboarding） (#161)\n- feat(designsystem): N-UI-002 PR-1 语义 token 基座与统一组件（AbyssSpacing/AbyssDimens/AbyssSurfaceRoles/AbyssCard/AbyssStateBlock） (#160)\n- docs(abyss-specs): 落盘 N-UI-002 M3 风格全量界面优化与兼容性治理规格（PR-0） (#159)\n- feat(background): 自定义动态背景与液态玻璃兼容（N-BG-001~005 / DC-014）(#158)\n- build(tools): 新增 ui_contrast_lint 文本显式取色门禁并接入 local_gate [12/12]（ARC-013 §7.2） (#157)\n- feat(core:appearance): 自定义背景与静态高斯模糊 —— 新增 appearance 模块 / 设置分区 / 背景层（ARC-013 / ADR-013） (#155)\n- feat(plugins): 插件中心单色档适配与布局重排 —— 页头健康态 / 镜像折叠 / SHA 弹层 / 时间本地化（ARC-013） (#154)",
-    "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.11.48"
+    "markdown": "- # v0.11.49 发布要点\n- 本文件由 tools/gen_release_note.py 自动生成（v0.11.49 / versionCode 123）；要点取自本版提交历史。\n- feat(background): N-BG-006 mpkg 真实容器 PKGM 解码与只读内容浏览器 (#167)\n- chore(gates): N-UI-002 PR-6 门禁收口——追溯登记与 14 步制核对 (#166)\n- feat(ui): N-UI-002 PR-5 美化与外壳动效迁移与白名单清零（island/wallpaper/qrcraft/widgets/AbyssRoot） (#165)\n- feat(ui): N-UI-002 PR-4 伪装与数据域七页显式取色与色值语义派生（disguise/blueprint/backup/sandbox/privacyguard/netaudit/media） (#164)\n- feat(m2): 方案落地 —— 无障碍降级 / 统一会话撤销中心 / 签名脚本仓库 / 权限策略模板（N-ACC-001 · N-EXP-002 · N-SCR-001 · N-POL-001） (#162)\n- feat(ui): N-UI-002 PR-3 系统工具域七页显式取色与动效迁移（syspower/shizukukit/battery/guard/terminal/scriptlab/appmgr） (#163)\n- feat(ui): N-UI-002 PR-2 门面五页显式取色与动效迁移（dashboard/navhub/plugins/settings/onboarding） (#161)\n- feat(designsystem): N-UI-002 PR-1 语义 token 基座与统一组件（AbyssSpacing/AbyssDimens/AbyssSurfaceRoles/AbyssCard/AbyssStateBlock） (#160)\n- docs(abyss-specs): 落盘 N-UI-002 M3 风格全量界面优化与兼容性治理规格（PR-0） (#159)\n- feat(background): 自定义动态背景与液态玻璃兼容（N-BG-001~005 / DC-014）(#158)\n- build(tools): 新增 ui_contrast_lint 文本显式取色门禁并接入 local_gate [12/12]（ARC-013 §7.2） (#157)\n- feat(core:appearance): 自定义背景与静态高斯模糊 —— 新增 appearance 模块 / 设置分区 / 背景层（ARC-013 / ADR-013） (#155)",
+    "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.11.49"
   },
   "history": [
+    {
+      "versionName": "0.11.48",
+      "versionCode": 122,
+      "tag": "v0.11.48",
+      "date": "2026-12-07",
+      "title": "v0.11.48 —— # v0.11.48 发布要点",
+      "notes": [
+        "# v0.11.48 发布要点",
+        "本文件由 tools/gen_release_note.py 自动生成（v0.11.48 / versionCode 122）；要点取自本版提交历史。",
+        "- chore(gates): N-UI-002 PR-6 门禁收口——追溯登记与 14 步制核对 (#166)",
+        "- feat(ui): N-UI-002 PR-5 美化与外壳动效迁移与白名单清零（island/wallpaper/qrcraft/widgets/AbyssRoot） (#165)",
+        "- feat(ui): N-UI-002 PR-4 伪装与数据域七页显式取色与色值语义派生（disguise/blueprint/backup/sandbox/privacyguard/netaudit/media） (#164)",
+        "- feat(m2): 方案落地 —— 无障碍降级 / 统一会话撤销中心 / 签名脚本仓库 / 权限策略模板（N-ACC-001 · N-EXP-002 · N-SCR-001 · N-POL-001） (#162)",
+        "- feat(ui): N-UI-002 PR-3 系统工具域七页显式取色与动效迁移（syspower/shizukukit/battery/guard/terminal/scriptlab/appmgr） (#163)",
+        "- feat(ui): N-UI-002 PR-2 门面五页显式取色与动效迁移（dashboard/navhub/plugins/settings/onboarding） (#161)",
+        "- feat(designsystem): N-UI-002 PR-1 语义 token 基座与统一组件（AbyssSpacing/AbyssDimens/AbyssSurfaceRoles/AbyssCard/AbyssStateBlock） (#160)",
+        "- docs(abyss-specs): 落盘 N-UI-002 M3 风格全量界面优化与兼容性治理规格（PR-0） (#159)",
+        "- feat(background): 自定义动态背景与液态玻璃兼容（N-BG-001~005 / DC-014）(#158)",
+        "- build(tools): 新增 ui_contrast_lint 文本显式取色门禁并接入 local_gate [12/12]（ARC-013 §7.2） (#157)",
+        "- feat(core:appearance): 自定义背景与静态高斯模糊 —— 新增 appearance 模块 / 设置分区 / 背景层（ARC-013 / ADR-013） (#155)",
+        "- feat(plugins): 插件中心单色档适配与布局重排 —— 页头健康态 / 镜像折叠 / SHA 弹层 / 时间本地化（ARC-013） (#154)"
+      ],
+      "markdown": "- # v0.11.48 发布要点\n- 本文件由 tools/gen_release_note.py 自动生成（v0.11.48 / versionCode 122）；要点取自本版提交历史。\n- chore(gates): N-UI-002 PR-6 门禁收口——追溯登记与 14 步制核对 (#166)\n- feat(ui): N-UI-002 PR-5 美化与外壳动效迁移与白名单清零（island/wallpaper/qrcraft/widgets/AbyssRoot） (#165)\n- feat(ui): N-UI-002 PR-4 伪装与数据域七页显式取色与色值语义派生（disguise/blueprint/backup/sandbox/privacyguard/netaudit/media） (#164)\n- feat(m2): 方案落地 —— 无障碍降级 / 统一会话撤销中心 / 签名脚本仓库 / 权限策略模板（N-ACC-001 · N-EXP-002 · N-SCR-001 · N-POL-001） (#162)\n- feat(ui): N-UI-002 PR-3 系统工具域七页显式取色与动效迁移（syspower/shizukukit/battery/guard/terminal/scriptlab/appmgr） (#163)\n- feat(ui): N-UI-002 PR-2 门面五页显式取色与动效迁移（dashboard/navhub/plugins/settings/onboarding） (#161)\n- feat(designsystem): N-UI-002 PR-1 语义 token 基座与统一组件（AbyssSpacing/AbyssDimens/AbyssSurfaceRoles/AbyssCard/AbyssStateBlock） (#160)\n- docs(abyss-specs): 落盘 N-UI-002 M3 风格全量界面优化与兼容性治理规格（PR-0） (#159)\n- feat(background): 自定义动态背景与液态玻璃兼容（N-BG-001~005 / DC-014）(#158)\n- build(tools): 新增 ui_contrast_lint 文本显式取色门禁并接入 local_gate [12/12]（ARC-013 §7.2） (#157)\n- feat(core:appearance): 自定义背景与静态高斯模糊 —— 新增 appearance 模块 / 设置分区 / 背景层（ARC-013 / ADR-013） (#155)\n- feat(plugins): 插件中心单色档适配与布局重排 —— 页头健康态 / 镜像折叠 / SHA 弹层 / 时间本地化（ARC-013） (#154)",
+      "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.11.48"
+    },
     {
       "versionName": "0.11.47",
       "versionCode": 121,
@@ -495,31 +520,6 @@
       ],
       "markdown": "- # v0.11.28 发布要点\n- 生效态断言层 P0（《Abyss-Tools 功能实现调研与重写方案》附录 A「从授权态到生效态」落地）：命令下发成功 ≠ 系统接受，本版起伪装四件套每条系统动作都带读回断言与自动回滚，诚实边界（谁看得见 / 何时失效）从代码注释搬上屏幕。\n- feat(core:shell): SHL-009 生效态断言层 —— VerifiedAction/ActionRunner/EffectScope/EffectState 四态模型，读回两次不一致自动回滚，协程取消穿透，诊断四元组（命令/阶段/结果/细节）落既有诊断中心\n- feat(core:shell): 伪装四件套断言工厂 —— 电量（dumpsys battery 四项全等 + UPDATES STOPPED 标记）、设备名/蓝牙名（settings 读回逐字相等，回滚恢复原值）、连接性三开关（settings get 读回，回滚发反向命令）；39 例纯 JVM 单测\n- feat(feature:disguise): 电量/机型/信号三屏接线断言层 —— 「已生效」只在读回一致后出现；机型档案 L2/L3 导出如实标注「仅导出」（无 Hook 消费方，不与已生效混排）；覆盖层诚实边界（仅屏幕像素 / 锁屏与下拉面板不显示）上屏\n- feat(core:designsystem): EffectBadge 生效态徽章（读回一致/已回滚/被拦截/仅档案四态，仅 Applied 允许绿色）+ EffectScopeCard 生效范围声明卡（改了什么/谁看得见/何时失效/是否需守护）\n- feat(tools): verified_action_guard.py 静态门禁接入 local_gate 第 9 步 —— VerifiedAction 构造必须带 verify/rollback、拦 verify = { true } 假动作（附录 A.5.5 退出判据）、禁空 catch/空 onFailure 静默吞错、禁 Composable 直调 Shizuku；15 例坏夹具自测\n- refactor(navhub): 删除 NavHubScreen 的 FRAMEWORK 死分支与 ToolStatus.FRAMEWORK 词汇位（目录内 v0.10.16 已清零，占位语义统一由能力门禁表达）",
       "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.11.28"
-    },
-    {
-      "versionName": "0.11.27",
-      "versionCode": 101,
-      "tag": "v0.11.27",
-      "date": "2026-12-06",
-      "title": "v0.11.27 —— # v0.11.27 发布要点",
-      "notes": [
-        "# v0.11.27 发布要点",
-        "本文件由 tools/gen_release_note.py 自动生成（v0.11.27 / versionCode 101）；要点取自本版提交历史。",
-        "- fix(plugin:channel): repo 末段必须逐字等于 id (#126) (#138)",
-        "- test(plugin): 单测名去掉 `->`（Kotlin 反引号名不允许 `>`）",
-        "- fix(plugin:channel): repo 末段必须逐字等于插件 id (#126)",
-        "- feat(syspower): 控制中心页壳重做（状态带 + 可横滑域签）",
-        "- feat(sdk:plugin-api): 落地 N-LANG-002 第一切片 —— 纯 Java 契约 + ABI 快照 (#133)",
-        "- fix(sdk:plugin-api): Java 契约落到 api.spi 子包，避开 Kotlin 同名接口",
-        "- fix(ci): 移除已并入 pr_guard 的独立门禁步骤（首次 CI 自查抓到）",
-        "- feat(sdk:plugin-api): 落地 N-LANG-002 第一切片 —— 纯 Java 契约 + ABI 快照",
-        "- fix(tools): PR 守卫新增 R6 —— 工具链覆盖式回退守卫",
-        "- fix(tools): R1 死点击补跨行前瞻，堵住换行空体绕过",
-        "- fix(rebase): 补回三个省电文件（上一提交误用空 blob）",
-        "- chore(rebase): 重放到 main（地标守卫 / v0.11.23）之上"
-      ],
-      "markdown": "- # v0.11.27 发布要点\n- 本文件由 tools/gen_release_note.py 自动生成（v0.11.27 / versionCode 101）；要点取自本版提交历史。\n- fix(plugin:channel): repo 末段必须逐字等于 id (#126) (#138)\n- test(plugin): 单测名去掉 `->`（Kotlin 反引号名不允许 `>`）\n- fix(plugin:channel): repo 末段必须逐字等于插件 id (#126)\n- feat(syspower): 控制中心页壳重做（状态带 + 可横滑域签）\n- feat(sdk:plugin-api): 落地 N-LANG-002 第一切片 —— 纯 Java 契约 + ABI 快照 (#133)\n- fix(sdk:plugin-api): Java 契约落到 api.spi 子包，避开 Kotlin 同名接口\n- fix(ci): 移除已并入 pr_guard 的独立门禁步骤（首次 CI 自查抓到）\n- feat(sdk:plugin-api): 落地 N-LANG-002 第一切片 —— 纯 Java 契约 + ABI 快照\n- fix(tools): PR 守卫新增 R6 —— 工具链覆盖式回退守卫\n- fix(tools): R1 死点击补跨行前瞻，堵住换行空体绕过\n- fix(rebase): 补回三个省电文件（上一提交误用空 blob）\n- chore(rebase): 重放到 main（地标守卫 / v0.11.23）之上",
-      "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.11.27"
     }
   ]
 }
