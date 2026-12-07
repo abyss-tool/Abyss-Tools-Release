@@ -69,10 +69,10 @@ ghfast.top / gh-proxy.com / ghproxy.cn 等 + GitHub 直连兜底。
 | --- | --- | --- |
 | 双仓发布 + 清单滚动 + 单调门禁 | ✅ | ✅ 同构 |
 | 清单 detached 签名（客户端先验签） | —（未披露） | ✅ **v0.10 落地（领先项）** |
-| vcdiff 二进制增量 | ✅ 已落地 | ⏳ 规划（`N-UPD-001`，patches.json 结构已就绪） |
+| vcdiff 二进制增量 | ✅ 已落地 | 🔶 内核已有、端到端通道未接通（主仓 `VcdiffDecoder`/`VcdiffPatchApplier` + 单测在仓；`N-UPD-001` 收口 Spec v0.2 —— 生成差分 → 基 APK 摘要校验 → 合成 → 复校 → 失败回退整包；首条真实补丁链待发布） |
 | 数据级热更通道（hot 档 / 应急热修工作流） | ✅ apex-hot-v1 | ⏳ 规划（`N-UPD-002` 灰度通道一并评估） |
 | variants 下载档（arm64/universal） | ✅ | ⏳ 单 universal（按需评估） |
 | commitSha 追溯 | ✅ | ✅（version.json.commitSha） |
 
-> 诚实边界：vcdiff 与热更通道**未实现**，本手册不虚标;清单验签为本仓
+> 诚实边界：vcdiff **内核已有、端到端通道未接通**（patches.json 仍为空链，首条真实补丁待 v1.0 收口）；热更通道**未实现**，本手册不虚标；清单验签为本仓
 > 已落地的信任链加固，`SECURITY.md` 有完整兼容/灰度策略。
