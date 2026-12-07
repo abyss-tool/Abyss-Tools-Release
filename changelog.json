@@ -1,15 +1,16 @@
 {
   "schema": "abyss-changelog-v1",
-  "generatedAt": "2026-12-07T12:50:20Z",
+  "generatedAt": "2026-12-07T13:03:11Z",
   "latest": {
-    "versionName": "0.11.42",
-    "versionCode": 116,
-    "tag": "v0.11.42",
+    "versionName": "0.11.43",
+    "versionCode": 117,
+    "tag": "v0.11.43",
     "date": "2026-12-07",
-    "title": "v0.11.42 —— # v0.11.42 发布要点",
+    "title": "v0.11.43 —— # v0.11.43 发布要点",
     "notes": [
-      "# v0.11.42 发布要点",
-      "本文件由 tools/gen_release_note.py 自动生成（v0.11.42 / versionCode 116）；要点取自本版提交历史。",
+      "# v0.11.43 发布要点",
+      "本文件由 tools/gen_release_note.py 自动生成（v0.11.43 / versionCode 117）；要点取自本版提交历史。",
+      "- feat(ui): N-UI-002 PR-2 门面五页显式取色与动效迁移（dashboard/navhub/plugins/settings/onboarding） (#161)",
       "- feat(designsystem): N-UI-002 PR-1 语义 token 基座与统一组件（AbyssSpacing/AbyssDimens/AbyssSurfaceRoles/AbyssCard/AbyssStateBlock） (#160)",
       "- docs(abyss-specs): 落盘 N-UI-002 M3 风格全量界面优化与兼容性治理规格（PR-0） (#159)",
       "- feat(background): 自定义动态背景与液态玻璃兼容（N-BG-001~005 / DC-014）(#158)",
@@ -20,13 +21,37 @@
       "- fix(core:designsystem): MonoSkeleton 动画 import 修正——animateColor 扩展在 animation 包而非 core（CI run 47665115614 实证）",
       "- docs(abyss-specs): ARC-012 单色设计系统规范落盘，登记 SPEC-INDEX 与 QA-008 追溯",
       "- feat(feature:settings): 单色界面开关与 theme_mono_v1 灰度入口（ARC-012 D-8）",
-      "- feat(feature:dashboard): 数据概览四态取值与快捷工具 2×2 网格（ARC-012 D-5/§7.4）",
-      "- feat(core:designsystem): PrivilegeHeroCard 换 8 段能力条与动态主按钮，权限行降级描边按钮（ARC-012 D-1~D-4）"
+      "- feat(feature:dashboard): 数据概览四态取值与快捷工具 2×2 网格（ARC-012 D-5/§7.4）"
     ],
-    "markdown": "- # v0.11.42 发布要点\n- 本文件由 tools/gen_release_note.py 自动生成（v0.11.42 / versionCode 116）；要点取自本版提交历史。\n- feat(designsystem): N-UI-002 PR-1 语义 token 基座与统一组件（AbyssSpacing/AbyssDimens/AbyssSurfaceRoles/AbyssCard/AbyssStateBlock） (#160)\n- docs(abyss-specs): 落盘 N-UI-002 M3 风格全量界面优化与兼容性治理规格（PR-0） (#159)\n- feat(background): 自定义动态背景与液态玻璃兼容（N-BG-001~005 / DC-014）(#158)\n- build(tools): 新增 ui_contrast_lint 文本显式取色门禁并接入 local_gate [12/12]（ARC-013 §7.2） (#157)\n- feat(core:appearance): 自定义背景与静态高斯模糊 —— 新增 appearance 模块 / 设置分区 / 背景层（ARC-013 / ADR-013） (#155)\n- feat(plugins): 插件中心单色档适配与布局重排 —— 页头健康态 / 镜像折叠 / SHA 弹层 / 时间本地化（ARC-013） (#154)\n- fix(plugins): 插件中心 P0 显示缺陷修复 —— 镜像区重影 / 筛选死点击 / 文字不可见 / 动画残留（N-UI-001） (#153)\n- fix(core:designsystem): MonoSkeleton 动画 import 修正——animateColor 扩展在 animation 包而非 core（CI run 47665115614 实证）\n- docs(abyss-specs): ARC-012 单色设计系统规范落盘，登记 SPEC-INDEX 与 QA-008 追溯\n- feat(feature:settings): 单色界面开关与 theme_mono_v1 灰度入口（ARC-012 D-8）\n- feat(feature:dashboard): 数据概览四态取值与快捷工具 2×2 网格（ARC-012 D-5/§7.4）\n- feat(core:designsystem): PrivilegeHeroCard 换 8 段能力条与动态主按钮，权限行降级描边按钮（ARC-012 D-1~D-4）",
-    "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.11.42"
+    "markdown": "- # v0.11.43 发布要点\n- 本文件由 tools/gen_release_note.py 自动生成（v0.11.43 / versionCode 117）；要点取自本版提交历史。\n- feat(ui): N-UI-002 PR-2 门面五页显式取色与动效迁移（dashboard/navhub/plugins/settings/onboarding） (#161)\n- feat(designsystem): N-UI-002 PR-1 语义 token 基座与统一组件（AbyssSpacing/AbyssDimens/AbyssSurfaceRoles/AbyssCard/AbyssStateBlock） (#160)\n- docs(abyss-specs): 落盘 N-UI-002 M3 风格全量界面优化与兼容性治理规格（PR-0） (#159)\n- feat(background): 自定义动态背景与液态玻璃兼容（N-BG-001~005 / DC-014）(#158)\n- build(tools): 新增 ui_contrast_lint 文本显式取色门禁并接入 local_gate [12/12]（ARC-013 §7.2） (#157)\n- feat(core:appearance): 自定义背景与静态高斯模糊 —— 新增 appearance 模块 / 设置分区 / 背景层（ARC-013 / ADR-013） (#155)\n- feat(plugins): 插件中心单色档适配与布局重排 —— 页头健康态 / 镜像折叠 / SHA 弹层 / 时间本地化（ARC-013） (#154)\n- fix(plugins): 插件中心 P0 显示缺陷修复 —— 镜像区重影 / 筛选死点击 / 文字不可见 / 动画残留（N-UI-001） (#153)\n- fix(core:designsystem): MonoSkeleton 动画 import 修正——animateColor 扩展在 animation 包而非 core（CI run 47665115614 实证）\n- docs(abyss-specs): ARC-012 单色设计系统规范落盘，登记 SPEC-INDEX 与 QA-008 追溯\n- feat(feature:settings): 单色界面开关与 theme_mono_v1 灰度入口（ARC-012 D-8）\n- feat(feature:dashboard): 数据概览四态取值与快捷工具 2×2 网格（ARC-012 D-5/§7.4）",
+    "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.11.43"
   },
   "history": [
+    {
+      "versionName": "0.11.42",
+      "versionCode": 116,
+      "tag": "v0.11.42",
+      "date": "2026-12-07",
+      "title": "v0.11.42 —— # v0.11.42 发布要点",
+      "notes": [
+        "# v0.11.42 发布要点",
+        "本文件由 tools/gen_release_note.py 自动生成（v0.11.42 / versionCode 116）；要点取自本版提交历史。",
+        "- feat(designsystem): N-UI-002 PR-1 语义 token 基座与统一组件（AbyssSpacing/AbyssDimens/AbyssSurfaceRoles/AbyssCard/AbyssStateBlock） (#160)",
+        "- docs(abyss-specs): 落盘 N-UI-002 M3 风格全量界面优化与兼容性治理规格（PR-0） (#159)",
+        "- feat(background): 自定义动态背景与液态玻璃兼容（N-BG-001~005 / DC-014）(#158)",
+        "- build(tools): 新增 ui_contrast_lint 文本显式取色门禁并接入 local_gate [12/12]（ARC-013 §7.2） (#157)",
+        "- feat(core:appearance): 自定义背景与静态高斯模糊 —— 新增 appearance 模块 / 设置分区 / 背景层（ARC-013 / ADR-013） (#155)",
+        "- feat(plugins): 插件中心单色档适配与布局重排 —— 页头健康态 / 镜像折叠 / SHA 弹层 / 时间本地化（ARC-013） (#154)",
+        "- fix(plugins): 插件中心 P0 显示缺陷修复 —— 镜像区重影 / 筛选死点击 / 文字不可见 / 动画残留（N-UI-001） (#153)",
+        "- fix(core:designsystem): MonoSkeleton 动画 import 修正——animateColor 扩展在 animation 包而非 core（CI run 47665115614 实证）",
+        "- docs(abyss-specs): ARC-012 单色设计系统规范落盘，登记 SPEC-INDEX 与 QA-008 追溯",
+        "- feat(feature:settings): 单色界面开关与 theme_mono_v1 灰度入口（ARC-012 D-8）",
+        "- feat(feature:dashboard): 数据概览四态取值与快捷工具 2×2 网格（ARC-012 D-5/§7.4）",
+        "- feat(core:designsystem): PrivilegeHeroCard 换 8 段能力条与动态主按钮，权限行降级描边按钮（ARC-012 D-1~D-4）"
+      ],
+      "markdown": "- # v0.11.42 发布要点\n- 本文件由 tools/gen_release_note.py 自动生成（v0.11.42 / versionCode 116）；要点取自本版提交历史。\n- feat(designsystem): N-UI-002 PR-1 语义 token 基座与统一组件（AbyssSpacing/AbyssDimens/AbyssSurfaceRoles/AbyssCard/AbyssStateBlock） (#160)\n- docs(abyss-specs): 落盘 N-UI-002 M3 风格全量界面优化与兼容性治理规格（PR-0） (#159)\n- feat(background): 自定义动态背景与液态玻璃兼容（N-BG-001~005 / DC-014）(#158)\n- build(tools): 新增 ui_contrast_lint 文本显式取色门禁并接入 local_gate [12/12]（ARC-013 §7.2） (#157)\n- feat(core:appearance): 自定义背景与静态高斯模糊 —— 新增 appearance 模块 / 设置分区 / 背景层（ARC-013 / ADR-013） (#155)\n- feat(plugins): 插件中心单色档适配与布局重排 —— 页头健康态 / 镜像折叠 / SHA 弹层 / 时间本地化（ARC-013） (#154)\n- fix(plugins): 插件中心 P0 显示缺陷修复 —— 镜像区重影 / 筛选死点击 / 文字不可见 / 动画残留（N-UI-001） (#153)\n- fix(core:designsystem): MonoSkeleton 动画 import 修正——animateColor 扩展在 animation 包而非 core（CI run 47665115614 实证）\n- docs(abyss-specs): ARC-012 单色设计系统规范落盘，登记 SPEC-INDEX 与 QA-008 追溯\n- feat(feature:settings): 单色界面开关与 theme_mono_v1 灰度入口（ARC-012 D-8）\n- feat(feature:dashboard): 数据概览四态取值与快捷工具 2×2 网格（ARC-012 D-5/§7.4）\n- feat(core:designsystem): PrivilegeHeroCard 换 8 段能力条与动态主按钮，权限行降级描边按钮（ARC-012 D-1~D-4）",
+      "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.11.42"
+    },
     {
       "versionName": "0.11.41",
       "versionCode": 115,
@@ -484,20 +509,6 @@
       ],
       "markdown": "- feat(app): 液态玻璃修复与深渊守护升级 (#124)\n- 本版未附 docs/release-notes/v0.11.22.md 详细说明 —— 变更明细见主仓提交历史与 CHANGELOG\n- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）",
       "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.11.22"
-    },
-    {
-      "versionName": "0.11.21",
-      "versionCode": 95,
-      "tag": "v0.11.21",
-      "date": "2026-12-05",
-      "title": "v0.11.21 —— - fix(tools): Shell 模板门禁先判错误再判空跑（坏登记表不再被吞）",
-      "notes": [
-        "- fix(tools): Shell 模板门禁先判错误再判空跑（坏登记表不再被吞）",
-        "- 本版未附 docs/release-notes/v0.11.21.md 详细说明 —— 变更明细见主仓提交历史与 CHANGELOG",
-        "- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）"
-      ],
-      "markdown": "- fix(tools): Shell 模板门禁先判错误再判空跑（坏登记表不再被吞）\n- 本版未附 docs/release-notes/v0.11.21.md 详细说明 —— 变更明细见主仓提交历史与 CHANGELOG\n- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）",
-      "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.11.21"
     }
   ]
 }
