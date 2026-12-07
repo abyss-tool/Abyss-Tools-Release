@@ -1,28 +1,28 @@
 {
   "schema": "abyss-version-v1",
-  "versionName": "0.11.61",
-  "versionCode": 135,
-  "tag": "v0.11.61",
-  "publishedAt": "2026-12-07T22:25:52Z",
+  "versionName": "0.11.62",
+  "versionCode": 136,
+  "tag": "v0.11.62",
+  "publishedAt": "2026-12-07T23:29:48Z",
   "channel": "stable",
-  "notes": "- feat(ui): M3E U3 收口 —— 诊断中心时间线页 / 脚本实验室四态与 stderr 容器化 / 引导页形变控件 / 概览格直达诊断 (#182)\n- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）\n- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）",
+  "notes": "- test(ui): M3E U4 收口 —— EffectBadge 四态语义 golden（Robolectric）+ 规格文档增量修订 (#183)\n- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）\n- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）",
   "download": {
-    "url": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/download/v0.11.61/abyss-tools-v0.11.61.apk",
+    "url": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/download/v0.11.62/abyss-tools-v0.11.62.apk",
     "sizeBytes": 17996151,
-    "sha256": "ae44e208e7c8d8d600a6f6e224f3ba5bdf9233698d8ad4184e795826181a7f21",
+    "sha256": "7a08cb8ef89e6d3ff71eb89ef320c25fe3c08f04b69e19aa755b25ceff8609ce",
     "chunkSize": 2097152,
     "chunkSha256s": [
-      "13f745f89c598e5670dbb98aab1d05b6b195083fbbd50182364ea14faac8a781",
+      "6c8094f108b90cf364fdbbfc496d039be1d6d76b675636caed9f45f508c36783",
       "e8263d80d4ccb6a9053b3f3fd80038ad73931b060b39bac4862e46febfea66e5",
       "d8048efcf638154593e4d33ba9c2f5debef20919f318d7d22c641d04d5ad83d5",
       "b7f008ca02688fb192672570f7dc47be3b354d0a9c99f01ac291d1a27a380211",
       "f26a8df9ffd8c2923d4a1d30164bcb5003acb3288f94ea4331bc5f175c5d429b",
-      "e96408a47aa35b56cad103004eec83c893fb77a9e7870bc421d8adc267ad05e5",
-      "4a0d623532ef57d30a7b95a49aa4f3301ee68f62d73b996c326a9b7bd0b0729b",
-      "94dee52d92eb36c76e10f81257d0423edf8cfadd59b9966d987f6314c884b675",
-      "ecf73a9fba1619d921ce5d7b3e87d7afc46f05b3cea1e9c2c693176b1921c4cf"
+      "47b07f6cbf81db5f95acc805b56579c0c97d027409319bcd0520783984100fce",
+      "a7923bb7f81b9546a7bc2cdd922f874753d0178ed22dc64cf87eed82f6f4f025",
+      "f4863f15a757c75e19a88ec131230ad909503e1f7b0f3d463feab54ef1890de3",
+      "f91951f8c4f032f65bb05cf6b2cb12063496625a7cae8b324d3f2569e8a36371"
     ]
   },
   "patch": null,
-  "commitSha": "5d2272b4adc6d4bd56b5197fe8aa3eea863b4e2b"
+  "commitSha": "499fcbf549aa3656b629ce45fe45ffd84272a959"
 }
