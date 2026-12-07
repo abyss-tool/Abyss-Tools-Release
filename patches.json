@@ -1,8 +1,18 @@
 {
   "schema": "abyss-patches-v1",
-  "generatedAt": "2026-12-07T17:20:20Z",
-  "latestTag": "v0.11.52",
+  "generatedAt": "2026-12-07T17:31:40Z",
+  "latestTag": "v0.11.53",
   "patches": [
+    {
+      "fromTag": "v0.11.52",
+      "toTag": "v0.11.53",
+      "url": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/download/v0.11.53/abyss-v0.11.52-to-v0.11.53.vcdiff",
+      "sizeBytes": 3748135,
+      "sha256": "f536a48faca52da352368dc41c5ff4d163427e31fb7087ac217eee275ab473f4",
+      "baseSha256": "23519046928234e0b3fe73b47ffa9acebecbc5e97272cd459d53f8996a0334c1",
+      "targetSha256": "415d68428c2e7e5aea9f76c257aeb9cc315ab2bf205d28eb3f5dc3548b17629f",
+      "compression": "xdelta3-lzma"
+    },
     {
       "fromTag": "v0.11.51",
       "toTag": "v0.11.52",
@@ -26,23 +36,13 @@
   ],
   "aggregates": [
     {
-      "fromTag": "v0.11.51",
-      "toTag": "v0.11.52",
-      "url": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/download/v0.11.52/abyss-v0.11.51-to-v0.11.52.vcdiff",
-      "sizeBytes": 4251907,
-      "sha256": "b0ca32ac00d866acda5703acd6031d447588125c50ca9a7cd06d7f2c7c99640c",
-      "baseSha256": "7a396d1653f26d5343d024457e55a6aed5c10fea8b42800b75ebbe4b00cb1c04",
-      "targetSha256": "23519046928234e0b3fe73b47ffa9acebecbc5e97272cd459d53f8996a0334c1",
-      "compression": "xdelta3-lzma"
-    },
-    {
-      "fromTag": "v0.11.50",
-      "toTag": "v0.11.51",
-      "url": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/download/v0.11.51/abyss-v0.11.50-to-v0.11.51.vcdiff",
-      "sizeBytes": 4149807,
-      "sha256": "099dcc02b6e8fc16a7f70b38f08b2e45b5e07b37ea5d0bc6a8f19e597b106faf",
-      "baseSha256": "5000254bbb8e0c2e6f94d51e3ce2bd673043ba35ad89e4377ac458a08910bea4",
-      "targetSha256": "7a396d1653f26d5343d024457e55a6aed5c10fea8b42800b75ebbe4b00cb1c04",
+      "fromTag": "v0.11.52",
+      "toTag": "v0.11.53",
+      "url": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/download/v0.11.53/abyss-v0.11.52-to-v0.11.53.vcdiff",
+      "sizeBytes": 3748135,
+      "sha256": "f536a48faca52da352368dc41c5ff4d163427e31fb7087ac217eee275ab473f4",
+      "baseSha256": "23519046928234e0b3fe73b47ffa9acebecbc5e97272cd459d53f8996a0334c1",
+      "targetSha256": "415d68428c2e7e5aea9f76c257aeb9cc315ab2bf205d28eb3f5dc3548b17629f",
       "compression": "xdelta3-lzma"
     }
   ]
