@@ -1,15 +1,16 @@
 {
   "schema": "abyss-changelog-v1",
-  "generatedAt": "2026-12-07T17:20:20Z",
+  "generatedAt": "2026-12-07T17:31:40Z",
   "latest": {
-    "versionName": "0.11.52",
-    "versionCode": 126,
-    "tag": "v0.11.52",
+    "versionName": "0.11.53",
+    "versionCode": 127,
+    "tag": "v0.11.53",
     "date": "2026-12-07",
-    "title": "v0.11.52 —— # v0.11.52 发布要点",
+    "title": "v0.11.53 —— # v0.11.53 发布要点",
     "notes": [
-      "# v0.11.52 发布要点",
-      "本文件由 tools/gen_release_note.py 自动生成（v0.11.52 / versionCode 126）；要点取自本版提交历史。",
+      "# v0.11.53 发布要点",
+      "本文件由 tools/gen_release_note.py 自动生成（v0.11.53 / versionCode 127）；要点取自本版提交历史。",
+      "- fix(release): N-UPD-004 聚合窗口淘汰 toTag 漂移旧聚合（v0.11.52 发布自检断裂修复） (#171)",
       "- fix(background): N-BG-007 动态壁纸导入识别与显示缺陷修复（魔数判定 / 首帧可见 / 双平面合成 / sceneFile 口径） (#170)",
       "- ci(release): N-UPD-004 工作流补齐 —— auto-release/release 差分生成步骤与 CI 15 步注释/bench 基线产物",
       "- feat(update): N-UPD-004 热补丁下载加速与分发链路优化 —— vcdiff 端到端差分 / 清单并发验签 / 镜像竞速 / 条件分片 / 断点内容身份 / 流式摘要 / 五开关",
@@ -20,13 +21,37 @@
       "- feat(m2): 方案落地 —— 无障碍降级 / 统一会话撤销中心 / 签名脚本仓库 / 权限策略模板（N-ACC-001 · N-EXP-002 · N-SCR-001 · N-POL-001） (#162)",
       "- feat(ui): N-UI-002 PR-3 系统工具域七页显式取色与动效迁移（syspower/shizukukit/battery/guard/terminal/scriptlab/appmgr） (#163)",
       "- feat(ui): N-UI-002 PR-2 门面五页显式取色与动效迁移（dashboard/navhub/plugins/settings/onboarding） (#161)",
-      "- feat(designsystem): N-UI-002 PR-1 语义 token 基座与统一组件（AbyssSpacing/AbyssDimens/AbyssSurfaceRoles/AbyssCard/AbyssStateBlock） (#160)",
-      "- docs(abyss-specs): 落盘 N-UI-002 M3 风格全量界面优化与兼容性治理规格（PR-0） (#159)"
+      "- feat(designsystem): N-UI-002 PR-1 语义 token 基座与统一组件（AbyssSpacing/AbyssDimens/AbyssSurfaceRoles/AbyssCard/AbyssStateBlock） (#160)"
     ],
-    "markdown": "- # v0.11.52 发布要点\n- 本文件由 tools/gen_release_note.py 自动生成（v0.11.52 / versionCode 126）；要点取自本版提交历史。\n- fix(background): N-BG-007 动态壁纸导入识别与显示缺陷修复（魔数判定 / 首帧可见 / 双平面合成 / sceneFile 口径） (#170)\n- ci(release): N-UPD-004 工作流补齐 —— auto-release/release 差分生成步骤与 CI 15 步注释/bench 基线产物\n- feat(update): N-UPD-004 热补丁下载加速与分发链路优化 —— vcdiff 端到端差分 / 清单并发验签 / 镜像竞速 / 条件分片 / 断点内容身份 / 流式摘要 / 五开关\n- feat(background): N-BG-006 mpkg 真实容器 PKGM 解码与只读内容浏览器 (#167)\n- chore(gates): N-UI-002 PR-6 门禁收口——追溯登记与 14 步制核对 (#166)\n- feat(ui): N-UI-002 PR-5 美化与外壳动效迁移与白名单清零（island/wallpaper/qrcraft/widgets/AbyssRoot） (#165)\n- feat(ui): N-UI-002 PR-4 伪装与数据域七页显式取色与色值语义派生（disguise/blueprint/backup/sandbox/privacyguard/netaudit/media） (#164)\n- feat(m2): 方案落地 —— 无障碍降级 / 统一会话撤销中心 / 签名脚本仓库 / 权限策略模板（N-ACC-001 · N-EXP-002 · N-SCR-001 · N-POL-001） (#162)\n- feat(ui): N-UI-002 PR-3 系统工具域七页显式取色与动效迁移（syspower/shizukukit/battery/guard/terminal/scriptlab/appmgr） (#163)\n- feat(ui): N-UI-002 PR-2 门面五页显式取色与动效迁移（dashboard/navhub/plugins/settings/onboarding） (#161)\n- feat(designsystem): N-UI-002 PR-1 语义 token 基座与统一组件（AbyssSpacing/AbyssDimens/AbyssSurfaceRoles/AbyssCard/AbyssStateBlock） (#160)\n- docs(abyss-specs): 落盘 N-UI-002 M3 风格全量界面优化与兼容性治理规格（PR-0） (#159)",
-    "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.11.52"
+    "markdown": "- # v0.11.53 发布要点\n- 本文件由 tools/gen_release_note.py 自动生成（v0.11.53 / versionCode 127）；要点取自本版提交历史。\n- fix(release): N-UPD-004 聚合窗口淘汰 toTag 漂移旧聚合（v0.11.52 发布自检断裂修复） (#171)\n- fix(background): N-BG-007 动态壁纸导入识别与显示缺陷修复（魔数判定 / 首帧可见 / 双平面合成 / sceneFile 口径） (#170)\n- ci(release): N-UPD-004 工作流补齐 —— auto-release/release 差分生成步骤与 CI 15 步注释/bench 基线产物\n- feat(update): N-UPD-004 热补丁下载加速与分发链路优化 —— vcdiff 端到端差分 / 清单并发验签 / 镜像竞速 / 条件分片 / 断点内容身份 / 流式摘要 / 五开关\n- feat(background): N-BG-006 mpkg 真实容器 PKGM 解码与只读内容浏览器 (#167)\n- chore(gates): N-UI-002 PR-6 门禁收口——追溯登记与 14 步制核对 (#166)\n- feat(ui): N-UI-002 PR-5 美化与外壳动效迁移与白名单清零（island/wallpaper/qrcraft/widgets/AbyssRoot） (#165)\n- feat(ui): N-UI-002 PR-4 伪装与数据域七页显式取色与色值语义派生（disguise/blueprint/backup/sandbox/privacyguard/netaudit/media） (#164)\n- feat(m2): 方案落地 —— 无障碍降级 / 统一会话撤销中心 / 签名脚本仓库 / 权限策略模板（N-ACC-001 · N-EXP-002 · N-SCR-001 · N-POL-001） (#162)\n- feat(ui): N-UI-002 PR-3 系统工具域七页显式取色与动效迁移（syspower/shizukukit/battery/guard/terminal/scriptlab/appmgr） (#163)\n- feat(ui): N-UI-002 PR-2 门面五页显式取色与动效迁移（dashboard/navhub/plugins/settings/onboarding） (#161)\n- feat(designsystem): N-UI-002 PR-1 语义 token 基座与统一组件（AbyssSpacing/AbyssDimens/AbyssSurfaceRoles/AbyssCard/AbyssStateBlock） (#160)",
+    "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.11.53"
   },
   "history": [
+    {
+      "versionName": "0.11.52",
+      "versionCode": 126,
+      "tag": "v0.11.52",
+      "date": "2026-12-07",
+      "title": "v0.11.52 —— # v0.11.52 发布要点",
+      "notes": [
+        "# v0.11.52 发布要点",
+        "本文件由 tools/gen_release_note.py 自动生成（v0.11.52 / versionCode 126）；要点取自本版提交历史。",
+        "- fix(background): N-BG-007 动态壁纸导入识别与显示缺陷修复（魔数判定 / 首帧可见 / 双平面合成 / sceneFile 口径） (#170)",
+        "- ci(release): N-UPD-004 工作流补齐 —— auto-release/release 差分生成步骤与 CI 15 步注释/bench 基线产物",
+        "- feat(update): N-UPD-004 热补丁下载加速与分发链路优化 —— vcdiff 端到端差分 / 清单并发验签 / 镜像竞速 / 条件分片 / 断点内容身份 / 流式摘要 / 五开关",
+        "- feat(background): N-BG-006 mpkg 真实容器 PKGM 解码与只读内容浏览器 (#167)",
+        "- chore(gates): N-UI-002 PR-6 门禁收口——追溯登记与 14 步制核对 (#166)",
+        "- feat(ui): N-UI-002 PR-5 美化与外壳动效迁移与白名单清零（island/wallpaper/qrcraft/widgets/AbyssRoot） (#165)",
+        "- feat(ui): N-UI-002 PR-4 伪装与数据域七页显式取色与色值语义派生（disguise/blueprint/backup/sandbox/privacyguard/netaudit/media） (#164)",
+        "- feat(m2): 方案落地 —— 无障碍降级 / 统一会话撤销中心 / 签名脚本仓库 / 权限策略模板（N-ACC-001 · N-EXP-002 · N-SCR-001 · N-POL-001） (#162)",
+        "- feat(ui): N-UI-002 PR-3 系统工具域七页显式取色与动效迁移（syspower/shizukukit/battery/guard/terminal/scriptlab/appmgr） (#163)",
+        "- feat(ui): N-UI-002 PR-2 门面五页显式取色与动效迁移（dashboard/navhub/plugins/settings/onboarding） (#161)",
+        "- feat(designsystem): N-UI-002 PR-1 语义 token 基座与统一组件（AbyssSpacing/AbyssDimens/AbyssSurfaceRoles/AbyssCard/AbyssStateBlock） (#160)",
+        "- docs(abyss-specs): 落盘 N-UI-002 M3 风格全量界面优化与兼容性治理规格（PR-0） (#159)"
+      ],
+      "markdown": "- # v0.11.52 发布要点\n- 本文件由 tools/gen_release_note.py 自动生成（v0.11.52 / versionCode 126）；要点取自本版提交历史。\n- fix(background): N-BG-007 动态壁纸导入识别与显示缺陷修复（魔数判定 / 首帧可见 / 双平面合成 / sceneFile 口径） (#170)\n- ci(release): N-UPD-004 工作流补齐 —— auto-release/release 差分生成步骤与 CI 15 步注释/bench 基线产物\n- feat(update): N-UPD-004 热补丁下载加速与分发链路优化 —— vcdiff 端到端差分 / 清单并发验签 / 镜像竞速 / 条件分片 / 断点内容身份 / 流式摘要 / 五开关\n- feat(background): N-BG-006 mpkg 真实容器 PKGM 解码与只读内容浏览器 (#167)\n- chore(gates): N-UI-002 PR-6 门禁收口——追溯登记与 14 步制核对 (#166)\n- feat(ui): N-UI-002 PR-5 美化与外壳动效迁移与白名单清零（island/wallpaper/qrcraft/widgets/AbyssRoot） (#165)\n- feat(ui): N-UI-002 PR-4 伪装与数据域七页显式取色与色值语义派生（disguise/blueprint/backup/sandbox/privacyguard/netaudit/media） (#164)\n- feat(m2): 方案落地 —— 无障碍降级 / 统一会话撤销中心 / 签名脚本仓库 / 权限策略模板（N-ACC-001 · N-EXP-002 · N-SCR-001 · N-POL-001） (#162)\n- feat(ui): N-UI-002 PR-3 系统工具域七页显式取色与动效迁移（syspower/shizukukit/battery/guard/terminal/scriptlab/appmgr） (#163)\n- feat(ui): N-UI-002 PR-2 门面五页显式取色与动效迁移（dashboard/navhub/plugins/settings/onboarding） (#161)\n- feat(designsystem): N-UI-002 PR-1 语义 token 基座与统一组件（AbyssSpacing/AbyssDimens/AbyssSurfaceRoles/AbyssCard/AbyssStateBlock） (#160)\n- docs(abyss-specs): 落盘 N-UI-002 M3 风格全量界面优化与兼容性治理规格（PR-0） (#159)",
+      "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.11.52"
+    },
     {
       "versionName": "0.11.51",
       "versionCode": 125,
@@ -499,31 +524,6 @@
       ],
       "markdown": "- # v0.11.32 发布要点\n- 本文件由 tools/gen_release_note.py 自动生成（v0.11.32 / versionCode 106）；要点取自本版提交历史。\n- build: U0 四修——pluginManagement 放开 google() 过滤（CI #427 实证）\n- test(shell): EffectStateStoreTest 补 expect 判定（CI #426 实证）\n- fix(dashboard): 补 badgeIcon 扩展函数 import（CI #425 实证）\n- fix(dashboard): 概览行图标改走 EffectBadge.badgeIcon 单一事实源（CI #424 实证）\n- fix(designsystem): U1 编译修复——Shapes.full 属性语义化 + MotionScheme 泛型显式（CI #423 实证）\n- build: U0 三修——AGP 9 内建 Kotlin 迁移：移除 27 模块 kotlin-android 插件（CI #422 实证）\n- test(gate): U4——ui_token_lint / ui_state_matrix 门禁 + ARC-006 v0.2 修订（M3E 改版 §10）\n- feat(core): U2+U3——EffectBadge 四通道冗余 + EffectStateStore 生效态概览（M3E 改版）\n- build: U0 二修——AGP 9.1.1 + Gradle 9.3.1 整组联动 + backdrop nativePaint 修正（CI #421 实证）\n- build: U0 修复——compileSdk 37 整组联动 + backdrop asFrameworkPaint 迁移（CI #420 实证）\n- feat(designsystem): U1 Token 层——十级形状 / MotionScheme 动效收敛 / ChipTone 语义化（M3E 改版）\n- build(designsystem): 升级 Compose BOM 2026.02.00 → 2026.12.00（material3 1.5.0 / Compose 1.13.1）",
       "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.11.32"
-    },
-    {
-      "versionName": "0.11.31",
-      "versionCode": 105,
-      "tag": "v0.11.31",
-      "date": "2026-12-06",
-      "title": "v0.11.31 —— # v0.11.31 发布要点",
-      "notes": [
-        "# v0.11.31 发布要点",
-        "本文件由 tools/gen_release_note.py 自动生成（v0.11.31 / versionCode 105）；要点取自本版提交历史。",
-        "- docs(readme): 全面重排 README —— 生态仓库矩阵与能力全景 (#148)",
-        "- feat(syspower): 授权总管卡状态先行（计数徽章 + 行尾箭头）（#143）",
-        "- feat(syspower): 电源卡状态先行（大字 + 徽章 + 分组动作）（#141）",
-        "- feat(core:shell): SHL-009 生效态断言层 —— 读回断言 / 自动回滚 / 生效范围上屏（方案 P0）(#134)",
-        "- fix(plugin:channel): repo 末段必须逐字等于 id (#126) (#138)",
-        "- test(plugin): 单测名去掉 `->`（Kotlin 反引号名不允许 `>`）",
-        "- fix(plugin:channel): repo 末段必须逐字等于插件 id (#126)",
-        "- feat(syspower): 控制中心页壳重做（状态带 + 可横滑域签）",
-        "- feat(sdk:plugin-api): 落地 N-LANG-002 第一切片 —— 纯 Java 契约 + ABI 快照 (#133)",
-        "- fix(sdk:plugin-api): Java 契约落到 api.spi 子包，避开 Kotlin 同名接口",
-        "- fix(ci): 移除已并入 pr_guard 的独立门禁步骤（首次 CI 自查抓到）",
-        "- feat(sdk:plugin-api): 落地 N-LANG-002 第一切片 —— 纯 Java 契约 + ABI 快照"
-      ],
-      "markdown": "- # v0.11.31 发布要点\n- 本文件由 tools/gen_release_note.py 自动生成（v0.11.31 / versionCode 105）；要点取自本版提交历史。\n- docs(readme): 全面重排 README —— 生态仓库矩阵与能力全景 (#148)\n- feat(syspower): 授权总管卡状态先行（计数徽章 + 行尾箭头）（#143）\n- feat(syspower): 电源卡状态先行（大字 + 徽章 + 分组动作）（#141）\n- feat(core:shell): SHL-009 生效态断言层 —— 读回断言 / 自动回滚 / 生效范围上屏（方案 P0）(#134)\n- fix(plugin:channel): repo 末段必须逐字等于 id (#126) (#138)\n- test(plugin): 单测名去掉 `->`（Kotlin 反引号名不允许 `>`）\n- fix(plugin:channel): repo 末段必须逐字等于插件 id (#126)\n- feat(syspower): 控制中心页壳重做（状态带 + 可横滑域签）\n- feat(sdk:plugin-api): 落地 N-LANG-002 第一切片 —— 纯 Java 契约 + ABI 快照 (#133)\n- fix(sdk:plugin-api): Java 契约落到 api.spi 子包，避开 Kotlin 同名接口\n- fix(ci): 移除已并入 pr_guard 的独立门禁步骤（首次 CI 自查抓到）\n- feat(sdk:plugin-api): 落地 N-LANG-002 第一切片 —— 纯 Java 契约 + ABI 快照",
-      "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.11.31"
     }
   ]
 }
