@@ -1,16 +1,28 @@
 {
   "schema": "abyss-version-v1",
-  "versionName": "0.11.49",
-  "versionCode": 123,
-  "tag": "v0.11.49",
-  "publishedAt": "2026-12-07T15:40:33Z",
+  "versionName": "0.11.50",
+  "versionCode": 124,
+  "tag": "v0.11.50",
+  "publishedAt": "2026-12-07T16:28:31Z",
   "channel": "stable",
-  "notes": "# v0.11.49 发布要点\n本文件由 tools/gen_release_note.py 自动生成（v0.11.49 / versionCode 123）；要点取自本版提交历史。\n- feat(background): N-BG-006 mpkg 真实容器 PKGM 解码与只读内容浏览器 (#167)\n- chore(gates): N-UI-002 PR-6 门禁收口——追溯登记与 14 步制核对 (#166)\n- feat(ui): N-UI-002 PR-5 美化与外壳动效迁移与白名单清零（island/wallpaper/qrcraft/widgets/AbyssRoot） (#165)\n- feat(ui): N-UI-002 PR-4 伪装与数据域七页显式取色与色值语义派生（disguise/blueprint/backup/sandbox/privacyguard/netaudit/media） (#164)\n- feat(m2): 方案落地 —— 无障碍降级 / 统一会话撤销中心 / 签名脚本仓库 / 权限策略模板（N-ACC-001 · N-EXP-002 · N-SCR-001 · N-POL-001） (#162)\n- feat(ui): N-UI-002 PR-3 系统工具域七页显式取色与动效迁移（syspower/shizukukit/battery/guard/terminal/scriptlab/appmgr） (#163)\n- feat(ui): N-UI-002 PR-2 门面五页显式取色与动效迁移（dashboard/navhub/plugins/settings/onboarding） (#161)\n- feat(designsystem): N-UI-002 PR-1 语义 token 基座与统一组件（AbyssSpacing/AbyssDimens/AbyssSurfaceRoles/AbyssCard/AbyssStateBlock） (#160)\n- docs(abyss-specs): 落盘 N-UI-002 M3 风格全量界面优化与兼容性治理规格（PR-0） (#159)\n- feat(background): 自定义动态背景与液态玻璃兼容（N-BG-001~005 / DC-014）(#158)\n- build(tools): 新增 ui_contrast_lint 文本显式取色门禁并接入 local_gate [12/12]（ARC-013 §7.2） (#157)\n- feat(core:appearance): 自定义背景与静态高斯模糊 —— 新增 appearance 模块 / 设置分区 / 背景层（ARC-013 / ADR-013） (#155)",
+  "notes": "# v0.11.50 发布要点\n热补丁下载加速与分发链路优化（N-UPD-004 · P0–P4 单批落地）：\n- 端到端 vcdiff 差分链接通：发布流水线新增 `tools/make_vcdiff.py`（基 APK 摘要门禁 + xdelta3 编码 + 回读自验 + 体积门禁 ≤0.25），`version.json.patch` 首次写入真实差分对象，`patches.json` 新增直达与聚合窗口（R1 收口）\n- 清单批量并发验签 `getSignedBatch`：单次检查更新从 4–6 次串行 GET 降到 ≤2 轮并发，单份内仍先验签原始字节再解析（R2）\n- 镜像健康分与竞速：`MirrorHealthStore` 按「吞吐 0.45 > TTFB 0.25 + 成功率 + 地域」排序，下载完成回写实测吞吐（R3/R4）\n- 条件式分片下载：`FastDownloadPlanner` + `ChunkedDownloader`（≥8 MiB ∧ 206 ∧ 限速三条件 + 64 KiB 探测片 + 坏片只重下，FR-008/009）\n- 断点续传内容身份：`.part.meta`（abyss-resume-v1）记录 ETag/Last-Modified/assetSha256，远端变更自动重下（R5，UPD-009 FR-003 落地）\n- 流式摘要：下载写盘循环内增量计算 SHA-256，校验耗时接近常数（R6，FR-011）\n- 更新链埋点扩展：7 个新 Phase + 吞吐/分片/差分比 extra + summary 全量指标（P0）；新增 SLOW_LINK / CHUNK_VERIFY_FAILED / RESUME_STALE 三类人话失败\n- 闲时预热 `PrefetchScheduler`（默认关）：仅 WiFi 且电量充足时静默下载已校验资产，绝不自动安装（R7，FR-015）\n- 五个 `update.fast.*` 开关（batch/race/chunk/delta/prefetch，默认全关 = 旧链行为，FR-016）；`mirrors.json` 签名清单按 ADR-016 方案 A 只排序不下发新域\n- 门禁 14→15 步：新增 `tools/validate_patch_channel.py`（差分链契约校验 + 坏输入自测）；CI 新增 `tools/bench_update.py` 性能基线产物（弱网分片提速 ≥3× / D_ratio ≤0.25 断言）",
   "download": {
-    "url": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/download/v0.11.49/abyss-tools-v0.11.49.apk",
-    "sizeBytes": 17235485,
-    "sha256": "1421b590ebfb4c480a57b9c14d6093e09cc6a0870978f1c5652dd95a201b16a6"
+    "url": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/download/v0.11.50/abyss-tools-v0.11.50.apk",
+    "sizeBytes": 17284637,
+    "sha256": "5000254bbb8e0c2e6f94d51e3ce2bd673043ba35ad89e4377ac458a08910bea4",
+    "chunkSize": 2097152,
+    "chunkSha256s": [
+      "fa1ccf5078e9519584ea1ddebd7a9dd4ff7a9da9057925c589ad24b900316bbc",
+      "39e0d29cff2e0900b0b8062c88e766025cff68dbc3e217580cb8899b4d2ad1f3",
+      "377a5fa4d45d2061606ed811900a6e164a3b5b87bace764073c7443a21f30aee",
+      "b6178d7ffaf2d0447448cc1670ddf09b8a51d119b4e638adb889ca6c6cc22901",
+      "572a522846cea1d59b6ba4c89c087de033767a3ff27d6495fc884447c847c6ea",
+      "3801e2c4065c365e0b8c5fdeb7cf12fb4ff857d3245db550e7f5cf09a144a186",
+      "1a227cdcc5249c4ec41e30861831e803ffee35a759ec1bf8d791a70a6e15c377",
+      "37cbfe49e459d6e2c4f91cf97eb5cf4b1c69cc4f6b993eed62edb41af44a4d19",
+      "c0f5d3fbcbc653c0d3c73e201dbd9a91ec2759bf996800c993997cb8c9098464"
+    ]
   },
   "patch": null,
-  "commitSha": "d5e3d169f7c8a6eee907c10adb5e8a53e3c38168"
+  "commitSha": "1b92783f3136c0b47f903f31674ad9784f92375a"
 }
