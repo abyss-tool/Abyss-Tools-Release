@@ -1,32 +1,55 @@
 {
   "schema": "abyss-changelog-v1",
-  "generatedAt": "2026-12-07T15:40:33Z",
+  "generatedAt": "2026-12-07T16:28:31Z",
   "latest": {
-    "versionName": "0.11.49",
-    "versionCode": 123,
-    "tag": "v0.11.49",
+    "versionName": "0.11.50",
+    "versionCode": 124,
+    "tag": "v0.11.50",
     "date": "2026-12-07",
-    "title": "v0.11.49 —— # v0.11.49 发布要点",
+    "title": "v0.11.50 —— # v0.11.50 发布要点",
     "notes": [
-      "# v0.11.49 发布要点",
-      "本文件由 tools/gen_release_note.py 自动生成（v0.11.49 / versionCode 123）；要点取自本版提交历史。",
-      "- feat(background): N-BG-006 mpkg 真实容器 PKGM 解码与只读内容浏览器 (#167)",
-      "- chore(gates): N-UI-002 PR-6 门禁收口——追溯登记与 14 步制核对 (#166)",
-      "- feat(ui): N-UI-002 PR-5 美化与外壳动效迁移与白名单清零（island/wallpaper/qrcraft/widgets/AbyssRoot） (#165)",
-      "- feat(ui): N-UI-002 PR-4 伪装与数据域七页显式取色与色值语义派生（disguise/blueprint/backup/sandbox/privacyguard/netaudit/media） (#164)",
-      "- feat(m2): 方案落地 —— 无障碍降级 / 统一会话撤销中心 / 签名脚本仓库 / 权限策略模板（N-ACC-001 · N-EXP-002 · N-SCR-001 · N-POL-001） (#162)",
-      "- feat(ui): N-UI-002 PR-3 系统工具域七页显式取色与动效迁移（syspower/shizukukit/battery/guard/terminal/scriptlab/appmgr） (#163)",
-      "- feat(ui): N-UI-002 PR-2 门面五页显式取色与动效迁移（dashboard/navhub/plugins/settings/onboarding） (#161)",
-      "- feat(designsystem): N-UI-002 PR-1 语义 token 基座与统一组件（AbyssSpacing/AbyssDimens/AbyssSurfaceRoles/AbyssCard/AbyssStateBlock） (#160)",
-      "- docs(abyss-specs): 落盘 N-UI-002 M3 风格全量界面优化与兼容性治理规格（PR-0） (#159)",
-      "- feat(background): 自定义动态背景与液态玻璃兼容（N-BG-001~005 / DC-014）(#158)",
-      "- build(tools): 新增 ui_contrast_lint 文本显式取色门禁并接入 local_gate [12/12]（ARC-013 §7.2） (#157)",
-      "- feat(core:appearance): 自定义背景与静态高斯模糊 —— 新增 appearance 模块 / 设置分区 / 背景层（ARC-013 / ADR-013） (#155)"
+      "# v0.11.50 发布要点",
+      "热补丁下载加速与分发链路优化（N-UPD-004 · P0–P4 单批落地）：",
+      "- 端到端 vcdiff 差分链接通：发布流水线新增 `tools/make_vcdiff.py`（基 APK 摘要门禁 + xdelta3 编码 + 回读自验 + 体积门禁 ≤0.25），`version.json.patch` 首次写入真实差分对象，`patches.json` 新增直达与聚合窗口（R1 收口）",
+      "- 清单批量并发验签 `getSignedBatch`：单次检查更新从 4–6 次串行 GET 降到 ≤2 轮并发，单份内仍先验签原始字节再解析（R2）",
+      "- 镜像健康分与竞速：`MirrorHealthStore` 按「吞吐 0.45 > TTFB 0.25 + 成功率 + 地域」排序，下载完成回写实测吞吐（R3/R4）",
+      "- 条件式分片下载：`FastDownloadPlanner` + `ChunkedDownloader`（≥8 MiB ∧ 206 ∧ 限速三条件 + 64 KiB 探测片 + 坏片只重下，FR-008/009）",
+      "- 断点续传内容身份：`.part.meta`（abyss-resume-v1）记录 ETag/Last-Modified/assetSha256，远端变更自动重下（R5，UPD-009 FR-003 落地）",
+      "- 流式摘要：下载写盘循环内增量计算 SHA-256，校验耗时接近常数（R6，FR-011）",
+      "- 更新链埋点扩展：7 个新 Phase + 吞吐/分片/差分比 extra + summary 全量指标（P0）；新增 SLOW_LINK / CHUNK_VERIFY_FAILED / RESUME_STALE 三类人话失败",
+      "- 闲时预热 `PrefetchScheduler`（默认关）：仅 WiFi 且电量充足时静默下载已校验资产，绝不自动安装（R7，FR-015）",
+      "- 五个 `update.fast.*` 开关（batch/race/chunk/delta/prefetch，默认全关 = 旧链行为，FR-016）；`mirrors.json` 签名清单按 ADR-016 方案 A 只排序不下发新域",
+      "- 门禁 14→15 步：新增 `tools/validate_patch_channel.py`（差分链契约校验 + 坏输入自测）；CI 新增 `tools/bench_update.py` 性能基线产物（弱网分片提速 ≥3× / D_ratio ≤0.25 断言）"
     ],
-    "markdown": "- # v0.11.49 发布要点\n- 本文件由 tools/gen_release_note.py 自动生成（v0.11.49 / versionCode 123）；要点取自本版提交历史。\n- feat(background): N-BG-006 mpkg 真实容器 PKGM 解码与只读内容浏览器 (#167)\n- chore(gates): N-UI-002 PR-6 门禁收口——追溯登记与 14 步制核对 (#166)\n- feat(ui): N-UI-002 PR-5 美化与外壳动效迁移与白名单清零（island/wallpaper/qrcraft/widgets/AbyssRoot） (#165)\n- feat(ui): N-UI-002 PR-4 伪装与数据域七页显式取色与色值语义派生（disguise/blueprint/backup/sandbox/privacyguard/netaudit/media） (#164)\n- feat(m2): 方案落地 —— 无障碍降级 / 统一会话撤销中心 / 签名脚本仓库 / 权限策略模板（N-ACC-001 · N-EXP-002 · N-SCR-001 · N-POL-001） (#162)\n- feat(ui): N-UI-002 PR-3 系统工具域七页显式取色与动效迁移（syspower/shizukukit/battery/guard/terminal/scriptlab/appmgr） (#163)\n- feat(ui): N-UI-002 PR-2 门面五页显式取色与动效迁移（dashboard/navhub/plugins/settings/onboarding） (#161)\n- feat(designsystem): N-UI-002 PR-1 语义 token 基座与统一组件（AbyssSpacing/AbyssDimens/AbyssSurfaceRoles/AbyssCard/AbyssStateBlock） (#160)\n- docs(abyss-specs): 落盘 N-UI-002 M3 风格全量界面优化与兼容性治理规格（PR-0） (#159)\n- feat(background): 自定义动态背景与液态玻璃兼容（N-BG-001~005 / DC-014）(#158)\n- build(tools): 新增 ui_contrast_lint 文本显式取色门禁并接入 local_gate [12/12]（ARC-013 §7.2） (#157)\n- feat(core:appearance): 自定义背景与静态高斯模糊 —— 新增 appearance 模块 / 设置分区 / 背景层（ARC-013 / ADR-013） (#155)",
-    "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.11.49"
+    "markdown": "- # v0.11.50 发布要点\n- 热补丁下载加速与分发链路优化（N-UPD-004 · P0–P4 单批落地）：\n- 端到端 vcdiff 差分链接通：发布流水线新增 `tools/make_vcdiff.py`（基 APK 摘要门禁 + xdelta3 编码 + 回读自验 + 体积门禁 ≤0.25），`version.json.patch` 首次写入真实差分对象，`patches.json` 新增直达与聚合窗口（R1 收口）\n- 清单批量并发验签 `getSignedBatch`：单次检查更新从 4–6 次串行 GET 降到 ≤2 轮并发，单份内仍先验签原始字节再解析（R2）\n- 镜像健康分与竞速：`MirrorHealthStore` 按「吞吐 0.45 > TTFB 0.25 + 成功率 + 地域」排序，下载完成回写实测吞吐（R3/R4）\n- 条件式分片下载：`FastDownloadPlanner` + `ChunkedDownloader`（≥8 MiB ∧ 206 ∧ 限速三条件 + 64 KiB 探测片 + 坏片只重下，FR-008/009）\n- 断点续传内容身份：`.part.meta`（abyss-resume-v1）记录 ETag/Last-Modified/assetSha256，远端变更自动重下（R5，UPD-009 FR-003 落地）\n- 流式摘要：下载写盘循环内增量计算 SHA-256，校验耗时接近常数（R6，FR-011）\n- 更新链埋点扩展：7 个新 Phase + 吞吐/分片/差分比 extra + summary 全量指标（P0）；新增 SLOW_LINK / CHUNK_VERIFY_FAILED / RESUME_STALE 三类人话失败\n- 闲时预热 `PrefetchScheduler`（默认关）：仅 WiFi 且电量充足时静默下载已校验资产，绝不自动安装（R7，FR-015）\n- 五个 `update.fast.*` 开关（batch/race/chunk/delta/prefetch，默认全关 = 旧链行为，FR-016）；`mirrors.json` 签名清单按 ADR-016 方案 A 只排序不下发新域\n- 门禁 14→15 步：新增 `tools/validate_patch_channel.py`（差分链契约校验 + 坏输入自测）；CI 新增 `tools/bench_update.py` 性能基线产物（弱网分片提速 ≥3× / D_ratio ≤0.25 断言）",
+    "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.11.50"
   },
   "history": [
+    {
+      "versionName": "0.11.49",
+      "versionCode": 123,
+      "tag": "v0.11.49",
+      "date": "2026-12-07",
+      "title": "v0.11.49 —— # v0.11.49 发布要点",
+      "notes": [
+        "# v0.11.49 发布要点",
+        "本文件由 tools/gen_release_note.py 自动生成（v0.11.49 / versionCode 123）；要点取自本版提交历史。",
+        "- feat(background): N-BG-006 mpkg 真实容器 PKGM 解码与只读内容浏览器 (#167)",
+        "- chore(gates): N-UI-002 PR-6 门禁收口——追溯登记与 14 步制核对 (#166)",
+        "- feat(ui): N-UI-002 PR-5 美化与外壳动效迁移与白名单清零（island/wallpaper/qrcraft/widgets/AbyssRoot） (#165)",
+        "- feat(ui): N-UI-002 PR-4 伪装与数据域七页显式取色与色值语义派生（disguise/blueprint/backup/sandbox/privacyguard/netaudit/media） (#164)",
+        "- feat(m2): 方案落地 —— 无障碍降级 / 统一会话撤销中心 / 签名脚本仓库 / 权限策略模板（N-ACC-001 · N-EXP-002 · N-SCR-001 · N-POL-001） (#162)",
+        "- feat(ui): N-UI-002 PR-3 系统工具域七页显式取色与动效迁移（syspower/shizukukit/battery/guard/terminal/scriptlab/appmgr） (#163)",
+        "- feat(ui): N-UI-002 PR-2 门面五页显式取色与动效迁移（dashboard/navhub/plugins/settings/onboarding） (#161)",
+        "- feat(designsystem): N-UI-002 PR-1 语义 token 基座与统一组件（AbyssSpacing/AbyssDimens/AbyssSurfaceRoles/AbyssCard/AbyssStateBlock） (#160)",
+        "- docs(abyss-specs): 落盘 N-UI-002 M3 风格全量界面优化与兼容性治理规格（PR-0） (#159)",
+        "- feat(background): 自定义动态背景与液态玻璃兼容（N-BG-001~005 / DC-014）(#158)",
+        "- build(tools): 新增 ui_contrast_lint 文本显式取色门禁并接入 local_gate [12/12]（ARC-013 §7.2） (#157)",
+        "- feat(core:appearance): 自定义背景与静态高斯模糊 —— 新增 appearance 模块 / 设置分区 / 背景层（ARC-013 / ADR-013） (#155)"
+      ],
+      "markdown": "- # v0.11.49 发布要点\n- 本文件由 tools/gen_release_note.py 自动生成（v0.11.49 / versionCode 123）；要点取自本版提交历史。\n- feat(background): N-BG-006 mpkg 真实容器 PKGM 解码与只读内容浏览器 (#167)\n- chore(gates): N-UI-002 PR-6 门禁收口——追溯登记与 14 步制核对 (#166)\n- feat(ui): N-UI-002 PR-5 美化与外壳动效迁移与白名单清零（island/wallpaper/qrcraft/widgets/AbyssRoot） (#165)\n- feat(ui): N-UI-002 PR-4 伪装与数据域七页显式取色与色值语义派生（disguise/blueprint/backup/sandbox/privacyguard/netaudit/media） (#164)\n- feat(m2): 方案落地 —— 无障碍降级 / 统一会话撤销中心 / 签名脚本仓库 / 权限策略模板（N-ACC-001 · N-EXP-002 · N-SCR-001 · N-POL-001） (#162)\n- feat(ui): N-UI-002 PR-3 系统工具域七页显式取色与动效迁移（syspower/shizukukit/battery/guard/terminal/scriptlab/appmgr） (#163)\n- feat(ui): N-UI-002 PR-2 门面五页显式取色与动效迁移（dashboard/navhub/plugins/settings/onboarding） (#161)\n- feat(designsystem): N-UI-002 PR-1 语义 token 基座与统一组件（AbyssSpacing/AbyssDimens/AbyssSurfaceRoles/AbyssCard/AbyssStateBlock） (#160)\n- docs(abyss-specs): 落盘 N-UI-002 M3 风格全量界面优化与兼容性治理规格（PR-0） (#159)\n- feat(background): 自定义动态背景与液态玻璃兼容（N-BG-001~005 / DC-014）(#158)\n- build(tools): 新增 ui_contrast_lint 文本显式取色门禁并接入 local_gate [12/12]（ARC-013 §7.2） (#157)\n- feat(core:appearance): 自定义背景与静态高斯模糊 —— 新增 appearance 模块 / 设置分区 / 背景层（ARC-013 / ADR-013） (#155)",
+      "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.11.49"
+    },
     {
       "versionName": "0.11.48",
       "versionCode": 122,
@@ -501,25 +524,6 @@
       ],
       "markdown": "- # v0.11.29 发布要点\n- 本文件由 tools/gen_release_note.py 自动生成（v0.11.29 / versionCode 103）；要点取自本版提交历史。\n- feat(syspower): 电源卡状态先行（大字 + 徽章 + 分组动作）（#141）\n- feat(core:shell): SHL-009 生效态断言层 —— 读回断言 / 自动回滚 / 生效范围上屏（方案 P0）(#134)\n- fix(plugin:channel): repo 末段必须逐字等于 id (#126) (#138)\n- test(plugin): 单测名去掉 `->`（Kotlin 反引号名不允许 `>`）\n- fix(plugin:channel): repo 末段必须逐字等于插件 id (#126)\n- feat(syspower): 控制中心页壳重做（状态带 + 可横滑域签）\n- feat(sdk:plugin-api): 落地 N-LANG-002 第一切片 —— 纯 Java 契约 + ABI 快照 (#133)\n- fix(sdk:plugin-api): Java 契约落到 api.spi 子包，避开 Kotlin 同名接口\n- fix(ci): 移除已并入 pr_guard 的独立门禁步骤（首次 CI 自查抓到）\n- feat(sdk:plugin-api): 落地 N-LANG-002 第一切片 —— 纯 Java 契约 + ABI 快照\n- fix(tools): PR 守卫新增 R6 —— 工具链覆盖式回退守卫\n- fix(tools): R1 死点击补跨行前瞻，堵住换行空体绕过",
       "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.11.29"
-    },
-    {
-      "versionName": "0.11.28",
-      "versionCode": 102,
-      "tag": "v0.11.28",
-      "date": "2026-12-06",
-      "title": "v0.11.28 —— # v0.11.28 发布要点",
-      "notes": [
-        "# v0.11.28 发布要点",
-        "生效态断言层 P0（《Abyss-Tools 功能实现调研与重写方案》附录 A「从授权态到生效态」落地）：命令下发成功 ≠ 系统接受，本版起伪装四件套每条系统动作都带读回断言与自动回滚，诚实边界（谁看得见 / 何时失效）从代码注释搬上屏幕。",
-        "- feat(core:shell): SHL-009 生效态断言层 —— VerifiedAction/ActionRunner/EffectScope/EffectState 四态模型，读回两次不一致自动回滚，协程取消穿透，诊断四元组（命令/阶段/结果/细节）落既有诊断中心",
-        "- feat(core:shell): 伪装四件套断言工厂 —— 电量（dumpsys battery 四项全等 + UPDATES STOPPED 标记）、设备名/蓝牙名（settings 读回逐字相等，回滚恢复原值）、连接性三开关（settings get 读回，回滚发反向命令）；39 例纯 JVM 单测",
-        "- feat(feature:disguise): 电量/机型/信号三屏接线断言层 —— 「已生效」只在读回一致后出现；机型档案 L2/L3 导出如实标注「仅导出」（无 Hook 消费方，不与已生效混排）；覆盖层诚实边界（仅屏幕像素 / 锁屏与下拉面板不显示）上屏",
-        "- feat(core:designsystem): EffectBadge 生效态徽章（读回一致/已回滚/被拦截/仅档案四态，仅 Applied 允许绿色）+ EffectScopeCard 生效范围声明卡（改了什么/谁看得见/何时失效/是否需守护）",
-        "- feat(tools): verified_action_guard.py 静态门禁接入 local_gate 第 9 步 —— VerifiedAction 构造必须带 verify/rollback、拦 verify = { true } 假动作（附录 A.5.5 退出判据）、禁空 catch/空 onFailure 静默吞错、禁 Composable 直调 Shizuku；15 例坏夹具自测",
-        "- refactor(navhub): 删除 NavHubScreen 的 FRAMEWORK 死分支与 ToolStatus.FRAMEWORK 词汇位（目录内 v0.10.16 已清零，占位语义统一由能力门禁表达）"
-      ],
-      "markdown": "- # v0.11.28 发布要点\n- 生效态断言层 P0（《Abyss-Tools 功能实现调研与重写方案》附录 A「从授权态到生效态」落地）：命令下发成功 ≠ 系统接受，本版起伪装四件套每条系统动作都带读回断言与自动回滚，诚实边界（谁看得见 / 何时失效）从代码注释搬上屏幕。\n- feat(core:shell): SHL-009 生效态断言层 —— VerifiedAction/ActionRunner/EffectScope/EffectState 四态模型，读回两次不一致自动回滚，协程取消穿透，诊断四元组（命令/阶段/结果/细节）落既有诊断中心\n- feat(core:shell): 伪装四件套断言工厂 —— 电量（dumpsys battery 四项全等 + UPDATES STOPPED 标记）、设备名/蓝牙名（settings 读回逐字相等，回滚恢复原值）、连接性三开关（settings get 读回，回滚发反向命令）；39 例纯 JVM 单测\n- feat(feature:disguise): 电量/机型/信号三屏接线断言层 —— 「已生效」只在读回一致后出现；机型档案 L2/L3 导出如实标注「仅导出」（无 Hook 消费方，不与已生效混排）；覆盖层诚实边界（仅屏幕像素 / 锁屏与下拉面板不显示）上屏\n- feat(core:designsystem): EffectBadge 生效态徽章（读回一致/已回滚/被拦截/仅档案四态，仅 Applied 允许绿色）+ EffectScopeCard 生效范围声明卡（改了什么/谁看得见/何时失效/是否需守护）\n- feat(tools): verified_action_guard.py 静态门禁接入 local_gate 第 9 步 —— VerifiedAction 构造必须带 verify/rollback、拦 verify = { true } 假动作（附录 A.5.5 退出判据）、禁空 catch/空 onFailure 静默吞错、禁 Composable 直调 Shizuku；15 例坏夹具自测\n- refactor(navhub): 删除 NavHubScreen 的 FRAMEWORK 死分支与 ToolStatus.FRAMEWORK 词汇位（目录内 v0.10.16 已清零，占位语义统一由能力门禁表达）",
-      "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.11.28"
     }
   ]
 }
