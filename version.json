@@ -1,28 +1,37 @@
 {
   "schema": "abyss-version-v1",
-  "versionName": "0.11.56",
-  "versionCode": 130,
-  "tag": "v0.11.56",
-  "publishedAt": "2026-12-07T20:59:33Z",
+  "versionName": "0.11.57",
+  "versionCode": 131,
+  "tag": "v0.11.57",
+  "publishedAt": "2026-12-07T21:13:08Z",
   "channel": "stable",
-  "notes": "- feat(background): N-BG-009 .mpkg 全机扫描内核 —— MediaStore 快速索引 + SAF 目录树递归双通道，去重 / 增量缓存 / abyss-mpkg-scan-v1 本地索引（7 天 TTL，零清单写入）\n- feat(ui): N-BG-009 扫描件界面与零落盘预览 —— 四态控件 / 容器徽标 / preview.gif 首帧缩略图 / project.json 摘要 / 三动作分派\n- feat(app): N-BG-009 系统关联打开 —— .mpkg ACTION_VIEW 宽 MIME 注册 + 32 字节魔数闸门 + 可取消关联开关\n- feat(ui): N-BG-009 动态背景卡新增「扫描本机壁纸包」入口（设置 → 外观 → 扫描页返回栈）",
+  "notes": "- feat(ui): M3E U1 收口 —— emphasized 字阶采用（hero 档位名 / 状态徽章词 / 主 CTA 文字） (#179)\n- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）\n- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）",
   "download": {
-    "url": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/download/v0.11.56/abyss-tools-v0.11.56.apk",
+    "url": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/download/v0.11.57/abyss-tools-v0.11.57.apk",
     "sizeBytes": 17383309,
-    "sha256": "23517e0058d92da145388d1b35cfb24fbb2a72322f1aa01292dea6be5bd3e24a",
+    "sha256": "49b2ffad91033f40e0caa1f656a3210fd17ba0ff3baa97aa20d507bb70265026",
     "chunkSize": 2097152,
     "chunkSha256s": [
-      "eaccce2ffd7635f9820497e349b1e49b0a681e84f349d40876e310a2e56fcc75",
-      "893c6ca88c261824467384b6346dd723c4d4623910108f6589d0a69f423d7b4b",
-      "3b8f1a847691cd37d85037f86e8ca92c75a9759c3c8782955287c9f4e7466fb3",
-      "611163c5f16456939ab0124137edffb607809b1aa595ddf9bd88fd9f2ca91e05",
-      "47fcabbbcf28d077979d0463e9b82dad220f004e6dd5ee9fc31de48f8e209186",
-      "7d354a35acfb00ebe859c668f037c1f7a07db3953653a1a8239d721db2c2b615",
-      "23eb2800ebbfd289b59e4ceb4951be4e81611fdf4d8775325029900ea02374d9",
-      "8a1fe6aa8e14dc648a298e1210808b4d0166acd1552bb9c002f27ad5745eed45",
-      "05e5de18b0eb9b921a9e8bb640a88a5f4c7d45284365f76e1d194848c82d92dd"
+      "23aed73f6c81da6ffaf9ae4ecbd4134efa40419b8ae80fa35bd293affdf2d46d",
+      "6dee713334be05cae8f1d1f6b4a61342a8d00a7a16e47079066acdc7f6e470be",
+      "97929759a179fbb8528578e7e9f7cee328a41cf1f8928584a0c32628db65cdf3",
+      "db47ea5ba91e39274f8f57d706090e0b006d0bf784005aea57064bc6a1c97315",
+      "46c46b7ef6d8ff532405a4cb38197f16f9a6057284aca1dbe9ad193e96efaa09",
+      "856fced22addad91d2ef5d77184d1f718c6fe1ead2db4b5a4df57f701f768b6c",
+      "681c56a090c5ddae6e488c146431ecd646a728771deb3969ad4a92d7abf736f5",
+      "810d58720aae2928a987d6ecfa1c666cd49ede4cb4d4ba29b311729de8f67df3",
+      "29bf6b37934b9a45ee412a8cac1c29f313025baa03c73e8d3b9f1a4e05ed4e49"
     ]
   },
-  "patch": null,
-  "commitSha": "ea7b077976c2b733b8651bc51d63b49f1c50c537"
+  "patch": {
+    "fromTag": "v0.11.56",
+    "toTag": "v0.11.57",
+    "url": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/download/v0.11.57/abyss-v0.11.56-to-v0.11.57.vcdiff",
+    "sizeBytes": 4246844,
+    "sha256": "7b4883fbb1c16d23640d3a7e80c21db3cb54660ed86ddcbb81593cd197cebf8e",
+    "baseSha256": "23517e0058d92da145388d1b35cfb24fbb2a72322f1aa01292dea6be5bd3e24a",
+    "targetSha256": "49b2ffad91033f40e0caa1f656a3210fd17ba0ff3baa97aa20d507bb70265026",
+    "compression": "xdelta3-lzma"
+  },
+  "commitSha": "d5e7e213180386f491898ff885e7e2f36f01edad"
 }
