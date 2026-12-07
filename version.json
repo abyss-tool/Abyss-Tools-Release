@@ -1,28 +1,37 @@
 {
   "schema": "abyss-version-v1",
-  "versionName": "0.11.54",
-  "versionCode": 128,
-  "tag": "v0.11.54",
-  "publishedAt": "2026-12-07T20:13:45Z",
+  "versionName": "0.11.55",
+  "versionCode": 129,
+  "tag": "v0.11.55",
+  "publishedAt": "2026-12-07T20:35:39Z",
   "channel": "stable",
-  "notes": "- fix(release-notes): 发布说明聚合窗口跨版本污染修复 —— 生成器窗口以「最近一条版本推进提交」为上界截断（旧实现固定取最近 50 条提交，同一批 PR 重复进入连续多版说明，实测 v0.11.51 的要点列的全是更早版本的 PR）；validate_release_notes 新增跨版本归属断言（同一 PR 只归属其首次发布版本）；27 份历史说明按提交时序回填真相\n- fix(changelog): 更新日志结构降级修复 —— 发布链路改为只喂要点行（auto-release / release 同源同修）：title 不再重复拼接标题、notes 不含 H1 与生成器溯源行、markdown 不再把标题变成列表项、Release 正文不再双前缀；publish_release 装配前剥结构行兜底（带自测夹具）\n- fix(icon): 深链恢复闸门（SEC-010 高危动作确认）—— abyss://restore 在未隐匿时为 NO-OP（不再重置用户已选图标档位）、已隐匿时必须经用户确认页才恢复（防任意第三方 App 静默去隐匿化）；RestoreGatePolicy 纯 JVM 决策 + 单测覆盖两边界\n- fix(docs): 归档仓治理口径统一 13→14 —— HUB-014 台账补登 abyss-plugin-virtual-machine（ADR-100 Linux 解耦时归档、实测无漂移），规格改名并同步 FR-004/AC-002/登记口径，README / SPEC-INDEX / HUB-007 / N-ENG-009 四处对齐；审计脚本 retired 覆盖检查转正\n- fix(docs): 工具链与 SDK 文档漂移修复 —— ci.yml 注释 Gradle 8.14 改 9.3.1、ANDROID_COMPAT 基线 compileSdk 36 改 37、pr_guard R3 红线文案对齐；validate_appinfo 新增「ANDROID_COMPAT 基线 ↔ gradle compileSdk」一致性门禁，文档再漂移当场红灯\n- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）",
+  "notes": "- fix(release): publish_release notes 接线修复 —— C-02 派生块落位 _main_publish 作用域 + 接线冒烟自测(#175)\n- fix(tools): publish_release 补 _main_publish 的 notes 参数传递 —— 修 ad8af9b2 重构漏参（NameError 阻断发布链）\n- fix(background): N-BG-008 .mpkg 双形态统一识别与路由 (#173)",
   "download": {
-    "url": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/download/v0.11.54/abyss-tools-v0.11.54.apk",
+    "url": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/download/v0.11.55/abyss-tools-v0.11.55.apk",
     "sizeBytes": 17301129,
-    "sha256": "2d9d49bbc5a47d78c9f97cd8e22ba77ed7aa76465577c77087f47fd61264d2db",
+    "sha256": "b0119288f3ad5b2b90135f820413d460a5e873617ac0618f8ad87f295e38bbd0",
     "chunkSize": 2097152,
     "chunkSha256s": [
-      "11f587d47b010dded60533bb03f5efa09e31c13ed417092110c5e537d4bf333c",
-      "25d34999442e9532c0596a05c515c4f112fafeb4a8e473172913848734b000d0",
-      "f3fbf73e9bc374574a38eea96c8a27274701a18012fe4234f2bbcff6af6e6e91",
-      "dac26d17c972af1027069f7ca8344d30a1f19d611261f90b508bf6af332bb8d9",
-      "0eaf61ad22f3be62f6ea0e763a40b175e54d278485e91861443e643cd5b58849",
-      "9996cfb3b5f88a87809d3daf82101571934716e3f2ab075869c4c68e25555738",
-      "98a72805468db6a4c730944679a49faf7dda9cc1a452065926dadff1616769ba",
-      "5574252b146d3c29274df39cf791ef0a23649b158c26a422de265b42c93f3a6f",
-      "216a5bbd35c36f9a5c87ea8482b56433a4ce3d60a8f57c7865ab9e3da85ac0ed"
+      "9daf46565c3de2ae75222167cf7c6fe5717448a8f7ae8aa4f5d0efe31148e4e8",
+      "10978991a4f50544238787fdc453cfa96b2b8f5c30cd48857fc9d937a4840280",
+      "7dbb7a54ebbf8ece81cc4b02317aefae0e2f5cb8c53e1021d6b2cdb6a3f2333d",
+      "08873d186c1620429a1af73387b2ec3cadedf5fde60d822dc71ae8a94a44d3ca",
+      "0bc5474751bc4a1c056cd9bc19b46634c66a3ccefe7636781807b1ea99955bc7",
+      "1c684d86216f33e0d2498ac279a6ff449c6eaa52d00dc70961a183b5564d9951",
+      "f72f31d8880540f55e32bbfd4d68f28ae6bd5c3486b5c8501417a7a8ca4e1a54",
+      "1281076d8affcf215d5e8e34022840c6e70e35f0bfca4f71507aaa3ccebf98d8",
+      "b2dac3b3b1d6150bd47674b5224f32b19a6fe2881946719a32e5867071fc936d"
     ]
   },
-  "patch": null,
-  "commitSha": "e3cfaa5b876b68d2e802b922d6e8db7cfd0d18bf"
+  "patch": {
+    "fromTag": "v0.11.54",
+    "toTag": "v0.11.55",
+    "url": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/download/v0.11.55/abyss-v0.11.54-to-v0.11.55.vcdiff",
+    "sizeBytes": 3790819,
+    "sha256": "c94d86854898fcb575f94037339cb57ee715f6f4c58cea963a08da7f312453b5",
+    "baseSha256": "2d9d49bbc5a47d78c9f97cd8e22ba77ed7aa76465577c77087f47fd61264d2db",
+    "targetSha256": "b0119288f3ad5b2b90135f820413d460a5e873617ac0618f8ad87f295e38bbd0",
+    "compression": "xdelta3-lzma"
+  },
+  "commitSha": "71e30a726841e4040bcd6d5300b56b23aea12139"
 }
