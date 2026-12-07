@@ -1,16 +1,16 @@
 {
   "schema": "abyss-version-v1",
-  "versionName": "0.11.42",
-  "versionCode": 116,
-  "tag": "v0.11.42",
-  "publishedAt": "2026-12-07T12:50:20Z",
+  "versionName": "0.11.43",
+  "versionCode": 117,
+  "tag": "v0.11.43",
+  "publishedAt": "2026-12-07T13:03:11Z",
   "channel": "stable",
-  "notes": "# v0.11.42 发布要点\n本文件由 tools/gen_release_note.py 自动生成（v0.11.42 / versionCode 116）；要点取自本版提交历史。\n- feat(designsystem): N-UI-002 PR-1 语义 token 基座与统一组件（AbyssSpacing/AbyssDimens/AbyssSurfaceRoles/AbyssCard/AbyssStateBlock） (#160)\n- docs(abyss-specs): 落盘 N-UI-002 M3 风格全量界面优化与兼容性治理规格（PR-0） (#159)\n- feat(background): 自定义动态背景与液态玻璃兼容（N-BG-001~005 / DC-014）(#158)\n- build(tools): 新增 ui_contrast_lint 文本显式取色门禁并接入 local_gate [12/12]（ARC-013 §7.2） (#157)\n- feat(core:appearance): 自定义背景与静态高斯模糊 —— 新增 appearance 模块 / 设置分区 / 背景层（ARC-013 / ADR-013） (#155)\n- feat(plugins): 插件中心单色档适配与布局重排 —— 页头健康态 / 镜像折叠 / SHA 弹层 / 时间本地化（ARC-013） (#154)\n- fix(plugins): 插件中心 P0 显示缺陷修复 —— 镜像区重影 / 筛选死点击 / 文字不可见 / 动画残留（N-UI-001） (#153)\n- fix(core:designsystem): MonoSkeleton 动画 import 修正——animateColor 扩展在 animation 包而非 core（CI run 47665115614 实证）\n- docs(abyss-specs): ARC-012 单色设计系统规范落盘，登记 SPEC-INDEX 与 QA-008 追溯\n- feat(feature:settings): 单色界面开关与 theme_mono_v1 灰度入口（ARC-012 D-8）\n- feat(feature:dashboard): 数据概览四态取值与快捷工具 2×2 网格（ARC-012 D-5/§7.4）\n- feat(core:designsystem): PrivilegeHeroCard 换 8 段能力条与动态主按钮，权限行降级描边按钮（ARC-012 D-1~D-4）",
+  "notes": "# v0.11.43 发布要点\n本文件由 tools/gen_release_note.py 自动生成（v0.11.43 / versionCode 117）；要点取自本版提交历史。\n- feat(ui): N-UI-002 PR-2 门面五页显式取色与动效迁移（dashboard/navhub/plugins/settings/onboarding） (#161)\n- feat(designsystem): N-UI-002 PR-1 语义 token 基座与统一组件（AbyssSpacing/AbyssDimens/AbyssSurfaceRoles/AbyssCard/AbyssStateBlock） (#160)\n- docs(abyss-specs): 落盘 N-UI-002 M3 风格全量界面优化与兼容性治理规格（PR-0） (#159)\n- feat(background): 自定义动态背景与液态玻璃兼容（N-BG-001~005 / DC-014）(#158)\n- build(tools): 新增 ui_contrast_lint 文本显式取色门禁并接入 local_gate [12/12]（ARC-013 §7.2） (#157)\n- feat(core:appearance): 自定义背景与静态高斯模糊 —— 新增 appearance 模块 / 设置分区 / 背景层（ARC-013 / ADR-013） (#155)\n- feat(plugins): 插件中心单色档适配与布局重排 —— 页头健康态 / 镜像折叠 / SHA 弹层 / 时间本地化（ARC-013） (#154)\n- fix(plugins): 插件中心 P0 显示缺陷修复 —— 镜像区重影 / 筛选死点击 / 文字不可见 / 动画残留（N-UI-001） (#153)\n- fix(core:designsystem): MonoSkeleton 动画 import 修正——animateColor 扩展在 animation 包而非 core（CI run 47665115614 实证）\n- docs(abyss-specs): ARC-012 单色设计系统规范落盘，登记 SPEC-INDEX 与 QA-008 追溯\n- feat(feature:settings): 单色界面开关与 theme_mono_v1 灰度入口（ARC-012 D-8）\n- feat(feature:dashboard): 数据概览四态取值与快捷工具 2×2 网格（ARC-012 D-5/§7.4）",
   "download": {
-    "url": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/download/v0.11.42/abyss-tools-v0.11.42.apk",
+    "url": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/download/v0.11.43/abyss-tools-v0.11.43.apk",
     "sizeBytes": 17104353,
-    "sha256": "b1d38f35feab0b58aea11c497270c0629bdf17a45bb6378f657f7b75ffe3972e"
+    "sha256": "1b2c30a17fa52209876d03b405f68cbf7793ce3b6d989e3846299b7814c312d0"
   },
   "patch": null,
-  "commitSha": "8ed540460460728e85a20dc52257f57fd5276d2b"
+  "commitSha": "6b0acef78bdb5edd1948d03da6e83b8fa54cbf44"
 }
