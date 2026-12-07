@@ -1,15 +1,16 @@
 {
   "schema": "abyss-changelog-v1",
-  "generatedAt": "2026-12-07T14:23:15Z",
+  "generatedAt": "2026-12-07T14:48:12Z",
   "latest": {
-    "versionName": "0.11.46",
-    "versionCode": 120,
-    "tag": "v0.11.46",
+    "versionName": "0.11.47",
+    "versionCode": 121,
+    "tag": "v0.11.47",
     "date": "2026-12-07",
-    "title": "v0.11.46 —— # v0.11.46 发布要点",
+    "title": "v0.11.47 —— # v0.11.47 发布要点",
     "notes": [
-      "# v0.11.46 发布要点",
-      "本文件由 tools/gen_release_note.py 自动生成（v0.11.46 / versionCode 120）；要点取自本版提交历史。",
+      "# v0.11.47 发布要点",
+      "本文件由 tools/gen_release_note.py 自动生成（v0.11.47 / versionCode 121）；要点取自本版提交历史。",
+      "- feat(ui): N-UI-002 PR-5 美化与外壳动效迁移与白名单清零（island/wallpaper/qrcraft/widgets/AbyssRoot） (#165)",
       "- feat(ui): N-UI-002 PR-4 伪装与数据域七页显式取色与色值语义派生（disguise/blueprint/backup/sandbox/privacyguard/netaudit/media） (#164)",
       "- feat(m2): 方案落地 —— 无障碍降级 / 统一会话撤销中心 / 签名脚本仓库 / 权限策略模板（N-ACC-001 · N-EXP-002 · N-SCR-001 · N-POL-001） (#162)",
       "- feat(ui): N-UI-002 PR-3 系统工具域七页显式取色与动效迁移（syspower/shizukukit/battery/guard/terminal/scriptlab/appmgr） (#163)",
@@ -20,13 +21,37 @@
       "- build(tools): 新增 ui_contrast_lint 文本显式取色门禁并接入 local_gate [12/12]（ARC-013 §7.2） (#157)",
       "- feat(core:appearance): 自定义背景与静态高斯模糊 —— 新增 appearance 模块 / 设置分区 / 背景层（ARC-013 / ADR-013） (#155)",
       "- feat(plugins): 插件中心单色档适配与布局重排 —— 页头健康态 / 镜像折叠 / SHA 弹层 / 时间本地化（ARC-013） (#154)",
-      "- fix(plugins): 插件中心 P0 显示缺陷修复 —— 镜像区重影 / 筛选死点击 / 文字不可见 / 动画残留（N-UI-001） (#153)",
-      "- fix(core:designsystem): MonoSkeleton 动画 import 修正——animateColor 扩展在 animation 包而非 core（CI run 47665115614 实证）"
+      "- fix(plugins): 插件中心 P0 显示缺陷修复 —— 镜像区重影 / 筛选死点击 / 文字不可见 / 动画残留（N-UI-001） (#153)"
     ],
-    "markdown": "- # v0.11.46 发布要点\n- 本文件由 tools/gen_release_note.py 自动生成（v0.11.46 / versionCode 120）；要点取自本版提交历史。\n- feat(ui): N-UI-002 PR-4 伪装与数据域七页显式取色与色值语义派生（disguise/blueprint/backup/sandbox/privacyguard/netaudit/media） (#164)\n- feat(m2): 方案落地 —— 无障碍降级 / 统一会话撤销中心 / 签名脚本仓库 / 权限策略模板（N-ACC-001 · N-EXP-002 · N-SCR-001 · N-POL-001） (#162)\n- feat(ui): N-UI-002 PR-3 系统工具域七页显式取色与动效迁移（syspower/shizukukit/battery/guard/terminal/scriptlab/appmgr） (#163)\n- feat(ui): N-UI-002 PR-2 门面五页显式取色与动效迁移（dashboard/navhub/plugins/settings/onboarding） (#161)\n- feat(designsystem): N-UI-002 PR-1 语义 token 基座与统一组件（AbyssSpacing/AbyssDimens/AbyssSurfaceRoles/AbyssCard/AbyssStateBlock） (#160)\n- docs(abyss-specs): 落盘 N-UI-002 M3 风格全量界面优化与兼容性治理规格（PR-0） (#159)\n- feat(background): 自定义动态背景与液态玻璃兼容（N-BG-001~005 / DC-014）(#158)\n- build(tools): 新增 ui_contrast_lint 文本显式取色门禁并接入 local_gate [12/12]（ARC-013 §7.2） (#157)\n- feat(core:appearance): 自定义背景与静态高斯模糊 —— 新增 appearance 模块 / 设置分区 / 背景层（ARC-013 / ADR-013） (#155)\n- feat(plugins): 插件中心单色档适配与布局重排 —— 页头健康态 / 镜像折叠 / SHA 弹层 / 时间本地化（ARC-013） (#154)\n- fix(plugins): 插件中心 P0 显示缺陷修复 —— 镜像区重影 / 筛选死点击 / 文字不可见 / 动画残留（N-UI-001） (#153)\n- fix(core:designsystem): MonoSkeleton 动画 import 修正——animateColor 扩展在 animation 包而非 core（CI run 47665115614 实证）",
-    "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.11.46"
+    "markdown": "- # v0.11.47 发布要点\n- 本文件由 tools/gen_release_note.py 自动生成（v0.11.47 / versionCode 121）；要点取自本版提交历史。\n- feat(ui): N-UI-002 PR-5 美化与外壳动效迁移与白名单清零（island/wallpaper/qrcraft/widgets/AbyssRoot） (#165)\n- feat(ui): N-UI-002 PR-4 伪装与数据域七页显式取色与色值语义派生（disguise/blueprint/backup/sandbox/privacyguard/netaudit/media） (#164)\n- feat(m2): 方案落地 —— 无障碍降级 / 统一会话撤销中心 / 签名脚本仓库 / 权限策略模板（N-ACC-001 · N-EXP-002 · N-SCR-001 · N-POL-001） (#162)\n- feat(ui): N-UI-002 PR-3 系统工具域七页显式取色与动效迁移（syspower/shizukukit/battery/guard/terminal/scriptlab/appmgr） (#163)\n- feat(ui): N-UI-002 PR-2 门面五页显式取色与动效迁移（dashboard/navhub/plugins/settings/onboarding） (#161)\n- feat(designsystem): N-UI-002 PR-1 语义 token 基座与统一组件（AbyssSpacing/AbyssDimens/AbyssSurfaceRoles/AbyssCard/AbyssStateBlock） (#160)\n- docs(abyss-specs): 落盘 N-UI-002 M3 风格全量界面优化与兼容性治理规格（PR-0） (#159)\n- feat(background): 自定义动态背景与液态玻璃兼容（N-BG-001~005 / DC-014）(#158)\n- build(tools): 新增 ui_contrast_lint 文本显式取色门禁并接入 local_gate [12/12]（ARC-013 §7.2） (#157)\n- feat(core:appearance): 自定义背景与静态高斯模糊 —— 新增 appearance 模块 / 设置分区 / 背景层（ARC-013 / ADR-013） (#155)\n- feat(plugins): 插件中心单色档适配与布局重排 —— 页头健康态 / 镜像折叠 / SHA 弹层 / 时间本地化（ARC-013） (#154)\n- fix(plugins): 插件中心 P0 显示缺陷修复 —— 镜像区重影 / 筛选死点击 / 文字不可见 / 动画残留（N-UI-001） (#153)",
+    "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.11.47"
   },
   "history": [
+    {
+      "versionName": "0.11.46",
+      "versionCode": 120,
+      "tag": "v0.11.46",
+      "date": "2026-12-07",
+      "title": "v0.11.46 —— # v0.11.46 发布要点",
+      "notes": [
+        "# v0.11.46 发布要点",
+        "本文件由 tools/gen_release_note.py 自动生成（v0.11.46 / versionCode 120）；要点取自本版提交历史。",
+        "- feat(ui): N-UI-002 PR-4 伪装与数据域七页显式取色与色值语义派生（disguise/blueprint/backup/sandbox/privacyguard/netaudit/media） (#164)",
+        "- feat(m2): 方案落地 —— 无障碍降级 / 统一会话撤销中心 / 签名脚本仓库 / 权限策略模板（N-ACC-001 · N-EXP-002 · N-SCR-001 · N-POL-001） (#162)",
+        "- feat(ui): N-UI-002 PR-3 系统工具域七页显式取色与动效迁移（syspower/shizukukit/battery/guard/terminal/scriptlab/appmgr） (#163)",
+        "- feat(ui): N-UI-002 PR-2 门面五页显式取色与动效迁移（dashboard/navhub/plugins/settings/onboarding） (#161)",
+        "- feat(designsystem): N-UI-002 PR-1 语义 token 基座与统一组件（AbyssSpacing/AbyssDimens/AbyssSurfaceRoles/AbyssCard/AbyssStateBlock） (#160)",
+        "- docs(abyss-specs): 落盘 N-UI-002 M3 风格全量界面优化与兼容性治理规格（PR-0） (#159)",
+        "- feat(background): 自定义动态背景与液态玻璃兼容（N-BG-001~005 / DC-014）(#158)",
+        "- build(tools): 新增 ui_contrast_lint 文本显式取色门禁并接入 local_gate [12/12]（ARC-013 §7.2） (#157)",
+        "- feat(core:appearance): 自定义背景与静态高斯模糊 —— 新增 appearance 模块 / 设置分区 / 背景层（ARC-013 / ADR-013） (#155)",
+        "- feat(plugins): 插件中心单色档适配与布局重排 —— 页头健康态 / 镜像折叠 / SHA 弹层 / 时间本地化（ARC-013） (#154)",
+        "- fix(plugins): 插件中心 P0 显示缺陷修复 —— 镜像区重影 / 筛选死点击 / 文字不可见 / 动画残留（N-UI-001） (#153)",
+        "- fix(core:designsystem): MonoSkeleton 动画 import 修正——animateColor 扩展在 animation 包而非 core（CI run 47665115614 实证）"
+      ],
+      "markdown": "- # v0.11.46 发布要点\n- 本文件由 tools/gen_release_note.py 自动生成（v0.11.46 / versionCode 120）；要点取自本版提交历史。\n- feat(ui): N-UI-002 PR-4 伪装与数据域七页显式取色与色值语义派生（disguise/blueprint/backup/sandbox/privacyguard/netaudit/media） (#164)\n- feat(m2): 方案落地 —— 无障碍降级 / 统一会话撤销中心 / 签名脚本仓库 / 权限策略模板（N-ACC-001 · N-EXP-002 · N-SCR-001 · N-POL-001） (#162)\n- feat(ui): N-UI-002 PR-3 系统工具域七页显式取色与动效迁移（syspower/shizukukit/battery/guard/terminal/scriptlab/appmgr） (#163)\n- feat(ui): N-UI-002 PR-2 门面五页显式取色与动效迁移（dashboard/navhub/plugins/settings/onboarding） (#161)\n- feat(designsystem): N-UI-002 PR-1 语义 token 基座与统一组件（AbyssSpacing/AbyssDimens/AbyssSurfaceRoles/AbyssCard/AbyssStateBlock） (#160)\n- docs(abyss-specs): 落盘 N-UI-002 M3 风格全量界面优化与兼容性治理规格（PR-0） (#159)\n- feat(background): 自定义动态背景与液态玻璃兼容（N-BG-001~005 / DC-014）(#158)\n- build(tools): 新增 ui_contrast_lint 文本显式取色门禁并接入 local_gate [12/12]（ARC-013 §7.2） (#157)\n- feat(core:appearance): 自定义背景与静态高斯模糊 —— 新增 appearance 模块 / 设置分区 / 背景层（ARC-013 / ADR-013） (#155)\n- feat(plugins): 插件中心单色档适配与布局重排 —— 页头健康态 / 镜像折叠 / SHA 弹层 / 时间本地化（ARC-013） (#154)\n- fix(plugins): 插件中心 P0 显示缺陷修复 —— 镜像区重影 / 筛选死点击 / 文字不可见 / 动画残留（N-UI-001） (#153)\n- fix(core:designsystem): MonoSkeleton 动画 import 修正——animateColor 扩展在 animation 包而非 core（CI run 47665115614 实证）",
+      "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.11.46"
+    },
     {
       "versionName": "0.11.45",
       "versionCode": 119,
@@ -495,31 +520,6 @@
       ],
       "markdown": "- # v0.11.26 发布要点\n- 本文件由 tools/gen_release_note.py 自动生成（v0.11.26 / versionCode 100）；要点取自本版提交历史。\n- fix(plugin:channel): repo 末段必须逐字等于 id (#126) (#138)\n- test(plugin): 单测名去掉 `->`（Kotlin 反引号名不允许 `>`）\n- fix(plugin:channel): repo 末段必须逐字等于插件 id (#126)\n- feat(syspower): 控制中心页壳重做（状态带 + 可横滑域签）\n- feat(sdk:plugin-api): 落地 N-LANG-002 第一切片 —— 纯 Java 契约 + ABI 快照 (#133)\n- fix(sdk:plugin-api): Java 契约落到 api.spi 子包，避开 Kotlin 同名接口\n- feat(sdk:plugin-api): 落地 N-LANG-002 第一切片 —— 纯 Java 契约 + ABI 快照\n- fix(rebase): 补回三个省电文件（上一提交误用空 blob）\n- chore(rebase): 重放到 main（地标守卫 / v0.11.23）之上\n- feat(ci:gate): 合并静默回退守卫 N-ENG-011（地标完整性） (#128)\n- feat(ci:gate): 增加合并静默回退守卫 N-ENG-011（地标完整性）\n- ci(release): 发布缺说明时自动落文件，缺口不再扩大 (issue #116) [skip release]",
       "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.11.26"
-    },
-    {
-      "versionName": "0.11.25",
-      "versionCode": 99,
-      "tag": "v0.11.25",
-      "date": "2026-12-06",
-      "title": "v0.11.25 —— # v0.11.25 发布要点",
-      "notes": [
-        "# v0.11.25 发布要点",
-        "本文件由 tools/gen_release_note.py 自动生成（v0.11.25 / versionCode 99）；要点取自本版提交历史。",
-        "- fix(plugin:channel): repo 末段必须逐字等于 id (#126) (#138)",
-        "- test(plugin): 单测名去掉 `->`（Kotlin 反引号名不允许 `>`）",
-        "- fix(plugin:channel): repo 末段必须逐字等于插件 id (#126)",
-        "- feat(sdk:plugin-api): 落地 N-LANG-002 第一切片 —— 纯 Java 契约 + ABI 快照 (#133)",
-        "- fix(sdk:plugin-api): Java 契约落到 api.spi 子包，避开 Kotlin 同名接口",
-        "- feat(sdk:plugin-api): 落地 N-LANG-002 第一切片 —— 纯 Java 契约 + ABI 快照",
-        "- feat(ci:gate): 合并静默回退守卫 N-ENG-011（地标完整性） (#128)",
-        "- feat(ci:gate): 增加合并静默回退守卫 N-ENG-011（地标完整性）",
-        "- ci(release): 发布缺说明时自动落文件，缺口不再扩大 (issue #116) [skip release]",
-        "- feat(app): 液态玻璃修复与深渊守护升级 (#124)",
-        "- fix(ui:priv-center): 恢复被 #114 覆盖的权限中心改造 (#121)",
-        "- fix(tools): 恢复被 f8bdeaaa 整目录覆盖回退的门禁层"
-      ],
-      "markdown": "- # v0.11.25 发布要点\n- 本文件由 tools/gen_release_note.py 自动生成（v0.11.25 / versionCode 99）；要点取自本版提交历史。\n- fix(plugin:channel): repo 末段必须逐字等于 id (#126) (#138)\n- test(plugin): 单测名去掉 `->`（Kotlin 反引号名不允许 `>`）\n- fix(plugin:channel): repo 末段必须逐字等于插件 id (#126)\n- feat(sdk:plugin-api): 落地 N-LANG-002 第一切片 —— 纯 Java 契约 + ABI 快照 (#133)\n- fix(sdk:plugin-api): Java 契约落到 api.spi 子包，避开 Kotlin 同名接口\n- feat(sdk:plugin-api): 落地 N-LANG-002 第一切片 —— 纯 Java 契约 + ABI 快照\n- feat(ci:gate): 合并静默回退守卫 N-ENG-011（地标完整性） (#128)\n- feat(ci:gate): 增加合并静默回退守卫 N-ENG-011（地标完整性）\n- ci(release): 发布缺说明时自动落文件，缺口不再扩大 (issue #116) [skip release]\n- feat(app): 液态玻璃修复与深渊守护升级 (#124)\n- fix(ui:priv-center): 恢复被 #114 覆盖的权限中心改造 (#121)\n- fix(tools): 恢复被 f8bdeaaa 整目录覆盖回退的门禁层",
-      "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.11.25"
     }
   ]
 }
