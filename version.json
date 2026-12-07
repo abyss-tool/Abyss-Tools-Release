@@ -1,37 +1,28 @@
 {
   "schema": "abyss-version-v1",
-  "versionName": "0.11.58",
-  "versionCode": 132,
-  "tag": "v0.11.58",
-  "publishedAt": "2026-12-07T21:35:11Z",
+  "versionName": "0.11.59",
+  "versionCode": 133,
+  "tag": "v0.11.59",
+  "publishedAt": "2026-12-07T22:02:52Z",
   "channel": "stable",
-  "notes": "- feat(ui): M3E U2 收口① —— 进度指示族（LoadingIndicator / 波浪进度）落地与全量采用 (#180)\n- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）\n- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）",
+  "notes": "- feat(m3): 方案收尾 —— 场景化性能引擎与本地遥测时间线（N-SCN-001 · N-VIZ-001 · N-CMP-002 评估）(#178)\n- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）\n- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）",
   "download": {
-    "url": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/download/v0.11.58/abyss-tools-v0.11.58.apk",
-    "sizeBytes": 17383305,
-    "sha256": "5ecdafa9ad74c6312efdc7fcaf3a3c293aed6631439fd96371c866d61be7bbd9",
+    "url": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/download/v0.11.59/abyss-tools-v0.11.59.apk",
+    "sizeBytes": 17930135,
+    "sha256": "d95f42fdc6e42cf3daf23542b57911fae0a32d00efa1bf2a111a430e248b88b2",
     "chunkSize": 2097152,
     "chunkSha256s": [
-      "2e0b5b833b1ff2c784cc0fcd29d4382dd0c7d9469df18e3e4b056f8872058443",
-      "6dee713334be05cae8f1d1f6b4a61342a8d00a7a16e47079066acdc7f6e470be",
-      "97929759a179fbb8528578e7e9f7cee328a41cf1f8928584a0c32628db65cdf3",
-      "db47ea5ba91e39274f8f57d706090e0b006d0bf784005aea57064bc6a1c97315",
-      "46c46b7ef6d8ff532405a4cb38197f16f9a6057284aca1dbe9ad193e96efaa09",
-      "adaf9a28e6b7bc7779a4c8c3886b04f8d16547cdfaf2d898301ff01c95e36b13",
-      "93fe15e003c09ca8a9e9eb5ccd2a69604a41a6b1fbfc3dbca49b6318ce1ecd84",
-      "ec8139ab9df093eb6ddeb81e048cea19788af8418d4d80dd47a50af56d4d61ba",
-      "b877dc3b9bfaf4d62197e0825e6fc27daaf885cb4fec187b2deafc8fe633a112"
+      "5a2288370b18454497bba84226b44a69b2aca0f24b838bc21dbb91d05b0bf41a",
+      "94a88ca6051a548db3323fec8ce68100f9c9fe65e063cde02df7f079d4395331",
+      "7d259437bd048f465bb067fa3f01ad3e60f2abbdf0a859d861c9978b209429a6",
+      "3618a5198eeecb6d3f1da9e4122c76d8a8f0ea662e581ec5e9951dbfa6e9f43d",
+      "c46f6d2d6fc6e6fdcae94455fb46f51d7fc7c37b5b7c82663385594f8f9439a8",
+      "42547e7de9f6f1511384d3eb753caf3cab7afe177f1f720c622e4a4f5ce17db5",
+      "f8d508a30992dffd534bf195bf0fe335694b53bab06a92c838c031d8929da0fe",
+      "e422fe0d32dee4f83e0a85ae47f65e9a8c36c13094bc7d94f48272955cbb38a3",
+      "471775a2e01cb73adfd2367d09fd7fe9986293389b97db466fb5cb8930e15a73"
     ]
   },
-  "patch": {
-    "fromTag": "v0.11.57",
-    "toTag": "v0.11.58",
-    "url": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/download/v0.11.58/abyss-v0.11.57-to-v0.11.58.vcdiff",
-    "sizeBytes": 4329807,
-    "sha256": "a5b7b7ede8316513042b03a974801075fec132bb02fd36ae712cfe546eb04606",
-    "baseSha256": "49b2ffad91033f40e0caa1f656a3210fd17ba0ff3baa97aa20d507bb70265026",
-    "targetSha256": "5ecdafa9ad74c6312efdc7fcaf3a3c293aed6631439fd96371c866d61be7bbd9",
-    "compression": "xdelta3-lzma"
-  },
-  "commitSha": "0be166cc5a1d5832fdc04039c51fbfda7ed874c4"
+  "patch": null,
+  "commitSha": "e07596148d95b291bff942d36fd78fbebde7ce64"
 }
