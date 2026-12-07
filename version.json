@@ -1,37 +1,37 @@
 {
   "schema": "abyss-version-v1",
-  "versionName": "0.11.51",
-  "versionCode": 125,
-  "tag": "v0.11.51",
-  "publishedAt": "2026-12-07T16:39:42Z",
+  "versionName": "0.11.52",
+  "versionCode": 126,
+  "tag": "v0.11.52",
+  "publishedAt": "2026-12-07T17:20:20Z",
   "channel": "stable",
-  "notes": "# v0.11.51 发布要点\n本文件由 tools/gen_release_note.py 自动生成（v0.11.51 / versionCode 125）；要点取自本版提交历史。\n- ci(release): N-UPD-004 工作流补齐 —— auto-release/release 差分生成步骤与 CI 15 步注释/bench 基线产物\n- feat(update): N-UPD-004 热补丁下载加速与分发链路优化 —— vcdiff 端到端差分 / 清单并发验签 / 镜像竞速 / 条件分片 / 断点内容身份 / 流式摘要 / 五开关\n- feat(background): N-BG-006 mpkg 真实容器 PKGM 解码与只读内容浏览器 (#167)\n- chore(gates): N-UI-002 PR-6 门禁收口——追溯登记与 14 步制核对 (#166)\n- feat(ui): N-UI-002 PR-5 美化与外壳动效迁移与白名单清零（island/wallpaper/qrcraft/widgets/AbyssRoot） (#165)\n- feat(ui): N-UI-002 PR-4 伪装与数据域七页显式取色与色值语义派生（disguise/blueprint/backup/sandbox/privacyguard/netaudit/media） (#164)\n- feat(m2): 方案落地 —— 无障碍降级 / 统一会话撤销中心 / 签名脚本仓库 / 权限策略模板（N-ACC-001 · N-EXP-002 · N-SCR-001 · N-POL-001） (#162)\n- feat(ui): N-UI-002 PR-3 系统工具域七页显式取色与动效迁移（syspower/shizukukit/battery/guard/terminal/scriptlab/appmgr） (#163)\n- feat(ui): N-UI-002 PR-2 门面五页显式取色与动效迁移（dashboard/navhub/plugins/settings/onboarding） (#161)\n- feat(designsystem): N-UI-002 PR-1 语义 token 基座与统一组件（AbyssSpacing/AbyssDimens/AbyssSurfaceRoles/AbyssCard/AbyssStateBlock） (#160)\n- docs(abyss-specs): 落盘 N-UI-002 M3 风格全量界面优化与兼容性治理规格（PR-0） (#159)\n- feat(background): 自定义动态背景与液态玻璃兼容（N-BG-001~005 / DC-014）(#158)",
+  "notes": "# v0.11.52 发布要点\n本文件由 tools/gen_release_note.py 自动生成（v0.11.52 / versionCode 126）；要点取自本版提交历史。\n- fix(background): N-BG-007 动态壁纸导入识别与显示缺陷修复（魔数判定 / 首帧可见 / 双平面合成 / sceneFile 口径） (#170)\n- ci(release): N-UPD-004 工作流补齐 —— auto-release/release 差分生成步骤与 CI 15 步注释/bench 基线产物\n- feat(update): N-UPD-004 热补丁下载加速与分发链路优化 —— vcdiff 端到端差分 / 清单并发验签 / 镜像竞速 / 条件分片 / 断点内容身份 / 流式摘要 / 五开关\n- feat(background): N-BG-006 mpkg 真实容器 PKGM 解码与只读内容浏览器 (#167)\n- chore(gates): N-UI-002 PR-6 门禁收口——追溯登记与 14 步制核对 (#166)\n- feat(ui): N-UI-002 PR-5 美化与外壳动效迁移与白名单清零（island/wallpaper/qrcraft/widgets/AbyssRoot） (#165)\n- feat(ui): N-UI-002 PR-4 伪装与数据域七页显式取色与色值语义派生（disguise/blueprint/backup/sandbox/privacyguard/netaudit/media） (#164)\n- feat(m2): 方案落地 —— 无障碍降级 / 统一会话撤销中心 / 签名脚本仓库 / 权限策略模板（N-ACC-001 · N-EXP-002 · N-SCR-001 · N-POL-001） (#162)\n- feat(ui): N-UI-002 PR-3 系统工具域七页显式取色与动效迁移（syspower/shizukukit/battery/guard/terminal/scriptlab/appmgr） (#163)\n- feat(ui): N-UI-002 PR-2 门面五页显式取色与动效迁移（dashboard/navhub/plugins/settings/onboarding） (#161)\n- feat(designsystem): N-UI-002 PR-1 语义 token 基座与统一组件（AbyssSpacing/AbyssDimens/AbyssSurfaceRoles/AbyssCard/AbyssStateBlock） (#160)\n- docs(abyss-specs): 落盘 N-UI-002 M3 风格全量界面优化与兼容性治理规格（PR-0） (#159)",
   "download": {
-    "url": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/download/v0.11.51/abyss-tools-v0.11.51.apk",
+    "url": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/download/v0.11.52/abyss-tools-v0.11.52.apk",
     "sizeBytes": 17284637,
-    "sha256": "7a396d1653f26d5343d024457e55a6aed5c10fea8b42800b75ebbe4b00cb1c04",
+    "sha256": "23519046928234e0b3fe73b47ffa9acebecbc5e97272cd459d53f8996a0334c1",
     "chunkSize": 2097152,
     "chunkSha256s": [
-      "4c1e379ce913498aeb4c64bf0050d5184046853e82e2ad70211326e88ee724ee",
-      "57b658bd55032f81fb91defe85dfae435385369d539a9b212f824b389491cbd9",
-      "8ad1f44b3ee239fb7fa6cbfe05168c629b6565fd99147ff89a05e907a4b47cee",
-      "97f29f2a82b7cc2cbe0179747bde0d4b0d4a14e1c96f57cd833b25f991642ca7",
-      "8fbaac256052e7f0caaa591003869040f24cd1c551507dedc9fe8b32beeb60d4",
-      "cff37f76d5b25e1befbd32c890a58df74cb9c508abea1b6cb9c1b47626d39f2b",
-      "3c44d17bc6c911f848757c0311e9d9bde203a8f35bc2a79714836ec358cdc137",
-      "fd316870ca53bb7aa96b35e68b8431a7c69682af248c544952838b1302158249",
-      "ef9e32e279d5bd0628755670172b2c448b3c2e244aff3dbf0cf809ef5c0cfeff"
+      "144863fa1e18618074fccb908be7b2efbf8ce9c8edd228b37a077eea26ee2796",
+      "aa60630052ebe7490b2196da101ef93a48a71821255bb74a454e2857d79328a4",
+      "ccc4607528f25d39caf946fee98cf0b9e8ecb0b3b4a7aea8380e34b1216d926c",
+      "e3a130a1d115929c61a0bffc1fe9e3d69ee0526949b724e59d17a1ec7224b605",
+      "1a50169ab68c857525871a3cb143a82f9ef53711fe52b6d1e6d96ada0269cd10",
+      "1509be509e9477976df293ba25a9386c3d8d52f218344adb2df9f19e580a9aa2",
+      "a982a238980b0d92f0290d4ae275338ca9c7b16b77c0ea39f6c1e3e4d86bc4c1",
+      "63c3b01a38520061b6c695eb35472c276823c690c094a29fb7b53cb0cf4dddf3",
+      "26c97d78d7687a317786352a1b4e520fe22edfc3e6bf0e571b36b2d7b6f317bb"
     ]
   },
   "patch": {
-    "fromTag": "v0.11.50",
-    "toTag": "v0.11.51",
-    "url": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/download/v0.11.51/abyss-v0.11.50-to-v0.11.51.vcdiff",
-    "sizeBytes": 4149807,
-    "sha256": "099dcc02b6e8fc16a7f70b38f08b2e45b5e07b37ea5d0bc6a8f19e597b106faf",
-    "baseSha256": "5000254bbb8e0c2e6f94d51e3ce2bd673043ba35ad89e4377ac458a08910bea4",
-    "targetSha256": "7a396d1653f26d5343d024457e55a6aed5c10fea8b42800b75ebbe4b00cb1c04",
+    "fromTag": "v0.11.51",
+    "toTag": "v0.11.52",
+    "url": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/download/v0.11.52/abyss-v0.11.51-to-v0.11.52.vcdiff",
+    "sizeBytes": 4251907,
+    "sha256": "b0ca32ac00d866acda5703acd6031d447588125c50ca9a7cd06d7f2c7c99640c",
+    "baseSha256": "7a396d1653f26d5343d024457e55a6aed5c10fea8b42800b75ebbe4b00cb1c04",
+    "targetSha256": "23519046928234e0b3fe73b47ffa9acebecbc5e97272cd459d53f8996a0334c1",
     "compression": "xdelta3-lzma"
   },
-  "commitSha": "94e199eb57aea95633c531dfc5b30dd5e8d2fd86"
+  "commitSha": "93389c7f3188efd3b76cde86124df529ea4de91e"
 }
