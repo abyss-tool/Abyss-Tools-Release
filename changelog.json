@@ -1,21 +1,35 @@
 {
   "schema": "abyss-changelog-v1",
-  "generatedAt": "2026-12-09T20:31:10Z",
+  "generatedAt": "2026-12-09T20:45:06Z",
   "latest": {
-    "versionName": "0.11.88",
-    "versionCode": 162,
-    "tag": "v0.11.88",
+    "versionName": "0.11.89",
+    "versionCode": 163,
+    "tag": "v0.11.89",
     "date": "2026-12-09",
-    "title": "v0.11.88 —— feat(paging): N-UI-004 P2~P4 分页过渡壳桥接层 —— 联动 / Flat Paging / 弹性 / 视觉门禁（flag 默认关） (#212)",
+    "title": "v0.11.89 —— docs(specs): SPEC-INDEX 套件行与 N-UI-004 状态行同步 —— 分页过渡壳实施收口 (#215)",
     "notes": [
-      "- feat(paging): N-UI-004 P2~P4 分页过渡壳桥接层 —— 联动 / Flat Paging / 弹性 / 视觉门禁（flag 默认关） (#212)",
+      "- docs(specs): SPEC-INDEX 套件行与 N-UI-004 状态行同步 —— 分页过渡壳实施收口 (#215)",
       "- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）",
       "- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）"
     ],
-    "markdown": "- feat(paging): N-UI-004 P2~P4 分页过渡壳桥接层 —— 联动 / Flat Paging / 弹性 / 视觉门禁（flag 默认关） (#212)\n- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）\n- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）",
-    "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.11.88"
+    "markdown": "- docs(specs): SPEC-INDEX 套件行与 N-UI-004 状态行同步 —— 分页过渡壳实施收口 (#215)\n- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）\n- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）",
+    "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.11.89"
   },
   "history": [
+    {
+      "versionName": "0.11.88",
+      "versionCode": 162,
+      "tag": "v0.11.88",
+      "date": "2026-12-09",
+      "title": "v0.11.88 —— feat(paging): N-UI-004 P2~P4 分页过渡壳桥接层 —— 联动 / Flat Paging / 弹性 / 视觉门禁（flag 默认关） (#212)",
+      "notes": [
+        "- feat(paging): N-UI-004 P2~P4 分页过渡壳桥接层 —— 联动 / Flat Paging / 弹性 / 视觉门禁（flag 默认关） (#212)",
+        "- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）",
+        "- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）"
+      ],
+      "markdown": "- feat(paging): N-UI-004 P2~P4 分页过渡壳桥接层 —— 联动 / Flat Paging / 弹性 / 视觉门禁（flag 默认关） (#212)\n- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）\n- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）",
+      "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.11.88"
+    },
     {
       "versionName": "0.11.87",
       "versionCode": 161,
@@ -284,20 +298,6 @@
       ],
       "markdown": "- fix(test): 工具目录契约镜像 30→31 与既有并发计数竞态修复\n- fix(downloader): 本地 kotlinc 编译与 61 例单测全绿收口\n- fix(downloader): 编译修复——TaskHandle 私有化与 Any() 锁对象\n- fix(downloader): 引擎自查修复——代际感知块归还/退避基值注入/删除短路缺陷\n- feat(downloader): N-DL-001 多线程下载器引擎与任务管理",
       "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.11.69"
-    },
-    {
-      "versionName": "0.11.68",
-      "versionCode": 142,
-      "tag": "v0.11.68",
-      "date": "2026-12-08",
-      "title": "v0.11.68 —— fix(ui): 页面不透明底色遮挡背景平面修复（N-WP-003 变更记录 0.3）",
-      "notes": [
-        "- fix(ui): 页面不透明底色遮挡背景平面修复（N-WP-003 变更记录 0.3）",
-        "- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）",
-        "- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）"
-      ],
-      "markdown": "- fix(ui): 页面不透明底色遮挡背景平面修复（N-WP-003 变更记录 0.3）\n- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）\n- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）",
-      "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.11.68"
     }
   ]
 }
