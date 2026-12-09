@@ -1,21 +1,35 @@
 {
   "schema": "abyss-changelog-v1",
-  "generatedAt": "2026-12-09T19:31:16Z",
+  "generatedAt": "2026-12-09T19:58:58Z",
   "latest": {
-    "versionName": "0.11.85",
-    "versionCode": 159,
-    "tag": "v0.11.85",
+    "versionName": "0.11.86",
+    "versionCode": 160,
+    "tag": "v0.11.86",
     "date": "2026-12-09",
-    "title": "v0.11.85 —— docs(specs): N-UI-004 + DC-020 分页过渡壳套件补齐 —— 组件契约 / 动效 token 单一事实源 (#210)",
+    "title": "v0.11.86 —— feat(core:common): DC-020 分页动效 Token 契约 —— abyss-paging-motion-v1 编译期常量 + ElasticMath 弹性数学 (#211)",
     "notes": [
-      "- docs(specs): N-UI-004 + DC-020 分页过渡壳套件补齐 —— 组件契约 / 动效 token 单一事实源 (#210)",
+      "- feat(core:common): DC-020 分页动效 Token 契约 —— abyss-paging-motion-v1 编译期常量 + ElasticMath 弹性数学 (#211)",
       "- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）",
       "- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）"
     ],
-    "markdown": "- docs(specs): N-UI-004 + DC-020 分页过渡壳套件补齐 —— 组件契约 / 动效 token 单一事实源 (#210)\n- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）\n- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）",
-    "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.11.85"
+    "markdown": "- feat(core:common): DC-020 分页动效 Token 契约 —— abyss-paging-motion-v1 编译期常量 + ElasticMath 弹性数学 (#211)\n- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）\n- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）",
+    "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.11.86"
   },
   "history": [
+    {
+      "versionName": "0.11.85",
+      "versionCode": 159,
+      "tag": "v0.11.85",
+      "date": "2026-12-09",
+      "title": "v0.11.85 —— docs(specs): N-UI-004 + DC-020 分页过渡壳套件补齐 —— 组件契约 / 动效 token 单一事实源 (#210)",
+      "notes": [
+        "- docs(specs): N-UI-004 + DC-020 分页过渡壳套件补齐 —— 组件契约 / 动效 token 单一事实源 (#210)",
+        "- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）",
+        "- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）"
+      ],
+      "markdown": "- docs(specs): N-UI-004 + DC-020 分页过渡壳套件补齐 —— 组件契约 / 动效 token 单一事实源 (#210)\n- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）\n- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）",
+      "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.11.85"
+    },
     {
       "versionName": "0.11.84",
       "versionCode": 158,
@@ -284,20 +298,6 @@
       ],
       "markdown": "- fix(wallpaper): 补 java.io.File 导入（编译修复）\n- fix(wallpaper): 壁纸包图片提取与应用内壁纸直通（N-WP-003）\n- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）",
       "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.11.66"
-    },
-    {
-      "versionName": "0.11.65",
-      "versionCode": 139,
-      "tag": "v0.11.65",
-      "date": "2026-12-08",
-      "title": "v0.11.65 —— fix(ui): M3E U2③ 缺陷收口 —— NavigationSuiteScaffold 容器透明化，中/宽屏背景平面恢复可见 (#186)",
-      "notes": [
-        "- fix(ui): M3E U2③ 缺陷收口 —— NavigationSuiteScaffold 容器透明化，中/宽屏背景平面恢复可见 (#186)",
-        "- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）",
-        "- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）"
-      ],
-      "markdown": "- fix(ui): M3E U2③ 缺陷收口 —— NavigationSuiteScaffold 容器透明化，中/宽屏背景平面恢复可见 (#186)\n- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）\n- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）",
-      "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.11.65"
     }
   ]
 }
