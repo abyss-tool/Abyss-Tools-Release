@@ -1,21 +1,35 @@
 {
   "schema": "abyss-changelog-v1",
-  "generatedAt": "2026-12-09T12:30:31Z",
+  "generatedAt": "2026-12-09T12:53:41Z",
   "latest": {
-    "versionName": "0.11.76",
-    "versionCode": 150,
-    "tag": "v0.11.76",
+    "versionName": "0.11.77",
+    "versionCode": 151,
+    "tag": "v0.11.77",
     "date": "2026-12-09",
-    "title": "v0.11.76 —— feat(core): N-WP-007/N-BG-010 P0 —— 壁纸源统一裁决内核与静止诊断数据类（纯 JVM）(#197)",
+    "title": "v0.11.77 —— feat(appearance): DC-019 P1 —— 效果分层四规格 / FrostKernel / BlurReference 槽位与 v2 迁移 (#198)",
     "notes": [
-      "- feat(core): N-WP-007/N-BG-010 P0 —— 壁纸源统一裁决内核与静止诊断数据类（纯 JVM）(#197)",
+      "- feat(appearance): DC-019 P1 —— 效果分层四规格 / FrostKernel / BlurReference 槽位与 v2 迁移 (#198)",
       "- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）",
       "- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）"
     ],
-    "markdown": "- feat(core): N-WP-007/N-BG-010 P0 —— 壁纸源统一裁决内核与静止诊断数据类（纯 JVM）(#197)\n- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）\n- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）",
-    "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.11.76"
+    "markdown": "- feat(appearance): DC-019 P1 —— 效果分层四规格 / FrostKernel / BlurReference 槽位与 v2 迁移 (#198)\n- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）\n- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）",
+    "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.11.77"
   },
   "history": [
+    {
+      "versionName": "0.11.76",
+      "versionCode": 150,
+      "tag": "v0.11.76",
+      "date": "2026-12-09",
+      "title": "v0.11.76 —— feat(core): N-WP-007/N-BG-010 P0 —— 壁纸源统一裁决内核与静止诊断数据类（纯 JVM）(#197)",
+      "notes": [
+        "- feat(core): N-WP-007/N-BG-010 P0 —— 壁纸源统一裁决内核与静止诊断数据类（纯 JVM）(#197)",
+        "- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）",
+        "- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）"
+      ],
+      "markdown": "- feat(core): N-WP-007/N-BG-010 P0 —— 壁纸源统一裁决内核与静止诊断数据类（纯 JVM）(#197)\n- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）\n- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）",
+      "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.11.76"
+    },
     {
       "versionName": "0.11.75",
       "versionCode": 149,
@@ -284,21 +298,6 @@
       ],
       "markdown": "- feat(ui): M3E U1 收口 —— emphasized 字阶采用（hero 档位名 / 状态徽章词 / 主 CTA 文字） (#179)\n- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）\n- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）",
       "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.11.57"
-    },
-    {
-      "versionName": "0.11.56",
-      "versionCode": 130,
-      "tag": "v0.11.56",
-      "date": "2026-12-07",
-      "title": "v0.11.56 —— feat(background): N-BG-009 .mpkg 全机扫描内核 —— MediaStore 快速索引 + SAF 目录树递归双通道，去重 / 增量缓存 / abyss-mpkg-scan-v1 本地索引（7 天 TTL，零清单写入）",
-      "notes": [
-        "- feat(background): N-BG-009 .mpkg 全机扫描内核 —— MediaStore 快速索引 + SAF 目录树递归双通道，去重 / 增量缓存 / abyss-mpkg-scan-v1 本地索引（7 天 TTL，零清单写入）",
-        "- feat(ui): N-BG-009 扫描件界面与零落盘预览 —— 四态控件 / 容器徽标 / preview.gif 首帧缩略图 / project.json 摘要 / 三动作分派",
-        "- feat(app): N-BG-009 系统关联打开 —— .mpkg ACTION_VIEW 宽 MIME 注册 + 32 字节魔数闸门 + 可取消关联开关",
-        "- feat(ui): N-BG-009 动态背景卡新增「扫描本机壁纸包」入口（设置 → 外观 → 扫描页返回栈）"
-      ],
-      "markdown": "- feat(background): N-BG-009 .mpkg 全机扫描内核 —— MediaStore 快速索引 + SAF 目录树递归双通道，去重 / 增量缓存 / abyss-mpkg-scan-v1 本地索引（7 天 TTL，零清单写入）\n- feat(ui): N-BG-009 扫描件界面与零落盘预览 —— 四态控件 / 容器徽标 / preview.gif 首帧缩略图 / project.json 摘要 / 三动作分派\n- feat(app): N-BG-009 系统关联打开 —— .mpkg ACTION_VIEW 宽 MIME 注册 + 32 字节魔数闸门 + 可取消关联开关\n- feat(ui): N-BG-009 动态背景卡新增「扫描本机壁纸包」入口（设置 → 外观 → 扫描页返回栈）",
-      "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.11.56"
     }
   ]
 }
