@@ -1,30 +1,30 @@
 {
   "schema": "abyss-version-v1",
-  "versionName": "0.11.87",
-  "versionCode": 161,
-  "tag": "v0.11.87",
-  "publishedAt": "2026-12-09T20:13:03Z",
+  "versionName": "0.11.88",
+  "versionCode": 162,
+  "tag": "v0.11.88",
+  "publishedAt": "2026-12-09T20:31:10Z",
   "channel": "stable",
-  "notes": "- feat(app): N-UI-004 P1 分页过渡壳骨架 —— 三坐标 / Theme.Abyss.Paging / FragmentActivity 宿主 / 灰度开关 (#213)\n- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）\n- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）",
+  "notes": "- feat(paging): N-UI-004 P2~P4 分页过渡壳桥接层 —— 联动 / Flat Paging / 弹性 / 视觉门禁（flag 默认关） (#212)\n- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）\n- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）",
   "download": {
-    "url": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/download/v0.11.87/abyss-tools-v0.11.87.apk",
-    "sizeBytes": 21420654,
-    "sha256": "677e437f99e1f5f97b69abf5f3c92079d4d62663ac82f247c633147def747b22",
+    "url": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/download/v0.11.88/abyss-tools-v0.11.88.apk",
+    "sizeBytes": 21475955,
+    "sha256": "9eca6233d1d57dc76deb446ebb6196b5d7a81d2e02c8b602316463d74280dc3b",
     "chunkSize": 2097152,
     "chunkSha256s": [
-      "f4fe3a13a06b18cab2d047d7fd45db6231c258bd2d3483a6acc4b04b9623e635",
-      "4eb36e7f90fc2e8c6248c31ff3d511d37748d8c6e1e3a90f6362e5f735f517b6",
-      "e68097f8e4d8b9de1920f01901e4a4ba874207b19c4df827d358a70fb75e52b6",
-      "3637ec73c21f3ddb1b0f1bad89912a9598c8875b2c6ba1692ed6bc6841859e3c",
-      "8383dfbe5b5bf44e00dc03b16110833c6f5c7ca14b00f92d7beeb1a948ed1de3",
-      "54ff64f954fd502d513a4a0b5b90f8354542bc38a28649cc3653d66156665f25",
-      "f4e9110b94385f2493d28bd72409cc5a298a5fa2350c162269b316d4d5fd92a9",
-      "8b3904a917b2558cd93b78eb16676f375f8a8e4709d990577b1d5184567b3373",
-      "26e8f97af0ed8f3915ebdb2c43f0c998c7110151993b64e8118d1f89489a2902",
-      "f1ca1d88f8d2e7c10261cb556a3d7891208be359d8705a25fd0133741a8dd4fd",
-      "9ba63c5066ed9d1b51265942fa6cd5e331c3abad9f9e9fbceb86d038ed092be8"
+      "a998a997ff09cd517acc09b11d5b0252d887b10c700711e832b0b0540fb8b504",
+      "dba7ecc5165dab5c712ce812b2c42486db1f1a305bf14d66246d835eec3f3dd6",
+      "a5ae9cc9900f8325af7b9fc7f3794a7fbd0ea7228b4e8a1bad7fbcb0a37ba043",
+      "f445171d0a2b851bbc905494f7d919c7911921855f55e036ab6530c563b9573f",
+      "898b5d296cde14326d2ca660bfd275e5660fdf41002176e569824b93af65ce80",
+      "77081c7520cd1ce1e0a3dc0eff56ef649e53b45b03871988cf8a7febbded85c3",
+      "5dc9b0c02a4443af9509e5241e113e6995ff994a335141a5869d7bc10e786963",
+      "5183103381e207b809990bcf8a9a57ba9386dd4f34723345a2c1dc2162b46b6c",
+      "22ca890a5d5a54b9af4ffab34d57f79af572e914b0ad57049d9d529d236b0211",
+      "df0b191aa71b958ab321eb0f0c304bd924113baf8943c5e918398f86c19bbfc0",
+      "4c86cfc013e0fe9774e5edff37f681e1921c877d500fe0ceb1a5c18373882bd7"
     ]
   },
   "patch": null,
-  "commitSha": "ed0b957ab82d6ab44b25a6b744f6b0a4e29d7801"
+  "commitSha": "12d3fb601b3fdbdcec906b6d3a62e4fa1398d2bd"
 }
