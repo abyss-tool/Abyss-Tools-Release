@@ -1,23 +1,37 @@
 {
   "schema": "abyss-changelog-v1",
-  "generatedAt": "2026-12-08T23:49:59Z",
+  "generatedAt": "2026-12-09T00:02:03Z",
   "latest": {
-    "versionName": "0.11.69",
-    "versionCode": 143,
-    "tag": "v0.11.69",
-    "date": "2026-12-08",
-    "title": "v0.11.69 —— fix(test): 工具目录契约镜像 30→31 与既有并发计数竞态修复",
+    "versionName": "0.11.70",
+    "versionCode": 144,
+    "tag": "v0.11.70",
+    "date": "2026-12-09",
+    "title": "v0.11.70 —— fix(downloader): 完成终态持久化先于 COMPLETED 相位发布",
     "notes": [
-      "- fix(test): 工具目录契约镜像 30→31 与既有并发计数竞态修复",
-      "- fix(downloader): 本地 kotlinc 编译与 61 例单测全绿收口",
-      "- fix(downloader): 编译修复——TaskHandle 私有化与 Any() 锁对象",
-      "- fix(downloader): 引擎自查修复——代际感知块归还/退避基值注入/删除短路缺陷",
-      "- feat(downloader): N-DL-001 多线程下载器引擎与任务管理"
+      "- fix(downloader): 完成终态持久化先于 COMPLETED 相位发布",
+      "- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）",
+      "- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）"
     ],
-    "markdown": "- fix(test): 工具目录契约镜像 30→31 与既有并发计数竞态修复\n- fix(downloader): 本地 kotlinc 编译与 61 例单测全绿收口\n- fix(downloader): 编译修复——TaskHandle 私有化与 Any() 锁对象\n- fix(downloader): 引擎自查修复——代际感知块归还/退避基值注入/删除短路缺陷\n- feat(downloader): N-DL-001 多线程下载器引擎与任务管理",
-    "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.11.69"
+    "markdown": "- fix(downloader): 完成终态持久化先于 COMPLETED 相位发布\n- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）\n- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）",
+    "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.11.70"
   },
   "history": [
+    {
+      "versionName": "0.11.69",
+      "versionCode": 143,
+      "tag": "v0.11.69",
+      "date": "2026-12-08",
+      "title": "v0.11.69 —— fix(test): 工具目录契约镜像 30→31 与既有并发计数竞态修复",
+      "notes": [
+        "- fix(test): 工具目录契约镜像 30→31 与既有并发计数竞态修复",
+        "- fix(downloader): 本地 kotlinc 编译与 61 例单测全绿收口",
+        "- fix(downloader): 编译修复——TaskHandle 私有化与 Any() 锁对象",
+        "- fix(downloader): 引擎自查修复——代际感知块归还/退避基值注入/删除短路缺陷",
+        "- feat(downloader): N-DL-001 多线程下载器引擎与任务管理"
+      ],
+      "markdown": "- fix(test): 工具目录契约镜像 30→31 与既有并发计数竞态修复\n- fix(downloader): 本地 kotlinc 编译与 61 例单测全绿收口\n- fix(downloader): 编译修复——TaskHandle 私有化与 Any() 锁对象\n- fix(downloader): 引擎自查修复——代际感知块归还/退避基值注入/删除短路缺陷\n- feat(downloader): N-DL-001 多线程下载器引擎与任务管理",
+      "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.11.69"
+    },
     {
       "versionName": "0.11.68",
       "versionCode": 142,
@@ -329,31 +343,6 @@
       ],
       "markdown": "- # v0.11.50 发布要点\n- 热补丁下载加速与分发链路优化（N-UPD-004 · P0–P4 单批落地）：\n- 端到端 vcdiff 差分链接通：发布流水线新增 `tools/make_vcdiff.py`（基 APK 摘要门禁 + xdelta3 编码 + 回读自验 + 体积门禁 ≤0.25），`version.json.patch` 首次写入真实差分对象，`patches.json` 新增直达与聚合窗口（R1 收口）\n- 清单批量并发验签 `getSignedBatch`：单次检查更新从 4–6 次串行 GET 降到 ≤2 轮并发，单份内仍先验签原始字节再解析（R2）\n- 镜像健康分与竞速：`MirrorHealthStore` 按「吞吐 0.45 > TTFB 0.25 + 成功率 + 地域」排序，下载完成回写实测吞吐（R3/R4）\n- 条件式分片下载：`FastDownloadPlanner` + `ChunkedDownloader`（≥8 MiB ∧ 206 ∧ 限速三条件 + 64 KiB 探测片 + 坏片只重下，FR-008/009）\n- 断点续传内容身份：`.part.meta`（abyss-resume-v1）记录 ETag/Last-Modified/assetSha256，远端变更自动重下（R5，UPD-009 FR-003 落地）\n- 流式摘要：下载写盘循环内增量计算 SHA-256，校验耗时接近常数（R6，FR-011）\n- 更新链埋点扩展：7 个新 Phase + 吞吐/分片/差分比 extra + summary 全量指标（P0）；新增 SLOW_LINK / CHUNK_VERIFY_FAILED / RESUME_STALE 三类人话失败\n- 闲时预热 `PrefetchScheduler`（默认关）：仅 WiFi 且电量充足时静默下载已校验资产，绝不自动安装（R7，FR-015）\n- 五个 `update.fast.*` 开关（batch/race/chunk/delta/prefetch，默认全关 = 旧链行为，FR-016）；`mirrors.json` 签名清单按 ADR-016 方案 A 只排序不下发新域\n- 门禁 14→15 步：新增 `tools/validate_patch_channel.py`（差分链契约校验 + 坏输入自测）；CI 新增 `tools/bench_update.py` 性能基线产物（弱网分片提速 ≥3× / D_ratio ≤0.25 断言）",
       "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.11.50"
-    },
-    {
-      "versionName": "0.11.49",
-      "versionCode": 123,
-      "tag": "v0.11.49",
-      "date": "2026-12-07",
-      "title": "v0.11.49 —— # v0.11.49 发布要点",
-      "notes": [
-        "# v0.11.49 发布要点",
-        "本文件由 tools/gen_release_note.py 自动生成（v0.11.49 / versionCode 123）；要点取自本版提交历史。",
-        "- feat(background): N-BG-006 mpkg 真实容器 PKGM 解码与只读内容浏览器 (#167)",
-        "- chore(gates): N-UI-002 PR-6 门禁收口——追溯登记与 14 步制核对 (#166)",
-        "- feat(ui): N-UI-002 PR-5 美化与外壳动效迁移与白名单清零（island/wallpaper/qrcraft/widgets/AbyssRoot） (#165)",
-        "- feat(ui): N-UI-002 PR-4 伪装与数据域七页显式取色与色值语义派生（disguise/blueprint/backup/sandbox/privacyguard/netaudit/media） (#164)",
-        "- feat(m2): 方案落地 —— 无障碍降级 / 统一会话撤销中心 / 签名脚本仓库 / 权限策略模板（N-ACC-001 · N-EXP-002 · N-SCR-001 · N-POL-001） (#162)",
-        "- feat(ui): N-UI-002 PR-3 系统工具域七页显式取色与动效迁移（syspower/shizukukit/battery/guard/terminal/scriptlab/appmgr） (#163)",
-        "- feat(ui): N-UI-002 PR-2 门面五页显式取色与动效迁移（dashboard/navhub/plugins/settings/onboarding） (#161)",
-        "- feat(designsystem): N-UI-002 PR-1 语义 token 基座与统一组件（AbyssSpacing/AbyssDimens/AbyssSurfaceRoles/AbyssCard/AbyssStateBlock） (#160)",
-        "- docs(abyss-specs): 落盘 N-UI-002 M3 风格全量界面优化与兼容性治理规格（PR-0） (#159)",
-        "- feat(background): 自定义动态背景与液态玻璃兼容（N-BG-001~005 / DC-014）(#158)",
-        "- build(tools): 新增 ui_contrast_lint 文本显式取色门禁并接入 local_gate [12/12]（ARC-013 §7.2） (#157)",
-        "- feat(core:appearance): 自定义背景与静态高斯模糊 —— 新增 appearance 模块 / 设置分区 / 背景层（ARC-013 / ADR-013） (#155)"
-      ],
-      "markdown": "- # v0.11.49 发布要点\n- 本文件由 tools/gen_release_note.py 自动生成（v0.11.49 / versionCode 123）；要点取自本版提交历史。\n- feat(background): N-BG-006 mpkg 真实容器 PKGM 解码与只读内容浏览器 (#167)\n- chore(gates): N-UI-002 PR-6 门禁收口——追溯登记与 14 步制核对 (#166)\n- feat(ui): N-UI-002 PR-5 美化与外壳动效迁移与白名单清零（island/wallpaper/qrcraft/widgets/AbyssRoot） (#165)\n- feat(ui): N-UI-002 PR-4 伪装与数据域七页显式取色与色值语义派生（disguise/blueprint/backup/sandbox/privacyguard/netaudit/media） (#164)\n- feat(m2): 方案落地 —— 无障碍降级 / 统一会话撤销中心 / 签名脚本仓库 / 权限策略模板（N-ACC-001 · N-EXP-002 · N-SCR-001 · N-POL-001） (#162)\n- feat(ui): N-UI-002 PR-3 系统工具域七页显式取色与动效迁移（syspower/shizukukit/battery/guard/terminal/scriptlab/appmgr） (#163)\n- feat(ui): N-UI-002 PR-2 门面五页显式取色与动效迁移（dashboard/navhub/plugins/settings/onboarding） (#161)\n- feat(designsystem): N-UI-002 PR-1 语义 token 基座与统一组件（AbyssSpacing/AbyssDimens/AbyssSurfaceRoles/AbyssCard/AbyssStateBlock） (#160)\n- docs(abyss-specs): 落盘 N-UI-002 M3 风格全量界面优化与兼容性治理规格（PR-0） (#159)\n- feat(background): 自定义动态背景与液态玻璃兼容（N-BG-001~005 / DC-014）(#158)\n- build(tools): 新增 ui_contrast_lint 文本显式取色门禁并接入 local_gate [12/12]（ARC-013 §7.2） (#157)\n- feat(core:appearance): 自定义背景与静态高斯模糊 —— 新增 appearance 模块 / 设置分区 / 背景层（ARC-013 / ADR-013） (#155)",
-      "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.11.49"
     }
   ]
 }
