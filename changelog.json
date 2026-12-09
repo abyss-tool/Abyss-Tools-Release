@@ -1,21 +1,35 @@
 {
   "schema": "abyss-changelog-v1",
-  "generatedAt": "2026-12-09T13:11:44Z",
+  "generatedAt": "2026-12-09T14:25:23Z",
   "latest": {
-    "versionName": "0.11.78",
-    "versionCode": 152,
-    "tag": "v0.11.78",
+    "versionName": "0.11.79",
+    "versionCode": 153,
+    "tag": "v0.11.79",
     "date": "2026-12-09",
-    "title": "v0.11.78 —— feat(wallpaper): N-WP-007 P2a —— 画质根治点接线与壁纸变换纯函数内核 (#199)",
+    "title": "v0.11.79 —— test(wallpaper): P4 CI 修复 —— FALLBACK 比例断言算式纠正（aspect×20≈9） (#204)",
     "notes": [
-      "- feat(wallpaper): N-WP-007 P2a —— 画质根治点接线与壁纸变换纯函数内核 (#199)",
+      "- test(wallpaper): P4 CI 修复 —— FALLBACK 比例断言算式纠正（aspect×20≈9） (#204)",
       "- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）",
       "- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）"
     ],
-    "markdown": "- feat(wallpaper): N-WP-007 P2a —— 画质根治点接线与壁纸变换纯函数内核 (#199)\n- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）\n- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）",
-    "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.11.78"
+    "markdown": "- test(wallpaper): P4 CI 修复 —— FALLBACK 比例断言算式纠正（aspect×20≈9） (#204)\n- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）\n- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）",
+    "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.11.79"
   },
   "history": [
+    {
+      "versionName": "0.11.78",
+      "versionCode": 152,
+      "tag": "v0.11.78",
+      "date": "2026-12-09",
+      "title": "v0.11.78 —— feat(wallpaper): N-WP-007 P2a —— 画质根治点接线与壁纸变换纯函数内核 (#199)",
+      "notes": [
+        "- feat(wallpaper): N-WP-007 P2a —— 画质根治点接线与壁纸变换纯函数内核 (#199)",
+        "- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）",
+        "- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）"
+      ],
+      "markdown": "- feat(wallpaper): N-WP-007 P2a —— 画质根治点接线与壁纸变换纯函数内核 (#199)\n- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）\n- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）",
+      "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.11.78"
+    },
     {
       "versionName": "0.11.77",
       "versionCode": 151,
@@ -284,20 +298,6 @@
       ],
       "markdown": "- feat(m3): 方案收尾 —— 场景化性能引擎与本地遥测时间线（N-SCN-001 · N-VIZ-001 · N-CMP-002 评估）(#178)\n- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）\n- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）",
       "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.11.59"
-    },
-    {
-      "versionName": "0.11.58",
-      "versionCode": 132,
-      "tag": "v0.11.58",
-      "date": "2026-12-07",
-      "title": "v0.11.58 —— feat(ui): M3E U2 收口① —— 进度指示族（LoadingIndicator / 波浪进度）落地与全量采用 (#180)",
-      "notes": [
-        "- feat(ui): M3E U2 收口① —— 进度指示族（LoadingIndicator / 波浪进度）落地与全量采用 (#180)",
-        "- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）",
-        "- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）"
-      ],
-      "markdown": "- feat(ui): M3E U2 收口① —— 进度指示族（LoadingIndicator / 波浪进度）落地与全量采用 (#180)\n- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）\n- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）",
-      "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.11.58"
     }
   ]
 }
