@@ -1,7 +1,7 @@
 {
   "schema": "abyss-patches-v1",
-  "generatedAt": "2026-12-09T14:30:26Z",
-  "latestTag": "v0.11.80",
+  "generatedAt": "2026-12-09T16:00:22Z",
+  "latestTag": "v0.11.81",
   "patches": [
     {
       "fromTag": "v0.11.79",
@@ -74,16 +74,5 @@
       "compression": "xdelta3-lzma"
     }
   ],
-  "aggregates": [
-    {
-      "fromTag": "v0.11.79",
-      "toTag": "v0.11.80",
-      "url": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/download/v0.11.80/abyss-v0.11.79-to-v0.11.80.vcdiff",
-      "sizeBytes": 1309184,
-      "sha256": "ee95917f9236d9791b44d9eb7ca0cf2051bd5a722269bcd74f96598caf92ddf4",
-      "baseSha256": "066ff082dbbff50c00e3a0d536d4ee428d0c897d27c0eec0d8ea2bade4a30d09",
-      "targetSha256": "56575834bea19f26e86a5a12c404e87ed2da0378b66a3f2a7258074de463007c",
-      "compression": "xdelta3-lzma"
-    }
-  ]
+  "aggregates": []
 }
