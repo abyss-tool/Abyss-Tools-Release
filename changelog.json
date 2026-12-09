@@ -1,21 +1,35 @@
 {
   "schema": "abyss-changelog-v1",
-  "generatedAt": "2026-12-09T14:30:26Z",
+  "generatedAt": "2026-12-09T16:00:22Z",
   "latest": {
-    "versionName": "0.11.80",
-    "versionCode": 154,
-    "tag": "v0.11.80",
+    "versionName": "0.11.81",
+    "versionCode": 155,
+    "tag": "v0.11.81",
     "date": "2026-12-09",
-    "title": "v0.11.80 —— test(wallpaper): P4 CI 修复 —— 测试名非法冒号清除（20:9 改读法） (#203)",
+    "title": "v0.11.81 —— fix(core): CORE-006 v2 跨会话闪退循环断路器恢复接线 —— 崩溃防线系统性收口 (#205)",
     "notes": [
-      "- test(wallpaper): P4 CI 修复 —— 测试名非法冒号清除（20:9 改读法） (#203)",
+      "- fix(core): CORE-006 v2 跨会话闪退循环断路器恢复接线 —— 崩溃防线系统性收口 (#205)",
       "- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）",
       "- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）"
     ],
-    "markdown": "- test(wallpaper): P4 CI 修复 —— 测试名非法冒号清除（20:9 改读法） (#203)\n- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）\n- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）",
-    "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.11.80"
+    "markdown": "- fix(core): CORE-006 v2 跨会话闪退循环断路器恢复接线 —— 崩溃防线系统性收口 (#205)\n- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）\n- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）",
+    "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.11.81"
   },
   "history": [
+    {
+      "versionName": "0.11.80",
+      "versionCode": 154,
+      "tag": "v0.11.80",
+      "date": "2026-12-09",
+      "title": "v0.11.80 —— test(wallpaper): P4 CI 修复 —— 测试名非法冒号清除（20:9 改读法） (#203)",
+      "notes": [
+        "- test(wallpaper): P4 CI 修复 —— 测试名非法冒号清除（20:9 改读法） (#203)",
+        "- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）",
+        "- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）"
+      ],
+      "markdown": "- test(wallpaper): P4 CI 修复 —— 测试名非法冒号清除（20:9 改读法） (#203)\n- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）\n- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）",
+      "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.11.80"
+    },
     {
       "versionName": "0.11.79",
       "versionCode": 153,
@@ -284,20 +298,6 @@
       ],
       "markdown": "- feat(ui): M3E U3 收口 —— 诊断中心时间线页 / 脚本实验室四态与 stderr 容器化 / 引导页形变控件 / 概览格直达诊断 (#182)\n- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）\n- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）",
       "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.11.61"
-    },
-    {
-      "versionName": "0.11.60",
-      "versionCode": 134,
-      "tag": "v0.11.60",
-      "date": "2026-12-07",
-      "title": "v0.11.60 —— feat(ui): M3E U2 收口②③ —— 终端悬浮工具栏 / 依赖链步进组 / 中宽屏自适应导航 (#181)",
-      "notes": [
-        "- feat(ui): M3E U2 收口②③ —— 终端悬浮工具栏 / 依赖链步进组 / 中宽屏自适应导航 (#181)",
-        "- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）",
-        "- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）"
-      ],
-      "markdown": "- feat(ui): M3E U2 收口②③ —— 终端悬浮工具栏 / 依赖链步进组 / 中宽屏自适应导航 (#181)\n- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）\n- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）",
-      "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.11.60"
     }
   ]
 }
