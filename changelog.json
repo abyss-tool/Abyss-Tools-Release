@@ -1,21 +1,35 @@
 {
   "schema": "abyss-changelog-v1",
-  "generatedAt": "2026-12-09T00:30:05Z",
+  "generatedAt": "2026-12-09T04:41:24Z",
   "latest": {
-    "versionName": "0.11.71",
-    "versionCode": 145,
-    "tag": "v0.11.71",
+    "versionName": "0.11.72",
+    "versionCode": 146,
+    "tag": "v0.11.72",
     "date": "2026-12-09",
-    "title": "v0.11.71 —— test: 测试方法名去除全部点号（JVM 方法名约束）",
+    "title": "v0.11.72 —— fix(wallpaper): 修正测试函数名非法字符（N-WP-005 CI 增量）",
     "notes": [
-      "- test: 测试方法名去除全部点号（JVM 方法名约束）",
-      "- test: 测试方法名去点号（JVM 方法名非法字符修复）",
-      "- fix(wallpaper): 壁纸画质色彩通透度与缩放增强（N-WP-004）"
+      "- fix(wallpaper): 修正测试函数名非法字符（N-WP-005 CI 增量）",
+      "- fix(wallpaper): 壁纸色彩画质与尺寸自定义修复（N-WP-005）",
+      "- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）"
     ],
-    "markdown": "- test: 测试方法名去除全部点号（JVM 方法名约束）\n- test: 测试方法名去点号（JVM 方法名非法字符修复）\n- fix(wallpaper): 壁纸画质色彩通透度与缩放增强（N-WP-004）",
-    "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.11.71"
+    "markdown": "- fix(wallpaper): 修正测试函数名非法字符（N-WP-005 CI 增量）\n- fix(wallpaper): 壁纸色彩画质与尺寸自定义修复（N-WP-005）\n- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）",
+    "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.11.72"
   },
   "history": [
+    {
+      "versionName": "0.11.71",
+      "versionCode": 145,
+      "tag": "v0.11.71",
+      "date": "2026-12-09",
+      "title": "v0.11.71 —— test: 测试方法名去除全部点号（JVM 方法名约束）",
+      "notes": [
+        "- test: 测试方法名去除全部点号（JVM 方法名约束）",
+        "- test: 测试方法名去点号（JVM 方法名非法字符修复）",
+        "- fix(wallpaper): 壁纸画质色彩通透度与缩放增强（N-WP-004）"
+      ],
+      "markdown": "- test: 测试方法名去除全部点号（JVM 方法名约束）\n- test: 测试方法名去点号（JVM 方法名非法字符修复）\n- fix(wallpaper): 壁纸画质色彩通透度与缩放增强（N-WP-004）",
+      "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.11.71"
+    },
     {
       "versionName": "0.11.70",
       "versionCode": 144,
@@ -309,31 +323,6 @@
       ],
       "markdown": "- # v0.11.52 发布要点\n- 本文件由 tools/gen_release_note.py 自动生成（v0.11.52 / versionCode 126）；要点取自本版提交历史。\n- fix(background): N-BG-007 动态壁纸导入识别与显示缺陷修复（魔数判定 / 首帧可见 / 双平面合成 / sceneFile 口径） (#170)\n- ci(release): N-UPD-004 工作流补齐 —— auto-release/release 差分生成步骤与 CI 15 步注释/bench 基线产物\n- feat(update): N-UPD-004 热补丁下载加速与分发链路优化 —— vcdiff 端到端差分 / 清单并发验签 / 镜像竞速 / 条件分片 / 断点内容身份 / 流式摘要 / 五开关\n- feat(background): N-BG-006 mpkg 真实容器 PKGM 解码与只读内容浏览器 (#167)\n- chore(gates): N-UI-002 PR-6 门禁收口——追溯登记与 14 步制核对 (#166)\n- feat(ui): N-UI-002 PR-5 美化与外壳动效迁移与白名单清零（island/wallpaper/qrcraft/widgets/AbyssRoot） (#165)\n- feat(ui): N-UI-002 PR-4 伪装与数据域七页显式取色与色值语义派生（disguise/blueprint/backup/sandbox/privacyguard/netaudit/media） (#164)\n- feat(m2): 方案落地 —— 无障碍降级 / 统一会话撤销中心 / 签名脚本仓库 / 权限策略模板（N-ACC-001 · N-EXP-002 · N-SCR-001 · N-POL-001） (#162)\n- feat(ui): N-UI-002 PR-3 系统工具域七页显式取色与动效迁移（syspower/shizukukit/battery/guard/terminal/scriptlab/appmgr） (#163)\n- feat(ui): N-UI-002 PR-2 门面五页显式取色与动效迁移（dashboard/navhub/plugins/settings/onboarding） (#161)\n- feat(designsystem): N-UI-002 PR-1 语义 token 基座与统一组件（AbyssSpacing/AbyssDimens/AbyssSurfaceRoles/AbyssCard/AbyssStateBlock） (#160)\n- docs(abyss-specs): 落盘 N-UI-002 M3 风格全量界面优化与兼容性治理规格（PR-0） (#159)",
       "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.11.52"
-    },
-    {
-      "versionName": "0.11.51",
-      "versionCode": 125,
-      "tag": "v0.11.51",
-      "date": "2026-12-07",
-      "title": "v0.11.51 —— # v0.11.51 发布要点",
-      "notes": [
-        "# v0.11.51 发布要点",
-        "本文件由 tools/gen_release_note.py 自动生成（v0.11.51 / versionCode 125）；要点取自本版提交历史。",
-        "- ci(release): N-UPD-004 工作流补齐 —— auto-release/release 差分生成步骤与 CI 15 步注释/bench 基线产物",
-        "- feat(update): N-UPD-004 热补丁下载加速与分发链路优化 —— vcdiff 端到端差分 / 清单并发验签 / 镜像竞速 / 条件分片 / 断点内容身份 / 流式摘要 / 五开关",
-        "- feat(background): N-BG-006 mpkg 真实容器 PKGM 解码与只读内容浏览器 (#167)",
-        "- chore(gates): N-UI-002 PR-6 门禁收口——追溯登记与 14 步制核对 (#166)",
-        "- feat(ui): N-UI-002 PR-5 美化与外壳动效迁移与白名单清零（island/wallpaper/qrcraft/widgets/AbyssRoot） (#165)",
-        "- feat(ui): N-UI-002 PR-4 伪装与数据域七页显式取色与色值语义派生（disguise/blueprint/backup/sandbox/privacyguard/netaudit/media） (#164)",
-        "- feat(m2): 方案落地 —— 无障碍降级 / 统一会话撤销中心 / 签名脚本仓库 / 权限策略模板（N-ACC-001 · N-EXP-002 · N-SCR-001 · N-POL-001） (#162)",
-        "- feat(ui): N-UI-002 PR-3 系统工具域七页显式取色与动效迁移（syspower/shizukukit/battery/guard/terminal/scriptlab/appmgr） (#163)",
-        "- feat(ui): N-UI-002 PR-2 门面五页显式取色与动效迁移（dashboard/navhub/plugins/settings/onboarding） (#161)",
-        "- feat(designsystem): N-UI-002 PR-1 语义 token 基座与统一组件（AbyssSpacing/AbyssDimens/AbyssSurfaceRoles/AbyssCard/AbyssStateBlock） (#160)",
-        "- docs(abyss-specs): 落盘 N-UI-002 M3 风格全量界面优化与兼容性治理规格（PR-0） (#159)",
-        "- feat(background): 自定义动态背景与液态玻璃兼容（N-BG-001~005 / DC-014）(#158)"
-      ],
-      "markdown": "- # v0.11.51 发布要点\n- 本文件由 tools/gen_release_note.py 自动生成（v0.11.51 / versionCode 125）；要点取自本版提交历史。\n- ci(release): N-UPD-004 工作流补齐 —— auto-release/release 差分生成步骤与 CI 15 步注释/bench 基线产物\n- feat(update): N-UPD-004 热补丁下载加速与分发链路优化 —— vcdiff 端到端差分 / 清单并发验签 / 镜像竞速 / 条件分片 / 断点内容身份 / 流式摘要 / 五开关\n- feat(background): N-BG-006 mpkg 真实容器 PKGM 解码与只读内容浏览器 (#167)\n- chore(gates): N-UI-002 PR-6 门禁收口——追溯登记与 14 步制核对 (#166)\n- feat(ui): N-UI-002 PR-5 美化与外壳动效迁移与白名单清零（island/wallpaper/qrcraft/widgets/AbyssRoot） (#165)\n- feat(ui): N-UI-002 PR-4 伪装与数据域七页显式取色与色值语义派生（disguise/blueprint/backup/sandbox/privacyguard/netaudit/media） (#164)\n- feat(m2): 方案落地 —— 无障碍降级 / 统一会话撤销中心 / 签名脚本仓库 / 权限策略模板（N-ACC-001 · N-EXP-002 · N-SCR-001 · N-POL-001） (#162)\n- feat(ui): N-UI-002 PR-3 系统工具域七页显式取色与动效迁移（syspower/shizukukit/battery/guard/terminal/scriptlab/appmgr） (#163)\n- feat(ui): N-UI-002 PR-2 门面五页显式取色与动效迁移（dashboard/navhub/plugins/settings/onboarding） (#161)\n- feat(designsystem): N-UI-002 PR-1 语义 token 基座与统一组件（AbyssSpacing/AbyssDimens/AbyssSurfaceRoles/AbyssCard/AbyssStateBlock） (#160)\n- docs(abyss-specs): 落盘 N-UI-002 M3 风格全量界面优化与兼容性治理规格（PR-0） (#159)\n- feat(background): 自定义动态背景与液态玻璃兼容（N-BG-001~005 / DC-014）(#158)",
-      "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.11.51"
     }
   ]
 }
