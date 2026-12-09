@@ -1,21 +1,35 @@
 {
   "schema": "abyss-changelog-v1",
-  "generatedAt": "2026-12-09T17:55:05Z",
+  "generatedAt": "2026-12-09T19:23:48Z",
   "latest": {
-    "versionName": "0.11.83",
-    "versionCode": 157,
-    "tag": "v0.11.83",
+    "versionName": "0.11.84",
+    "versionCode": 158,
+    "tag": "v0.11.84",
     "date": "2026-12-09",
-    "title": "v0.11.83 —— fix(ui): N-UI-003 R05 拖动预览同键并存 P0 崩溃修正 —— 双页预览降级 draw-phase 缩淡 (#207)",
+    "title": "v0.11.84 —— docs(specs): ADR-018 分页过渡壳与终态回归 —— 过渡窗口 / 退出判据 / 终态回归 T-A (#209)",
     "notes": [
-      "- fix(ui): N-UI-003 R05 拖动预览同键并存 P0 崩溃修正 —— 双页预览降级 draw-phase 缩淡 (#207)",
+      "- docs(specs): ADR-018 分页过渡壳与终态回归 —— 过渡窗口 / 退出判据 / 终态回归 T-A (#209)",
       "- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）",
       "- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）"
     ],
-    "markdown": "- fix(ui): N-UI-003 R05 拖动预览同键并存 P0 崩溃修正 —— 双页预览降级 draw-phase 缩淡 (#207)\n- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）\n- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）",
-    "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.11.83"
+    "markdown": "- docs(specs): ADR-018 分页过渡壳与终态回归 —— 过渡窗口 / 退出判据 / 终态回归 T-A (#209)\n- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）\n- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）",
+    "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.11.84"
   },
   "history": [
+    {
+      "versionName": "0.11.83",
+      "versionCode": 157,
+      "tag": "v0.11.83",
+      "date": "2026-12-09",
+      "title": "v0.11.83 —— fix(ui): N-UI-003 R05 拖动预览同键并存 P0 崩溃修正 —— 双页预览降级 draw-phase 缩淡 (#207)",
+      "notes": [
+        "- fix(ui): N-UI-003 R05 拖动预览同键并存 P0 崩溃修正 —— 双页预览降级 draw-phase 缩淡 (#207)",
+        "- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）",
+        "- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）"
+      ],
+      "markdown": "- fix(ui): N-UI-003 R05 拖动预览同键并存 P0 崩溃修正 —— 双页预览降级 draw-phase 缩淡 (#207)\n- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）\n- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）",
+      "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.11.83"
+    },
     {
       "versionName": "0.11.82",
       "versionCode": 156,
@@ -284,20 +298,6 @@
       ],
       "markdown": "- fix(wallpaper): 应用内壁纸重构与图片壁纸扫描修复（N-WP-002） (#185)\n- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）\n- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）",
       "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.11.64"
-    },
-    {
-      "versionName": "0.11.63",
-      "versionCode": 137,
-      "tag": "v0.11.63",
-      "date": "2026-12-08",
-      "title": "v0.11.63 —— fix(wallpaper): 修复动态壁纸设置链失效与扫描通道可见性缺陷（N-WP-001） (#184)",
-      "notes": [
-        "- fix(wallpaper): 修复动态壁纸设置链失效与扫描通道可见性缺陷（N-WP-001） (#184)",
-        "- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）",
-        "- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）"
-      ],
-      "markdown": "- fix(wallpaper): 修复动态壁纸设置链失效与扫描通道可见性缺陷（N-WP-001） (#184)\n- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）\n- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）",
-      "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.11.63"
     }
   ]
 }
