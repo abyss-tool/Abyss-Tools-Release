@@ -1,21 +1,35 @@
 {
   "schema": "abyss-changelog-v1",
-  "generatedAt": "2026-12-09T19:58:58Z",
+  "generatedAt": "2026-12-09T20:13:03Z",
   "latest": {
-    "versionName": "0.11.86",
-    "versionCode": 160,
-    "tag": "v0.11.86",
+    "versionName": "0.11.87",
+    "versionCode": 161,
+    "tag": "v0.11.87",
     "date": "2026-12-09",
-    "title": "v0.11.86 —— feat(core:common): DC-020 分页动效 Token 契约 —— abyss-paging-motion-v1 编译期常量 + ElasticMath 弹性数学 (#211)",
+    "title": "v0.11.87 —— feat(app): N-UI-004 P1 分页过渡壳骨架 —— 三坐标 / Theme.Abyss.Paging / FragmentActivity 宿主 / 灰度开关 (#213)",
     "notes": [
-      "- feat(core:common): DC-020 分页动效 Token 契约 —— abyss-paging-motion-v1 编译期常量 + ElasticMath 弹性数学 (#211)",
+      "- feat(app): N-UI-004 P1 分页过渡壳骨架 —— 三坐标 / Theme.Abyss.Paging / FragmentActivity 宿主 / 灰度开关 (#213)",
       "- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）",
       "- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）"
     ],
-    "markdown": "- feat(core:common): DC-020 分页动效 Token 契约 —— abyss-paging-motion-v1 编译期常量 + ElasticMath 弹性数学 (#211)\n- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）\n- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）",
-    "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.11.86"
+    "markdown": "- feat(app): N-UI-004 P1 分页过渡壳骨架 —— 三坐标 / Theme.Abyss.Paging / FragmentActivity 宿主 / 灰度开关 (#213)\n- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）\n- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）",
+    "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.11.87"
   },
   "history": [
+    {
+      "versionName": "0.11.86",
+      "versionCode": 160,
+      "tag": "v0.11.86",
+      "date": "2026-12-09",
+      "title": "v0.11.86 —— feat(core:common): DC-020 分页动效 Token 契约 —— abyss-paging-motion-v1 编译期常量 + ElasticMath 弹性数学 (#211)",
+      "notes": [
+        "- feat(core:common): DC-020 分页动效 Token 契约 —— abyss-paging-motion-v1 编译期常量 + ElasticMath 弹性数学 (#211)",
+        "- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）",
+        "- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）"
+      ],
+      "markdown": "- feat(core:common): DC-020 分页动效 Token 契约 —— abyss-paging-motion-v1 编译期常量 + ElasticMath 弹性数学 (#211)\n- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）\n- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）",
+      "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.11.86"
+    },
     {
       "versionName": "0.11.85",
       "versionCode": 159,
@@ -284,20 +298,6 @@
       ],
       "markdown": "- fix(wallpaper): 缓存原子替换时序修复（N-WP-003 变更记录 0.2）\n- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）\n- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）",
       "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.11.67"
-    },
-    {
-      "versionName": "0.11.66",
-      "versionCode": 140,
-      "tag": "v0.11.66",
-      "date": "2026-12-08",
-      "title": "v0.11.66 —— fix(wallpaper): 补 java.io.File 导入（编译修复）",
-      "notes": [
-        "- fix(wallpaper): 补 java.io.File 导入（编译修复）",
-        "- fix(wallpaper): 壁纸包图片提取与应用内壁纸直通（N-WP-003）",
-        "- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）"
-      ],
-      "markdown": "- fix(wallpaper): 补 java.io.File 导入（编译修复）\n- fix(wallpaper): 壁纸包图片提取与应用内壁纸直通（N-WP-003）\n- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）",
-      "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.11.66"
     }
   ]
 }
