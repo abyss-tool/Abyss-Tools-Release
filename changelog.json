@@ -1,22 +1,36 @@
 {
   "schema": "abyss-changelog-v1",
-  "generatedAt": "2026-12-09T08:57:32Z",
+  "generatedAt": "2026-12-09T12:30:31Z",
   "latest": {
-    "versionName": "0.11.75",
-    "versionCode": 149,
-    "tag": "v0.11.75",
+    "versionName": "0.11.76",
+    "versionCode": 150,
+    "tag": "v0.11.76",
     "date": "2026-12-09",
-    "title": "v0.11.75 —— test(downloader): 竞态用例补 seq 护栏防旧终态快照误读（N-DL-001 §0.3 CI 增量）",
+    "title": "v0.11.76 —— feat(core): N-WP-007/N-BG-010 P0 —— 壁纸源统一裁决内核与静止诊断数据类（纯 JVM）(#197)",
     "notes": [
-      "- test(downloader): 竞态用例补 seq 护栏防旧终态快照误读（N-DL-001 §0.3 CI 增量）",
-      "- fix(downloader): verifyCompletion 终态落盘块态真值刷新（N-DL-001 §0.3 CI 增量）",
-      "- test(downloader): 修正 CoroutineContext 包路径（kotlin.coroutines，N-DL-001 §0.3 CI 增量）",
-      "- fix(downloader): 取消收尾竞态与取消异常吞没毒化根治（N-DL-001 §0.3）"
+      "- feat(core): N-WP-007/N-BG-010 P0 —— 壁纸源统一裁决内核与静止诊断数据类（纯 JVM）(#197)",
+      "- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）",
+      "- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）"
     ],
-    "markdown": "- test(downloader): 竞态用例补 seq 护栏防旧终态快照误读（N-DL-001 §0.3 CI 增量）\n- fix(downloader): verifyCompletion 终态落盘块态真值刷新（N-DL-001 §0.3 CI 增量）\n- test(downloader): 修正 CoroutineContext 包路径（kotlin.coroutines，N-DL-001 §0.3 CI 增量）\n- fix(downloader): 取消收尾竞态与取消异常吞没毒化根治（N-DL-001 §0.3）",
-    "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.11.75"
+    "markdown": "- feat(core): N-WP-007/N-BG-010 P0 —— 壁纸源统一裁决内核与静止诊断数据类（纯 JVM）(#197)\n- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）\n- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）",
+    "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.11.76"
   },
   "history": [
+    {
+      "versionName": "0.11.75",
+      "versionCode": 149,
+      "tag": "v0.11.75",
+      "date": "2026-12-09",
+      "title": "v0.11.75 —— test(downloader): 竞态用例补 seq 护栏防旧终态快照误读（N-DL-001 §0.3 CI 增量）",
+      "notes": [
+        "- test(downloader): 竞态用例补 seq 护栏防旧终态快照误读（N-DL-001 §0.3 CI 增量）",
+        "- fix(downloader): verifyCompletion 终态落盘块态真值刷新（N-DL-001 §0.3 CI 增量）",
+        "- test(downloader): 修正 CoroutineContext 包路径（kotlin.coroutines，N-DL-001 §0.3 CI 增量）",
+        "- fix(downloader): 取消收尾竞态与取消异常吞没毒化根治（N-DL-001 §0.3）"
+      ],
+      "markdown": "- test(downloader): 竞态用例补 seq 护栏防旧终态快照误读（N-DL-001 §0.3 CI 增量）\n- fix(downloader): verifyCompletion 终态落盘块态真值刷新（N-DL-001 §0.3 CI 增量）\n- test(downloader): 修正 CoroutineContext 包路径（kotlin.coroutines，N-DL-001 §0.3 CI 增量）\n- fix(downloader): 取消收尾竞态与取消异常吞没毒化根治（N-DL-001 §0.3）",
+      "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.11.75"
+    },
     {
       "versionName": "0.11.74",
       "versionCode": 148,
@@ -285,20 +299,6 @@
       ],
       "markdown": "- feat(background): N-BG-009 .mpkg 全机扫描内核 —— MediaStore 快速索引 + SAF 目录树递归双通道，去重 / 增量缓存 / abyss-mpkg-scan-v1 本地索引（7 天 TTL，零清单写入）\n- feat(ui): N-BG-009 扫描件界面与零落盘预览 —— 四态控件 / 容器徽标 / preview.gif 首帧缩略图 / project.json 摘要 / 三动作分派\n- feat(app): N-BG-009 系统关联打开 —— .mpkg ACTION_VIEW 宽 MIME 注册 + 32 字节魔数闸门 + 可取消关联开关\n- feat(ui): N-BG-009 动态背景卡新增「扫描本机壁纸包」入口（设置 → 外观 → 扫描页返回栈）",
       "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.11.56"
-    },
-    {
-      "versionName": "0.11.55",
-      "versionCode": 129,
-      "tag": "v0.11.55",
-      "date": "2026-12-07",
-      "title": "v0.11.55 —— fix(release): publish_release notes 接线修复 —— C-02 派生块落位 _main_publish 作用域 + 接线冒烟自测(#175)",
-      "notes": [
-        "- fix(release): publish_release notes 接线修复 —— C-02 派生块落位 _main_publish 作用域 + 接线冒烟自测(#175)",
-        "- fix(tools): publish_release 补 _main_publish 的 notes 参数传递 —— 修 ad8af9b2 重构漏参（NameError 阻断发布链）",
-        "- fix(background): N-BG-008 .mpkg 双形态统一识别与路由 (#173)"
-      ],
-      "markdown": "- fix(release): publish_release notes 接线修复 —— C-02 派生块落位 _main_publish 作用域 + 接线冒烟自测(#175)\n- fix(tools): publish_release 补 _main_publish 的 notes 参数传递 —— 修 ad8af9b2 重构漏参（NameError 阻断发布链）\n- fix(background): N-BG-008 .mpkg 双形态统一识别与路由 (#173)",
-      "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.11.55"
     }
   ]
 }
