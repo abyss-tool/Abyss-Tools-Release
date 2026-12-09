@@ -1,7 +1,7 @@
 {
   "schema": "abyss-patches-v1",
-  "generatedAt": "2026-12-09T13:11:44Z",
-  "latestTag": "v0.11.78",
+  "generatedAt": "2026-12-09T14:25:23Z",
+  "latestTag": "v0.11.79",
   "patches": [
     {
       "fromTag": "v0.11.57",
