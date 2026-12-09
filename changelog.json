@@ -1,21 +1,35 @@
 {
   "schema": "abyss-changelog-v1",
-  "generatedAt": "2026-12-09T20:13:03Z",
+  "generatedAt": "2026-12-09T20:31:10Z",
   "latest": {
-    "versionName": "0.11.87",
-    "versionCode": 161,
-    "tag": "v0.11.87",
+    "versionName": "0.11.88",
+    "versionCode": 162,
+    "tag": "v0.11.88",
     "date": "2026-12-09",
-    "title": "v0.11.87 —— feat(app): N-UI-004 P1 分页过渡壳骨架 —— 三坐标 / Theme.Abyss.Paging / FragmentActivity 宿主 / 灰度开关 (#213)",
+    "title": "v0.11.88 —— feat(paging): N-UI-004 P2~P4 分页过渡壳桥接层 —— 联动 / Flat Paging / 弹性 / 视觉门禁（flag 默认关） (#212)",
     "notes": [
-      "- feat(app): N-UI-004 P1 分页过渡壳骨架 —— 三坐标 / Theme.Abyss.Paging / FragmentActivity 宿主 / 灰度开关 (#213)",
+      "- feat(paging): N-UI-004 P2~P4 分页过渡壳桥接层 —— 联动 / Flat Paging / 弹性 / 视觉门禁（flag 默认关） (#212)",
       "- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）",
       "- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）"
     ],
-    "markdown": "- feat(app): N-UI-004 P1 分页过渡壳骨架 —— 三坐标 / Theme.Abyss.Paging / FragmentActivity 宿主 / 灰度开关 (#213)\n- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）\n- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）",
-    "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.11.87"
+    "markdown": "- feat(paging): N-UI-004 P2~P4 分页过渡壳桥接层 —— 联动 / Flat Paging / 弹性 / 视觉门禁（flag 默认关） (#212)\n- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）\n- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）",
+    "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.11.88"
   },
   "history": [
+    {
+      "versionName": "0.11.87",
+      "versionCode": 161,
+      "tag": "v0.11.87",
+      "date": "2026-12-09",
+      "title": "v0.11.87 —— feat(app): N-UI-004 P1 分页过渡壳骨架 —— 三坐标 / Theme.Abyss.Paging / FragmentActivity 宿主 / 灰度开关 (#213)",
+      "notes": [
+        "- feat(app): N-UI-004 P1 分页过渡壳骨架 —— 三坐标 / Theme.Abyss.Paging / FragmentActivity 宿主 / 灰度开关 (#213)",
+        "- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）",
+        "- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）"
+      ],
+      "markdown": "- feat(app): N-UI-004 P1 分页过渡壳骨架 —— 三坐标 / Theme.Abyss.Paging / FragmentActivity 宿主 / 灰度开关 (#213)\n- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）\n- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）",
+      "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.11.87"
+    },
     {
       "versionName": "0.11.86",
       "versionCode": 160,
@@ -284,20 +298,6 @@
       ],
       "markdown": "- fix(ui): 页面不透明底色遮挡背景平面修复（N-WP-003 变更记录 0.3）\n- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）\n- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）",
       "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.11.68"
-    },
-    {
-      "versionName": "0.11.67",
-      "versionCode": 141,
-      "tag": "v0.11.67",
-      "date": "2026-12-08",
-      "title": "v0.11.67 —— fix(wallpaper): 缓存原子替换时序修复（N-WP-003 变更记录 0.2）",
-      "notes": [
-        "- fix(wallpaper): 缓存原子替换时序修复（N-WP-003 变更记录 0.2）",
-        "- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）",
-        "- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）"
-      ],
-      "markdown": "- fix(wallpaper): 缓存原子替换时序修复（N-WP-003 变更记录 0.2）\n- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）\n- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）",
-      "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.11.67"
     }
   ]
 }
