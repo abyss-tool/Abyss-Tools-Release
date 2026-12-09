@@ -1,21 +1,35 @@
 {
   "schema": "abyss-changelog-v1",
-  "generatedAt": "2026-12-09T16:38:22Z",
+  "generatedAt": "2026-12-09T17:55:05Z",
   "latest": {
-    "versionName": "0.11.82",
-    "versionCode": 156,
-    "tag": "v0.11.82",
+    "versionName": "0.11.83",
+    "versionCode": 157,
+    "tag": "v0.11.83",
     "date": "2026-12-09",
-    "title": "v0.11.82 —— feat(ui): N-UI-003 首页与底部导航交互改造 —— 四段信息架构与拖动停哪落哪 (#206)",
+    "title": "v0.11.83 —— fix(ui): N-UI-003 R05 拖动预览同键并存 P0 崩溃修正 —— 双页预览降级 draw-phase 缩淡 (#207)",
     "notes": [
-      "- feat(ui): N-UI-003 首页与底部导航交互改造 —— 四段信息架构与拖动停哪落哪 (#206)",
+      "- fix(ui): N-UI-003 R05 拖动预览同键并存 P0 崩溃修正 —— 双页预览降级 draw-phase 缩淡 (#207)",
       "- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）",
       "- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）"
     ],
-    "markdown": "- feat(ui): N-UI-003 首页与底部导航交互改造 —— 四段信息架构与拖动停哪落哪 (#206)\n- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）\n- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）",
-    "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.11.82"
+    "markdown": "- fix(ui): N-UI-003 R05 拖动预览同键并存 P0 崩溃修正 —— 双页预览降级 draw-phase 缩淡 (#207)\n- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）\n- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）",
+    "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.11.83"
   },
   "history": [
+    {
+      "versionName": "0.11.82",
+      "versionCode": 156,
+      "tag": "v0.11.82",
+      "date": "2026-12-09",
+      "title": "v0.11.82 —— feat(ui): N-UI-003 首页与底部导航交互改造 —— 四段信息架构与拖动停哪落哪 (#206)",
+      "notes": [
+        "- feat(ui): N-UI-003 首页与底部导航交互改造 —— 四段信息架构与拖动停哪落哪 (#206)",
+        "- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）",
+        "- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）"
+      ],
+      "markdown": "- feat(ui): N-UI-003 首页与底部导航交互改造 —— 四段信息架构与拖动停哪落哪 (#206)\n- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）\n- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）",
+      "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.11.82"
+    },
     {
       "versionName": "0.11.81",
       "versionCode": 155,
@@ -284,20 +298,6 @@
       ],
       "markdown": "- fix(wallpaper): 修复动态壁纸设置链失效与扫描通道可见性缺陷（N-WP-001） (#184)\n- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）\n- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）",
       "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.11.63"
-    },
-    {
-      "versionName": "0.11.62",
-      "versionCode": 136,
-      "tag": "v0.11.62",
-      "date": "2026-12-07",
-      "title": "v0.11.62 —— test(ui): M3E U4 收口 —— EffectBadge 四态语义 golden（Robolectric）+ 规格文档增量修订 (#183)",
-      "notes": [
-        "- test(ui): M3E U4 收口 —— EffectBadge 四态语义 golden（Robolectric）+ 规格文档增量修订 (#183)",
-        "- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）",
-        "- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）"
-      ],
-      "markdown": "- test(ui): M3E U4 收口 —— EffectBadge 四态语义 golden（Robolectric）+ 规格文档增量修订 (#183)\n- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）\n- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）",
-      "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.11.62"
     }
   ]
 }
