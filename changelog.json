@@ -1,21 +1,35 @@
 {
   "schema": "abyss-changelog-v1",
-  "generatedAt": "2026-12-09T19:23:48Z",
+  "generatedAt": "2026-12-09T19:31:16Z",
   "latest": {
-    "versionName": "0.11.84",
-    "versionCode": 158,
-    "tag": "v0.11.84",
+    "versionName": "0.11.85",
+    "versionCode": 159,
+    "tag": "v0.11.85",
     "date": "2026-12-09",
-    "title": "v0.11.84 —— docs(specs): ADR-018 分页过渡壳与终态回归 —— 过渡窗口 / 退出判据 / 终态回归 T-A (#209)",
+    "title": "v0.11.85 —— docs(specs): N-UI-004 + DC-020 分页过渡壳套件补齐 —— 组件契约 / 动效 token 单一事实源 (#210)",
     "notes": [
-      "- docs(specs): ADR-018 分页过渡壳与终态回归 —— 过渡窗口 / 退出判据 / 终态回归 T-A (#209)",
+      "- docs(specs): N-UI-004 + DC-020 分页过渡壳套件补齐 —— 组件契约 / 动效 token 单一事实源 (#210)",
       "- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）",
       "- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）"
     ],
-    "markdown": "- docs(specs): ADR-018 分页过渡壳与终态回归 —— 过渡窗口 / 退出判据 / 终态回归 T-A (#209)\n- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）\n- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）",
-    "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.11.84"
+    "markdown": "- docs(specs): N-UI-004 + DC-020 分页过渡壳套件补齐 —— 组件契约 / 动效 token 单一事实源 (#210)\n- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）\n- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）",
+    "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.11.85"
   },
   "history": [
+    {
+      "versionName": "0.11.84",
+      "versionCode": 158,
+      "tag": "v0.11.84",
+      "date": "2026-12-09",
+      "title": "v0.11.84 —— docs(specs): ADR-018 分页过渡壳与终态回归 —— 过渡窗口 / 退出判据 / 终态回归 T-A (#209)",
+      "notes": [
+        "- docs(specs): ADR-018 分页过渡壳与终态回归 —— 过渡窗口 / 退出判据 / 终态回归 T-A (#209)",
+        "- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）",
+        "- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）"
+      ],
+      "markdown": "- docs(specs): ADR-018 分页过渡壳与终态回归 —— 过渡窗口 / 退出判据 / 终态回归 T-A (#209)\n- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）\n- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）",
+      "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.11.84"
+    },
     {
       "versionName": "0.11.83",
       "versionCode": 157,
@@ -284,20 +298,6 @@
       ],
       "markdown": "- fix(ui): M3E U2③ 缺陷收口 —— NavigationSuiteScaffold 容器透明化，中/宽屏背景平面恢复可见 (#186)\n- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）\n- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）",
       "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.11.65"
-    },
-    {
-      "versionName": "0.11.64",
-      "versionCode": 138,
-      "tag": "v0.11.64",
-      "date": "2026-12-08",
-      "title": "v0.11.64 —— fix(wallpaper): 应用内壁纸重构与图片壁纸扫描修复（N-WP-002） (#185)",
-      "notes": [
-        "- fix(wallpaper): 应用内壁纸重构与图片壁纸扫描修复（N-WP-002） (#185)",
-        "- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）",
-        "- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）"
-      ],
-      "markdown": "- fix(wallpaper): 应用内壁纸重构与图片壁纸扫描修复（N-WP-002） (#185)\n- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）\n- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）",
-      "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.11.64"
     }
   ]
 }
