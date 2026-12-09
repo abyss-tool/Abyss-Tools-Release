@@ -1,28 +1,28 @@
 {
   "schema": "abyss-version-v1",
-  "versionName": "0.11.78",
-  "versionCode": 152,
-  "tag": "v0.11.78",
-  "publishedAt": "2026-12-09T13:11:44Z",
+  "versionName": "0.11.79",
+  "versionCode": 153,
+  "tag": "v0.11.79",
+  "publishedAt": "2026-12-09T14:25:23Z",
   "channel": "stable",
-  "notes": "- feat(wallpaper): N-WP-007 P2a —— 画质根治点接线与壁纸变换纯函数内核 (#199)\n- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）\n- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）",
+  "notes": "- test(wallpaper): P4 CI 修复 —— FALLBACK 比例断言算式纠正（aspect×20≈9） (#204)\n- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）\n- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）",
   "download": {
-    "url": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/download/v0.11.78/abyss-tools-v0.11.78.apk",
-    "sizeBytes": 18126363,
-    "sha256": "e7b597bbe6934d618101273fb9fb7173fa83a6db3d383f17a04ee762bc8f4f9c",
+    "url": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/download/v0.11.79/abyss-tools-v0.11.79.apk",
+    "sizeBytes": 18159131,
+    "sha256": "066ff082dbbff50c00e3a0d536d4ee428d0c897d27c0eec0d8ea2bade4a30d09",
     "chunkSize": 2097152,
     "chunkSha256s": [
-      "7025377005930e70f231ddf45f7afa1b9826c5abfd47231c45c21417e799d479",
-      "540f8b97f712712fb858a90b2e39654909e289f3cef7bc3540f96eea81a4df46",
-      "c4896999ceb0dd980daeb1f26625180f4f9ba1444fa13163921e4fb2f0f14c3c",
-      "c0460986a3bcd6ee5687467ea30cf0fe47a24f490add15f22bbd4b6d12d55004",
-      "0a8f4c5d9141120857f589b6fdaf0f094ca49de492edfff65aea571b31804d74",
-      "ec5fd77aea9467956a9028e6ef1f90331906be20b2460bc8bf95a4356a049f48",
-      "db947ff426651a471e7ffd5eb64da208b7fc7496963320f730f10a7b51778094",
-      "f3e3ab9fec8149bb0021c3810134c7459bb5fd1b8ca574c35da7bd21b46e2e59",
-      "f7df47af1a5c80ac58427783c5061e1498e08cfdac35636fbb257df5f44bb6c9"
+      "6c3dd64af65f7ba494a6f40f09f6794418ca3833624df70d615c05b89f122073",
+      "b7b0e0093e89a8a7fd40783ce3a0041a083e4c0fe5ec25941a0e98c1a0f072ab",
+      "c5bbca1152c147144dd5615fe33b97c16bc44d0524ef92f91a010c3f9493bc7b",
+      "4c6adaa98585fb229284bba0f5147d05e1bef97bded221c84345609d849c5cfe",
+      "12d2c122a87e9b35844b6460f4fec099ca3fa365e0f5d4a0f9a5a4def91a0d58",
+      "2318e113117d0d9d6b97a04f496ded2dffca363f62e6a20aa9b62fd10f6968a9",
+      "d103804eb6fa5f99ca39c2b15f190f8384583647af4b96960fc9b3646a047ae1",
+      "765c02f22a5119fee276efa742e7639a8ddbe0437dab699657fafd0f1132a1cb",
+      "87e7766b8e973cf502135b28fe4324d73185a31b7f9129f3cd36a3c2145c9f86"
     ]
   },
   "patch": null,
-  "commitSha": "63e81a607f0efe73b30469edb2a67888684250bd"
+  "commitSha": "3f888ff0b9be69592729a338173d1fcf69b7c816"
 }
