@@ -1,21 +1,35 @@
 {
   "schema": "abyss-changelog-v1",
-  "generatedAt": "2026-12-10T06:39:41Z",
+  "generatedAt": "2026-12-10T07:06:37Z",
   "latest": {
-    "versionName": "0.12.0",
-    "versionCode": 169,
-    "tag": "v0.12.0",
+    "versionName": "0.12.1",
+    "versionCode": 170,
+    "tag": "v0.12.1",
     "date": "2026-12-10",
-    "title": "v0.12.0 —— feat(wallpaper): N-WP-008 M0 系统壁纸桥 —— T0 透传 + T1 语义色 + 降级链（bridge_enabled 默认关） (#220)",
+    "title": "v0.12.1 —— feat(glass): N-UI-007 液态玻璃光向统一 —— Canvas 轮廓光带 225° 对齐 + 降级档受光补齐 (#222)",
     "notes": [
+      "- feat(glass): N-UI-007 液态玻璃光向统一 —— Canvas 轮廓光带 225° 对齐 + 降级档受光补齐 (#222)",
       "- feat(wallpaper): N-WP-008 M0 系统壁纸桥 —— T0 透传 + T1 语义色 + 降级链（bridge_enabled 默认关） (#220)",
-      "- 本版未附 docs/release-notes/v0.12.0.md 详细说明 —— 变更明细见主仓提交历史与 CHANGELOG",
-      "- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）"
+      "- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）"
     ],
-    "markdown": "- feat(wallpaper): N-WP-008 M0 系统壁纸桥 —— T0 透传 + T1 语义色 + 降级链（bridge_enabled 默认关） (#220)\n- 本版未附 docs/release-notes/v0.12.0.md 详细说明 —— 变更明细见主仓提交历史与 CHANGELOG\n- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）",
-    "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.12.0"
+    "markdown": "- feat(glass): N-UI-007 液态玻璃光向统一 —— Canvas 轮廓光带 225° 对齐 + 降级档受光补齐 (#222)\n- feat(wallpaper): N-WP-008 M0 系统壁纸桥 —— T0 透传 + T1 语义色 + 降级链（bridge_enabled 默认关） (#220)\n- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）",
+    "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.12.1"
   },
   "history": [
+    {
+      "versionName": "0.12.0",
+      "versionCode": 169,
+      "tag": "v0.12.0",
+      "date": "2026-12-10",
+      "title": "v0.12.0 —— feat(wallpaper): N-WP-008 M0 系统壁纸桥 —— T0 透传 + T1 语义色 + 降级链（bridge_enabled 默认关） (#220)",
+      "notes": [
+        "- feat(wallpaper): N-WP-008 M0 系统壁纸桥 —— T0 透传 + T1 语义色 + 降级链（bridge_enabled 默认关） (#220)",
+        "- 本版未附 docs/release-notes/v0.12.0.md 详细说明 —— 变更明细见主仓提交历史与 CHANGELOG",
+        "- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）"
+      ],
+      "markdown": "- feat(wallpaper): N-WP-008 M0 系统壁纸桥 —— T0 透传 + T1 语义色 + 降级链（bridge_enabled 默认关） (#220)\n- 本版未附 docs/release-notes/v0.12.0.md 详细说明 —— 变更明细见主仓提交历史与 CHANGELOG\n- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）",
+      "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.12.0"
+    },
     {
       "versionName": "0.11.94",
       "versionCode": 168,
@@ -281,21 +295,6 @@
       ],
       "markdown": "- feat(core): N-WP-007/N-BG-010 P0 —— 壁纸源统一裁决内核与静止诊断数据类（纯 JVM）(#197)\n- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）\n- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）",
       "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.11.76"
-    },
-    {
-      "versionName": "0.11.75",
-      "versionCode": 149,
-      "tag": "v0.11.75",
-      "date": "2026-12-09",
-      "title": "v0.11.75 —— test(downloader): 竞态用例补 seq 护栏防旧终态快照误读（N-DL-001 §0.3 CI 增量）",
-      "notes": [
-        "- test(downloader): 竞态用例补 seq 护栏防旧终态快照误读（N-DL-001 §0.3 CI 增量）",
-        "- fix(downloader): verifyCompletion 终态落盘块态真值刷新（N-DL-001 §0.3 CI 增量）",
-        "- test(downloader): 修正 CoroutineContext 包路径（kotlin.coroutines，N-DL-001 §0.3 CI 增量）",
-        "- fix(downloader): 取消收尾竞态与取消异常吞没毒化根治（N-DL-001 §0.3）"
-      ],
-      "markdown": "- test(downloader): 竞态用例补 seq 护栏防旧终态快照误读（N-DL-001 §0.3 CI 增量）\n- fix(downloader): verifyCompletion 终态落盘块态真值刷新（N-DL-001 §0.3 CI 增量）\n- test(downloader): 修正 CoroutineContext 包路径（kotlin.coroutines，N-DL-001 §0.3 CI 增量）\n- fix(downloader): 取消收尾竞态与取消异常吞没毒化根治（N-DL-001 §0.3）",
-      "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.11.75"
     }
   ]
 }
