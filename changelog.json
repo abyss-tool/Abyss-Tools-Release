@@ -1,21 +1,35 @@
 {
   "schema": "abyss-changelog-v1",
-  "generatedAt": "2026-12-10T22:14:25Z",
+  "generatedAt": "2026-12-10T23:29:21Z",
   "latest": {
-    "versionName": "0.12.13",
-    "versionCode": 182,
-    "tag": "v0.12.13",
+    "versionName": "0.12.14",
+    "versionCode": 183,
+    "tag": "v0.12.14",
     "date": "2026-12-10",
-    "title": "v0.12.13 —— feat(ui): 六种换页动效自主选择与底栏拖动跟手 + 壁纸分区重组自定义壁纸（N-ANIM-003 / N-WP-009） (#234)",
+    "title": "v0.12.14 —— fix(ui): 恢复系统壁纸桥按钮并删除自定义壁纸 + 修复换页动效无法触发（N-WP-009 回滚 / N-ANIM-003） (#235)",
     "notes": [
-      "- feat(ui): 六种换页动效自主选择与底栏拖动跟手 + 壁纸分区重组自定义壁纸（N-ANIM-003 / N-WP-009） (#234)",
+      "- fix(ui): 恢复系统壁纸桥按钮并删除自定义壁纸 + 修复换页动效无法触发（N-WP-009 回滚 / N-ANIM-003） (#235)",
       "- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）",
       "- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）"
     ],
-    "markdown": "- feat(ui): 六种换页动效自主选择与底栏拖动跟手 + 壁纸分区重组自定义壁纸（N-ANIM-003 / N-WP-009） (#234)\n- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）\n- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）",
-    "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.12.13"
+    "markdown": "- fix(ui): 恢复系统壁纸桥按钮并删除自定义壁纸 + 修复换页动效无法触发（N-WP-009 回滚 / N-ANIM-003） (#235)\n- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）\n- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）",
+    "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.12.14"
   },
   "history": [
+    {
+      "versionName": "0.12.13",
+      "versionCode": 182,
+      "tag": "v0.12.13",
+      "date": "2026-12-10",
+      "title": "v0.12.13 —— feat(ui): 六种换页动效自主选择与底栏拖动跟手 + 壁纸分区重组自定义壁纸（N-ANIM-003 / N-WP-009） (#234)",
+      "notes": [
+        "- feat(ui): 六种换页动效自主选择与底栏拖动跟手 + 壁纸分区重组自定义壁纸（N-ANIM-003 / N-WP-009） (#234)",
+        "- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）",
+        "- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）"
+      ],
+      "markdown": "- feat(ui): 六种换页动效自主选择与底栏拖动跟手 + 壁纸分区重组自定义壁纸（N-ANIM-003 / N-WP-009） (#234)\n- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）\n- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）",
+      "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.12.13"
+    },
     {
       "versionName": "0.12.12",
       "versionCode": 181,
@@ -281,20 +295,6 @@
       ],
       "markdown": "- docs(specs): SPEC-INDEX 套件行与 N-UI-004 状态行同步 —— 分页过渡壳实施收口 (#215)\n- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）\n- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）",
       "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.11.89"
-    },
-    {
-      "versionName": "0.11.88",
-      "versionCode": 162,
-      "tag": "v0.11.88",
-      "date": "2026-12-09",
-      "title": "v0.11.88 —— feat(paging): N-UI-004 P2~P4 分页过渡壳桥接层 —— 联动 / Flat Paging / 弹性 / 视觉门禁（flag 默认关） (#212)",
-      "notes": [
-        "- feat(paging): N-UI-004 P2~P4 分页过渡壳桥接层 —— 联动 / Flat Paging / 弹性 / 视觉门禁（flag 默认关） (#212)",
-        "- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）",
-        "- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）"
-      ],
-      "markdown": "- feat(paging): N-UI-004 P2~P4 分页过渡壳桥接层 —— 联动 / Flat Paging / 弹性 / 视觉门禁（flag 默认关） (#212)\n- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）\n- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）",
-      "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.11.88"
     }
   ]
 }
