@@ -1,21 +1,35 @@
 {
   "schema": "abyss-changelog-v1",
-  "generatedAt": "2026-12-10T18:41:08Z",
+  "generatedAt": "2026-12-10T19:31:34Z",
   "latest": {
-    "versionName": "0.12.11",
-    "versionCode": 180,
-    "tag": "v0.12.11",
+    "versionName": "0.12.12",
+    "versionCode": 181,
+    "tag": "v0.12.12",
     "date": "2026-12-10",
-    "title": "v0.12.11 —— fix(wallpaper-bridge): 透传直出与拖动重影根治 —— 零纱罩/玻璃采样让位/二级界面桥生效/窗口幂等收口 (#232)",
+    "title": "v0.12.12 —— fix(wallpaper-bridge): 透传窗口 format 同步 + 根 Box 显式清屏 —— 切页遮挡/拖影叠加/滑后台自愈根治 (#233)",
     "notes": [
-      "- fix(wallpaper-bridge): 透传直出与拖动重影根治 —— 零纱罩/玻璃采样让位/二级界面桥生效/窗口幂等收口 (#232)",
+      "- fix(wallpaper-bridge): 透传窗口 format 同步 + 根 Box 显式清屏 —— 切页遮挡/拖影叠加/滑后台自愈根治 (#233)",
       "- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）",
       "- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）"
     ],
-    "markdown": "- fix(wallpaper-bridge): 透传直出与拖动重影根治 —— 零纱罩/玻璃采样让位/二级界面桥生效/窗口幂等收口 (#232)\n- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）\n- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）",
-    "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.12.11"
+    "markdown": "- fix(wallpaper-bridge): 透传窗口 format 同步 + 根 Box 显式清屏 —— 切页遮挡/拖影叠加/滑后台自愈根治 (#233)\n- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）\n- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）",
+    "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.12.12"
   },
   "history": [
+    {
+      "versionName": "0.12.11",
+      "versionCode": 180,
+      "tag": "v0.12.11",
+      "date": "2026-12-10",
+      "title": "v0.12.11 —— fix(wallpaper-bridge): 透传直出与拖动重影根治 —— 零纱罩/玻璃采样让位/二级界面桥生效/窗口幂等收口 (#232)",
+      "notes": [
+        "- fix(wallpaper-bridge): 透传直出与拖动重影根治 —— 零纱罩/玻璃采样让位/二级界面桥生效/窗口幂等收口 (#232)",
+        "- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）",
+        "- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）"
+      ],
+      "markdown": "- fix(wallpaper-bridge): 透传直出与拖动重影根治 —— 零纱罩/玻璃采样让位/二级界面桥生效/窗口幂等收口 (#232)\n- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）\n- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）",
+      "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.12.11"
+    },
     {
       "versionName": "0.12.10",
       "versionCode": 179,
@@ -281,20 +295,6 @@
       ],
       "markdown": "- feat(app): N-UI-004 P1 分页过渡壳骨架 —— 三坐标 / Theme.Abyss.Paging / FragmentActivity 宿主 / 灰度开关 (#213)\n- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）\n- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）",
       "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.11.87"
-    },
-    {
-      "versionName": "0.11.86",
-      "versionCode": 160,
-      "tag": "v0.11.86",
-      "date": "2026-12-09",
-      "title": "v0.11.86 —— feat(core:common): DC-020 分页动效 Token 契约 —— abyss-paging-motion-v1 编译期常量 + ElasticMath 弹性数学 (#211)",
-      "notes": [
-        "- feat(core:common): DC-020 分页动效 Token 契约 —— abyss-paging-motion-v1 编译期常量 + ElasticMath 弹性数学 (#211)",
-        "- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）",
-        "- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）"
-      ],
-      "markdown": "- feat(core:common): DC-020 分页动效 Token 契约 —— abyss-paging-motion-v1 编译期常量 + ElasticMath 弹性数学 (#211)\n- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）\n- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）",
-      "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.11.86"
     }
   ]
 }
