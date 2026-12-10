@@ -1,21 +1,35 @@
 {
   "schema": "abyss-changelog-v1",
-  "generatedAt": "2026-12-10T06:08:51Z",
+  "generatedAt": "2026-12-10T06:39:41Z",
   "latest": {
-    "versionName": "0.11.94",
-    "versionCode": 168,
-    "tag": "v0.11.94",
+    "versionName": "0.12.0",
+    "versionCode": 169,
+    "tag": "v0.12.0",
     "date": "2026-12-10",
-    "title": "v0.11.94 —— feat(glass): N-UI-006 液态玻璃光学升级 —— 透镜凸起 depthEffect + 方向性镜面高光 + FROSTED 色散解冻（AGSL 33+，低版本降级链不变） (#221)",
+    "title": "v0.12.0 —— feat(wallpaper): N-WP-008 M0 系统壁纸桥 —— T0 透传 + T1 语义色 + 降级链（bridge_enabled 默认关） (#220)",
     "notes": [
-      "- feat(glass): N-UI-006 液态玻璃光学升级 —— 透镜凸起 depthEffect + 方向性镜面高光 + FROSTED 色散解冻（AGSL 33+，低版本降级链不变） (#221)",
-      "- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）",
+      "- feat(wallpaper): N-WP-008 M0 系统壁纸桥 —— T0 透传 + T1 语义色 + 降级链（bridge_enabled 默认关） (#220)",
+      "- 本版未附 docs/release-notes/v0.12.0.md 详细说明 —— 变更明细见主仓提交历史与 CHANGELOG",
       "- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）"
     ],
-    "markdown": "- feat(glass): N-UI-006 液态玻璃光学升级 —— 透镜凸起 depthEffect + 方向性镜面高光 + FROSTED 色散解冻（AGSL 33+，低版本降级链不变） (#221)\n- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）\n- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）",
-    "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.11.94"
+    "markdown": "- feat(wallpaper): N-WP-008 M0 系统壁纸桥 —— T0 透传 + T1 语义色 + 降级链（bridge_enabled 默认关） (#220)\n- 本版未附 docs/release-notes/v0.12.0.md 详细说明 —— 变更明细见主仓提交历史与 CHANGELOG\n- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）",
+    "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.12.0"
   },
   "history": [
+    {
+      "versionName": "0.11.94",
+      "versionCode": 168,
+      "tag": "v0.11.94",
+      "date": "2026-12-10",
+      "title": "v0.11.94 —— feat(glass): N-UI-006 液态玻璃光学升级 —— 透镜凸起 depthEffect + 方向性镜面高光 + FROSTED 色散解冻（AGSL 33+，低版本降级链不变） (#221)",
+      "notes": [
+        "- feat(glass): N-UI-006 液态玻璃光学升级 —— 透镜凸起 depthEffect + 方向性镜面高光 + FROSTED 色散解冻（AGSL 33+，低版本降级链不变） (#221)",
+        "- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）",
+        "- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）"
+      ],
+      "markdown": "- feat(glass): N-UI-006 液态玻璃光学升级 —— 透镜凸起 depthEffect + 方向性镜面高光 + FROSTED 色散解冻（AGSL 33+，低版本降级链不变） (#221)\n- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）\n- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）",
+      "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.11.94"
+    },
     {
       "versionName": "0.11.93",
       "versionCode": 167,
@@ -282,20 +296,6 @@
       ],
       "markdown": "- test(downloader): 竞态用例补 seq 护栏防旧终态快照误读（N-DL-001 §0.3 CI 增量）\n- fix(downloader): verifyCompletion 终态落盘块态真值刷新（N-DL-001 §0.3 CI 增量）\n- test(downloader): 修正 CoroutineContext 包路径（kotlin.coroutines，N-DL-001 §0.3 CI 增量）\n- fix(downloader): 取消收尾竞态与取消异常吞没毒化根治（N-DL-001 §0.3）",
       "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.11.75"
-    },
-    {
-      "versionName": "0.11.74",
-      "versionCode": 148,
-      "tag": "v0.11.74",
-      "date": "2026-12-09",
-      "title": "v0.11.74 —— test(appearance): 渲染键用例只动绘制期参数（N-WP-006 CI 增量）",
-      "notes": [
-        "- test(appearance): 渲染键用例只动绘制期参数（N-WP-006 CI 增量）",
-        "- fix(wallpaper): 壁纸观感对齐桌面级全彩与转场闪屏根治（N-WP-006）",
-        "- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）"
-      ],
-      "markdown": "- test(appearance): 渲染键用例只动绘制期参数（N-WP-006 CI 增量）\n- fix(wallpaper): 壁纸观感对齐桌面级全彩与转场闪屏根治（N-WP-006）\n- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）",
-      "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.11.74"
     }
   ]
 }
