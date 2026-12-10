@@ -1,8 +1,48 @@
 {
   "schema": "abyss-patches-v1",
-  "generatedAt": "2026-12-10T17:27:10Z",
-  "latestTag": "v0.12.9",
+  "generatedAt": "2026-12-10T17:53:23Z",
+  "latestTag": "v0.12.10",
   "patches": [
+    {
+      "fromTag": "v0.12.9",
+      "toTag": "v0.12.10",
+      "url": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/download/v0.12.10/abyss-v0.12.9-to-v0.12.10.vcdiff",
+      "sizeBytes": 4251531,
+      "sha256": "780edc2d8ea228d01c37e45af606888e90e20098609e16ffc891cf649da8245f",
+      "baseSha256": "d5f400334c545509fa0b2dfd96706f97dd8c312eece7087249578a09464d9930",
+      "targetSha256": "f73bce7dbd256bab54fc7cb0af26c609195fe8444298c7db037ad0a119e752a8",
+      "compression": "xdelta3-lzma"
+    },
+    {
+      "fromTag": "v0.12.8",
+      "toTag": "v0.12.10",
+      "url": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/download/v0.12.10/abyss-v0.12.8-to-v0.12.10.vcdiff",
+      "sizeBytes": 4254662,
+      "sha256": "01c249063324817e133b2d703a91a557959d75118643d3df39648ce83b385b07",
+      "baseSha256": "4a8c7875695dc4d422dc1494fef8ac13e6581e1406f0ce8c7d50e0022acb5279",
+      "targetSha256": "f73bce7dbd256bab54fc7cb0af26c609195fe8444298c7db037ad0a119e752a8",
+      "compression": "xdelta3-lzma"
+    },
+    {
+      "fromTag": "v0.12.7",
+      "toTag": "v0.12.10",
+      "url": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/download/v0.12.10/abyss-v0.12.7-to-v0.12.10.vcdiff",
+      "sizeBytes": 4254973,
+      "sha256": "83e09fc8c2ed5793261c9b810f76ebacdd1ee5a2f40ee36520cbb54a0927ab7f",
+      "baseSha256": "b044b0d13636aa6bdea1a15a061b4676f88ae598e64529831846dfe36c782500",
+      "targetSha256": "f73bce7dbd256bab54fc7cb0af26c609195fe8444298c7db037ad0a119e752a8",
+      "compression": "xdelta3-lzma"
+    },
+    {
+      "fromTag": "v0.12.6",
+      "toTag": "v0.12.10",
+      "url": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/download/v0.12.10/abyss-v0.12.6-to-v0.12.10.vcdiff",
+      "sizeBytes": 4255061,
+      "sha256": "ed24d5d1fac04e5704768c4c9d8dd3fa63add4545cd2c03c7a1c2bc7bc710db1",
+      "baseSha256": "e62e3ca0729aa3715be1854df1fc25891f1dde0191dae6c4388daf01623f7685",
+      "targetSha256": "f73bce7dbd256bab54fc7cb0af26c609195fe8444298c7db037ad0a119e752a8",
+      "compression": "xdelta3-lzma"
+    },
     {
       "fromTag": "v0.12.8",
       "toTag": "v0.12.9",
@@ -536,43 +576,43 @@
   ],
   "aggregates": [
     {
+      "fromTag": "v0.12.9",
+      "toTag": "v0.12.10",
+      "url": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/download/v0.12.10/abyss-v0.12.9-to-v0.12.10.vcdiff",
+      "sizeBytes": 4251531,
+      "sha256": "780edc2d8ea228d01c37e45af606888e90e20098609e16ffc891cf649da8245f",
+      "baseSha256": "d5f400334c545509fa0b2dfd96706f97dd8c312eece7087249578a09464d9930",
+      "targetSha256": "f73bce7dbd256bab54fc7cb0af26c609195fe8444298c7db037ad0a119e752a8",
+      "compression": "xdelta3-lzma"
+    },
+    {
       "fromTag": "v0.12.8",
-      "toTag": "v0.12.9",
-      "url": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/download/v0.12.9/abyss-v0.12.8-to-v0.12.9.vcdiff",
-      "sizeBytes": 4236421,
-      "sha256": "8f04334d190ed72330f6bd02d84be4feddc2ab700b0ff3d0fbf48645c9e24af2",
+      "toTag": "v0.12.10",
+      "url": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/download/v0.12.10/abyss-v0.12.8-to-v0.12.10.vcdiff",
+      "sizeBytes": 4254662,
+      "sha256": "01c249063324817e133b2d703a91a557959d75118643d3df39648ce83b385b07",
       "baseSha256": "4a8c7875695dc4d422dc1494fef8ac13e6581e1406f0ce8c7d50e0022acb5279",
-      "targetSha256": "d5f400334c545509fa0b2dfd96706f97dd8c312eece7087249578a09464d9930",
+      "targetSha256": "f73bce7dbd256bab54fc7cb0af26c609195fe8444298c7db037ad0a119e752a8",
       "compression": "xdelta3-lzma"
     },
     {
       "fromTag": "v0.12.7",
-      "toTag": "v0.12.9",
-      "url": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/download/v0.12.9/abyss-v0.12.7-to-v0.12.9.vcdiff",
-      "sizeBytes": 4254297,
-      "sha256": "3e48d061fa4c5d4194c6ba7c704fac048fec27d5ccff8faa8da6ac9ce1018ba4",
+      "toTag": "v0.12.10",
+      "url": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/download/v0.12.10/abyss-v0.12.7-to-v0.12.10.vcdiff",
+      "sizeBytes": 4254973,
+      "sha256": "83e09fc8c2ed5793261c9b810f76ebacdd1ee5a2f40ee36520cbb54a0927ab7f",
       "baseSha256": "b044b0d13636aa6bdea1a15a061b4676f88ae598e64529831846dfe36c782500",
-      "targetSha256": "d5f400334c545509fa0b2dfd96706f97dd8c312eece7087249578a09464d9930",
+      "targetSha256": "f73bce7dbd256bab54fc7cb0af26c609195fe8444298c7db037ad0a119e752a8",
       "compression": "xdelta3-lzma"
     },
     {
       "fromTag": "v0.12.6",
-      "toTag": "v0.12.9",
-      "url": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/download/v0.12.9/abyss-v0.12.6-to-v0.12.9.vcdiff",
-      "sizeBytes": 4252432,
-      "sha256": "1570b3865c2fe085f54078a4b40f76cf70885cd1968015f5d444655ee5f3dc23",
+      "toTag": "v0.12.10",
+      "url": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/download/v0.12.10/abyss-v0.12.6-to-v0.12.10.vcdiff",
+      "sizeBytes": 4255061,
+      "sha256": "ed24d5d1fac04e5704768c4c9d8dd3fa63add4545cd2c03c7a1c2bc7bc710db1",
       "baseSha256": "e62e3ca0729aa3715be1854df1fc25891f1dde0191dae6c4388daf01623f7685",
-      "targetSha256": "d5f400334c545509fa0b2dfd96706f97dd8c312eece7087249578a09464d9930",
-      "compression": "xdelta3-lzma"
-    },
-    {
-      "fromTag": "v0.12.5",
-      "toTag": "v0.12.9",
-      "url": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/download/v0.12.9/abyss-v0.12.5-to-v0.12.9.vcdiff",
-      "sizeBytes": 4260141,
-      "sha256": "077ef10009d99f1c0329a9d54a6138eba7f56409d0509a4b21c3094f97dbfbfa",
-      "baseSha256": "a1bd8e0ef8381e8fc3824c3e2a001cd950111a435f46a5d750e0025c864cb702",
-      "targetSha256": "d5f400334c545509fa0b2dfd96706f97dd8c312eece7087249578a09464d9930",
+      "targetSha256": "f73bce7dbd256bab54fc7cb0af26c609195fe8444298c7db037ad0a119e752a8",
       "compression": "xdelta3-lzma"
     }
   ]
