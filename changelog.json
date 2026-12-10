@@ -1,21 +1,35 @@
 {
   "schema": "abyss-changelog-v1",
-  "generatedAt": "2026-12-09T23:57:56Z",
+  "generatedAt": "2026-12-10T00:12:22Z",
   "latest": {
-    "versionName": "0.11.90",
-    "versionCode": 164,
-    "tag": "v0.11.90",
-    "date": "2026-12-09",
-    "title": "v0.11.90 —— docs(release-notes): 回填 #116 历史缺口 —— 50 版发布说明补录（v0.7.5–v0.11.22） (#216)",
+    "versionName": "0.11.91",
+    "versionCode": 165,
+    "tag": "v0.11.91",
+    "date": "2026-12-10",
+    "title": "v0.11.91 —— docs(specs): N-WP-008 v2.1 系统壁纸层映射落库 —— §6.2 Snapshot 输出 / T3 诊断附录统一 / ADR-019 改号 (#217)",
     "notes": [
-      "- docs(release-notes): 回填 #116 历史缺口 —— 50 版发布说明补录（v0.7.5–v0.11.22） (#216)",
+      "- docs(specs): N-WP-008 v2.1 系统壁纸层映射落库 —— §6.2 Snapshot 输出 / T3 诊断附录统一 / ADR-019 改号 (#217)",
       "- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）",
       "- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）"
     ],
-    "markdown": "- docs(release-notes): 回填 #116 历史缺口 —— 50 版发布说明补录（v0.7.5–v0.11.22） (#216)\n- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）\n- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）",
-    "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.11.90"
+    "markdown": "- docs(specs): N-WP-008 v2.1 系统壁纸层映射落库 —— §6.2 Snapshot 输出 / T3 诊断附录统一 / ADR-019 改号 (#217)\n- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）\n- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）",
+    "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.11.91"
   },
   "history": [
+    {
+      "versionName": "0.11.90",
+      "versionCode": 164,
+      "tag": "v0.11.90",
+      "date": "2026-12-09",
+      "title": "v0.11.90 —— docs(release-notes): 回填 #116 历史缺口 —— 50 版发布说明补录（v0.7.5–v0.11.22） (#216)",
+      "notes": [
+        "- docs(release-notes): 回填 #116 历史缺口 —— 50 版发布说明补录（v0.7.5–v0.11.22） (#216)",
+        "- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）",
+        "- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）"
+      ],
+      "markdown": "- docs(release-notes): 回填 #116 历史缺口 —— 50 版发布说明补录（v0.7.5–v0.11.22） (#216)\n- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）\n- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）",
+      "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.11.90"
+    },
     {
       "versionName": "0.11.89",
       "versionCode": 163,
@@ -282,20 +296,6 @@
       ],
       "markdown": "- test: 测试方法名去除全部点号（JVM 方法名约束）\n- test: 测试方法名去点号（JVM 方法名非法字符修复）\n- fix(wallpaper): 壁纸画质色彩通透度与缩放增强（N-WP-004）",
       "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.11.71"
-    },
-    {
-      "versionName": "0.11.70",
-      "versionCode": 144,
-      "tag": "v0.11.70",
-      "date": "2026-12-09",
-      "title": "v0.11.70 —— fix(downloader): 完成终态持久化先于 COMPLETED 相位发布",
-      "notes": [
-        "- fix(downloader): 完成终态持久化先于 COMPLETED 相位发布",
-        "- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）",
-        "- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）"
-      ],
-      "markdown": "- fix(downloader): 完成终态持久化先于 COMPLETED 相位发布\n- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）\n- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）",
-      "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.11.70"
     }
   ]
 }
