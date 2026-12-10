@@ -1,21 +1,35 @@
 {
   "schema": "abyss-changelog-v1",
-  "generatedAt": "2026-12-10T17:27:10Z",
+  "generatedAt": "2026-12-10T17:53:23Z",
   "latest": {
-    "versionName": "0.12.9",
-    "versionCode": 178,
-    "tag": "v0.12.9",
+    "versionName": "0.12.10",
+    "versionCode": 179,
+    "tag": "v0.12.10",
     "date": "2026-12-10",
-    "title": "v0.12.9 —— feat(background): 支持 Wallpaper Engine PKG 媒体完整导入 (#230)",
+    "title": "v0.12.10 —— fix(ui): 换页动效下线与二级界面不透明 + 壁纸桥失真失灵根治与一键启动卡 (#231)",
     "notes": [
-      "- feat(background): 支持 Wallpaper Engine PKG 媒体完整导入 (#230)",
+      "- fix(ui): 换页动效下线与二级界面不透明 + 壁纸桥失真失灵根治与一键启动卡 (#231)",
       "- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）",
       "- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）"
     ],
-    "markdown": "- feat(background): 支持 Wallpaper Engine PKG 媒体完整导入 (#230)\n- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）\n- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）",
-    "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.12.9"
+    "markdown": "- fix(ui): 换页动效下线与二级界面不透明 + 壁纸桥失真失灵根治与一键启动卡 (#231)\n- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）\n- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）",
+    "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.12.10"
   },
   "history": [
+    {
+      "versionName": "0.12.9",
+      "versionCode": 178,
+      "tag": "v0.12.9",
+      "date": "2026-12-10",
+      "title": "v0.12.9 —— feat(background): 支持 Wallpaper Engine PKG 媒体完整导入 (#230)",
+      "notes": [
+        "- feat(background): 支持 Wallpaper Engine PKG 媒体完整导入 (#230)",
+        "- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）",
+        "- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）"
+      ],
+      "markdown": "- feat(background): 支持 Wallpaper Engine PKG 媒体完整导入 (#230)\n- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）\n- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）",
+      "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.12.9"
+    },
     {
       "versionName": "0.12.8",
       "versionCode": 177,
@@ -281,20 +295,6 @@
       ],
       "markdown": "- docs(specs): N-UI-004 + DC-020 分页过渡壳套件补齐 —— 组件契约 / 动效 token 单一事实源 (#210)\n- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）\n- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）",
       "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.11.85"
-    },
-    {
-      "versionName": "0.11.84",
-      "versionCode": 158,
-      "tag": "v0.11.84",
-      "date": "2026-12-09",
-      "title": "v0.11.84 —— docs(specs): ADR-018 分页过渡壳与终态回归 —— 过渡窗口 / 退出判据 / 终态回归 T-A (#209)",
-      "notes": [
-        "- docs(specs): ADR-018 分页过渡壳与终态回归 —— 过渡窗口 / 退出判据 / 终态回归 T-A (#209)",
-        "- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）",
-        "- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）"
-      ],
-      "markdown": "- docs(specs): ADR-018 分页过渡壳与终态回归 —— 过渡窗口 / 退出判据 / 终态回归 T-A (#209)\n- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）\n- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）",
-      "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.11.84"
     }
   ]
 }
