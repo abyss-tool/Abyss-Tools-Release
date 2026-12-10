@@ -1,21 +1,35 @@
 {
   "schema": "abyss-changelog-v1",
-  "generatedAt": "2026-12-10T04:39:07Z",
+  "generatedAt": "2026-12-10T05:36:30Z",
   "latest": {
-    "versionName": "0.11.92",
-    "versionCode": 166,
-    "tag": "v0.11.92",
+    "versionName": "0.11.93",
+    "versionCode": 167,
+    "tag": "v0.11.93",
     "date": "2026-12-10",
-    "title": "v0.11.92 —— fix(update): N-UPD-004 0.4 跨版本补丁链 P0 硬卡死根治 —— 全链一次合成 / 期望违约整包回退 / 发布侧多基座聚合腿 (#218)",
+    "title": "v0.11.93 —— fix(ui): N-UI-005 界面三级页面重组 + 断路器误触发根治 + 壁纸源快捷启用 (#219)",
     "notes": [
-      "- fix(update): N-UPD-004 0.4 跨版本补丁链 P0 硬卡死根治 —— 全链一次合成 / 期望违约整包回退 / 发布侧多基座聚合腿 (#218)",
+      "- fix(ui): N-UI-005 界面三级页面重组 + 断路器误触发根治 + 壁纸源快捷启用 (#219)",
       "- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）",
       "- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）"
     ],
-    "markdown": "- fix(update): N-UPD-004 0.4 跨版本补丁链 P0 硬卡死根治 —— 全链一次合成 / 期望违约整包回退 / 发布侧多基座聚合腿 (#218)\n- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）\n- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）",
-    "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.11.92"
+    "markdown": "- fix(ui): N-UI-005 界面三级页面重组 + 断路器误触发根治 + 壁纸源快捷启用 (#219)\n- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）\n- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）",
+    "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.11.93"
   },
   "history": [
+    {
+      "versionName": "0.11.92",
+      "versionCode": 166,
+      "tag": "v0.11.92",
+      "date": "2026-12-10",
+      "title": "v0.11.92 —— fix(update): N-UPD-004 0.4 跨版本补丁链 P0 硬卡死根治 —— 全链一次合成 / 期望违约整包回退 / 发布侧多基座聚合腿 (#218)",
+      "notes": [
+        "- fix(update): N-UPD-004 0.4 跨版本补丁链 P0 硬卡死根治 —— 全链一次合成 / 期望违约整包回退 / 发布侧多基座聚合腿 (#218)",
+        "- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）",
+        "- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）"
+      ],
+      "markdown": "- fix(update): N-UPD-004 0.4 跨版本补丁链 P0 硬卡死根治 —— 全链一次合成 / 期望违约整包回退 / 发布侧多基座聚合腿 (#218)\n- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）\n- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）",
+      "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.11.92"
+    },
     {
       "versionName": "0.11.91",
       "versionCode": 165,
@@ -282,20 +296,6 @@
       ],
       "markdown": "- feat(navhub): 功能页工具搜索（N-SRCH-001）\n- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）\n- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）",
       "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.11.73"
-    },
-    {
-      "versionName": "0.11.72",
-      "versionCode": 146,
-      "tag": "v0.11.72",
-      "date": "2026-12-09",
-      "title": "v0.11.72 —— fix(wallpaper): 修正测试函数名非法字符（N-WP-005 CI 增量）",
-      "notes": [
-        "- fix(wallpaper): 修正测试函数名非法字符（N-WP-005 CI 增量）",
-        "- fix(wallpaper): 壁纸色彩画质与尺寸自定义修复（N-WP-005）",
-        "- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）"
-      ],
-      "markdown": "- fix(wallpaper): 修正测试函数名非法字符（N-WP-005 CI 增量）\n- fix(wallpaper): 壁纸色彩画质与尺寸自定义修复（N-WP-005）\n- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）",
-      "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.11.72"
     }
   ]
 }
