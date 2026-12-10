@@ -1,21 +1,35 @@
 {
   "schema": "abyss-changelog-v1",
-  "generatedAt": "2026-12-10T13:48:53Z",
+  "generatedAt": "2026-12-10T17:27:10Z",
   "latest": {
-    "versionName": "0.12.8",
-    "versionCode": 177,
-    "tag": "v0.12.8",
+    "versionName": "0.12.9",
+    "versionCode": 178,
+    "tag": "v0.12.9",
     "date": "2026-12-10",
-    "title": "v0.12.8 —— feat(ui:motion): N-ANIM-002 过渡动画体系 V2 —— 双动效自动开启，换页零晃动零飞行 (#229)",
+    "title": "v0.12.9 —— feat(background): 支持 Wallpaper Engine PKG 媒体完整导入 (#230)",
     "notes": [
-      "- feat(ui:motion): N-ANIM-002 过渡动画体系 V2 —— 双动效自动开启，换页零晃动零飞行 (#229)",
+      "- feat(background): 支持 Wallpaper Engine PKG 媒体完整导入 (#230)",
       "- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）",
       "- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）"
     ],
-    "markdown": "- feat(ui:motion): N-ANIM-002 过渡动画体系 V2 —— 双动效自动开启，换页零晃动零飞行 (#229)\n- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）\n- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）",
-    "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.12.8"
+    "markdown": "- feat(background): 支持 Wallpaper Engine PKG 媒体完整导入 (#230)\n- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）\n- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）",
+    "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.12.9"
   },
   "history": [
+    {
+      "versionName": "0.12.8",
+      "versionCode": 177,
+      "tag": "v0.12.8",
+      "date": "2026-12-10",
+      "title": "v0.12.8 —— feat(ui:motion): N-ANIM-002 过渡动画体系 V2 —— 双动效自动开启，换页零晃动零飞行 (#229)",
+      "notes": [
+        "- feat(ui:motion): N-ANIM-002 过渡动画体系 V2 —— 双动效自动开启，换页零晃动零飞行 (#229)",
+        "- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）",
+        "- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）"
+      ],
+      "markdown": "- feat(ui:motion): N-ANIM-002 过渡动画体系 V2 —— 双动效自动开启，换页零晃动零飞行 (#229)\n- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）\n- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）",
+      "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.12.8"
+    },
     {
       "versionName": "0.12.7",
       "versionCode": 176,
@@ -281,20 +295,6 @@
       ],
       "markdown": "- docs(specs): ADR-018 分页过渡壳与终态回归 —— 过渡窗口 / 退出判据 / 终态回归 T-A (#209)\n- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）\n- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）",
       "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.11.84"
-    },
-    {
-      "versionName": "0.11.83",
-      "versionCode": 157,
-      "tag": "v0.11.83",
-      "date": "2026-12-09",
-      "title": "v0.11.83 —— fix(ui): N-UI-003 R05 拖动预览同键并存 P0 崩溃修正 —— 双页预览降级 draw-phase 缩淡 (#207)",
-      "notes": [
-        "- fix(ui): N-UI-003 R05 拖动预览同键并存 P0 崩溃修正 —— 双页预览降级 draw-phase 缩淡 (#207)",
-        "- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）",
-        "- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）"
-      ],
-      "markdown": "- fix(ui): N-UI-003 R05 拖动预览同键并存 P0 崩溃修正 —— 双页预览降级 draw-phase 缩淡 (#207)\n- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）\n- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）",
-      "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.11.83"
     }
   ]
 }
