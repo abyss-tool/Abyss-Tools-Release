@@ -1,21 +1,35 @@
 {
   "schema": "abyss-changelog-v1",
-  "generatedAt": "2026-12-10T09:10:48Z",
+  "generatedAt": "2026-12-10T09:21:41Z",
   "latest": {
-    "versionName": "0.12.2",
-    "versionCode": 171,
-    "tag": "v0.12.2",
+    "versionName": "0.12.3",
+    "versionCode": 172,
+    "tag": "v0.12.3",
     "date": "2026-12-10",
-    "title": "v0.12.2 —— feat(ui): 过渡动画优化 —— 卡片→详情容器变换 + 弹层收尾平滑退场 (#223)",
+    "title": "v0.12.3 —— docs(specs): N-ICON-002 应用图标精简与自定义图片落库 —— 少女+隐匿+自定义图钉图标，场景化自动切换下线 (#224)",
     "notes": [
-      "- feat(ui): 过渡动画优化 —— 卡片→详情容器变换 + 弹层收尾平滑退场 (#223)",
+      "- docs(specs): N-ICON-002 应用图标精简与自定义图片落库 —— 少女+隐匿+自定义图钉图标，场景化自动切换下线 (#224)",
       "- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）",
       "- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）"
     ],
-    "markdown": "- feat(ui): 过渡动画优化 —— 卡片→详情容器变换 + 弹层收尾平滑退场 (#223)\n- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）\n- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）",
-    "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.12.2"
+    "markdown": "- docs(specs): N-ICON-002 应用图标精简与自定义图片落库 —— 少女+隐匿+自定义图钉图标，场景化自动切换下线 (#224)\n- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）\n- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）",
+    "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.12.3"
   },
   "history": [
+    {
+      "versionName": "0.12.2",
+      "versionCode": 171,
+      "tag": "v0.12.2",
+      "date": "2026-12-10",
+      "title": "v0.12.2 —— feat(ui): 过渡动画优化 —— 卡片→详情容器变换 + 弹层收尾平滑退场 (#223)",
+      "notes": [
+        "- feat(ui): 过渡动画优化 —— 卡片→详情容器变换 + 弹层收尾平滑退场 (#223)",
+        "- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）",
+        "- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）"
+      ],
+      "markdown": "- feat(ui): 过渡动画优化 —— 卡片→详情容器变换 + 弹层收尾平滑退场 (#223)\n- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）\n- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）",
+      "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.12.2"
+    },
     {
       "versionName": "0.12.1",
       "versionCode": 170,
@@ -281,20 +295,6 @@
       ],
       "markdown": "- feat(wallpaper): N-WP-007 P2a —— 画质根治点接线与壁纸变换纯函数内核 (#199)\n- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）\n- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）",
       "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.11.78"
-    },
-    {
-      "versionName": "0.11.77",
-      "versionCode": 151,
-      "tag": "v0.11.77",
-      "date": "2026-12-09",
-      "title": "v0.11.77 —— feat(appearance): DC-019 P1 —— 效果分层四规格 / FrostKernel / BlurReference 槽位与 v2 迁移 (#198)",
-      "notes": [
-        "- feat(appearance): DC-019 P1 —— 效果分层四规格 / FrostKernel / BlurReference 槽位与 v2 迁移 (#198)",
-        "- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）",
-        "- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）"
-      ],
-      "markdown": "- feat(appearance): DC-019 P1 —— 效果分层四规格 / FrostKernel / BlurReference 槽位与 v2 迁移 (#198)\n- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）\n- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）",
-      "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.11.77"
     }
   ]
 }
