@@ -1,21 +1,35 @@
 {
   "schema": "abyss-changelog-v1",
-  "generatedAt": "2026-12-10T10:55:45Z",
+  "generatedAt": "2026-12-10T13:17:58Z",
   "latest": {
-    "versionName": "0.12.6",
-    "versionCode": 175,
-    "tag": "v0.12.6",
+    "versionName": "0.12.7",
+    "versionCode": 176,
+    "tag": "v0.12.7",
     "date": "2026-12-10",
-    "title": "v0.12.6 —— feat(ui): N-ANIM-001 过渡动画体系 —— TAB 横向全景平移 + 功能卡圆形揭示 (#227)",
+    "title": "v0.12.7 —— docs(specs): N-ANIM-002 过渡动画体系 V2 落库 —— 双动效自动开启与零晃动零飞行 (#228)",
     "notes": [
-      "- feat(ui): N-ANIM-001 过渡动画体系 —— TAB 横向全景平移 + 功能卡圆形揭示 (#227)",
+      "- docs(specs): N-ANIM-002 过渡动画体系 V2 落库 —— 双动效自动开启与零晃动零飞行 (#228)",
       "- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）",
       "- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）"
     ],
-    "markdown": "- feat(ui): N-ANIM-001 过渡动画体系 —— TAB 横向全景平移 + 功能卡圆形揭示 (#227)\n- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）\n- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）",
-    "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.12.6"
+    "markdown": "- docs(specs): N-ANIM-002 过渡动画体系 V2 落库 —— 双动效自动开启与零晃动零飞行 (#228)\n- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）\n- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）",
+    "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.12.7"
   },
   "history": [
+    {
+      "versionName": "0.12.6",
+      "versionCode": 175,
+      "tag": "v0.12.6",
+      "date": "2026-12-10",
+      "title": "v0.12.6 —— feat(ui): N-ANIM-001 过渡动画体系 —— TAB 横向全景平移 + 功能卡圆形揭示 (#227)",
+      "notes": [
+        "- feat(ui): N-ANIM-001 过渡动画体系 —— TAB 横向全景平移 + 功能卡圆形揭示 (#227)",
+        "- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）",
+        "- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）"
+      ],
+      "markdown": "- feat(ui): N-ANIM-001 过渡动画体系 —— TAB 横向全景平移 + 功能卡圆形揭示 (#227)\n- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）\n- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）",
+      "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.12.6"
+    },
     {
       "versionName": "0.12.5",
       "versionCode": 174,
@@ -281,20 +295,6 @@
       ],
       "markdown": "- feat(ui): N-UI-003 首页与底部导航交互改造 —— 四段信息架构与拖动停哪落哪 (#206)\n- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）\n- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）",
       "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.11.82"
-    },
-    {
-      "versionName": "0.11.81",
-      "versionCode": 155,
-      "tag": "v0.11.81",
-      "date": "2026-12-09",
-      "title": "v0.11.81 —— fix(core): CORE-006 v2 跨会话闪退循环断路器恢复接线 —— 崩溃防线系统性收口 (#205)",
-      "notes": [
-        "- fix(core): CORE-006 v2 跨会话闪退循环断路器恢复接线 —— 崩溃防线系统性收口 (#205)",
-        "- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）",
-        "- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）"
-      ],
-      "markdown": "- fix(core): CORE-006 v2 跨会话闪退循环断路器恢复接线 —— 崩溃防线系统性收口 (#205)\n- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）\n- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）",
-      "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.11.81"
     }
   ]
 }
