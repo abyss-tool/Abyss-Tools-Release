@@ -1,21 +1,35 @@
 {
   "schema": "abyss-changelog-v1",
-  "generatedAt": "2026-12-10T19:31:34Z",
+  "generatedAt": "2026-12-10T22:14:25Z",
   "latest": {
-    "versionName": "0.12.12",
-    "versionCode": 181,
-    "tag": "v0.12.12",
+    "versionName": "0.12.13",
+    "versionCode": 182,
+    "tag": "v0.12.13",
     "date": "2026-12-10",
-    "title": "v0.12.12 —— fix(wallpaper-bridge): 透传窗口 format 同步 + 根 Box 显式清屏 —— 切页遮挡/拖影叠加/滑后台自愈根治 (#233)",
+    "title": "v0.12.13 —— feat(ui): 六种换页动效自主选择与底栏拖动跟手 + 壁纸分区重组自定义壁纸（N-ANIM-003 / N-WP-009） (#234)",
     "notes": [
-      "- fix(wallpaper-bridge): 透传窗口 format 同步 + 根 Box 显式清屏 —— 切页遮挡/拖影叠加/滑后台自愈根治 (#233)",
+      "- feat(ui): 六种换页动效自主选择与底栏拖动跟手 + 壁纸分区重组自定义壁纸（N-ANIM-003 / N-WP-009） (#234)",
       "- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）",
       "- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）"
     ],
-    "markdown": "- fix(wallpaper-bridge): 透传窗口 format 同步 + 根 Box 显式清屏 —— 切页遮挡/拖影叠加/滑后台自愈根治 (#233)\n- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）\n- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）",
-    "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.12.12"
+    "markdown": "- feat(ui): 六种换页动效自主选择与底栏拖动跟手 + 壁纸分区重组自定义壁纸（N-ANIM-003 / N-WP-009） (#234)\n- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）\n- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）",
+    "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.12.13"
   },
   "history": [
+    {
+      "versionName": "0.12.12",
+      "versionCode": 181,
+      "tag": "v0.12.12",
+      "date": "2026-12-10",
+      "title": "v0.12.12 —— fix(wallpaper-bridge): 透传窗口 format 同步 + 根 Box 显式清屏 —— 切页遮挡/拖影叠加/滑后台自愈根治 (#233)",
+      "notes": [
+        "- fix(wallpaper-bridge): 透传窗口 format 同步 + 根 Box 显式清屏 —— 切页遮挡/拖影叠加/滑后台自愈根治 (#233)",
+        "- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）",
+        "- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）"
+      ],
+      "markdown": "- fix(wallpaper-bridge): 透传窗口 format 同步 + 根 Box 显式清屏 —— 切页遮挡/拖影叠加/滑后台自愈根治 (#233)\n- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）\n- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）",
+      "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.12.12"
+    },
     {
       "versionName": "0.12.11",
       "versionCode": 180,
@@ -281,20 +295,6 @@
       ],
       "markdown": "- feat(paging): N-UI-004 P2~P4 分页过渡壳桥接层 —— 联动 / Flat Paging / 弹性 / 视觉门禁（flag 默认关） (#212)\n- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）\n- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）",
       "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.11.88"
-    },
-    {
-      "versionName": "0.11.87",
-      "versionCode": 161,
-      "tag": "v0.11.87",
-      "date": "2026-12-09",
-      "title": "v0.11.87 —— feat(app): N-UI-004 P1 分页过渡壳骨架 —— 三坐标 / Theme.Abyss.Paging / FragmentActivity 宿主 / 灰度开关 (#213)",
-      "notes": [
-        "- feat(app): N-UI-004 P1 分页过渡壳骨架 —— 三坐标 / Theme.Abyss.Paging / FragmentActivity 宿主 / 灰度开关 (#213)",
-        "- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）",
-        "- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）"
-      ],
-      "markdown": "- feat(app): N-UI-004 P1 分页过渡壳骨架 —— 三坐标 / Theme.Abyss.Paging / FragmentActivity 宿主 / 灰度开关 (#213)\n- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）\n- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）",
-      "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.11.87"
     }
   ]
 }
