@@ -1,21 +1,35 @@
 {
   "schema": "abyss-changelog-v1",
-  "generatedAt": "2026-12-10T09:40:19Z",
+  "generatedAt": "2026-12-10T10:43:27Z",
   "latest": {
-    "versionName": "0.12.4",
-    "versionCode": 173,
-    "tag": "v0.12.4",
+    "versionName": "0.12.5",
+    "versionCode": 174,
+    "tag": "v0.12.5",
     "date": "2026-12-10",
-    "title": "v0.12.4 —— feat(ui): N-ICON-002 应用图标精简与自定义图片 —— 少女+隐匿+自定义图钉图标，场景化自动切换下线 + 快捷工具编辑面板 v2 (#225)",
+    "title": "v0.12.5 —— docs(specs): N-ANIM-001 过渡动画体系落库 —— 横向全景平移与圆形揭示 (#226)",
     "notes": [
-      "- feat(ui): N-ICON-002 应用图标精简与自定义图片 —— 少女+隐匿+自定义图钉图标，场景化自动切换下线 + 快捷工具编辑面板 v2 (#225)",
+      "- docs(specs): N-ANIM-001 过渡动画体系落库 —— 横向全景平移与圆形揭示 (#226)",
       "- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）",
       "- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）"
     ],
-    "markdown": "- feat(ui): N-ICON-002 应用图标精简与自定义图片 —— 少女+隐匿+自定义图钉图标，场景化自动切换下线 + 快捷工具编辑面板 v2 (#225)\n- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）\n- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）",
-    "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.12.4"
+    "markdown": "- docs(specs): N-ANIM-001 过渡动画体系落库 —— 横向全景平移与圆形揭示 (#226)\n- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）\n- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）",
+    "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.12.5"
   },
   "history": [
+    {
+      "versionName": "0.12.4",
+      "versionCode": 173,
+      "tag": "v0.12.4",
+      "date": "2026-12-10",
+      "title": "v0.12.4 —— feat(ui): N-ICON-002 应用图标精简与自定义图片 —— 少女+隐匿+自定义图钉图标，场景化自动切换下线 + 快捷工具编辑面板 v2 (#225)",
+      "notes": [
+        "- feat(ui): N-ICON-002 应用图标精简与自定义图片 —— 少女+隐匿+自定义图钉图标，场景化自动切换下线 + 快捷工具编辑面板 v2 (#225)",
+        "- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）",
+        "- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）"
+      ],
+      "markdown": "- feat(ui): N-ICON-002 应用图标精简与自定义图片 —— 少女+隐匿+自定义图钉图标，场景化自动切换下线 + 快捷工具编辑面板 v2 (#225)\n- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）\n- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）",
+      "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.12.4"
+    },
     {
       "versionName": "0.12.3",
       "versionCode": 172,
@@ -281,20 +295,6 @@
       ],
       "markdown": "- test(wallpaper): P4 CI 修复 —— 测试名非法冒号清除（20:9 改读法） (#203)\n- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）\n- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）",
       "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.11.80"
-    },
-    {
-      "versionName": "0.11.79",
-      "versionCode": 153,
-      "tag": "v0.11.79",
-      "date": "2026-12-09",
-      "title": "v0.11.79 —— test(wallpaper): P4 CI 修复 —— FALLBACK 比例断言算式纠正（aspect×20≈9） (#204)",
-      "notes": [
-        "- test(wallpaper): P4 CI 修复 —— FALLBACK 比例断言算式纠正（aspect×20≈9） (#204)",
-        "- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）",
-        "- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）"
-      ],
-      "markdown": "- test(wallpaper): P4 CI 修复 —— FALLBACK 比例断言算式纠正（aspect×20≈9） (#204)\n- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）\n- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）",
-      "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.11.79"
     }
   ]
 }
