@@ -1,21 +1,35 @@
 {
   "schema": "abyss-changelog-v1",
-  "generatedAt": "2026-12-10T00:12:22Z",
+  "generatedAt": "2026-12-10T04:39:07Z",
   "latest": {
-    "versionName": "0.11.91",
-    "versionCode": 165,
-    "tag": "v0.11.91",
+    "versionName": "0.11.92",
+    "versionCode": 166,
+    "tag": "v0.11.92",
     "date": "2026-12-10",
-    "title": "v0.11.91 —— docs(specs): N-WP-008 v2.1 系统壁纸层映射落库 —— §6.2 Snapshot 输出 / T3 诊断附录统一 / ADR-019 改号 (#217)",
+    "title": "v0.11.92 —— fix(update): N-UPD-004 0.4 跨版本补丁链 P0 硬卡死根治 —— 全链一次合成 / 期望违约整包回退 / 发布侧多基座聚合腿 (#218)",
     "notes": [
-      "- docs(specs): N-WP-008 v2.1 系统壁纸层映射落库 —— §6.2 Snapshot 输出 / T3 诊断附录统一 / ADR-019 改号 (#217)",
+      "- fix(update): N-UPD-004 0.4 跨版本补丁链 P0 硬卡死根治 —— 全链一次合成 / 期望违约整包回退 / 发布侧多基座聚合腿 (#218)",
       "- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）",
       "- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）"
     ],
-    "markdown": "- docs(specs): N-WP-008 v2.1 系统壁纸层映射落库 —— §6.2 Snapshot 输出 / T3 诊断附录统一 / ADR-019 改号 (#217)\n- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）\n- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）",
-    "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.11.91"
+    "markdown": "- fix(update): N-UPD-004 0.4 跨版本补丁链 P0 硬卡死根治 —— 全链一次合成 / 期望违约整包回退 / 发布侧多基座聚合腿 (#218)\n- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）\n- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）",
+    "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.11.92"
   },
   "history": [
+    {
+      "versionName": "0.11.91",
+      "versionCode": 165,
+      "tag": "v0.11.91",
+      "date": "2026-12-10",
+      "title": "v0.11.91 —— docs(specs): N-WP-008 v2.1 系统壁纸层映射落库 —— §6.2 Snapshot 输出 / T3 诊断附录统一 / ADR-019 改号 (#217)",
+      "notes": [
+        "- docs(specs): N-WP-008 v2.1 系统壁纸层映射落库 —— §6.2 Snapshot 输出 / T3 诊断附录统一 / ADR-019 改号 (#217)",
+        "- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）",
+        "- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）"
+      ],
+      "markdown": "- docs(specs): N-WP-008 v2.1 系统壁纸层映射落库 —— §6.2 Snapshot 输出 / T3 诊断附录统一 / ADR-019 改号 (#217)\n- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）\n- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）",
+      "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.11.91"
+    },
     {
       "versionName": "0.11.90",
       "versionCode": 164,
@@ -282,20 +296,6 @@
       ],
       "markdown": "- fix(wallpaper): 修正测试函数名非法字符（N-WP-005 CI 增量）\n- fix(wallpaper): 壁纸色彩画质与尺寸自定义修复（N-WP-005）\n- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）",
       "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.11.72"
-    },
-    {
-      "versionName": "0.11.71",
-      "versionCode": 145,
-      "tag": "v0.11.71",
-      "date": "2026-12-09",
-      "title": "v0.11.71 —— test: 测试方法名去除全部点号（JVM 方法名约束）",
-      "notes": [
-        "- test: 测试方法名去除全部点号（JVM 方法名约束）",
-        "- test: 测试方法名去点号（JVM 方法名非法字符修复）",
-        "- fix(wallpaper): 壁纸画质色彩通透度与缩放增强（N-WP-004）"
-      ],
-      "markdown": "- test: 测试方法名去除全部点号（JVM 方法名约束）\n- test: 测试方法名去点号（JVM 方法名非法字符修复）\n- fix(wallpaper): 壁纸画质色彩通透度与缩放增强（N-WP-004）",
-      "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.11.71"
     }
   ]
 }
