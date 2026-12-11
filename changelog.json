@@ -1,21 +1,35 @@
 {
   "schema": "abyss-changelog-v1",
-  "generatedAt": "2026-12-11T07:05:43Z",
+  "generatedAt": "2026-12-11T09:01:13Z",
   "latest": {
-    "versionName": "0.12.17",
-    "versionCode": 186,
-    "tag": "v0.12.17",
+    "versionName": "0.12.18",
+    "versionCode": 187,
+    "tag": "v0.12.18",
     "date": "2026-12-11",
-    "title": "v0.12.17 —— feat(update): 更新加速内置化并每次更新自动检测最佳下载方案（N-UPD-004 v2） (#238)",
+    "title": "v0.12.18 —— feat(ui): 霓虹夜城赛博主题档独立开关与三色接线（ARC-014 M1） (#239)",
     "notes": [
-      "- feat(update): 更新加速内置化并每次更新自动检测最佳下载方案（N-UPD-004 v2） (#238)",
+      "- feat(ui): 霓虹夜城赛博主题档独立开关与三色接线（ARC-014 M1） (#239)",
       "- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）",
       "- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）"
     ],
-    "markdown": "- feat(update): 更新加速内置化并每次更新自动检测最佳下载方案（N-UPD-004 v2） (#238)\n- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）\n- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）",
-    "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.12.17"
+    "markdown": "- feat(ui): 霓虹夜城赛博主题档独立开关与三色接线（ARC-014 M1） (#239)\n- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）\n- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）",
+    "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.12.18"
   },
   "history": [
+    {
+      "versionName": "0.12.17",
+      "versionCode": 186,
+      "tag": "v0.12.17",
+      "date": "2026-12-11",
+      "title": "v0.12.17 —— feat(update): 更新加速内置化并每次更新自动检测最佳下载方案（N-UPD-004 v2） (#238)",
+      "notes": [
+        "- feat(update): 更新加速内置化并每次更新自动检测最佳下载方案（N-UPD-004 v2） (#238)",
+        "- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）",
+        "- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）"
+      ],
+      "markdown": "- feat(update): 更新加速内置化并每次更新自动检测最佳下载方案（N-UPD-004 v2） (#238)\n- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）\n- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）",
+      "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.12.17"
+    },
     {
       "versionName": "0.12.16",
       "versionCode": 185,
@@ -281,20 +295,6 @@
       ],
       "markdown": "- fix(ui): N-UI-005 界面三级页面重组 + 断路器误触发根治 + 壁纸源快捷启用 (#219)\n- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）\n- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）",
       "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.11.93"
-    },
-    {
-      "versionName": "0.11.92",
-      "versionCode": 166,
-      "tag": "v0.11.92",
-      "date": "2026-12-10",
-      "title": "v0.11.92 —— fix(update): N-UPD-004 0.4 跨版本补丁链 P0 硬卡死根治 —— 全链一次合成 / 期望违约整包回退 / 发布侧多基座聚合腿 (#218)",
-      "notes": [
-        "- fix(update): N-UPD-004 0.4 跨版本补丁链 P0 硬卡死根治 —— 全链一次合成 / 期望违约整包回退 / 发布侧多基座聚合腿 (#218)",
-        "- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）",
-        "- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）"
-      ],
-      "markdown": "- fix(update): N-UPD-004 0.4 跨版本补丁链 P0 硬卡死根治 —— 全链一次合成 / 期望违约整包回退 / 发布侧多基座聚合腿 (#218)\n- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）\n- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）",
-      "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.11.92"
     }
   ]
 }
