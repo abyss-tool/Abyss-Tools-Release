@@ -14,6 +14,15 @@
 | `plugins.json`（插件中心仓） | 3 个引擎级插件聚合索引 | ✅ `plugins.json.minisig` |
 | `abyss-plugin-*/patches/index.json`（插件仓） | 插件补丁通道 | ✅ `index.json.minisig` |
 
+**交付声明（N-UPD-005，v0.12.23 起可选字段）**：`version.json` 可携带
+`delivery: {patch, full, patchFromTag}` —— 发布流水线按 `delivery_mode`
+（auto / patch / full）如实写入：`patch` 模式差分资产缺失即**红灯拒发**
+（绝不「说有补丁其实没资产」）；`full` 模式显式整包；`auto` 按实际产物
+诚实降级。发布仓门禁（`tools/validate_manifests.py`）校验
+`delivery.patch=true` 必带 patch 资产（声明失真即红）。旧清单无该字段
+放行（前向兼容）。同时 v0.12.23 起 `download.chunkSize` /
+`chunkSha256s` 实验残留不再写入。
+
 **信任链（v0.10 起，领先项）**：全部清单附带 minisign 兼容 detached 签名
 （Ed25519，公钥 `meng4117222` 内置客户端 `ChannelSignatureVerifier.TRUSTED_KEYS`）；
 发布流水线对**写入字节**签名、清单与 `.minisig` 同 job 原子提交、写后回读自验。
@@ -47,6 +56,16 @@ tag 触发的手工稳定发布（`release.yml`）并存，同一套签名门禁
 | `latest > current` 其余情形 | Available（整包 / 资产未发布） |
 | 下载后 SHA-256 不符 | Failed（拒绝安装，摘要缺失即拒） |
 
+**v0.12.x 增补（N-UPD-004 0.4）**：`patches.json` 存在 `当前 tag →
+latestTag` 可达链时走 **BFS 全链**（一次合成到终态后单次安装，跨 N 版
+不再 N 次安装）；发布侧每版写入直达腿 + 最多 3 条聚合腿（多基座）。
+
+**v0.12.23 增补（N-UPD-005）**：客户端在决策表之上新增**模式裁决层**
+（`UpdateModeResolver`）—— 用户偏好三档 auto / patch / full：
+`AUTO` 等价基线（失败自动回退整包）；`PATCH` 链不可用即诚实提示
+「通道暂无增量补丁资产」且失败不静默改走整包；`FULL` 只走整包。
+通道侧配合 `delivery` 声明（见 §2）。
+
 安装闭环：PackageInstaller 同签名门禁 + 发布者指纹硬校验
 （`PublisherSignatures.PINNED_SHA256`）+ 未知来源确认页转发。
 
@@ -63,6 +82,15 @@ ghfast.top / gh-proxy.com / ghproxy.cn 等 + GitHub 直连兜底。
 内层）+ 一切资产强制 SHA-256 + 清单验签不依赖镜像诚实。失败冷却 +
 自动换链，单镜像死亡不阻塞。
 
+**候选准入纪律（N-UPD-005）**：新镜像域必须经 PR 修改主仓
+`MirrorCatalog`（内置条目）+ 双形态实测准入（工具：主仓
+`.github/workflows/mirror-probe.yml` —— HEAD+Range 探测 RELEASE 与 RAW
+两种资产形态，判据 TTFB ≤ 1.5s；大陆侧时延证据由客户端「测速」补齐）
+才可入目录；远端动态下发域禁止（ADR-016 方案 A）。连续 24h 不可达的
+条目按目录纪律下架（PR 删除；用户偏好里的未知 id 客户端自动回退
+auto 模式，不炸）。设置页更新分区（v0.12.23）与插件中心共用同一
+镜像偏好与探测缓存。
+
 ## 6. 对齐状态与路线图
 
 | 能力 | Android-Guru-Agent-Release | 本仓 |
@@ -74,5 +102,7 @@ ghfast.top / gh-proxy.com / ghproxy.cn 等 + GitHub 直连兜底。
 | variants 下载档（arm64/universal） | ✅ | ⏳ 单 universal（按需评估） |
 | commitSha 追溯 | ✅ | ✅（version.json.commitSha） |
 
-> 诚实边界：vcdiff **内核已有、端到端通道未接通**（patches.json 仍为空链，首条真实补丁待 v1.0 收口）；热更通道**未实现**，本手册不虚标；清单验签为本仓
-> 已落地的信任链加固，`SECURITY.md` 有完整兼容/灰度策略。
+> 诚实边界（v0.12.22 实测更新）：vcdiff 端到端通道**已接通** —— patches.json 现有 91 条真实差分（含 v0.12.21 → v0.12.22 直达腿与多基座聚合腿），
+> version.json.patch 非空；最新 tag 是否有可用链以 `delivery.patch` 声明与补丁链可达性为准（N-UPD-005 起通道恒携带 delivery）。
+> v0.12.10→v0.12.11 历史段曾出现字节相同的重复条目（通道提交带 [skip ci] 逃过 CI，门禁级检出）—— 发布流水线已加去重，下次签名发布自动清账。
+> 热更通道（hot 档）**未实现**，本手册不虚标；清单验签为本仓已落地的信任链加固，`SECURITY.md` 有完整兼容/灰度策略。

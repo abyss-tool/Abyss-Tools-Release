@@ -8,6 +8,12 @@ N-SEC-001（M1 起追加两道断言，fail-closed）：
      TRUSTED_KEYS，此处常量与其同步；轮换走双公钥：新增不替换）；
   B. 清单 ↔ Release 资产一致性 —— version.json.download.sha256 必须等于
      该 tag GitHub Release APK 附件的真实 digest（GitHub API 回读）。
+
+N-UPD-005（v0.12.23 起追加）：version.json 可选 delivery 交付声明校验
+（--self-test 自带坏夹具）：
+  · delivery（存在时）应为对象，patch / full 布尔，patchFromTag v 前缀；
+  · delivery.patch=true 必带 patch 资产（「说有补丁却无资产」红灯）；
+  · 新旧清单双向兼容：旧清单无 delivery 放行，新字段缺失可选。
 """
 import base64
 import json
@@ -27,6 +33,66 @@ errors: list[str] = []
 
 def fail(msg: str) -> None:
     errors.append(msg)
+
+
+def check_delivery(version: dict) -> None:
+    """N-UPD-005：delivery 可选字段类型校验 + 与 patch 资产一致性。"""
+    delivery = version.get("delivery")
+    if delivery is None:
+        return  # 旧清单（前向兼容，可选字段）
+    if not isinstance(delivery, dict):
+        fail(f"version.json.delivery 应为对象 → {delivery!r}")
+        return
+    for field in ("patch", "full"):
+        if delivery.get(field) is not None and not isinstance(delivery.get(field), bool):
+            fail(f"version.json.delivery.{field} 应为布尔（实测 {delivery.get(field)!r}）")
+    pft = delivery.get("patchFromTag")
+    if pft is not None and (not isinstance(pft, str) or not pft.startswith("v")):
+        fail(f"version.json.delivery.patchFromTag 应为 v 前缀 tag（实测 {pft!r}）")
+    if delivery.get("patch") is True and not isinstance(version.get("patch"), dict):
+        fail("version.json.delivery.patch=true 但无 patch 资产 —— 交付声明失真（N-UPD-005）")
+
+
+def self_test() -> int:
+    """N-UPD-005：门禁自测（--self-test，坏夹具必须被拒；零网络 / 零签名）。"""
+    import tempfile
+
+    failed = 0
+
+    def check(desc: str, ok: bool, detail: str = "") -> None:
+        nonlocal failed
+        if ok:
+            print(f"[self-test] ✓ {desc}")
+        else:
+            failed += 1
+            print(f"[self-test] ✗ {desc} {detail}", file=sys.stderr)
+
+    good = {"versionName": "1.2.3", "versionCode": 42, "tag": "v1.2.3",
+            "patch": {"url": "https://x/p.vcdiff", "fromTag": "v1.2.2"},
+            "delivery": {"patch": True, "full": True, "patchFromTag": "v1.2.2"}}
+    global errors
+
+    def run(v: dict) -> list[str]:
+        global errors  # noqa: PLW0603 —— 嵌套函数需自带 global 声明
+        errors = []
+        check_delivery(v)
+        return list(errors)
+
+    check("合法 delivery（patch 资产在）放行", run(good) == [])
+    check("旧清单无 delivery 放行（前向兼容）", run({"versionName": "1.2.3"}) == [])
+    check("delivery.patch 非布尔被拒", bool(run({**good, "delivery": {"patch": "yes", "full": True}})))
+    check("delivery.patchFromTag 无 v 前缀被拒", bool(run({**good, "delivery": {"patch": True, "full": True, "patchFromTag": "1.2.2"}})))
+    check("delivery.patch=true 无 patch 资产被拒", bool(run({k: v for k, v in good.items() if k != "patch"})))
+    if failed:
+        print(f"[self-test] ✗ {failed} 例不符 —— 门禁回归失败", file=sys.stderr)
+        return 1
+    print("[self-test] ✓ validate_manifests delivery 夹具全部符合预期")
+    return 0
+
+
+# 自测早退：模块级执行流之前（与主仓门禁同款约定，坏输入先验证）
+if "--self-test" in sys.argv:
+    sys.exit(self_test())
 
 
 def load(name: str) -> dict:
@@ -64,6 +130,9 @@ if patch is not None:
 download = version.get("download")
 if download is not None and not download.get("url"):
     fail("version.json.download.url 缺失")
+
+# ── N-UPD-005：delivery 交付声明（可选字段 + 资产一致性）────────────
+check_delivery(version)
 
 # ── patches.json ───────────────────────────────────────────────────
 if patches.get("schema") != "abyss-patches-v1":

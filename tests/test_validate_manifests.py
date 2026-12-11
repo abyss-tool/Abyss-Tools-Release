@@ -146,3 +146,60 @@ def test_wrong_key_signature_rejected(tmp_path):
     r = run_gate(tmp_path)
     assert r.returncode == 1
     assert "验签失败" in r.stderr
+
+
+# ── N-UPD-005：delivery 交付声明校验（可选字段 + 资产一致性）────────────
+def _version_with_delivery(**delivery) -> dict:
+    return {"version.json": {
+        "patch": {"url": "https://example.com/p.vcdiff", "fromTag": "v1.2.2"},
+        "delivery": delivery,
+    }}
+
+
+def test_delivery_legal_passes_structure(tmp_path):
+    # 合法 delivery（patch 资产在）：结构阶段放行（红在签名缺失 —— 与
+    # test_valid_but_unsigned_rejected 同锚点，证明 delivery 不引入新红）
+    write_fixtures(tmp_path, mutations=_version_with_delivery(
+        patch=True, full=True, patchFromTag="v1.2.2"))
+    r = run_gate(tmp_path)
+    assert r.returncode == 1
+    assert "delivery" not in r.stderr
+    assert ".minisig 缺失" in r.stderr
+
+
+def test_delivery_absent_passes_structure(tmp_path):
+    # 旧清单无 delivery：前向兼容放行（红仅在签名缺失）
+    write_fixtures(tmp_path)
+    r = run_gate(tmp_path)
+    assert r.returncode == 1
+    assert ".minisig 缺失" in r.stderr
+
+
+def test_delivery_patch_not_bool_rejected(tmp_path):
+    _expect_fail(tmp_path, "delivery.patch 应为布尔",
+                 mutations={"version.json": {
+                     "patch": {"url": "https://x/p", "fromTag": "v1.2.2"},
+                     "delivery": {"patch": "yes", "full": True}}})
+
+
+def test_delivery_patch_from_tag_not_v_prefixed_rejected(tmp_path):
+    _expect_fail(tmp_path, "delivery.patchFromTag 应为 v 前缀 tag",
+                 mutations={"version.json": {
+                     "patch": {"url": "https://x/p", "fromTag": "v1.2.2"},
+                     "delivery": {"patch": True, "full": True,
+                                  "patchFromTag": "1.2.2"}}})
+
+
+def test_delivery_patch_true_without_patch_asset_rejected(tmp_path):
+    _expect_fail(tmp_path, "delivery.patch=true 但无 patch 资产",
+                 mutations={"version.json": {
+                     "patch": None,
+                     "delivery": {"patch": True, "full": True}}})
+
+
+def test_self_test_mode_exit_zero(tmp_path):
+    # --self-test 早退路径：坏夹具自测全绿（零网络 / 零签名）
+    r = subprocess.run([sys.executable, str(SCRIPT), "--self-test"],
+                       cwd=tmp_path, capture_output=True, text=True, timeout=60)
+    assert r.returncode == 0, r.stderr
+    assert "delivery 夹具全部符合预期" in r.stdout
