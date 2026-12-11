@@ -1,25 +1,39 @@
 {
   "schema": "abyss-changelog-v1",
-  "generatedAt": "2026-12-11T12:53:23Z",
+  "generatedAt": "2026-12-11T13:48:01Z",
   "latest": {
-    "versionName": "0.12.21",
-    "versionCode": 190,
-    "tag": "v0.12.21",
+    "versionName": "0.12.22",
+    "versionCode": 191,
+    "tag": "v0.12.22",
     "date": "2026-12-11",
-    "title": "v0.12.21 —— feat(linux): 主壳接入 Linux 运行时能力中介、终端与 ShizuPosed 状态 (#142)",
+    "title": "v0.12.22 —— feat(syspower): 显示危险区当前值大字化，授权计数区分命中数（#242）",
     "notes": [
-      "- feat(linux): 主壳接入 Linux 运行时能力中介、终端与 ShizuPosed 状态 (#142)",
-      "- test(tools): publish_release 补资产回读自测 (#137) [skip release]",
-      "- fix(tools): R6 补删行体量判据 (#147) [skip release]",
-      "- fix(tools): pr_guard 还原 git 引号路径 (#145) [skip release]",
-      "- fix(tools): R3 红线补 AndroidManifest uses-sdk 拼写 (#136) [skip release]",
-      "- fix(tools): Lua 沙箱门禁补下标形态 (#140) [skip release]",
-      "- chore(deps): bump okhttp 4.12.0 → 4.12.1 (#156) [skip release]"
+      "- feat(syspower): 显示危险区当前值大字化，授权计数区分命中数（#242）",
+      "- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）",
+      "- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）"
     ],
-    "markdown": "- feat(linux): 主壳接入 Linux 运行时能力中介、终端与 ShizuPosed 状态 (#142)\n- test(tools): publish_release 补资产回读自测 (#137) [skip release]\n- fix(tools): R6 补删行体量判据 (#147) [skip release]\n- fix(tools): pr_guard 还原 git 引号路径 (#145) [skip release]\n- fix(tools): R3 红线补 AndroidManifest uses-sdk 拼写 (#136) [skip release]\n- fix(tools): Lua 沙箱门禁补下标形态 (#140) [skip release]\n- chore(deps): bump okhttp 4.12.0 → 4.12.1 (#156) [skip release]",
-    "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.12.21"
+    "markdown": "- feat(syspower): 显示危险区当前值大字化，授权计数区分命中数（#242）\n- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）\n- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）",
+    "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.12.22"
   },
   "history": [
+    {
+      "versionName": "0.12.21",
+      "versionCode": 190,
+      "tag": "v0.12.21",
+      "date": "2026-12-11",
+      "title": "v0.12.21 —— feat(linux): 主壳接入 Linux 运行时能力中介、终端与 ShizuPosed 状态 (#142)",
+      "notes": [
+        "- feat(linux): 主壳接入 Linux 运行时能力中介、终端与 ShizuPosed 状态 (#142)",
+        "- test(tools): publish_release 补资产回读自测 (#137) [skip release]",
+        "- fix(tools): R6 补删行体量判据 (#147) [skip release]",
+        "- fix(tools): pr_guard 还原 git 引号路径 (#145) [skip release]",
+        "- fix(tools): R3 红线补 AndroidManifest uses-sdk 拼写 (#136) [skip release]",
+        "- fix(tools): Lua 沙箱门禁补下标形态 (#140) [skip release]",
+        "- chore(deps): bump okhttp 4.12.0 → 4.12.1 (#156) [skip release]"
+      ],
+      "markdown": "- feat(linux): 主壳接入 Linux 运行时能力中介、终端与 ShizuPosed 状态 (#142)\n- test(tools): publish_release 补资产回读自测 (#137) [skip release]\n- fix(tools): R6 补删行体量判据 (#147) [skip release]\n- fix(tools): pr_guard 还原 git 引号路径 (#145) [skip release]\n- fix(tools): R3 红线补 AndroidManifest uses-sdk 拼写 (#136) [skip release]\n- fix(tools): Lua 沙箱门禁补下标形态 (#140) [skip release]\n- chore(deps): bump okhttp 4.12.0 → 4.12.1 (#156) [skip release]",
+      "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.12.21"
+    },
     {
       "versionName": "0.12.20",
       "versionCode": 189,
@@ -285,20 +299,6 @@
       ],
       "markdown": "- feat(ui): 过渡动画优化 —— 卡片→详情容器变换 + 弹层收尾平滑退场 (#223)\n- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）\n- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）",
       "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.12.2"
-    },
-    {
-      "versionName": "0.12.1",
-      "versionCode": 170,
-      "tag": "v0.12.1",
-      "date": "2026-12-10",
-      "title": "v0.12.1 —— feat(glass): N-UI-007 液态玻璃光向统一 —— Canvas 轮廓光带 225° 对齐 + 降级档受光补齐 (#222)",
-      "notes": [
-        "- feat(glass): N-UI-007 液态玻璃光向统一 —— Canvas 轮廓光带 225° 对齐 + 降级档受光补齐 (#222)",
-        "- feat(wallpaper): N-WP-008 M0 系统壁纸桥 —— T0 透传 + T1 语义色 + 降级链（bridge_enabled 默认关） (#220)",
-        "- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）"
-      ],
-      "markdown": "- feat(glass): N-UI-007 液态玻璃光向统一 —— Canvas 轮廓光带 225° 对齐 + 降级档受光补齐 (#222)\n- feat(wallpaper): N-WP-008 M0 系统壁纸桥 —— T0 透传 + T1 语义色 + 降级链（bridge_enabled 默认关） (#220)\n- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）",
-      "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.12.1"
     }
   ]
 }
