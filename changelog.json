@@ -1,21 +1,35 @@
 {
   "schema": "abyss-changelog-v1",
-  "generatedAt": "2026-12-11T10:08:03Z",
+  "generatedAt": "2026-12-11T11:40:01Z",
   "latest": {
-    "versionName": "0.12.19",
-    "versionCode": 188,
-    "tag": "v0.12.19",
+    "versionName": "0.12.20",
+    "versionCode": 189,
+    "tag": "v0.12.20",
     "date": "2026-12-11",
-    "title": "v0.12.19 —— feat(ui): 霓虹夜城赛博档 M2 全应用质感深化与液态玻璃档内失效（ARC-014 M2） (#240)",
+    "title": "v0.12.20 —— feat(ui): 赛博档 M3 视频复刻深化（红青双态强调色子档）+ 更新加速实验全量下线（ARC-014 M3 / N-UPD-004 v3） (#241)",
     "notes": [
-      "- feat(ui): 霓虹夜城赛博档 M2 全应用质感深化与液态玻璃档内失效（ARC-014 M2） (#240)",
+      "- feat(ui): 赛博档 M3 视频复刻深化（红青双态强调色子档）+ 更新加速实验全量下线（ARC-014 M3 / N-UPD-004 v3） (#241)",
       "- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）",
       "- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）"
     ],
-    "markdown": "- feat(ui): 霓虹夜城赛博档 M2 全应用质感深化与液态玻璃档内失效（ARC-014 M2） (#240)\n- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）\n- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）",
-    "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.12.19"
+    "markdown": "- feat(ui): 赛博档 M3 视频复刻深化（红青双态强调色子档）+ 更新加速实验全量下线（ARC-014 M3 / N-UPD-004 v3） (#241)\n- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）\n- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）",
+    "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.12.20"
   },
   "history": [
+    {
+      "versionName": "0.12.19",
+      "versionCode": 188,
+      "tag": "v0.12.19",
+      "date": "2026-12-11",
+      "title": "v0.12.19 —— feat(ui): 霓虹夜城赛博档 M2 全应用质感深化与液态玻璃档内失效（ARC-014 M2） (#240)",
+      "notes": [
+        "- feat(ui): 霓虹夜城赛博档 M2 全应用质感深化与液态玻璃档内失效（ARC-014 M2） (#240)",
+        "- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）",
+        "- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）"
+      ],
+      "markdown": "- feat(ui): 霓虹夜城赛博档 M2 全应用质感深化与液态玻璃档内失效（ARC-014 M2） (#240)\n- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）\n- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）",
+      "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.12.19"
+    },
     {
       "versionName": "0.12.18",
       "versionCode": 187,
@@ -281,20 +295,6 @@
       ],
       "markdown": "- feat(wallpaper): N-WP-008 M0 系统壁纸桥 —— T0 透传 + T1 语义色 + 降级链（bridge_enabled 默认关） (#220)\n- 本版未附 docs/release-notes/v0.12.0.md 详细说明 —— 变更明细见主仓提交历史与 CHANGELOG\n- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）",
       "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.12.0"
-    },
-    {
-      "versionName": "0.11.94",
-      "versionCode": 168,
-      "tag": "v0.11.94",
-      "date": "2026-12-10",
-      "title": "v0.11.94 —— feat(glass): N-UI-006 液态玻璃光学升级 —— 透镜凸起 depthEffect + 方向性镜面高光 + FROSTED 色散解冻（AGSL 33+，低版本降级链不变） (#221)",
-      "notes": [
-        "- feat(glass): N-UI-006 液态玻璃光学升级 —— 透镜凸起 depthEffect + 方向性镜面高光 + FROSTED 色散解冻（AGSL 33+，低版本降级链不变） (#221)",
-        "- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）",
-        "- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）"
-      ],
-      "markdown": "- feat(glass): N-UI-006 液态玻璃光学升级 —— 透镜凸起 depthEffect + 方向性镜面高光 + FROSTED 色散解冻（AGSL 33+，低版本降级链不变） (#221)\n- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）\n- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）",
-      "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.11.94"
     }
   ]
 }
