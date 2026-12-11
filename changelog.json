@@ -1,21 +1,35 @@
 {
   "schema": "abyss-changelog-v1",
-  "generatedAt": "2026-12-11T00:29:55Z",
+  "generatedAt": "2026-12-11T06:31:05Z",
   "latest": {
-    "versionName": "0.12.15",
-    "versionCode": 184,
-    "tag": "v0.12.15",
+    "versionName": "0.12.16",
+    "versionCode": 185,
+    "tag": "v0.12.16",
     "date": "2026-12-11",
-    "title": "v0.12.15 —— fix(ui): 删除壁纸与背景与壁纸源模块并增设自定义壁纸三级页 + 根治换页动效覆盖层不重绘（N-WP-009 v2 / N-ANIM-003） (#236)",
+    "title": "v0.12.16 —— fix(ui): 自定义壁纸改为自选图片视频并删除换页动效 + 液态玻璃拖动拉长与桥模式面板失效根治（N-WP-009 v3 / N-ANIM-003 下线 / N-WP-008 M1） (#237)",
     "notes": [
-      "- fix(ui): 删除壁纸与背景与壁纸源模块并增设自定义壁纸三级页 + 根治换页动效覆盖层不重绘（N-WP-009 v2 / N-ANIM-003） (#236)",
+      "- fix(ui): 自定义壁纸改为自选图片视频并删除换页动效 + 液态玻璃拖动拉长与桥模式面板失效根治（N-WP-009 v3 / N-ANIM-003 下线 / N-WP-008 M1） (#237)",
       "- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）",
       "- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）"
     ],
-    "markdown": "- fix(ui): 删除壁纸与背景与壁纸源模块并增设自定义壁纸三级页 + 根治换页动效覆盖层不重绘（N-WP-009 v2 / N-ANIM-003） (#236)\n- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）\n- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）",
-    "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.12.15"
+    "markdown": "- fix(ui): 自定义壁纸改为自选图片视频并删除换页动效 + 液态玻璃拖动拉长与桥模式面板失效根治（N-WP-009 v3 / N-ANIM-003 下线 / N-WP-008 M1） (#237)\n- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）\n- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）",
+    "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.12.16"
   },
   "history": [
+    {
+      "versionName": "0.12.15",
+      "versionCode": 184,
+      "tag": "v0.12.15",
+      "date": "2026-12-11",
+      "title": "v0.12.15 —— fix(ui): 删除壁纸与背景与壁纸源模块并增设自定义壁纸三级页 + 根治换页动效覆盖层不重绘（N-WP-009 v2 / N-ANIM-003） (#236)",
+      "notes": [
+        "- fix(ui): 删除壁纸与背景与壁纸源模块并增设自定义壁纸三级页 + 根治换页动效覆盖层不重绘（N-WP-009 v2 / N-ANIM-003） (#236)",
+        "- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）",
+        "- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）"
+      ],
+      "markdown": "- fix(ui): 删除壁纸与背景与壁纸源模块并增设自定义壁纸三级页 + 根治换页动效覆盖层不重绘（N-WP-009 v2 / N-ANIM-003） (#236)\n- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）\n- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）",
+      "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.12.15"
+    },
     {
       "versionName": "0.12.14",
       "versionCode": 183,
@@ -281,20 +295,6 @@
       ],
       "markdown": "- docs(specs): N-WP-008 v2.1 系统壁纸层映射落库 —— §6.2 Snapshot 输出 / T3 诊断附录统一 / ADR-019 改号 (#217)\n- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）\n- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）",
       "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.11.91"
-    },
-    {
-      "versionName": "0.11.90",
-      "versionCode": 164,
-      "tag": "v0.11.90",
-      "date": "2026-12-09",
-      "title": "v0.11.90 —— docs(release-notes): 回填 #116 历史缺口 —— 50 版发布说明补录（v0.7.5–v0.11.22） (#216)",
-      "notes": [
-        "- docs(release-notes): 回填 #116 历史缺口 —— 50 版发布说明补录（v0.7.5–v0.11.22） (#216)",
-        "- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）",
-        "- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）"
-      ],
-      "markdown": "- docs(release-notes): 回填 #116 历史缺口 —— 50 版发布说明补录（v0.7.5–v0.11.22） (#216)\n- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）\n- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）",
-      "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.11.90"
     }
   ]
 }
