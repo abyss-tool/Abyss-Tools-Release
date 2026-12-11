@@ -1,21 +1,35 @@
 {
   "schema": "abyss-changelog-v1",
-  "generatedAt": "2026-12-11T06:31:05Z",
+  "generatedAt": "2026-12-11T07:05:43Z",
   "latest": {
-    "versionName": "0.12.16",
-    "versionCode": 185,
-    "tag": "v0.12.16",
+    "versionName": "0.12.17",
+    "versionCode": 186,
+    "tag": "v0.12.17",
     "date": "2026-12-11",
-    "title": "v0.12.16 —— fix(ui): 自定义壁纸改为自选图片视频并删除换页动效 + 液态玻璃拖动拉长与桥模式面板失效根治（N-WP-009 v3 / N-ANIM-003 下线 / N-WP-008 M1） (#237)",
+    "title": "v0.12.17 —— feat(update): 更新加速内置化并每次更新自动检测最佳下载方案（N-UPD-004 v2） (#238)",
     "notes": [
-      "- fix(ui): 自定义壁纸改为自选图片视频并删除换页动效 + 液态玻璃拖动拉长与桥模式面板失效根治（N-WP-009 v3 / N-ANIM-003 下线 / N-WP-008 M1） (#237)",
+      "- feat(update): 更新加速内置化并每次更新自动检测最佳下载方案（N-UPD-004 v2） (#238)",
       "- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）",
       "- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）"
     ],
-    "markdown": "- fix(ui): 自定义壁纸改为自选图片视频并删除换页动效 + 液态玻璃拖动拉长与桥模式面板失效根治（N-WP-009 v3 / N-ANIM-003 下线 / N-WP-008 M1） (#237)\n- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）\n- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）",
-    "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.12.16"
+    "markdown": "- feat(update): 更新加速内置化并每次更新自动检测最佳下载方案（N-UPD-004 v2） (#238)\n- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）\n- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）",
+    "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.12.17"
   },
   "history": [
+    {
+      "versionName": "0.12.16",
+      "versionCode": 185,
+      "tag": "v0.12.16",
+      "date": "2026-12-11",
+      "title": "v0.12.16 —— fix(ui): 自定义壁纸改为自选图片视频并删除换页动效 + 液态玻璃拖动拉长与桥模式面板失效根治（N-WP-009 v3 / N-ANIM-003 下线 / N-WP-008 M1） (#237)",
+      "notes": [
+        "- fix(ui): 自定义壁纸改为自选图片视频并删除换页动效 + 液态玻璃拖动拉长与桥模式面板失效根治（N-WP-009 v3 / N-ANIM-003 下线 / N-WP-008 M1） (#237)",
+        "- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）",
+        "- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）"
+      ],
+      "markdown": "- fix(ui): 自定义壁纸改为自选图片视频并删除换页动效 + 液态玻璃拖动拉长与桥模式面板失效根治（N-WP-009 v3 / N-ANIM-003 下线 / N-WP-008 M1） (#237)\n- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）\n- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）",
+      "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.12.16"
+    },
     {
       "versionName": "0.12.15",
       "versionCode": 184,
@@ -281,20 +295,6 @@
       ],
       "markdown": "- fix(update): N-UPD-004 0.4 跨版本补丁链 P0 硬卡死根治 —— 全链一次合成 / 期望违约整包回退 / 发布侧多基座聚合腿 (#218)\n- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）\n- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）",
       "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.11.92"
-    },
-    {
-      "versionName": "0.11.91",
-      "versionCode": 165,
-      "tag": "v0.11.91",
-      "date": "2026-12-10",
-      "title": "v0.11.91 —— docs(specs): N-WP-008 v2.1 系统壁纸层映射落库 —— §6.2 Snapshot 输出 / T3 诊断附录统一 / ADR-019 改号 (#217)",
-      "notes": [
-        "- docs(specs): N-WP-008 v2.1 系统壁纸层映射落库 —— §6.2 Snapshot 输出 / T3 诊断附录统一 / ADR-019 改号 (#217)",
-        "- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）",
-        "- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）"
-      ],
-      "markdown": "- docs(specs): N-WP-008 v2.1 系统壁纸层映射落库 —— §6.2 Snapshot 输出 / T3 诊断附录统一 / ADR-019 改号 (#217)\n- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）\n- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）",
-      "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.11.91"
     }
   ]
 }
