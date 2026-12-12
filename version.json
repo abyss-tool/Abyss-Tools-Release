@@ -1,30 +1,30 @@
 {
   "schema": "abyss-version-v1",
-  "versionName": "0.12.29",
-  "versionCode": 198,
-  "tag": "v0.12.29",
-  "publishedAt": "2026-12-12T03:12:37Z",
+  "versionName": "0.12.30",
+  "versionCode": 199,
+  "tag": "v0.12.30",
+  "publishedAt": "2026-12-12T03:16:55Z",
   "channel": "stable",
-  "notes": "- 新增「夜之城 HUD」皮肤档（FEAT-046 · 赛博档内 NCITY_HUD）：开启霓虹夜城主题后，可在「霓虹夜城 / 夜之城 HUD」两档皮肤间一键切换，整树即时换装 + 换档 glitch 转场；默认「霓虹夜城」与上一版基线逐字一致（关闭态零漂移）\n- 夜之城 HUD 语汇：冻结红黑战术色板（暗红结构线 + 近黑留黑 + 焦点青，12 token 门禁逐 hex 断言）、顶栏 HUD 装饰层（//SYS 微码 · 条码 · ZONE:DANGER 警告三角 · 静态雷达圆盘）、切角面板与六边形按钮词汇组件；装饰层不进无障碍树、穿透点击、纯静态零动效负担\n- 新增 HudPanel / HudButton / HudHexButton 皮肤词汇组件（M2/M3 页面适配批次消费面）；RemoteViewSimPalette 新增夜之城固定色值投影（桌面组件 M4 批次消费）\n- 新增第 19 步本地门禁 check_nightcity_similarity（冻结色板校验 · WCAG 对比度红线 · fail-closed 解析 · 关闭态零漂移守卫 · 功能层零改动 SkinGuard），与 CyberpunkSkinTest 单测互为双保险\n- 版本 v0.12.28 / versionCode 197 → v0.12.29 / versionCode 198（versionCode 单调 +1）；规格登记 SPEC-INDEX 325 → 326（FEAT-046）",
+  "notes": "- docs(readme): 接入 README 美化生态（skill-icons / typing-svg / shields）#261\n- feat(designsystem): 赛博档内「夜之城HUD」皮肤档（FEAT-046 · M1 皮肤内核） (#255)\n- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）",
   "download": {
-    "url": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/download/v0.12.29/abyss-tools-v0.12.29.apk",
+    "url": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/download/v0.12.30/abyss-tools-v0.12.30.apk",
     "sizeBytes": 21689567,
-    "sha256": "0f037a7b6286a68d504e59624d108082f03dd715a0306cb69d3caffc3c68592c"
+    "sha256": "f6d43119d7fb568cd44f99d7e12ae3aa952a52110320d1ff7dc2dfb5f72999f5"
   },
   "patch": {
-    "fromTag": "v0.12.28",
-    "toTag": "v0.12.29",
-    "url": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/download/v0.12.29/abyss-v0.12.28-to-v0.12.29.vcdiff",
-    "sizeBytes": 4304639,
-    "sha256": "ae3dc96675c9e2f32f926d66768cac43c78f1dd54bf2efcce62d1e672b928db9",
-    "baseSha256": "63430348efa9c6b2ce2ae3657fd591b2309fdcd066864f797db0e94c370503f9",
-    "targetSha256": "0f037a7b6286a68d504e59624d108082f03dd715a0306cb69d3caffc3c68592c",
+    "fromTag": "v0.12.29",
+    "toTag": "v0.12.30",
+    "url": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/download/v0.12.30/abyss-v0.12.29-to-v0.12.30.vcdiff",
+    "sizeBytes": 4173613,
+    "sha256": "20176bcaf47a4948ab52886b50a85d1c5d69a149a81197bdc4df4fda6f5ec2e9",
+    "baseSha256": "0f037a7b6286a68d504e59624d108082f03dd715a0306cb69d3caffc3c68592c",
+    "targetSha256": "f6d43119d7fb568cd44f99d7e12ae3aa952a52110320d1ff7dc2dfb5f72999f5",
     "compression": "xdelta3-lzma"
   },
   "delivery": {
     "patch": true,
     "full": true,
-    "patchFromTag": "v0.12.28"
+    "patchFromTag": "v0.12.29"
   },
-  "commitSha": "034af0c4f2f2867b94bdc551e42d9497687a7f5d"
+  "commitSha": "20c196b3323b9ff61f953db0a51eaa3a5418a3cf"
 }
