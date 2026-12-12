@@ -1,21 +1,35 @@
 {
   "schema": "abyss-changelog-v1",
-  "generatedAt": "2026-12-12T06:24:38Z",
+  "generatedAt": "2026-12-12T07:06:02Z",
   "latest": {
-    "versionName": "0.12.34",
-    "versionCode": 203,
-    "tag": "v0.12.34",
+    "versionName": "0.12.35",
+    "versionCode": 204,
+    "tag": "v0.12.35",
     "date": "2026-12-12",
-    "title": "v0.12.34 —— feat(designsystem): 霓虹夜城与夜之城HUD并档+编号dock底栏UI重构（FEAT-046合并批次） (#264)",
+    "title": "v0.12.35 —— feat(syspower): 隐私域 Doze 白名单卡首状态化（#265）",
     "notes": [
-      "- feat(designsystem): 霓虹夜城与夜之城HUD并档+编号dock底栏UI重构（FEAT-046合并批次） (#264)",
+      "- feat(syspower): 隐私域 Doze 白名单卡首状态化（#265）",
       "- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）",
       "- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）"
     ],
-    "markdown": "- feat(designsystem): 霓虹夜城与夜之城HUD并档+编号dock底栏UI重构（FEAT-046合并批次） (#264)\n- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）\n- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）",
-    "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.12.34"
+    "markdown": "- feat(syspower): 隐私域 Doze 白名单卡首状态化（#265）\n- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）\n- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）",
+    "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.12.35"
   },
   "history": [
+    {
+      "versionName": "0.12.34",
+      "versionCode": 203,
+      "tag": "v0.12.34",
+      "date": "2026-12-12",
+      "title": "v0.12.34 —— feat(designsystem): 霓虹夜城与夜之城HUD并档+编号dock底栏UI重构（FEAT-046合并批次） (#264)",
+      "notes": [
+        "- feat(designsystem): 霓虹夜城与夜之城HUD并档+编号dock底栏UI重构（FEAT-046合并批次） (#264)",
+        "- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）",
+        "- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）"
+      ],
+      "markdown": "- feat(designsystem): 霓虹夜城与夜之城HUD并档+编号dock底栏UI重构（FEAT-046合并批次） (#264)\n- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）\n- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）",
+      "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.12.34"
+    },
     {
       "versionName": "0.12.33",
       "versionCode": 202,
@@ -287,20 +301,6 @@
       ],
       "markdown": "- fix(ui): 删除壁纸与背景与壁纸源模块并增设自定义壁纸三级页 + 根治换页动效覆盖层不重绘（N-WP-009 v2 / N-ANIM-003） (#236)\n- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）\n- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）",
       "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.12.15"
-    },
-    {
-      "versionName": "0.12.14",
-      "versionCode": 183,
-      "tag": "v0.12.14",
-      "date": "2026-12-10",
-      "title": "v0.12.14 —— fix(ui): 恢复系统壁纸桥按钮并删除自定义壁纸 + 修复换页动效无法触发（N-WP-009 回滚 / N-ANIM-003） (#235)",
-      "notes": [
-        "- fix(ui): 恢复系统壁纸桥按钮并删除自定义壁纸 + 修复换页动效无法触发（N-WP-009 回滚 / N-ANIM-003） (#235)",
-        "- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）",
-        "- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）"
-      ],
-      "markdown": "- fix(ui): 恢复系统壁纸桥按钮并删除自定义壁纸 + 修复换页动效无法触发（N-WP-009 回滚 / N-ANIM-003） (#235)\n- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）\n- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）",
-      "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.12.14"
     }
   ]
 }
