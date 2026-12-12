@@ -1,21 +1,35 @@
 {
   "schema": "abyss-changelog-v1",
-  "generatedAt": "2026-12-12T08:52:31Z",
+  "generatedAt": "2026-12-12T11:33:18Z",
   "latest": {
-    "versionName": "0.12.38",
-    "versionCode": 207,
-    "tag": "v0.12.38",
+    "versionName": "0.12.39",
+    "versionCode": 208,
+    "tag": "v0.12.39",
     "date": "2026-12-12",
-    "title": "v0.12.38 —— feat(designsystem): 赛博档无框色块批次——描边/角标族退役换实色块底座+强调色单控点击轮换+420ms换装过渡动画（FEAT-046 M4） (#271)",
+    "title": "v0.12.39 —— feat(ui): N-UI-008 深渊 HUD 独立主题 —— 旁路皮肤通道 M0 契约 + M1 首发 + M2 设置条目与四档动效 (#272)",
     "notes": [
-      "- feat(designsystem): 赛博档无框色块批次——描边/角标族退役换实色块底座+强调色单控点击轮换+420ms换装过渡动画（FEAT-046 M4） (#271)",
+      "- feat(ui): N-UI-008 深渊 HUD 独立主题 —— 旁路皮肤通道 M0 契约 + M1 首发 + M2 设置条目与四档动效 (#272)",
       "- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）",
       "- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）"
     ],
-    "markdown": "- feat(designsystem): 赛博档无框色块批次——描边/角标族退役换实色块底座+强调色单控点击轮换+420ms换装过渡动画（FEAT-046 M4） (#271)\n- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）\n- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）",
-    "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.12.38"
+    "markdown": "- feat(ui): N-UI-008 深渊 HUD 独立主题 —— 旁路皮肤通道 M0 契约 + M1 首发 + M2 设置条目与四档动效 (#272)\n- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）\n- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）",
+    "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.12.39"
   },
   "history": [
+    {
+      "versionName": "0.12.38",
+      "versionCode": 207,
+      "tag": "v0.12.38",
+      "date": "2026-12-12",
+      "title": "v0.12.38 —— feat(designsystem): 赛博档无框色块批次——描边/角标族退役换实色块底座+强调色单控点击轮换+420ms换装过渡动画（FEAT-046 M4） (#271)",
+      "notes": [
+        "- feat(designsystem): 赛博档无框色块批次——描边/角标族退役换实色块底座+强调色单控点击轮换+420ms换装过渡动画（FEAT-046 M4） (#271)",
+        "- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）",
+        "- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）"
+      ],
+      "markdown": "- feat(designsystem): 赛博档无框色块批次——描边/角标族退役换实色块底座+强调色单控点击轮换+420ms换装过渡动画（FEAT-046 M4） (#271)\n- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）\n- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）",
+      "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.12.38"
+    },
     {
       "versionName": "0.12.37",
       "versionCode": 206,
@@ -288,20 +302,6 @@
       ],
       "markdown": "- feat(ui): 霓虹夜城赛博档 M2 全应用质感深化与液态玻璃档内失效（ARC-014 M2） (#240)\n- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）\n- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）",
       "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.12.19"
-    },
-    {
-      "versionName": "0.12.18",
-      "versionCode": 187,
-      "tag": "v0.12.18",
-      "date": "2026-12-11",
-      "title": "v0.12.18 —— feat(ui): 霓虹夜城赛博主题档独立开关与三色接线（ARC-014 M1） (#239)",
-      "notes": [
-        "- feat(ui): 霓虹夜城赛博主题档独立开关与三色接线（ARC-014 M1） (#239)",
-        "- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）",
-        "- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）"
-      ],
-      "markdown": "- feat(ui): 霓虹夜城赛博主题档独立开关与三色接线（ARC-014 M1） (#239)\n- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）\n- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）",
-      "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.12.18"
     }
   ]
 }
