@@ -1,30 +1,30 @@
 {
   "schema": "abyss-version-v1",
-  "versionName": "0.12.39",
-  "versionCode": 208,
-  "tag": "v0.12.39",
-  "publishedAt": "2026-12-12T11:33:18Z",
+  "versionName": "0.12.40",
+  "versionCode": 209,
+  "tag": "v0.12.40",
+  "publishedAt": "2026-12-12T12:45:08Z",
   "channel": "stable",
-  "notes": "- feat(ui): N-UI-008 深渊 HUD 独立主题 —— 旁路皮肤通道 M0 契约 + M1 首发 + M2 设置条目与四档动效 (#272)\n- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）\n- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）",
+  "notes": "- feat(ui): N-UI-008 深渊 HUD 独立主题 M2 全量 —— M3 十组件归口换肤 + 状态视图切角卡 + 引导页 + 等宽三档字阶 + AC-9 主题快照 (#273)\n- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）\n- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）",
   "download": {
-    "url": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/download/v0.12.39/abyss-tools-v0.12.39.apk",
-    "sizeBytes": 21738719,
-    "sha256": "e16f0bd16582cecf77c9c58ae230d2e09b8a7e3bf304e46d867d041a5e1308f1"
+    "url": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/download/v0.12.40/abyss-tools-v0.12.40.apk",
+    "sizeBytes": 21755103,
+    "sha256": "85fba7430daca2f1ca6e5cb6fd9969c9d63edba46106472274155b030464f33f"
   },
   "patch": {
-    "fromTag": "v0.12.38",
-    "toTag": "v0.12.39",
-    "url": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/download/v0.12.39/abyss-v0.12.38-to-v0.12.39.vcdiff",
-    "sizeBytes": 4360733,
-    "sha256": "e95b3ec21d3097e344a6c99176c9133f4d593045c67ff632048653671fab7682",
-    "baseSha256": "4e1976e054481fc556bec84da9f93b9f5e0029db5da9bb020c64d8c26db63f42",
-    "targetSha256": "e16f0bd16582cecf77c9c58ae230d2e09b8a7e3bf304e46d867d041a5e1308f1",
+    "fromTag": "v0.12.39",
+    "toTag": "v0.12.40",
+    "url": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/download/v0.12.40/abyss-v0.12.39-to-v0.12.40.vcdiff",
+    "sizeBytes": 4383589,
+    "sha256": "0dadc01361a3917426dca8da329c12214f5c1fc10d99d51778aa597af36e301a",
+    "baseSha256": "e16f0bd16582cecf77c9c58ae230d2e09b8a7e3bf304e46d867d041a5e1308f1",
+    "targetSha256": "85fba7430daca2f1ca6e5cb6fd9969c9d63edba46106472274155b030464f33f",
     "compression": "xdelta3-lzma"
   },
   "delivery": {
     "patch": true,
     "full": true,
-    "patchFromTag": "v0.12.38"
+    "patchFromTag": "v0.12.39"
   },
-  "commitSha": "b4e5e438abd7aae82b17fb509df6cf0c08799f6e"
+  "commitSha": "a8a6f100796c20af11e26927c81918eb4a8868d0"
 }
