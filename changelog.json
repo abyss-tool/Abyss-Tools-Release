@@ -1,21 +1,35 @@
 {
   "schema": "abyss-changelog-v1",
-  "generatedAt": "2026-12-12T05:07:54Z",
+  "generatedAt": "2026-12-12T06:09:43Z",
   "latest": {
-    "versionName": "0.12.32",
-    "versionCode": 201,
-    "tag": "v0.12.32",
+    "versionName": "0.12.33",
+    "versionCode": 202,
+    "tag": "v0.12.33",
     "date": "2026-12-12",
-    "title": "v0.12.32 —— feat(designsystem): 赛博朋克2077主题命名与夜之城HUD全局骨架（FEAT-046 · M2 静态面） (#263)",
+    "title": "v0.12.33 —— fix(glass): 液态玻璃指示器 —— 弹动开关、高光断档与深色档过曝",
     "notes": [
-      "- feat(designsystem): 赛博朋克2077主题命名与夜之城HUD全局骨架（FEAT-046 · M2 静态面） (#263)",
+      "- fix(glass): 液态玻璃指示器 —— 弹动开关、高光断档与深色档过曝",
       "- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）",
       "- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）"
     ],
-    "markdown": "- feat(designsystem): 赛博朋克2077主题命名与夜之城HUD全局骨架（FEAT-046 · M2 静态面） (#263)\n- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）\n- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）",
-    "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.12.32"
+    "markdown": "- fix(glass): 液态玻璃指示器 —— 弹动开关、高光断档与深色档过曝\n- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）\n- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）",
+    "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.12.33"
   },
   "history": [
+    {
+      "versionName": "0.12.32",
+      "versionCode": 201,
+      "tag": "v0.12.32",
+      "date": "2026-12-12",
+      "title": "v0.12.32 —— feat(designsystem): 赛博朋克2077主题命名与夜之城HUD全局骨架（FEAT-046 · M2 静态面） (#263)",
+      "notes": [
+        "- feat(designsystem): 赛博朋克2077主题命名与夜之城HUD全局骨架（FEAT-046 · M2 静态面） (#263)",
+        "- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）",
+        "- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）"
+      ],
+      "markdown": "- feat(designsystem): 赛博朋克2077主题命名与夜之城HUD全局骨架（FEAT-046 · M2 静态面） (#263)\n- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）\n- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）",
+      "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.12.32"
+    },
     {
       "versionName": "0.12.31",
       "versionCode": 200,
@@ -287,20 +301,6 @@
       ],
       "markdown": "- feat(ui): 六种换页动效自主选择与底栏拖动跟手 + 壁纸分区重组自定义壁纸（N-ANIM-003 / N-WP-009） (#234)\n- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）\n- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）",
       "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.12.13"
-    },
-    {
-      "versionName": "0.12.12",
-      "versionCode": 181,
-      "tag": "v0.12.12",
-      "date": "2026-12-10",
-      "title": "v0.12.12 —— fix(wallpaper-bridge): 透传窗口 format 同步 + 根 Box 显式清屏 —— 切页遮挡/拖影叠加/滑后台自愈根治 (#233)",
-      "notes": [
-        "- fix(wallpaper-bridge): 透传窗口 format 同步 + 根 Box 显式清屏 —— 切页遮挡/拖影叠加/滑后台自愈根治 (#233)",
-        "- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）",
-        "- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）"
-      ],
-      "markdown": "- fix(wallpaper-bridge): 透传窗口 format 同步 + 根 Box 显式清屏 —— 切页遮挡/拖影叠加/滑后台自愈根治 (#233)\n- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）\n- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）",
-      "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.12.12"
     }
   ]
 }
