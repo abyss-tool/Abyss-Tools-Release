@@ -1,21 +1,35 @@
 {
   "schema": "abyss-changelog-v1",
-  "generatedAt": "2026-12-12T11:33:18Z",
+  "generatedAt": "2026-12-12T12:45:08Z",
   "latest": {
-    "versionName": "0.12.39",
-    "versionCode": 208,
-    "tag": "v0.12.39",
+    "versionName": "0.12.40",
+    "versionCode": 209,
+    "tag": "v0.12.40",
     "date": "2026-12-12",
-    "title": "v0.12.39 —— feat(ui): N-UI-008 深渊 HUD 独立主题 —— 旁路皮肤通道 M0 契约 + M1 首发 + M2 设置条目与四档动效 (#272)",
+    "title": "v0.12.40 —— feat(ui): N-UI-008 深渊 HUD 独立主题 M2 全量 —— M3 十组件归口换肤 + 状态视图切角卡 + 引导页 + 等宽三档字阶 + AC-9 主题快照 (#273)",
     "notes": [
-      "- feat(ui): N-UI-008 深渊 HUD 独立主题 —— 旁路皮肤通道 M0 契约 + M1 首发 + M2 设置条目与四档动效 (#272)",
+      "- feat(ui): N-UI-008 深渊 HUD 独立主题 M2 全量 —— M3 十组件归口换肤 + 状态视图切角卡 + 引导页 + 等宽三档字阶 + AC-9 主题快照 (#273)",
       "- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）",
       "- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）"
     ],
-    "markdown": "- feat(ui): N-UI-008 深渊 HUD 独立主题 —— 旁路皮肤通道 M0 契约 + M1 首发 + M2 设置条目与四档动效 (#272)\n- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）\n- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）",
-    "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.12.39"
+    "markdown": "- feat(ui): N-UI-008 深渊 HUD 独立主题 M2 全量 —— M3 十组件归口换肤 + 状态视图切角卡 + 引导页 + 等宽三档字阶 + AC-9 主题快照 (#273)\n- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）\n- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）",
+    "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.12.40"
   },
   "history": [
+    {
+      "versionName": "0.12.39",
+      "versionCode": 208,
+      "tag": "v0.12.39",
+      "date": "2026-12-12",
+      "title": "v0.12.39 —— feat(ui): N-UI-008 深渊 HUD 独立主题 —— 旁路皮肤通道 M0 契约 + M1 首发 + M2 设置条目与四档动效 (#272)",
+      "notes": [
+        "- feat(ui): N-UI-008 深渊 HUD 独立主题 —— 旁路皮肤通道 M0 契约 + M1 首发 + M2 设置条目与四档动效 (#272)",
+        "- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）",
+        "- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）"
+      ],
+      "markdown": "- feat(ui): N-UI-008 深渊 HUD 独立主题 —— 旁路皮肤通道 M0 契约 + M1 首发 + M2 设置条目与四档动效 (#272)\n- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）\n- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）",
+      "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.12.39"
+    },
     {
       "versionName": "0.12.38",
       "versionCode": 207,
@@ -288,20 +302,6 @@
       ],
       "markdown": "- feat(ui): 赛博档 M3 视频复刻深化（红青双态强调色子档）+ 更新加速实验全量下线（ARC-014 M3 / N-UPD-004 v3） (#241)\n- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）\n- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）",
       "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.12.20"
-    },
-    {
-      "versionName": "0.12.19",
-      "versionCode": 188,
-      "tag": "v0.12.19",
-      "date": "2026-12-11",
-      "title": "v0.12.19 —— feat(ui): 霓虹夜城赛博档 M2 全应用质感深化与液态玻璃档内失效（ARC-014 M2） (#240)",
-      "notes": [
-        "- feat(ui): 霓虹夜城赛博档 M2 全应用质感深化与液态玻璃档内失效（ARC-014 M2） (#240)",
-        "- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）",
-        "- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）"
-      ],
-      "markdown": "- feat(ui): 霓虹夜城赛博档 M2 全应用质感深化与液态玻璃档内失效（ARC-014 M2） (#240)\n- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）\n- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）",
-      "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.12.19"
     }
   ]
 }
