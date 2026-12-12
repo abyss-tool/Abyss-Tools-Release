@@ -1,21 +1,35 @@
 {
   "schema": "abyss-changelog-v1",
-  "generatedAt": "2026-12-12T04:14:30Z",
+  "generatedAt": "2026-12-12T05:07:54Z",
   "latest": {
-    "versionName": "0.12.31",
-    "versionCode": 200,
-    "tag": "v0.12.31",
+    "versionName": "0.12.32",
+    "versionCode": 201,
+    "tag": "v0.12.32",
     "date": "2026-12-12",
-    "title": "v0.12.31 —— fix(update): 清单同源成对验签根治热补丁更新失败，补 shizuposedProbe 装配根治插件中心闪退 (#262)",
+    "title": "v0.12.32 —— feat(designsystem): 赛博朋克2077主题命名与夜之城HUD全局骨架（FEAT-046 · M2 静态面） (#263)",
     "notes": [
-      "- fix(update): 清单同源成对验签根治热补丁更新失败，补 shizuposedProbe 装配根治插件中心闪退 (#262)",
+      "- feat(designsystem): 赛博朋克2077主题命名与夜之城HUD全局骨架（FEAT-046 · M2 静态面） (#263)",
       "- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）",
       "- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）"
     ],
-    "markdown": "- fix(update): 清单同源成对验签根治热补丁更新失败，补 shizuposedProbe 装配根治插件中心闪退 (#262)\n- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）\n- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）",
-    "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.12.31"
+    "markdown": "- feat(designsystem): 赛博朋克2077主题命名与夜之城HUD全局骨架（FEAT-046 · M2 静态面） (#263)\n- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）\n- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）",
+    "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.12.32"
   },
   "history": [
+    {
+      "versionName": "0.12.31",
+      "versionCode": 200,
+      "tag": "v0.12.31",
+      "date": "2026-12-12",
+      "title": "v0.12.31 —— fix(update): 清单同源成对验签根治热补丁更新失败，补 shizuposedProbe 装配根治插件中心闪退 (#262)",
+      "notes": [
+        "- fix(update): 清单同源成对验签根治热补丁更新失败，补 shizuposedProbe 装配根治插件中心闪退 (#262)",
+        "- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）",
+        "- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）"
+      ],
+      "markdown": "- fix(update): 清单同源成对验签根治热补丁更新失败，补 shizuposedProbe 装配根治插件中心闪退 (#262)\n- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）\n- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）",
+      "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.12.31"
+    },
     {
       "versionName": "0.12.30",
       "versionCode": 199,
@@ -287,20 +301,6 @@
       ],
       "markdown": "- fix(wallpaper-bridge): 透传窗口 format 同步 + 根 Box 显式清屏 —— 切页遮挡/拖影叠加/滑后台自愈根治 (#233)\n- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）\n- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）",
       "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.12.12"
-    },
-    {
-      "versionName": "0.12.11",
-      "versionCode": 180,
-      "tag": "v0.12.11",
-      "date": "2026-12-10",
-      "title": "v0.12.11 —— fix(wallpaper-bridge): 透传直出与拖动重影根治 —— 零纱罩/玻璃采样让位/二级界面桥生效/窗口幂等收口 (#232)",
-      "notes": [
-        "- fix(wallpaper-bridge): 透传直出与拖动重影根治 —— 零纱罩/玻璃采样让位/二级界面桥生效/窗口幂等收口 (#232)",
-        "- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）",
-        "- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）"
-      ],
-      "markdown": "- fix(wallpaper-bridge): 透传直出与拖动重影根治 —— 零纱罩/玻璃采样让位/二级界面桥生效/窗口幂等收口 (#232)\n- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）\n- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）",
-      "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.12.11"
     }
   ]
 }
