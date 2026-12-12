@@ -1,21 +1,35 @@
 {
   "schema": "abyss-changelog-v1",
-  "generatedAt": "2026-12-12T15:17:32Z",
+  "generatedAt": "2026-12-12T15:42:06Z",
   "latest": {
-    "versionName": "0.12.41",
-    "versionCode": 210,
-    "tag": "v0.12.41",
+    "versionName": "0.12.42",
+    "versionCode": 211,
+    "tag": "v0.12.42",
     "date": "2026-12-12",
-    "title": "v0.12.41 —— feat(downloader): 下载内核升级 —— 逐跳通道守卫、整文件哈希 fail-closed 与吞吐兑现（N-DL-002）",
+    "title": "v0.12.42 —— docs(nexus): 归墟引擎规格集与架构决策（N-NXS-001~004 / ADR-020 / DC-021 / QA-009） (#254)",
     "notes": [
-      "- feat(downloader): 下载内核升级 —— 逐跳通道守卫、整文件哈希 fail-closed 与吞吐兑现（N-DL-002）",
+      "- docs(nexus): 归墟引擎规格集与架构决策（N-NXS-001~004 / ADR-020 / DC-021 / QA-009） (#254)",
       "- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）",
       "- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）"
     ],
-    "markdown": "- feat(downloader): 下载内核升级 —— 逐跳通道守卫、整文件哈希 fail-closed 与吞吐兑现（N-DL-002）\n- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）\n- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）",
-    "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.12.41"
+    "markdown": "- docs(nexus): 归墟引擎规格集与架构决策（N-NXS-001~004 / ADR-020 / DC-021 / QA-009） (#254)\n- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）\n- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）",
+    "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.12.42"
   },
   "history": [
+    {
+      "versionName": "0.12.41",
+      "versionCode": 210,
+      "tag": "v0.12.41",
+      "date": "2026-12-12",
+      "title": "v0.12.41 —— feat(downloader): 下载内核升级 —— 逐跳通道守卫、整文件哈希 fail-closed 与吞吐兑现（N-DL-002）",
+      "notes": [
+        "- feat(downloader): 下载内核升级 —— 逐跳通道守卫、整文件哈希 fail-closed 与吞吐兑现（N-DL-002）",
+        "- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）",
+        "- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）"
+      ],
+      "markdown": "- feat(downloader): 下载内核升级 —— 逐跳通道守卫、整文件哈希 fail-closed 与吞吐兑现（N-DL-002）\n- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）\n- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）",
+      "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.12.41"
+    },
     {
       "versionName": "0.12.40",
       "versionCode": 209,
@@ -284,24 +298,6 @@
       ],
       "markdown": "- feat(syspower): 显示危险区当前值大字化，授权计数区分命中数（#242）\n- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）\n- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）",
       "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.12.22"
-    },
-    {
-      "versionName": "0.12.21",
-      "versionCode": 190,
-      "tag": "v0.12.21",
-      "date": "2026-12-11",
-      "title": "v0.12.21 —— feat(linux): 主壳接入 Linux 运行时能力中介、终端与 ShizuPosed 状态 (#142)",
-      "notes": [
-        "- feat(linux): 主壳接入 Linux 运行时能力中介、终端与 ShizuPosed 状态 (#142)",
-        "- test(tools): publish_release 补资产回读自测 (#137) [skip release]",
-        "- fix(tools): R6 补删行体量判据 (#147) [skip release]",
-        "- fix(tools): pr_guard 还原 git 引号路径 (#145) [skip release]",
-        "- fix(tools): R3 红线补 AndroidManifest uses-sdk 拼写 (#136) [skip release]",
-        "- fix(tools): Lua 沙箱门禁补下标形态 (#140) [skip release]",
-        "- chore(deps): bump okhttp 4.12.0 → 4.12.1 (#156) [skip release]"
-      ],
-      "markdown": "- feat(linux): 主壳接入 Linux 运行时能力中介、终端与 ShizuPosed 状态 (#142)\n- test(tools): publish_release 补资产回读自测 (#137) [skip release]\n- fix(tools): R6 补删行体量判据 (#147) [skip release]\n- fix(tools): pr_guard 还原 git 引号路径 (#145) [skip release]\n- fix(tools): R3 红线补 AndroidManifest uses-sdk 拼写 (#136) [skip release]\n- fix(tools): Lua 沙箱门禁补下标形态 (#140) [skip release]\n- chore(deps): bump okhttp 4.12.0 → 4.12.1 (#156) [skip release]",
-      "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.12.21"
     }
   ]
 }
