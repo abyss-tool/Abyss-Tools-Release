@@ -1,22 +1,36 @@
 {
   "schema": "abyss-changelog-v1",
-  "generatedAt": "2026-12-12T08:46:05Z",
+  "generatedAt": "2026-12-12T08:52:31Z",
   "latest": {
-    "versionName": "0.12.37",
-    "versionCode": 206,
-    "tag": "v0.12.37",
+    "versionName": "0.12.38",
+    "versionCode": 207,
+    "tag": "v0.12.38",
     "date": "2026-12-12",
-    "title": "v0.12.37 —— chore(merge): 并入 main 并顺延路由门禁至 [20/20]（规格计数 327）",
+    "title": "v0.12.38 —— feat(designsystem): 赛博档无框色块批次——描边/角标族退役换实色块底座+强调色单控点击轮换+420ms换装过渡动画（FEAT-046 M4） (#271)",
     "notes": [
-      "- chore(merge): 并入 main 并顺延路由门禁至 [20/20]（规格计数 327）",
-      "- chore(readme): 刷新仓库指标卡 [skip ci]",
-      "- docs(readme): 新增「仓库指标」章节（metrics 指标卡 + 贡献热力，Actions 定时刷新）#268",
-      "- feat(core): N-DSG-001 伪装策略路由与四层生效判定 —— 纯 JVM 内核 + 元数据门禁"
+      "- feat(designsystem): 赛博档无框色块批次——描边/角标族退役换实色块底座+强调色单控点击轮换+420ms换装过渡动画（FEAT-046 M4） (#271)",
+      "- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）",
+      "- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）"
     ],
-    "markdown": "- chore(merge): 并入 main 并顺延路由门禁至 [20/20]（规格计数 327）\n- chore(readme): 刷新仓库指标卡 [skip ci]\n- docs(readme): 新增「仓库指标」章节（metrics 指标卡 + 贡献热力，Actions 定时刷新）#268\n- feat(core): N-DSG-001 伪装策略路由与四层生效判定 —— 纯 JVM 内核 + 元数据门禁",
-    "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.12.37"
+    "markdown": "- feat(designsystem): 赛博档无框色块批次——描边/角标族退役换实色块底座+强调色单控点击轮换+420ms换装过渡动画（FEAT-046 M4） (#271)\n- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）\n- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）",
+    "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.12.38"
   },
   "history": [
+    {
+      "versionName": "0.12.37",
+      "versionCode": 206,
+      "tag": "v0.12.37",
+      "date": "2026-12-12",
+      "title": "v0.12.37 —— chore(merge): 并入 main 并顺延路由门禁至 [20/20]（规格计数 327）",
+      "notes": [
+        "- chore(merge): 并入 main 并顺延路由门禁至 [20/20]（规格计数 327）",
+        "- chore(readme): 刷新仓库指标卡 [skip ci]",
+        "- docs(readme): 新增「仓库指标」章节（metrics 指标卡 + 贡献热力，Actions 定时刷新）#268",
+        "- feat(core): N-DSG-001 伪装策略路由与四层生效判定 —— 纯 JVM 内核 + 元数据门禁"
+      ],
+      "markdown": "- chore(merge): 并入 main 并顺延路由门禁至 [20/20]（规格计数 327）\n- chore(readme): 刷新仓库指标卡 [skip ci]\n- docs(readme): 新增「仓库指标」章节（metrics 指标卡 + 贡献热力，Actions 定时刷新）#268\n- feat(core): N-DSG-001 伪装策略路由与四层生效判定 —— 纯 JVM 内核 + 元数据门禁",
+      "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.12.37"
+    },
     {
       "versionName": "0.12.36",
       "versionCode": 205,
@@ -288,20 +302,6 @@
       ],
       "markdown": "- feat(ui): 霓虹夜城赛博主题档独立开关与三色接线（ARC-014 M1） (#239)\n- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）\n- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）",
       "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.12.18"
-    },
-    {
-      "versionName": "0.12.17",
-      "versionCode": 186,
-      "tag": "v0.12.17",
-      "date": "2026-12-11",
-      "title": "v0.12.17 —— feat(update): 更新加速内置化并每次更新自动检测最佳下载方案（N-UPD-004 v2） (#238)",
-      "notes": [
-        "- feat(update): 更新加速内置化并每次更新自动检测最佳下载方案（N-UPD-004 v2） (#238)",
-        "- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）",
-        "- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）"
-      ],
-      "markdown": "- feat(update): 更新加速内置化并每次更新自动检测最佳下载方案（N-UPD-004 v2） (#238)\n- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）\n- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）",
-      "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.12.17"
     }
   ]
 }
