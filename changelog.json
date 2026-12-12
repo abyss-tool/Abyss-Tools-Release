@@ -1,21 +1,35 @@
 {
   "schema": "abyss-changelog-v1",
-  "generatedAt": "2026-12-12T15:42:06Z",
+  "generatedAt": "2026-12-12T15:48:08Z",
   "latest": {
-    "versionName": "0.12.42",
-    "versionCode": 211,
-    "tag": "v0.12.42",
+    "versionName": "0.12.43",
+    "versionCode": 212,
+    "tag": "v0.12.43",
     "date": "2026-12-12",
-    "title": "v0.12.42 —— docs(nexus): 归墟引擎规格集与架构决策（N-NXS-001~004 / ADR-020 / DC-021 / QA-009） (#254)",
+    "title": "v0.12.43 —— feat(core:privilege): 纯JVM契约与第7个Provider ABYSS_NEXUS",
     "notes": [
-      "- docs(nexus): 归墟引擎规格集与架构决策（N-NXS-001~004 / ADR-020 / DC-021 / QA-009） (#254)",
+      "- feat(core:privilege): 纯JVM契约与第7个Provider ABYSS_NEXUS",
       "- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）",
       "- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）"
     ],
-    "markdown": "- docs(nexus): 归墟引擎规格集与架构决策（N-NXS-001~004 / ADR-020 / DC-021 / QA-009） (#254)\n- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）\n- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）",
-    "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.12.42"
+    "markdown": "- feat(core:privilege): 纯JVM契约与第7个Provider ABYSS_NEXUS\n- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）\n- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）",
+    "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.12.43"
   },
   "history": [
+    {
+      "versionName": "0.12.42",
+      "versionCode": 211,
+      "tag": "v0.12.42",
+      "date": "2026-12-12",
+      "title": "v0.12.42 —— docs(nexus): 归墟引擎规格集与架构决策（N-NXS-001~004 / ADR-020 / DC-021 / QA-009） (#254)",
+      "notes": [
+        "- docs(nexus): 归墟引擎规格集与架构决策（N-NXS-001~004 / ADR-020 / DC-021 / QA-009） (#254)",
+        "- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）",
+        "- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）"
+      ],
+      "markdown": "- docs(nexus): 归墟引擎规格集与架构决策（N-NXS-001~004 / ADR-020 / DC-021 / QA-009） (#254)\n- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）\n- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）",
+      "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.12.42"
+    },
     {
       "versionName": "0.12.41",
       "versionCode": 210,
@@ -284,20 +298,6 @@
       ],
       "markdown": "- feat(syspower): 授权改写行状态徽章前置（AppOps / 危险权限）（#244）\n- test(tools): 门禁自测基线补齐最后两个盲点 (#243) [skip release]\n- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）",
       "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.12.23"
-    },
-    {
-      "versionName": "0.12.22",
-      "versionCode": 191,
-      "tag": "v0.12.22",
-      "date": "2026-12-11",
-      "title": "v0.12.22 —— feat(syspower): 显示危险区当前值大字化，授权计数区分命中数（#242）",
-      "notes": [
-        "- feat(syspower): 显示危险区当前值大字化，授权计数区分命中数（#242）",
-        "- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）",
-        "- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）"
-      ],
-      "markdown": "- feat(syspower): 显示危险区当前值大字化，授权计数区分命中数（#242）\n- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）\n- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）",
-      "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.12.22"
     }
   ]
 }
