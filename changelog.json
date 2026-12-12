@@ -1,21 +1,35 @@
 {
   "schema": "abyss-changelog-v1",
-  "generatedAt": "2026-12-11T17:09:09Z",
+  "generatedAt": "2026-12-12T02:09:07Z",
   "latest": {
-    "versionName": "0.12.25",
-    "versionCode": 194,
-    "tag": "v0.12.25",
-    "date": "2026-12-11",
-    "title": "v0.12.25 —— feat(terminal): 消费 PTY 契约 v2 —— 终端窗口尺寸打开后可调 (#249)",
+    "versionName": "0.12.26",
+    "versionCode": 195,
+    "tag": "v0.12.26",
+    "date": "2026-12-12",
+    "title": "v0.12.26 —— feat(syspower): 显示自定义输入折叠，清理两处无用 import（#251）",
     "notes": [
-      "- feat(terminal): 消费 PTY 契约 v2 —— 终端窗口尺寸打开后可调 (#249)",
+      "- feat(syspower): 显示自定义输入折叠，清理两处无用 import（#251）",
       "- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）",
       "- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）"
     ],
-    "markdown": "- feat(terminal): 消费 PTY 契约 v2 —— 终端窗口尺寸打开后可调 (#249)\n- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）\n- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）",
-    "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.12.25"
+    "markdown": "- feat(syspower): 显示自定义输入折叠，清理两处无用 import（#251）\n- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）\n- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）",
+    "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.12.26"
   },
   "history": [
+    {
+      "versionName": "0.12.25",
+      "versionCode": 194,
+      "tag": "v0.12.25",
+      "date": "2026-12-11",
+      "title": "v0.12.25 —— feat(terminal): 消费 PTY 契约 v2 —— 终端窗口尺寸打开后可调 (#249)",
+      "notes": [
+        "- feat(terminal): 消费 PTY 契约 v2 —— 终端窗口尺寸打开后可调 (#249)",
+        "- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）",
+        "- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）"
+      ],
+      "markdown": "- feat(terminal): 消费 PTY 契约 v2 —— 终端窗口尺寸打开后可调 (#249)\n- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）\n- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）",
+      "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.12.25"
+    },
     {
       "versionName": "0.12.24",
       "versionCode": 193,
@@ -285,20 +299,6 @@
       ],
       "markdown": "- feat(ui): N-ANIM-001 过渡动画体系 —— TAB 横向全景平移 + 功能卡圆形揭示 (#227)\n- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）\n- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）",
       "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.12.6"
-    },
-    {
-      "versionName": "0.12.5",
-      "versionCode": 174,
-      "tag": "v0.12.5",
-      "date": "2026-12-10",
-      "title": "v0.12.5 —— docs(specs): N-ANIM-001 过渡动画体系落库 —— 横向全景平移与圆形揭示 (#226)",
-      "notes": [
-        "- docs(specs): N-ANIM-001 过渡动画体系落库 —— 横向全景平移与圆形揭示 (#226)",
-        "- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）",
-        "- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）"
-      ],
-      "markdown": "- docs(specs): N-ANIM-001 过渡动画体系落库 —— 横向全景平移与圆形揭示 (#226)\n- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）\n- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）",
-      "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.12.5"
     }
   ]
 }
