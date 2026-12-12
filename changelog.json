@@ -1,21 +1,35 @@
 {
   "schema": "abyss-changelog-v1",
-  "generatedAt": "2026-12-12T16:27:05Z",
+  "generatedAt": "2026-12-12T16:50:07Z",
   "latest": {
-    "versionName": "0.12.45",
-    "versionCode": 214,
-    "tag": "v0.12.45",
+    "versionName": "0.12.46",
+    "versionCode": 215,
+    "tag": "v0.12.46",
     "date": "2026-12-12",
-    "title": "v0.12.45 —— feat(shizukukit): 升格归墟引擎控制台与 Provider 探测二级页 (#258)",
+    "title": "v0.12.46 —— docs(nexus): 同步工程纪律、模块地图与安全边界 (#260)",
     "notes": [
-      "- feat(shizukukit): 升格归墟引擎控制台与 Provider 探测二级页 (#258)",
+      "- docs(nexus): 同步工程纪律、模块地图与安全边界 (#260)",
       "- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）",
       "- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）"
     ],
-    "markdown": "- feat(shizukukit): 升格归墟引擎控制台与 Provider 探测二级页 (#258)\n- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）\n- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）",
-    "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.12.45"
+    "markdown": "- docs(nexus): 同步工程纪律、模块地图与安全边界 (#260)\n- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）\n- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）",
+    "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.12.46"
   },
   "history": [
+    {
+      "versionName": "0.12.45",
+      "versionCode": 214,
+      "tag": "v0.12.45",
+      "date": "2026-12-12",
+      "title": "v0.12.45 —— feat(shizukukit): 升格归墟引擎控制台与 Provider 探测二级页 (#258)",
+      "notes": [
+        "- feat(shizukukit): 升格归墟引擎控制台与 Provider 探测二级页 (#258)",
+        "- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）",
+        "- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）"
+      ],
+      "markdown": "- feat(shizukukit): 升格归墟引擎控制台与 Provider 探测二级页 (#258)\n- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）\n- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）",
+      "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.12.45"
+    },
     {
       "versionName": "0.12.44",
       "versionCode": 213,
@@ -284,20 +298,6 @@
       ],
       "markdown": "- feat(syspower): 显示自定义输入折叠，清理两处无用 import（#251）\n- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）\n- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）",
       "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.12.26"
-    },
-    {
-      "versionName": "0.12.25",
-      "versionCode": 194,
-      "tag": "v0.12.25",
-      "date": "2026-12-11",
-      "title": "v0.12.25 —— feat(terminal): 消费 PTY 契约 v2 —— 终端窗口尺寸打开后可调 (#249)",
-      "notes": [
-        "- feat(terminal): 消费 PTY 契约 v2 —— 终端窗口尺寸打开后可调 (#249)",
-        "- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）",
-        "- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）"
-      ],
-      "markdown": "- feat(terminal): 消费 PTY 契约 v2 —— 终端窗口尺寸打开后可调 (#249)\n- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）\n- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）",
-      "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.12.25"
     }
   ]
 }
