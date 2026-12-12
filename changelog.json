@@ -1,21 +1,35 @@
 {
   "schema": "abyss-changelog-v1",
-  "generatedAt": "2026-12-12T17:24:47Z",
+  "generatedAt": "2026-12-12T17:31:20Z",
   "latest": {
-    "versionName": "0.12.48",
-    "versionCode": 217,
-    "tag": "v0.12.48",
+    "versionName": "0.12.49",
+    "versionCode": 218,
+    "tag": "v0.12.49",
     "date": "2026-12-12",
-    "title": "v0.12.48 —— feat(ui): 归墟控制台 M2 —— 权限中心收编 + 激活矩阵 + 审计面板 (#275)",
+    "title": "v0.12.49 —— fix(ui): N-UI-008 深渊 HUD 一级/二级/三级页面全局适配",
     "notes": [
-      "- feat(ui): 归墟控制台 M2 —— 权限中心收编 + 激活矩阵 + 审计面板 (#275)",
+      "- fix(ui): N-UI-008 深渊 HUD 一级/二级/三级页面全局适配",
       "- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）",
       "- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）"
     ],
-    "markdown": "- feat(ui): 归墟控制台 M2 —— 权限中心收编 + 激活矩阵 + 审计面板 (#275)\n- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）\n- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）",
-    "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.12.48"
+    "markdown": "- fix(ui): N-UI-008 深渊 HUD 一级/二级/三级页面全局适配\n- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）\n- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）",
+    "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.12.49"
   },
   "history": [
+    {
+      "versionName": "0.12.48",
+      "versionCode": 217,
+      "tag": "v0.12.48",
+      "date": "2026-12-12",
+      "title": "v0.12.48 —— feat(ui): 归墟控制台 M2 —— 权限中心收编 + 激活矩阵 + 审计面板 (#275)",
+      "notes": [
+        "- feat(ui): 归墟控制台 M2 —— 权限中心收编 + 激活矩阵 + 审计面板 (#275)",
+        "- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）",
+        "- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）"
+      ],
+      "markdown": "- feat(ui): 归墟控制台 M2 —— 权限中心收编 + 激活矩阵 + 审计面板 (#275)\n- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）\n- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）",
+      "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.12.48"
+    },
     {
       "versionName": "0.12.47",
       "versionCode": 216,
@@ -284,20 +298,6 @@
       ],
       "markdown": "- 新增「夜之城 HUD」皮肤档（FEAT-046 · 赛博档内 NCITY_HUD）：开启霓虹夜城主题后，可在「霓虹夜城 / 夜之城 HUD」两档皮肤间一键切换，整树即时换装 + 换档 glitch 转场；默认「霓虹夜城」与上一版基线逐字一致（关闭态零漂移）\n- 夜之城 HUD 语汇：冻结红黑战术色板（暗红结构线 + 近黑留黑 + 焦点青，12 token 门禁逐 hex 断言）、顶栏 HUD 装饰层（//SYS 微码 · 条码 · ZONE:DANGER 警告三角 · 静态雷达圆盘）、切角面板与六边形按钮词汇组件；装饰层不进无障碍树、穿透点击、纯静态零动效负担\n- 新增 HudPanel / HudButton / HudHexButton 皮肤词汇组件（M2/M3 页面适配批次消费面）；RemoteViewSimPalette 新增夜之城固定色值投影（桌面组件 M4 批次消费）\n- 新增第 19 步本地门禁 check_nightcity_similarity（冻结色板校验 · WCAG 对比度红线 · fail-closed 解析 · 关闭态零漂移守卫 · 功能层零改动 SkinGuard），与 CyberpunkSkinTest 单测互为双保险\n- 版本 v0.12.28 / versionCode 197 → v0.12.29 / versionCode 198（versionCode 单调 +1）；规格登记 SPEC-INDEX 325 → 326（FEAT-046）",
       "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.12.29"
-    },
-    {
-      "versionName": "0.12.28",
-      "versionCode": 197,
-      "tag": "v0.12.28",
-      "date": "2026-12-12",
-      "title": "v0.12.28 —— docs(readme): 顶部换自绘 SVG 主视觉 (#253)",
-      "notes": [
-        "- docs(readme): 顶部换自绘 SVG 主视觉 (#253)",
-        "- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）",
-        "- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）"
-      ],
-      "markdown": "- docs(readme): 顶部换自绘 SVG 主视觉 (#253)\n- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）\n- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）",
-      "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.12.28"
     }
   ]
 }
