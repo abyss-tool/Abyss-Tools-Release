@@ -1,21 +1,35 @@
 {
   "schema": "abyss-changelog-v1",
-  "generatedAt": "2026-12-12T03:16:55Z",
+  "generatedAt": "2026-12-12T04:14:30Z",
   "latest": {
-    "versionName": "0.12.30",
-    "versionCode": 199,
-    "tag": "v0.12.30",
+    "versionName": "0.12.31",
+    "versionCode": 200,
+    "tag": "v0.12.31",
     "date": "2026-12-12",
-    "title": "v0.12.30 —— docs(readme): 接入 README 美化生态（skill-icons / typing-svg / shields）#261",
+    "title": "v0.12.31 —— fix(update): 清单同源成对验签根治热补丁更新失败，补 shizuposedProbe 装配根治插件中心闪退 (#262)",
     "notes": [
-      "- docs(readme): 接入 README 美化生态（skill-icons / typing-svg / shields）#261",
-      "- feat(designsystem): 赛博档内「夜之城HUD」皮肤档（FEAT-046 · M1 皮肤内核） (#255)",
-      "- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）"
+      "- fix(update): 清单同源成对验签根治热补丁更新失败，补 shizuposedProbe 装配根治插件中心闪退 (#262)",
+      "- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）",
+      "- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）"
     ],
-    "markdown": "- docs(readme): 接入 README 美化生态（skill-icons / typing-svg / shields）#261\n- feat(designsystem): 赛博档内「夜之城HUD」皮肤档（FEAT-046 · M1 皮肤内核） (#255)\n- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）",
-    "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.12.30"
+    "markdown": "- fix(update): 清单同源成对验签根治热补丁更新失败，补 shizuposedProbe 装配根治插件中心闪退 (#262)\n- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）\n- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）",
+    "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.12.31"
   },
   "history": [
+    {
+      "versionName": "0.12.30",
+      "versionCode": 199,
+      "tag": "v0.12.30",
+      "date": "2026-12-12",
+      "title": "v0.12.30 —— docs(readme): 接入 README 美化生态（skill-icons / typing-svg / shields）#261",
+      "notes": [
+        "- docs(readme): 接入 README 美化生态（skill-icons / typing-svg / shields）#261",
+        "- feat(designsystem): 赛博档内「夜之城HUD」皮肤档（FEAT-046 · M1 皮肤内核） (#255)",
+        "- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）"
+      ],
+      "markdown": "- docs(readme): 接入 README 美化生态（skill-icons / typing-svg / shields）#261\n- feat(designsystem): 赛博档内「夜之城HUD」皮肤档（FEAT-046 · M1 皮肤内核） (#255)\n- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）",
+      "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.12.30"
+    },
     {
       "versionName": "0.12.29",
       "versionCode": 198,
@@ -287,20 +301,6 @@
       ],
       "markdown": "- fix(wallpaper-bridge): 透传直出与拖动重影根治 —— 零纱罩/玻璃采样让位/二级界面桥生效/窗口幂等收口 (#232)\n- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）\n- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）",
       "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.12.11"
-    },
-    {
-      "versionName": "0.12.10",
-      "versionCode": 179,
-      "tag": "v0.12.10",
-      "date": "2026-12-10",
-      "title": "v0.12.10 —— fix(ui): 换页动效下线与二级界面不透明 + 壁纸桥失真失灵根治与一键启动卡 (#231)",
-      "notes": [
-        "- fix(ui): 换页动效下线与二级界面不透明 + 壁纸桥失真失灵根治与一键启动卡 (#231)",
-        "- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）",
-        "- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）"
-      ],
-      "markdown": "- fix(ui): 换页动效下线与二级界面不透明 + 壁纸桥失真失灵根治与一键启动卡 (#231)\n- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）\n- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）",
-      "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.12.10"
     }
   ]
 }
