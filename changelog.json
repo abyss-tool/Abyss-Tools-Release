@@ -1,21 +1,36 @@
 {
   "schema": "abyss-changelog-v1",
-  "generatedAt": "2026-12-12T07:21:58Z",
+  "generatedAt": "2026-12-12T08:46:05Z",
   "latest": {
-    "versionName": "0.12.36",
-    "versionCode": 205,
-    "tag": "v0.12.36",
+    "versionName": "0.12.37",
+    "versionCode": 206,
+    "tag": "v0.12.37",
     "date": "2026-12-12",
-    "title": "v0.12.36 —— feat(designsystem): 赛博档全页适配——红黑渐变底+粗线族+dock悬浮模块+26页头模块化（FEAT-046 M3） (#269)",
+    "title": "v0.12.37 —— chore(merge): 并入 main 并顺延路由门禁至 [20/20]（规格计数 327）",
     "notes": [
-      "- feat(designsystem): 赛博档全页适配——红黑渐变底+粗线族+dock悬浮模块+26页头模块化（FEAT-046 M3） (#269)",
-      "- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）",
-      "- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）"
+      "- chore(merge): 并入 main 并顺延路由门禁至 [20/20]（规格计数 327）",
+      "- chore(readme): 刷新仓库指标卡 [skip ci]",
+      "- docs(readme): 新增「仓库指标」章节（metrics 指标卡 + 贡献热力，Actions 定时刷新）#268",
+      "- feat(core): N-DSG-001 伪装策略路由与四层生效判定 —— 纯 JVM 内核 + 元数据门禁"
     ],
-    "markdown": "- feat(designsystem): 赛博档全页适配——红黑渐变底+粗线族+dock悬浮模块+26页头模块化（FEAT-046 M3） (#269)\n- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）\n- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）",
-    "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.12.36"
+    "markdown": "- chore(merge): 并入 main 并顺延路由门禁至 [20/20]（规格计数 327）\n- chore(readme): 刷新仓库指标卡 [skip ci]\n- docs(readme): 新增「仓库指标」章节（metrics 指标卡 + 贡献热力，Actions 定时刷新）#268\n- feat(core): N-DSG-001 伪装策略路由与四层生效判定 —— 纯 JVM 内核 + 元数据门禁",
+    "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.12.37"
   },
   "history": [
+    {
+      "versionName": "0.12.36",
+      "versionCode": 205,
+      "tag": "v0.12.36",
+      "date": "2026-12-12",
+      "title": "v0.12.36 —— feat(designsystem): 赛博档全页适配——红黑渐变底+粗线族+dock悬浮模块+26页头模块化（FEAT-046 M3） (#269)",
+      "notes": [
+        "- feat(designsystem): 赛博档全页适配——红黑渐变底+粗线族+dock悬浮模块+26页头模块化（FEAT-046 M3） (#269)",
+        "- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）",
+        "- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）"
+      ],
+      "markdown": "- feat(designsystem): 赛博档全页适配——红黑渐变底+粗线族+dock悬浮模块+26页头模块化（FEAT-046 M3） (#269)\n- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）\n- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）",
+      "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.12.36"
+    },
     {
       "versionName": "0.12.35",
       "versionCode": 204,
@@ -287,20 +302,6 @@
       ],
       "markdown": "- feat(update): 更新加速内置化并每次更新自动检测最佳下载方案（N-UPD-004 v2） (#238)\n- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）\n- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）",
       "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.12.17"
-    },
-    {
-      "versionName": "0.12.16",
-      "versionCode": 185,
-      "tag": "v0.12.16",
-      "date": "2026-12-11",
-      "title": "v0.12.16 —— fix(ui): 自定义壁纸改为自选图片视频并删除换页动效 + 液态玻璃拖动拉长与桥模式面板失效根治（N-WP-009 v3 / N-ANIM-003 下线 / N-WP-008 M1） (#237)",
-      "notes": [
-        "- fix(ui): 自定义壁纸改为自选图片视频并删除换页动效 + 液态玻璃拖动拉长与桥模式面板失效根治（N-WP-009 v3 / N-ANIM-003 下线 / N-WP-008 M1） (#237)",
-        "- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）",
-        "- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）"
-      ],
-      "markdown": "- fix(ui): 自定义壁纸改为自选图片视频并删除换页动效 + 液态玻璃拖动拉长与桥模式面板失效根治（N-WP-009 v3 / N-ANIM-003 下线 / N-WP-008 M1） (#237)\n- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）\n- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）",
-      "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.12.16"
     }
   ]
 }
