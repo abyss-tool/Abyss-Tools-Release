@@ -1,21 +1,35 @@
 {
   "schema": "abyss-changelog-v1",
-  "generatedAt": "2026-12-12T16:50:07Z",
+  "generatedAt": "2026-12-12T16:53:51Z",
   "latest": {
-    "versionName": "0.12.46",
-    "versionCode": 215,
-    "tag": "v0.12.46",
+    "versionName": "0.12.47",
+    "versionCode": 216,
+    "tag": "v0.12.47",
     "date": "2026-12-12",
-    "title": "v0.12.46 —— docs(nexus): 同步工程纪律、模块地图与安全边界 (#260)",
+    "title": "v0.12.47 —— feat(ui): N-UI-008 深渊 HUD 独立主题 M5 —— 全局覆盖 + 样貌升级 + 第 22 步门禁",
     "notes": [
-      "- docs(nexus): 同步工程纪律、模块地图与安全边界 (#260)",
+      "- feat(ui): N-UI-008 深渊 HUD 独立主题 M5 —— 全局覆盖 + 样貌升级 + 第 22 步门禁",
       "- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）",
       "- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）"
     ],
-    "markdown": "- docs(nexus): 同步工程纪律、模块地图与安全边界 (#260)\n- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）\n- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）",
-    "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.12.46"
+    "markdown": "- feat(ui): N-UI-008 深渊 HUD 独立主题 M5 —— 全局覆盖 + 样貌升级 + 第 22 步门禁\n- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）\n- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）",
+    "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.12.47"
   },
   "history": [
+    {
+      "versionName": "0.12.46",
+      "versionCode": 215,
+      "tag": "v0.12.46",
+      "date": "2026-12-12",
+      "title": "v0.12.46 —— docs(nexus): 同步工程纪律、模块地图与安全边界 (#260)",
+      "notes": [
+        "- docs(nexus): 同步工程纪律、模块地图与安全边界 (#260)",
+        "- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）",
+        "- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）"
+      ],
+      "markdown": "- docs(nexus): 同步工程纪律、模块地图与安全边界 (#260)\n- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）\n- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）",
+      "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.12.46"
+    },
     {
       "versionName": "0.12.45",
       "versionCode": 214,
@@ -284,20 +298,6 @@
       ],
       "markdown": "- docs(readme): 事实同步 —— 31 工具 / 37 模块 / 应用内壁纸 / 十八步门禁 (#252)\n- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）\n- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）",
       "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.12.27"
-    },
-    {
-      "versionName": "0.12.26",
-      "versionCode": 195,
-      "tag": "v0.12.26",
-      "date": "2026-12-12",
-      "title": "v0.12.26 —— feat(syspower): 显示自定义输入折叠，清理两处无用 import（#251）",
-      "notes": [
-        "- feat(syspower): 显示自定义输入折叠，清理两处无用 import（#251）",
-        "- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）",
-        "- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）"
-      ],
-      "markdown": "- feat(syspower): 显示自定义输入折叠，清理两处无用 import（#251）\n- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）\n- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）",
-      "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.12.26"
     }
   ]
 }
