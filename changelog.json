@@ -1,21 +1,35 @@
 {
   "schema": "abyss-changelog-v1",
-  "generatedAt": "2026-12-12T02:14:22Z",
+  "generatedAt": "2026-12-12T02:40:32Z",
   "latest": {
-    "versionName": "0.12.27",
-    "versionCode": 196,
-    "tag": "v0.12.27",
+    "versionName": "0.12.28",
+    "versionCode": 197,
+    "tag": "v0.12.28",
     "date": "2026-12-12",
-    "title": "v0.12.27 —— docs(readme): 事实同步 —— 31 工具 / 37 模块 / 应用内壁纸 / 十八步门禁 (#252)",
+    "title": "v0.12.28 —— docs(readme): 顶部换自绘 SVG 主视觉 (#253)",
     "notes": [
-      "- docs(readme): 事实同步 —— 31 工具 / 37 模块 / 应用内壁纸 / 十八步门禁 (#252)",
+      "- docs(readme): 顶部换自绘 SVG 主视觉 (#253)",
       "- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）",
       "- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）"
     ],
-    "markdown": "- docs(readme): 事实同步 —— 31 工具 / 37 模块 / 应用内壁纸 / 十八步门禁 (#252)\n- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）\n- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）",
-    "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.12.27"
+    "markdown": "- docs(readme): 顶部换自绘 SVG 主视觉 (#253)\n- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）\n- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）",
+    "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.12.28"
   },
   "history": [
+    {
+      "versionName": "0.12.27",
+      "versionCode": 196,
+      "tag": "v0.12.27",
+      "date": "2026-12-12",
+      "title": "v0.12.27 —— docs(readme): 事实同步 —— 31 工具 / 37 模块 / 应用内壁纸 / 十八步门禁 (#252)",
+      "notes": [
+        "- docs(readme): 事实同步 —— 31 工具 / 37 模块 / 应用内壁纸 / 十八步门禁 (#252)",
+        "- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）",
+        "- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）"
+      ],
+      "markdown": "- docs(readme): 事实同步 —— 31 工具 / 37 模块 / 应用内壁纸 / 十八步门禁 (#252)\n- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）\n- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）",
+      "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.12.27"
+    },
     {
       "versionName": "0.12.26",
       "versionCode": 195,
@@ -285,20 +299,6 @@
       ],
       "markdown": "- feat(ui:motion): N-ANIM-002 过渡动画体系 V2 —— 双动效自动开启，换页零晃动零飞行 (#229)\n- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）\n- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）",
       "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.12.8"
-    },
-    {
-      "versionName": "0.12.7",
-      "versionCode": 176,
-      "tag": "v0.12.7",
-      "date": "2026-12-10",
-      "title": "v0.12.7 —— docs(specs): N-ANIM-002 过渡动画体系 V2 落库 —— 双动效自动开启与零晃动零飞行 (#228)",
-      "notes": [
-        "- docs(specs): N-ANIM-002 过渡动画体系 V2 落库 —— 双动效自动开启与零晃动零飞行 (#228)",
-        "- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）",
-        "- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）"
-      ],
-      "markdown": "- docs(specs): N-ANIM-002 过渡动画体系 V2 落库 —— 双动效自动开启与零晃动零飞行 (#228)\n- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）\n- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）",
-      "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.12.7"
     }
   ]
 }
