@@ -1,30 +1,30 @@
 {
   "schema": "abyss-version-v1",
-  "versionName": "0.12.41",
-  "versionCode": 210,
-  "tag": "v0.12.41",
-  "publishedAt": "2026-12-12T15:17:32Z",
+  "versionName": "0.12.42",
+  "versionCode": 211,
+  "tag": "v0.12.42",
+  "publishedAt": "2026-12-12T15:42:06Z",
   "channel": "stable",
-  "notes": "- feat(downloader): 下载内核升级 —— 逐跳通道守卫、整文件哈希 fail-closed 与吞吐兑现（N-DL-002）\n- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）\n- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）",
+  "notes": "- docs(nexus): 归墟引擎规格集与架构决策（N-NXS-001~004 / ADR-020 / DC-021 / QA-009） (#254)\n- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）\n- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）",
   "download": {
-    "url": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/download/v0.12.41/abyss-tools-v0.12.41.apk",
+    "url": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/download/v0.12.42/abyss-tools-v0.12.42.apk",
     "sizeBytes": 21771487,
-    "sha256": "506397ddf33ad2b0914d0ee5c04edf477f22b013502bbf61ba7b2c9db7e0b592"
+    "sha256": "118eb08a8a43aa688180a095fdf97c070d333a044827b9005e5e7bcbbd946354"
   },
   "patch": {
-    "fromTag": "v0.12.40",
-    "toTag": "v0.12.41",
-    "url": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/download/v0.12.41/abyss-v0.12.40-to-v0.12.41.vcdiff",
-    "sizeBytes": 4383814,
-    "sha256": "118ded61a8b21a531e95420cf4b0e77a2a8265b5a3d7fe4072c943bb9c81abb1",
-    "baseSha256": "85fba7430daca2f1ca6e5cb6fd9969c9d63edba46106472274155b030464f33f",
-    "targetSha256": "506397ddf33ad2b0914d0ee5c04edf477f22b013502bbf61ba7b2c9db7e0b592",
+    "fromTag": "v0.12.41",
+    "toTag": "v0.12.42",
+    "url": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/download/v0.12.42/abyss-v0.12.41-to-v0.12.42.vcdiff",
+    "sizeBytes": 4326995,
+    "sha256": "bc94d1b80765c601b8d2c579d29f9e7bcffb361ffba00c63073a636aa9e459b6",
+    "baseSha256": "506397ddf33ad2b0914d0ee5c04edf477f22b013502bbf61ba7b2c9db7e0b592",
+    "targetSha256": "118eb08a8a43aa688180a095fdf97c070d333a044827b9005e5e7bcbbd946354",
     "compression": "xdelta3-lzma"
   },
   "delivery": {
     "patch": true,
     "full": true,
-    "patchFromTag": "v0.12.40"
+    "patchFromTag": "v0.12.41"
   },
-  "commitSha": "470c0e25350e63d3fa8cb85dd7e2b8ddb7c15d3a"
+  "commitSha": "f4ab89738eef8236a230cb5977c3b91d1a051d2d"
 }
