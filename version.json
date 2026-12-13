@@ -1,30 +1,30 @@
 {
   "schema": "abyss-version-v1",
-  "versionName": "0.12.57",
-  "versionCode": 226,
-  "tag": "v0.12.57",
-  "publishedAt": "2026-12-13T11:40:51Z",
+  "versionName": "0.12.58",
+  "versionCode": 227,
+  "tag": "v0.12.58",
+  "publishedAt": "2026-12-13T11:59:30Z",
   "channel": "stable",
-  "notes": "- fix(theme): ?? HUD ??????????? (#286)\n- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）\n- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）",
+  "notes": "- 修复 HUD 系统栏图标在浅色系统 + 近黑画布下的可见性：按实际画布亮度同步明暗图标。\n- 修复 `ChipTone.OK` 在赛博 HUD 下沿用红族主色、成功态被误读为危险的问题；成功态改用独立语义绿。\n- 非 HUD 的 WARN / MAX 静态语义色改为按实际画布亮度判定，不再受系统明暗模式误导。\n- 右手位布局沿用现有右舷舰轨与页头返回键镜像（赛博朋克 2077 开启态）。\n- 修正 v0.12.57 自动发布说明的中文编码，确保更新通道读取到可读文本。",
   "download": {
-    "url": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/download/v0.12.57/abyss-tools-v0.12.57.apk",
+    "url": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/download/v0.12.58/abyss-tools-v0.12.58.apk",
     "sizeBytes": 21803907,
-    "sha256": "7bbb521d4b90d8ca9c46b169678cc14f97bd8a035fa3dfc315e863d035f52d7c"
+    "sha256": "293dfa1f5743e42b2e5bd7a354d8588f27d0233d627c1ce56e9772e9fafac8fd"
   },
   "patch": {
-    "fromTag": "v0.12.56",
-    "toTag": "v0.12.57",
-    "url": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/download/v0.12.57/abyss-v0.12.56-to-v0.12.57.vcdiff",
-    "sizeBytes": 4479218,
-    "sha256": "b3be75e552e63f4f2adf3bc375e7108ea2ef6246a42201073f85ffcc5b2e2b8e",
-    "baseSha256": "d3bdbb7093835ca2a4513eb739d4e05ff055812de186500d5b69c7d97eb7e18e",
-    "targetSha256": "7bbb521d4b90d8ca9c46b169678cc14f97bd8a035fa3dfc315e863d035f52d7c",
+    "fromTag": "v0.12.57",
+    "toTag": "v0.12.58",
+    "url": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/download/v0.12.58/abyss-v0.12.57-to-v0.12.58.vcdiff",
+    "sizeBytes": 4261755,
+    "sha256": "4e7473761e922d1d1434bbddd6eed4fd2dc97034fd481f126ebb09b002b6c9a0",
+    "baseSha256": "7bbb521d4b90d8ca9c46b169678cc14f97bd8a035fa3dfc315e863d035f52d7c",
+    "targetSha256": "293dfa1f5743e42b2e5bd7a354d8588f27d0233d627c1ce56e9772e9fafac8fd",
     "compression": "xdelta3-lzma"
   },
   "delivery": {
     "patch": true,
     "full": true,
-    "patchFromTag": "v0.12.56"
+    "patchFromTag": "v0.12.57"
   },
-  "commitSha": "41d55aa84cd967300bd211d435f7345629a89588"
+  "commitSha": "1e9519d6062d3969982bd82c9462784329ab2095"
 }
