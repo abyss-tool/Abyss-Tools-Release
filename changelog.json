@@ -1,21 +1,35 @@
 {
   "schema": "abyss-changelog-v1",
-  "generatedAt": "2026-12-13T18:59:59Z",
+  "generatedAt": "2026-12-13T19:50:35Z",
   "latest": {
-    "versionName": "0.12.64",
-    "versionCode": 233,
-    "tag": "v0.12.64",
+    "versionName": "0.12.65",
+    "versionCode": 234,
+    "tag": "v0.12.65",
     "date": "2026-12-13",
-    "title": "v0.12.64 —— feat(theme): 赛博朋克2077三图视觉精化批次（N-UI-008 §17）—— 断口锁定框 / 点阵数据流带 / ZONE 警示牌 / 分段数据条 / 双语微标签 (#293)",
+    "title": "v0.12.65 —— feat(theme): 赛博朋克视觉反馈二批 —— 权限卡鲜艳化 / 装饰去遮挡 / 舰轨居中（N-UI-008 §18） (#297)",
     "notes": [
-      "- feat(theme): 赛博朋克2077三图视觉精化批次（N-UI-008 §17）—— 断口锁定框 / 点阵数据流带 / ZONE 警示牌 / 分段数据条 / 双语微标签 (#293)",
+      "- feat(theme): 赛博朋克视觉反馈二批 —— 权限卡鲜艳化 / 装饰去遮挡 / 舰轨居中（N-UI-008 §18） (#297)",
       "- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）",
       "- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）"
     ],
-    "markdown": "- feat(theme): 赛博朋克2077三图视觉精化批次（N-UI-008 §17）—— 断口锁定框 / 点阵数据流带 / ZONE 警示牌 / 分段数据条 / 双语微标签 (#293)\n- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）\n- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）",
-    "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.12.64"
+    "markdown": "- feat(theme): 赛博朋克视觉反馈二批 —— 权限卡鲜艳化 / 装饰去遮挡 / 舰轨居中（N-UI-008 §18） (#297)\n- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）\n- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）",
+    "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.12.65"
   },
   "history": [
+    {
+      "versionName": "0.12.64",
+      "versionCode": 233,
+      "tag": "v0.12.64",
+      "date": "2026-12-13",
+      "title": "v0.12.64 —— feat(theme): 赛博朋克2077三图视觉精化批次（N-UI-008 §17）—— 断口锁定框 / 点阵数据流带 / ZONE 警示牌 / 分段数据条 / 双语微标签 (#293)",
+      "notes": [
+        "- feat(theme): 赛博朋克2077三图视觉精化批次（N-UI-008 §17）—— 断口锁定框 / 点阵数据流带 / ZONE 警示牌 / 分段数据条 / 双语微标签 (#293)",
+        "- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）",
+        "- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）"
+      ],
+      "markdown": "- feat(theme): 赛博朋克2077三图视觉精化批次（N-UI-008 §17）—— 断口锁定框 / 点阵数据流带 / ZONE 警示牌 / 分段数据条 / 双语微标签 (#293)\n- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）\n- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）",
+      "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.12.64"
+    },
     {
       "versionName": "0.12.63",
       "versionCode": 232,
@@ -285,20 +299,6 @@
       ],
       "markdown": "- feat(shizukukit): 升格归墟引擎控制台与 Provider 探测二级页 (#258)\n- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）\n- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）",
       "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.12.45"
-    },
-    {
-      "versionName": "0.12.44",
-      "versionCode": 213,
-      "tag": "v0.12.44",
-      "date": "2026-12-12",
-      "title": "v0.12.44 —— feat(nexus): abyss_nexusd 常驻服务、启动器与统一取权客户端",
-      "notes": [
-        "- feat(nexus): abyss_nexusd 常驻服务、启动器与统一取权客户端",
-        "- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）",
-        "- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）"
-      ],
-      "markdown": "- feat(nexus): abyss_nexusd 常驻服务、启动器与统一取权客户端\n- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）\n- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）",
-      "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.12.44"
     }
   ]
 }
