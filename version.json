@@ -1,30 +1,21 @@
 {
   "schema": "abyss-version-v1",
-  "versionName": "0.12.59",
-  "versionCode": 228,
-  "tag": "v0.12.59",
-  "publishedAt": "2026-12-13T12:36:06Z",
+  "versionName": "0.12.60",
+  "versionCode": 229,
+  "tag": "v0.12.60",
+  "publishedAt": "2026-12-13T13:59:51Z",
   "channel": "stable",
-  "notes": "- 赛博朋克 2077 HUD 开启时切换为实底近黑画布：外观背景 / 应用内壁纸 / 动态背景 / 系统透传在渲染层整体让位，偏好保留且关闭 HUD 即恢复。\n- HUD 状态语义独立分色：成功绿、信息青、警告琥珀、危险洋红、超高档紫，红族主色不再兼任成功态。\n- HUD 标题 / 标签 / 读数改用等宽机器字阶，正文保持常规字面，数字启用 tabular figures。\n- Snackbar / Tooltip 改为深面板反色，系统栏图标按实际画布亮度同步，避免浅色系统下黑图标叠黑底。\n- 赛博朋克开启态整体布局沿用右舷舰轨与页头返回键右舷镜像；本次发布包含对应实现。",
+  "notes": "- fix(theme): 双主题档精修批次——字族落位、纹理占位接口、硬编码收口、深色对比度修复与下载器 Flaky 根治 (#289)\n- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）\n- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）",
   "download": {
-    "url": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/download/v0.12.59/abyss-tools-v0.12.59.apk",
-    "sizeBytes": 21803907,
-    "sha256": "5cb057bb7f9dc3b71a6341315aacdadbb9ac6ebff121cb34a6c856fa7aa78e00"
+    "url": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/download/v0.12.60/abyss-tools-v0.12.60.apk",
+    "sizeBytes": 21915239,
+    "sha256": "27a37e565ea01afcc5109eda697e9f9f0b3798d2df6599c70d88fc5fecd2e782"
   },
-  "patch": {
-    "fromTag": "v0.12.58",
-    "toTag": "v0.12.59",
-    "url": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/download/v0.12.59/abyss-v0.12.58-to-v0.12.59.vcdiff",
-    "sizeBytes": 4491666,
-    "sha256": "e53ce2ebab2c9f793f769c3c32b7d116d1e9ff3ea64ae4af744208037903e7e4",
-    "baseSha256": "293dfa1f5743e42b2e5bd7a354d8588f27d0233d627c1ce56e9772e9fafac8fd",
-    "targetSha256": "5cb057bb7f9dc3b71a6341315aacdadbb9ac6ebff121cb34a6c856fa7aa78e00",
-    "compression": "xdelta3-lzma"
-  },
+  "patch": null,
   "delivery": {
-    "patch": true,
+    "patch": false,
     "full": true,
-    "patchFromTag": "v0.12.58"
+    "patchFromTag": null
   },
-  "commitSha": "b0594553502efc3c5660df309b9bcf81f459d9c4"
+  "commitSha": "3f6be7a163f55c811a05e272cf8a68634bb0f86f"
 }
