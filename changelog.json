@@ -1,21 +1,35 @@
 {
   "schema": "abyss-changelog-v1",
-  "generatedAt": "2026-12-13T03:47:22Z",
+  "generatedAt": "2026-12-13T04:39:21Z",
   "latest": {
-    "versionName": "0.12.50",
-    "versionCode": 219,
-    "tag": "v0.12.50",
+    "versionName": "0.12.51",
+    "versionCode": 220,
+    "tag": "v0.12.51",
     "date": "2026-12-13",
-    "title": "v0.12.50 —— feat(ui): 合并赛博朋克2077与深渊HUD —— 深渊HUD主线 + 强调色随机界面随机触发（N-UI-008 合并批次） (#277)",
+    "title": "v0.12.51 —— feat(ui): 赛博布局批次 —— 赛博朋克2077开启态整体布局（左舷舰轨，N-UI-008 §14） (#279)",
     "notes": [
-      "- feat(ui): 合并赛博朋克2077与深渊HUD —— 深渊HUD主线 + 强调色随机界面随机触发（N-UI-008 合并批次） (#277)",
+      "- feat(ui): 赛博布局批次 —— 赛博朋克2077开启态整体布局（左舷舰轨，N-UI-008 §14） (#279)",
       "- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）",
       "- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）"
     ],
-    "markdown": "- feat(ui): 合并赛博朋克2077与深渊HUD —— 深渊HUD主线 + 强调色随机界面随机触发（N-UI-008 合并批次） (#277)\n- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）\n- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）",
-    "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.12.50"
+    "markdown": "- feat(ui): 赛博布局批次 —— 赛博朋克2077开启态整体布局（左舷舰轨，N-UI-008 §14） (#279)\n- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）\n- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）",
+    "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.12.51"
   },
   "history": [
+    {
+      "versionName": "0.12.50",
+      "versionCode": 219,
+      "tag": "v0.12.50",
+      "date": "2026-12-13",
+      "title": "v0.12.50 —— feat(ui): 合并赛博朋克2077与深渊HUD —— 深渊HUD主线 + 强调色随机界面随机触发（N-UI-008 合并批次） (#277)",
+      "notes": [
+        "- feat(ui): 合并赛博朋克2077与深渊HUD —— 深渊HUD主线 + 强调色随机界面随机触发（N-UI-008 合并批次） (#277)",
+        "- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）",
+        "- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）"
+      ],
+      "markdown": "- feat(ui): 合并赛博朋克2077与深渊HUD —— 深渊HUD主线 + 强调色随机界面随机触发（N-UI-008 合并批次） (#277)\n- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）\n- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）",
+      "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.12.50"
+    },
     {
       "versionName": "0.12.49",
       "versionCode": 218,
@@ -282,20 +296,6 @@
       ],
       "markdown": "- fix(update): 清单同源成对验签根治热补丁更新失败，补 shizuposedProbe 装配根治插件中心闪退 (#262)\n- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）\n- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）",
       "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.12.31"
-    },
-    {
-      "versionName": "0.12.30",
-      "versionCode": 199,
-      "tag": "v0.12.30",
-      "date": "2026-12-12",
-      "title": "v0.12.30 —— docs(readme): 接入 README 美化生态（skill-icons / typing-svg / shields）#261",
-      "notes": [
-        "- docs(readme): 接入 README 美化生态（skill-icons / typing-svg / shields）#261",
-        "- feat(designsystem): 赛博档内「夜之城HUD」皮肤档（FEAT-046 · M1 皮肤内核） (#255)",
-        "- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）"
-      ],
-      "markdown": "- docs(readme): 接入 README 美化生态（skill-icons / typing-svg / shields）#261\n- feat(designsystem): 赛博档内「夜之城HUD」皮肤档（FEAT-046 · M1 皮肤内核） (#255)\n- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）",
-      "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.12.30"
     }
   ]
 }
