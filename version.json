@@ -1,21 +1,30 @@
 {
   "schema": "abyss-version-v1",
-  "versionName": "0.12.50",
-  "versionCode": 219,
-  "tag": "v0.12.50",
-  "publishedAt": "2026-12-13T03:47:22Z",
+  "versionName": "0.12.51",
+  "versionCode": 220,
+  "tag": "v0.12.51",
+  "publishedAt": "2026-12-13T04:39:21Z",
   "channel": "stable",
-  "notes": "- feat(ui): 合并赛博朋克2077与深渊HUD —— 深渊HUD主线 + 强调色随机界面随机触发（N-UI-008 合并批次） (#277)\n- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）\n- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）",
+  "notes": "- feat(ui): 赛博布局批次 —— 赛博朋克2077开启态整体布局（左舷舰轨，N-UI-008 §14） (#279)\n- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）\n- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）",
   "download": {
-    "url": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/download/v0.12.50/abyss-tools-v0.12.50.apk",
-    "sizeBytes": 21721987,
-    "sha256": "19b44003928bebc362083bd90bc0664d292d297d3d9c60484c279b77dd81592c"
+    "url": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/download/v0.12.51/abyss-tools-v0.12.51.apk",
+    "sizeBytes": 21738371,
+    "sha256": "db54022e4628ce51c4dd96661463b2ffacc312367b02b8ff860cf09116953618"
   },
-  "patch": null,
+  "patch": {
+    "fromTag": "v0.12.50",
+    "toTag": "v0.12.51",
+    "url": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/download/v0.12.51/abyss-v0.12.50-to-v0.12.51.vcdiff",
+    "sizeBytes": 4431958,
+    "sha256": "da1481c26761f545e3c761d1ab263234022ded47dc9dbff0f784eb71a222f933",
+    "baseSha256": "19b44003928bebc362083bd90bc0664d292d297d3d9c60484c279b77dd81592c",
+    "targetSha256": "db54022e4628ce51c4dd96661463b2ffacc312367b02b8ff860cf09116953618",
+    "compression": "xdelta3-lzma"
+  },
   "delivery": {
-    "patch": false,
+    "patch": true,
     "full": true,
-    "patchFromTag": null
+    "patchFromTag": "v0.12.50"
   },
-  "commitSha": "3f2183b95f2a16d546b6fca3499395b5f1183902"
+  "commitSha": "75dc6c30781ef1285faec1f6292328d580184be5"
 }
