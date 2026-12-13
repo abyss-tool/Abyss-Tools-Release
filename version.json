@@ -1,21 +1,30 @@
 {
   "schema": "abyss-version-v1",
-  "versionName": "0.12.60",
-  "versionCode": 229,
-  "tag": "v0.12.60",
-  "publishedAt": "2026-12-13T13:59:51Z",
+  "versionName": "0.12.61",
+  "versionCode": 230,
+  "tag": "v0.12.61",
+  "publishedAt": "2026-12-13T15:26:56Z",
   "channel": "stable",
-  "notes": "- fix(theme): 双主题档精修批次——字族落位、纹理占位接口、硬编码收口、深色对比度修复与下载器 Flaky 根治 (#289)\n- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）\n- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）",
+  "notes": "- feat(designsystem): 液态玻璃指示器零位移与长按弹性形变（FR-TOUCH-001/002） (#290)\n- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）\n- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）",
   "download": {
-    "url": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/download/v0.12.60/abyss-tools-v0.12.60.apk",
-    "sizeBytes": 21915239,
-    "sha256": "27a37e565ea01afcc5109eda697e9f9f0b3798d2df6599c70d88fc5fecd2e782"
+    "url": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/download/v0.12.61/abyss-tools-v0.12.61.apk",
+    "sizeBytes": 21931623,
+    "sha256": "a4cd6dea6d8ced17e3d2e116f3370fba202e9044c882fb17bc17753ca119db44"
   },
-  "patch": null,
+  "patch": {
+    "fromTag": "v0.12.60",
+    "toTag": "v0.12.61",
+    "url": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/download/v0.12.61/abyss-v0.12.60-to-v0.12.61.vcdiff",
+    "sizeBytes": 4526176,
+    "sha256": "20dd2ea409f2b375f981a711f29983126cd6ed3afa63b5ee4704405c92753065",
+    "baseSha256": "27a37e565ea01afcc5109eda697e9f9f0b3798d2df6599c70d88fc5fecd2e782",
+    "targetSha256": "a4cd6dea6d8ced17e3d2e116f3370fba202e9044c882fb17bc17753ca119db44",
+    "compression": "xdelta3-lzma"
+  },
   "delivery": {
-    "patch": false,
+    "patch": true,
     "full": true,
-    "patchFromTag": null
+    "patchFromTag": "v0.12.60"
   },
-  "commitSha": "3f6be7a163f55c811a05e272cf8a68634bb0f86f"
+  "commitSha": "b977723fe56f15e823dc8bf152dfac8e849912cb"
 }
