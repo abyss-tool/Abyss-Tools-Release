@@ -1,21 +1,35 @@
 {
   "schema": "abyss-changelog-v1",
-  "generatedAt": "2026-12-13T18:19:30Z",
+  "generatedAt": "2026-12-13T18:59:59Z",
   "latest": {
-    "versionName": "0.12.63",
-    "versionCode": 232,
-    "tag": "v0.12.63",
+    "versionName": "0.12.64",
+    "versionCode": 233,
+    "tag": "v0.12.64",
     "date": "2026-12-13",
-    "title": "v0.12.63 —— fix(glass): 液态玻璃显示异常修复 —— 折射边缘拖影根治、流光色温贯通与触碰弧光按压门控（对齐 iOS 原生观感） (#292)",
+    "title": "v0.12.64 —— feat(theme): 赛博朋克2077三图视觉精化批次（N-UI-008 §17）—— 断口锁定框 / 点阵数据流带 / ZONE 警示牌 / 分段数据条 / 双语微标签 (#293)",
     "notes": [
-      "- fix(glass): 液态玻璃显示异常修复 —— 折射边缘拖影根治、流光色温贯通与触碰弧光按压门控（对齐 iOS 原生观感） (#292)",
-      "- chore(readme): 刷新贡献热力蛇 [skip ci]",
-      "- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）"
+      "- feat(theme): 赛博朋克2077三图视觉精化批次（N-UI-008 §17）—— 断口锁定框 / 点阵数据流带 / ZONE 警示牌 / 分段数据条 / 双语微标签 (#293)",
+      "- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）",
+      "- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）"
     ],
-    "markdown": "- fix(glass): 液态玻璃显示异常修复 —— 折射边缘拖影根治、流光色温贯通与触碰弧光按压门控（对齐 iOS 原生观感） (#292)\n- chore(readme): 刷新贡献热力蛇 [skip ci]\n- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）",
-    "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.12.63"
+    "markdown": "- feat(theme): 赛博朋克2077三图视觉精化批次（N-UI-008 §17）—— 断口锁定框 / 点阵数据流带 / ZONE 警示牌 / 分段数据条 / 双语微标签 (#293)\n- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）\n- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）",
+    "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.12.64"
   },
   "history": [
+    {
+      "versionName": "0.12.63",
+      "versionCode": 232,
+      "tag": "v0.12.63",
+      "date": "2026-12-13",
+      "title": "v0.12.63 —— fix(glass): 液态玻璃显示异常修复 —— 折射边缘拖影根治、流光色温贯通与触碰弧光按压门控（对齐 iOS 原生观感） (#292)",
+      "notes": [
+        "- fix(glass): 液态玻璃显示异常修复 —— 折射边缘拖影根治、流光色温贯通与触碰弧光按压门控（对齐 iOS 原生观感） (#292)",
+        "- chore(readme): 刷新贡献热力蛇 [skip ci]",
+        "- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）"
+      ],
+      "markdown": "- fix(glass): 液态玻璃显示异常修复 —— 折射边缘拖影根治、流光色温贯通与触碰弧光按压门控（对齐 iOS 原生观感） (#292)\n- chore(readme): 刷新贡献热力蛇 [skip ci]\n- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）",
+      "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.12.63"
+    },
     {
       "versionName": "0.12.62",
       "versionCode": 231,
@@ -285,20 +299,6 @@
       ],
       "markdown": "- feat(nexus): abyss_nexusd 常驻服务、启动器与统一取权客户端\n- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）\n- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）",
       "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.12.44"
-    },
-    {
-      "versionName": "0.12.43",
-      "versionCode": 212,
-      "tag": "v0.12.43",
-      "date": "2026-12-12",
-      "title": "v0.12.43 —— feat(core:privilege): 纯JVM契约与第7个Provider ABYSS_NEXUS",
-      "notes": [
-        "- feat(core:privilege): 纯JVM契约与第7个Provider ABYSS_NEXUS",
-        "- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）",
-        "- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）"
-      ],
-      "markdown": "- feat(core:privilege): 纯JVM契约与第7个Provider ABYSS_NEXUS\n- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）\n- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）",
-      "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.12.43"
     }
   ]
 }
