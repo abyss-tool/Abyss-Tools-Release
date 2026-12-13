@@ -1,23 +1,37 @@
 {
   "schema": "abyss-changelog-v1",
-  "generatedAt": "2026-12-13T12:36:06Z",
+  "generatedAt": "2026-12-13T13:59:51Z",
   "latest": {
-    "versionName": "0.12.59",
-    "versionCode": 228,
-    "tag": "v0.12.59",
+    "versionName": "0.12.60",
+    "versionCode": 229,
+    "tag": "v0.12.60",
     "date": "2026-12-13",
-    "title": "v0.12.59 —— 赛博朋克 2077 HUD 开启时切换为实底近黑画布：外观背景 / 应用内壁纸 / 动态背景 / 系统透传在渲染层整体让位，偏好保留且关闭 HUD 即恢复。",
+    "title": "v0.12.60 —— fix(theme): 双主题档精修批次——字族落位、纹理占位接口、硬编码收口、深色对比度修复与下载器 Flaky 根治 (#289)",
     "notes": [
-      "- 赛博朋克 2077 HUD 开启时切换为实底近黑画布：外观背景 / 应用内壁纸 / 动态背景 / 系统透传在渲染层整体让位，偏好保留且关闭 HUD 即恢复。",
-      "- HUD 状态语义独立分色：成功绿、信息青、警告琥珀、危险洋红、超高档紫，红族主色不再兼任成功态。",
-      "- HUD 标题 / 标签 / 读数改用等宽机器字阶，正文保持常规字面，数字启用 tabular figures。",
-      "- Snackbar / Tooltip 改为深面板反色，系统栏图标按实际画布亮度同步，避免浅色系统下黑图标叠黑底。",
-      "- 赛博朋克开启态整体布局沿用右舷舰轨与页头返回键右舷镜像；本次发布包含对应实现。"
+      "- fix(theme): 双主题档精修批次——字族落位、纹理占位接口、硬编码收口、深色对比度修复与下载器 Flaky 根治 (#289)",
+      "- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）",
+      "- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）"
     ],
-    "markdown": "- 赛博朋克 2077 HUD 开启时切换为实底近黑画布：外观背景 / 应用内壁纸 / 动态背景 / 系统透传在渲染层整体让位，偏好保留且关闭 HUD 即恢复。\n- HUD 状态语义独立分色：成功绿、信息青、警告琥珀、危险洋红、超高档紫，红族主色不再兼任成功态。\n- HUD 标题 / 标签 / 读数改用等宽机器字阶，正文保持常规字面，数字启用 tabular figures。\n- Snackbar / Tooltip 改为深面板反色，系统栏图标按实际画布亮度同步，避免浅色系统下黑图标叠黑底。\n- 赛博朋克开启态整体布局沿用右舷舰轨与页头返回键右舷镜像；本次发布包含对应实现。",
-    "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.12.59"
+    "markdown": "- fix(theme): 双主题档精修批次——字族落位、纹理占位接口、硬编码收口、深色对比度修复与下载器 Flaky 根治 (#289)\n- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）\n- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）",
+    "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.12.60"
   },
   "history": [
+    {
+      "versionName": "0.12.59",
+      "versionCode": 228,
+      "tag": "v0.12.59",
+      "date": "2026-12-13",
+      "title": "v0.12.59 —— 赛博朋克 2077 HUD 开启时切换为实底近黑画布：外观背景 / 应用内壁纸 / 动态背景 / 系统透传在渲染层整体让位，偏好保留且关闭 HUD 即恢复。",
+      "notes": [
+        "- 赛博朋克 2077 HUD 开启时切换为实底近黑画布：外观背景 / 应用内壁纸 / 动态背景 / 系统透传在渲染层整体让位，偏好保留且关闭 HUD 即恢复。",
+        "- HUD 状态语义独立分色：成功绿、信息青、警告琥珀、危险洋红、超高档紫，红族主色不再兼任成功态。",
+        "- HUD 标题 / 标签 / 读数改用等宽机器字阶，正文保持常规字面，数字启用 tabular figures。",
+        "- Snackbar / Tooltip 改为深面板反色，系统栏图标按实际画布亮度同步，避免浅色系统下黑图标叠黑底。",
+        "- 赛博朋克开启态整体布局沿用右舷舰轨与页头返回键右舷镜像；本次发布包含对应实现。"
+      ],
+      "markdown": "- 赛博朋克 2077 HUD 开启时切换为实底近黑画布：外观背景 / 应用内壁纸 / 动态背景 / 系统透传在渲染层整体让位，偏好保留且关闭 HUD 即恢复。\n- HUD 状态语义独立分色：成功绿、信息青、警告琥珀、危险洋红、超高档紫，红族主色不再兼任成功态。\n- HUD 标题 / 标签 / 读数改用等宽机器字阶，正文保持常规字面，数字启用 tabular figures。\n- Snackbar / Tooltip 改为深面板反色，系统栏图标按实际画布亮度同步，避免浅色系统下黑图标叠黑底。\n- 赛博朋克开启态整体布局沿用右舷舰轨与页头返回键右舷镜像；本次发布包含对应实现。",
+      "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.12.59"
+    },
     {
       "versionName": "0.12.58",
       "versionCode": 227,
@@ -285,20 +299,6 @@
       ],
       "markdown": "- feat(ui): N-UI-008 深渊 HUD 独立主题 M2 全量 —— M3 十组件归口换肤 + 状态视图切角卡 + 引导页 + 等宽三档字阶 + AC-9 主题快照 (#273)\n- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）\n- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）",
       "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.12.40"
-    },
-    {
-      "versionName": "0.12.39",
-      "versionCode": 208,
-      "tag": "v0.12.39",
-      "date": "2026-12-12",
-      "title": "v0.12.39 —— feat(ui): N-UI-008 深渊 HUD 独立主题 —— 旁路皮肤通道 M0 契约 + M1 首发 + M2 设置条目与四档动效 (#272)",
-      "notes": [
-        "- feat(ui): N-UI-008 深渊 HUD 独立主题 —— 旁路皮肤通道 M0 契约 + M1 首发 + M2 设置条目与四档动效 (#272)",
-        "- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）",
-        "- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）"
-      ],
-      "markdown": "- feat(ui): N-UI-008 深渊 HUD 独立主题 —— 旁路皮肤通道 M0 契约 + M1 首发 + M2 设置条目与四档动效 (#272)\n- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）\n- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）",
-      "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.12.39"
     }
   ]
 }
