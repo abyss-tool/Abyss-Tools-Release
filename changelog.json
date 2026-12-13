@@ -1,21 +1,35 @@
 {
   "schema": "abyss-changelog-v1",
-  "generatedAt": "2026-12-13T04:43:57Z",
+  "generatedAt": "2026-12-13T06:27:30Z",
   "latest": {
-    "versionName": "0.12.52",
-    "versionCode": 221,
-    "tag": "v0.12.52",
+    "versionName": "0.12.53",
+    "versionCode": 222,
+    "tag": "v0.12.53",
     "date": "2026-12-13",
-    "title": "v0.12.52 —— feat(ui): 归墟控制台 M3 —— 分步引导 / 诊断卡 / 未验证标识 + 真机验收执行器",
+    "title": "v0.12.53 —— feat(ui): 赛博收口批次 —— 右舷舰轨 / 开启态直角 / 字色随机去白（N-UI-008 §15） (#280)",
     "notes": [
-      "- feat(ui): 归墟控制台 M3 —— 分步引导 / 诊断卡 / 未验证标识 + 真机验收执行器",
+      "- feat(ui): 赛博收口批次 —— 右舷舰轨 / 开启态直角 / 字色随机去白（N-UI-008 §15） (#280)",
       "- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）",
       "- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）"
     ],
-    "markdown": "- feat(ui): 归墟控制台 M3 —— 分步引导 / 诊断卡 / 未验证标识 + 真机验收执行器\n- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）\n- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）",
-    "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.12.52"
+    "markdown": "- feat(ui): 赛博收口批次 —— 右舷舰轨 / 开启态直角 / 字色随机去白（N-UI-008 §15） (#280)\n- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）\n- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）",
+    "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.12.53"
   },
   "history": [
+    {
+      "versionName": "0.12.52",
+      "versionCode": 221,
+      "tag": "v0.12.52",
+      "date": "2026-12-13",
+      "title": "v0.12.52 —— feat(ui): 归墟控制台 M3 —— 分步引导 / 诊断卡 / 未验证标识 + 真机验收执行器",
+      "notes": [
+        "- feat(ui): 归墟控制台 M3 —— 分步引导 / 诊断卡 / 未验证标识 + 真机验收执行器",
+        "- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）",
+        "- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）"
+      ],
+      "markdown": "- feat(ui): 归墟控制台 M3 —— 分步引导 / 诊断卡 / 未验证标识 + 真机验收执行器\n- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）\n- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）",
+      "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.12.52"
+    },
     {
       "versionName": "0.12.51",
       "versionCode": 220,
@@ -282,20 +296,6 @@
       ],
       "markdown": "- fix(glass): 液态玻璃指示器 —— 弹动开关、高光断档与深色档过曝\n- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）\n- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）",
       "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.12.33"
-    },
-    {
-      "versionName": "0.12.32",
-      "versionCode": 201,
-      "tag": "v0.12.32",
-      "date": "2026-12-12",
-      "title": "v0.12.32 —— feat(designsystem): 赛博朋克2077主题命名与夜之城HUD全局骨架（FEAT-046 · M2 静态面） (#263)",
-      "notes": [
-        "- feat(designsystem): 赛博朋克2077主题命名与夜之城HUD全局骨架（FEAT-046 · M2 静态面） (#263)",
-        "- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）",
-        "- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）"
-      ],
-      "markdown": "- feat(designsystem): 赛博朋克2077主题命名与夜之城HUD全局骨架（FEAT-046 · M2 静态面） (#263)\n- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）\n- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）",
-      "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.12.32"
     }
   ]
 }
