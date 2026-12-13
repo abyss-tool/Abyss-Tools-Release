@@ -1,21 +1,37 @@
 {
   "schema": "abyss-changelog-v1",
-  "generatedAt": "2026-12-13T11:40:51Z",
+  "generatedAt": "2026-12-13T11:59:30Z",
   "latest": {
-    "versionName": "0.12.57",
-    "versionCode": 226,
-    "tag": "v0.12.57",
+    "versionName": "0.12.58",
+    "versionCode": 227,
+    "tag": "v0.12.58",
     "date": "2026-12-13",
-    "title": "v0.12.57 —— fix(theme): ?? HUD ??????????? (#286)",
+    "title": "v0.12.58 —— 修复 HUD 系统栏图标在浅色系统 + 近黑画布下的可见性：按实际画布亮度同步明暗图标。",
     "notes": [
-      "- fix(theme): ?? HUD ??????????? (#286)",
-      "- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）",
-      "- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）"
+      "- 修复 HUD 系统栏图标在浅色系统 + 近黑画布下的可见性：按实际画布亮度同步明暗图标。",
+      "- 修复 `ChipTone.OK` 在赛博 HUD 下沿用红族主色、成功态被误读为危险的问题；成功态改用独立语义绿。",
+      "- 非 HUD 的 WARN / MAX 静态语义色改为按实际画布亮度判定，不再受系统明暗模式误导。",
+      "- 右手位布局沿用现有右舷舰轨与页头返回键镜像（赛博朋克 2077 开启态）。",
+      "- 修正 v0.12.57 自动发布说明的中文编码，确保更新通道读取到可读文本。"
     ],
-    "markdown": "- fix(theme): ?? HUD ??????????? (#286)\n- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）\n- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）",
-    "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.12.57"
+    "markdown": "- 修复 HUD 系统栏图标在浅色系统 + 近黑画布下的可见性：按实际画布亮度同步明暗图标。\n- 修复 `ChipTone.OK` 在赛博 HUD 下沿用红族主色、成功态被误读为危险的问题；成功态改用独立语义绿。\n- 非 HUD 的 WARN / MAX 静态语义色改为按实际画布亮度判定，不再受系统明暗模式误导。\n- 右手位布局沿用现有右舷舰轨与页头返回键镜像（赛博朋克 2077 开启态）。\n- 修正 v0.12.57 自动发布说明的中文编码，确保更新通道读取到可读文本。",
+    "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.12.58"
   },
   "history": [
+    {
+      "versionName": "0.12.57",
+      "versionCode": 226,
+      "tag": "v0.12.57",
+      "date": "2026-12-13",
+      "title": "v0.12.57 —— fix(theme): ?? HUD ??????????? (#286)",
+      "notes": [
+        "- fix(theme): ?? HUD ??????????? (#286)",
+        "- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）",
+        "- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）"
+      ],
+      "markdown": "- fix(theme): ?? HUD ??????????? (#286)\n- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）\n- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）",
+      "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.12.57"
+    },
     {
       "versionName": "0.12.56",
       "versionCode": 225,
@@ -281,21 +297,6 @@
       ],
       "markdown": "- feat(designsystem): 赛博档无框色块批次——描边/角标族退役换实色块底座+强调色单控点击轮换+420ms换装过渡动画（FEAT-046 M4） (#271)\n- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）\n- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）",
       "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.12.38"
-    },
-    {
-      "versionName": "0.12.37",
-      "versionCode": 206,
-      "tag": "v0.12.37",
-      "date": "2026-12-12",
-      "title": "v0.12.37 —— chore(merge): 并入 main 并顺延路由门禁至 [20/20]（规格计数 327）",
-      "notes": [
-        "- chore(merge): 并入 main 并顺延路由门禁至 [20/20]（规格计数 327）",
-        "- chore(readme): 刷新仓库指标卡 [skip ci]",
-        "- docs(readme): 新增「仓库指标」章节（metrics 指标卡 + 贡献热力，Actions 定时刷新）#268",
-        "- feat(core): N-DSG-001 伪装策略路由与四层生效判定 —— 纯 JVM 内核 + 元数据门禁"
-      ],
-      "markdown": "- chore(merge): 并入 main 并顺延路由门禁至 [20/20]（规格计数 327）\n- chore(readme): 刷新仓库指标卡 [skip ci]\n- docs(readme): 新增「仓库指标」章节（metrics 指标卡 + 贡献热力，Actions 定时刷新）#268\n- feat(core): N-DSG-001 伪装策略路由与四层生效判定 —— 纯 JVM 内核 + 元数据门禁",
-      "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.12.37"
     }
   ]
 }
