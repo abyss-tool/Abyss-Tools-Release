@@ -1,21 +1,35 @@
 {
   "schema": "abyss-changelog-v1",
-  "generatedAt": "2026-12-13T21:01:51Z",
+  "generatedAt": "2026-12-13T23:45:50Z",
   "latest": {
-    "versionName": "0.12.66",
-    "versionCode": 235,
-    "tag": "v0.12.66",
+    "versionName": "0.12.67",
+    "versionCode": 236,
+    "tag": "v0.12.67",
     "date": "2026-12-13",
-    "title": "v0.12.66 —— feat(plugin): PluginBroker 能力白名单注册 antivirus-engine-v1（FEAT-045 P0）",
+    "title": "v0.12.67 —— feat(theme): 深渊HUD四档动效融合为「融合动效」并随机界面触发换档 (#299)",
     "notes": [
-      "- feat(plugin): PluginBroker 能力白名单注册 antivirus-engine-v1（FEAT-045 P0）",
-      "- CI 通过：Build & Test / Validate Manifests（24 项静态门禁）/ PR Guard / 标题纪律全绿；core:plugin 与 plugin-sdk:plugin-api 单测含新增 4 条 antivirus-engine-v1 契约用例。",
-      "- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）"
+      "- feat(theme): 深渊HUD四档动效融合为「融合动效」并随机界面触发换档 (#299)",
+      "- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）",
+      "- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）"
     ],
-    "markdown": "- feat(plugin): PluginBroker 能力白名单注册 antivirus-engine-v1（FEAT-045 P0）\n- CI 通过：Build & Test / Validate Manifests（24 项静态门禁）/ PR Guard / 标题纪律全绿；core:plugin 与 plugin-sdk:plugin-api 单测含新增 4 条 antivirus-engine-v1 契约用例。\n- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）",
-    "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.12.66"
+    "markdown": "- feat(theme): 深渊HUD四档动效融合为「融合动效」并随机界面触发换档 (#299)\n- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）\n- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）",
+    "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.12.67"
   },
   "history": [
+    {
+      "versionName": "0.12.66",
+      "versionCode": 235,
+      "tag": "v0.12.66",
+      "date": "2026-12-13",
+      "title": "v0.12.66 —— feat(plugin): PluginBroker 能力白名单注册 antivirus-engine-v1（FEAT-045 P0）",
+      "notes": [
+        "- feat(plugin): PluginBroker 能力白名单注册 antivirus-engine-v1（FEAT-045 P0）",
+        "- CI 通过：Build & Test / Validate Manifests（24 项静态门禁）/ PR Guard / 标题纪律全绿；core:plugin 与 plugin-sdk:plugin-api 单测含新增 4 条 antivirus-engine-v1 契约用例。",
+        "- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）"
+      ],
+      "markdown": "- feat(plugin): PluginBroker 能力白名单注册 antivirus-engine-v1（FEAT-045 P0）\n- CI 通过：Build & Test / Validate Manifests（24 项静态门禁）/ PR Guard / 标题纪律全绿；core:plugin 与 plugin-sdk:plugin-api 单测含新增 4 条 antivirus-engine-v1 契约用例。\n- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）",
+      "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.12.66"
+    },
     {
       "versionName": "0.12.65",
       "versionCode": 234,
@@ -285,20 +299,6 @@
       ],
       "markdown": "- feat(ui): N-UI-008 深渊 HUD 独立主题 M5 —— 全局覆盖 + 样貌升级 + 第 22 步门禁\n- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）\n- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）",
       "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.12.47"
-    },
-    {
-      "versionName": "0.12.46",
-      "versionCode": 215,
-      "tag": "v0.12.46",
-      "date": "2026-12-12",
-      "title": "v0.12.46 —— docs(nexus): 同步工程纪律、模块地图与安全边界 (#260)",
-      "notes": [
-        "- docs(nexus): 同步工程纪律、模块地图与安全边界 (#260)",
-        "- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）",
-        "- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）"
-      ],
-      "markdown": "- docs(nexus): 同步工程纪律、模块地图与安全边界 (#260)\n- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）\n- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）",
-      "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.12.46"
     }
   ]
 }
