@@ -1,21 +1,35 @@
 {
   "schema": "abyss-changelog-v1",
-  "generatedAt": "2026-12-13T07:38:31Z",
+  "generatedAt": "2026-12-13T08:57:18Z",
   "latest": {
-    "versionName": "0.12.54",
-    "versionCode": 223,
-    "tag": "v0.12.54",
+    "versionName": "0.12.55",
+    "versionCode": 224,
+    "tag": "v0.12.55",
     "date": "2026-12-13",
-    "title": "v0.12.54 —— feat(ui): 赛博收口二批 —— 返回键右舷 / 红族鲜艳化（N-UI-008 §16） (#283)",
+    "title": "v0.12.55 —— feat(core:designsystem): 演出海报 Stompbox Gig 全局主题档（统一设计令牌 + 组件分支 + 设置开关） (#284)",
     "notes": [
-      "- feat(ui): 赛博收口二批 —— 返回键右舷 / 红族鲜艳化（N-UI-008 §16） (#283)",
+      "- feat(core:designsystem): 演出海报 Stompbox Gig 全局主题档（统一设计令牌 + 组件分支 + 设置开关） (#284)",
       "- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）",
       "- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）"
     ],
-    "markdown": "- feat(ui): 赛博收口二批 —— 返回键右舷 / 红族鲜艳化（N-UI-008 §16） (#283)\n- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）\n- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）",
-    "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.12.54"
+    "markdown": "- feat(core:designsystem): 演出海报 Stompbox Gig 全局主题档（统一设计令牌 + 组件分支 + 设置开关） (#284)\n- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）\n- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）",
+    "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.12.55"
   },
   "history": [
+    {
+      "versionName": "0.12.54",
+      "versionCode": 223,
+      "tag": "v0.12.54",
+      "date": "2026-12-13",
+      "title": "v0.12.54 —— feat(ui): 赛博收口二批 —— 返回键右舷 / 红族鲜艳化（N-UI-008 §16） (#283)",
+      "notes": [
+        "- feat(ui): 赛博收口二批 —— 返回键右舷 / 红族鲜艳化（N-UI-008 §16） (#283)",
+        "- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）",
+        "- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）"
+      ],
+      "markdown": "- feat(ui): 赛博收口二批 —— 返回键右舷 / 红族鲜艳化（N-UI-008 §16） (#283)\n- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）\n- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）",
+      "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.12.54"
+    },
     {
       "versionName": "0.12.53",
       "versionCode": 222,
@@ -282,20 +296,6 @@
       ],
       "markdown": "- feat(syspower): 隐私域 Doze 白名单卡首状态化（#265）\n- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）\n- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）",
       "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.12.35"
-    },
-    {
-      "versionName": "0.12.34",
-      "versionCode": 203,
-      "tag": "v0.12.34",
-      "date": "2026-12-12",
-      "title": "v0.12.34 —— feat(designsystem): 霓虹夜城与夜之城HUD并档+编号dock底栏UI重构（FEAT-046合并批次） (#264)",
-      "notes": [
-        "- feat(designsystem): 霓虹夜城与夜之城HUD并档+编号dock底栏UI重构（FEAT-046合并批次） (#264)",
-        "- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）",
-        "- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）"
-      ],
-      "markdown": "- feat(designsystem): 霓虹夜城与夜之城HUD并档+编号dock底栏UI重构（FEAT-046合并批次） (#264)\n- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）\n- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）",
-      "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.12.34"
     }
   ]
 }
