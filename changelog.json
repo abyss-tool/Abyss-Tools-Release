@@ -1,21 +1,35 @@
 {
   "schema": "abyss-changelog-v1",
-  "generatedAt": "2026-12-13T08:57:18Z",
+  "generatedAt": "2026-12-13T10:05:57Z",
   "latest": {
-    "versionName": "0.12.55",
-    "versionCode": 224,
-    "tag": "v0.12.55",
+    "versionName": "0.12.56",
+    "versionCode": 225,
+    "tag": "v0.12.56",
     "date": "2026-12-13",
-    "title": "v0.12.55 —— feat(core:designsystem): 演出海报 Stompbox Gig 全局主题档（统一设计令牌 + 组件分支 + 设置开关） (#284)",
+    "title": "v0.12.56 —— feat(core:designsystem): 毛线计数（Tuft Tally）全局主题档（统一设计令牌 + 组件分支 + 设置开关） (#285)",
     "notes": [
-      "- feat(core:designsystem): 演出海报 Stompbox Gig 全局主题档（统一设计令牌 + 组件分支 + 设置开关） (#284)",
+      "- feat(core:designsystem): 毛线计数（Tuft Tally）全局主题档（统一设计令牌 + 组件分支 + 设置开关） (#285)",
       "- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）",
       "- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）"
     ],
-    "markdown": "- feat(core:designsystem): 演出海报 Stompbox Gig 全局主题档（统一设计令牌 + 组件分支 + 设置开关） (#284)\n- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）\n- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）",
-    "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.12.55"
+    "markdown": "- feat(core:designsystem): 毛线计数（Tuft Tally）全局主题档（统一设计令牌 + 组件分支 + 设置开关） (#285)\n- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）\n- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）",
+    "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.12.56"
   },
   "history": [
+    {
+      "versionName": "0.12.55",
+      "versionCode": 224,
+      "tag": "v0.12.55",
+      "date": "2026-12-13",
+      "title": "v0.12.55 —— feat(core:designsystem): 演出海报 Stompbox Gig 全局主题档（统一设计令牌 + 组件分支 + 设置开关） (#284)",
+      "notes": [
+        "- feat(core:designsystem): 演出海报 Stompbox Gig 全局主题档（统一设计令牌 + 组件分支 + 设置开关） (#284)",
+        "- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）",
+        "- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）"
+      ],
+      "markdown": "- feat(core:designsystem): 演出海报 Stompbox Gig 全局主题档（统一设计令牌 + 组件分支 + 设置开关） (#284)\n- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）\n- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）",
+      "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.12.55"
+    },
     {
       "versionName": "0.12.54",
       "versionCode": 223,
@@ -282,20 +296,6 @@
       ],
       "markdown": "- feat(designsystem): 赛博档全页适配——红黑渐变底+粗线族+dock悬浮模块+26页头模块化（FEAT-046 M3） (#269)\n- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）\n- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）",
       "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.12.36"
-    },
-    {
-      "versionName": "0.12.35",
-      "versionCode": 204,
-      "tag": "v0.12.35",
-      "date": "2026-12-12",
-      "title": "v0.12.35 —— feat(syspower): 隐私域 Doze 白名单卡首状态化（#265）",
-      "notes": [
-        "- feat(syspower): 隐私域 Doze 白名单卡首状态化（#265）",
-        "- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）",
-        "- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）"
-      ],
-      "markdown": "- feat(syspower): 隐私域 Doze 白名单卡首状态化（#265）\n- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）\n- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）",
-      "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.12.35"
     }
   ]
 }
