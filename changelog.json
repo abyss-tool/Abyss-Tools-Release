@@ -1,21 +1,35 @@
 {
   "schema": "abyss-changelog-v1",
-  "generatedAt": "2026-12-14T05:12:51Z",
+  "generatedAt": "2026-12-14T05:38:00Z",
   "latest": {
-    "versionName": "0.12.70",
-    "versionCode": 239,
-    "tag": "v0.12.70",
+    "versionName": "0.12.71",
+    "versionCode": 240,
+    "tag": "v0.12.71",
     "date": "2026-12-14",
-    "title": "v0.12.70 —— fix(hud): §20 无边框批次 —— 赛博朋克2077 开启态取消全部边框（布局零变动） (#303)",
+    "title": "v0.12.71 —— fix(hud): §21 背景单件批次 —— 赛博朋克2077 开启态背景整体一块（舰轨结构底退役，布局零变动） (#304)",
     "notes": [
-      "- fix(hud): §20 无边框批次 —— 赛博朋克2077 开启态取消全部边框（布局零变动） (#303)",
+      "- fix(hud): §21 背景单件批次 —— 赛博朋克2077 开启态背景整体一块（舰轨结构底退役，布局零变动） (#304)",
       "- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）",
       "- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）"
     ],
-    "markdown": "- fix(hud): §20 无边框批次 —— 赛博朋克2077 开启态取消全部边框（布局零变动） (#303)\n- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）\n- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）",
-    "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.12.70"
+    "markdown": "- fix(hud): §21 背景单件批次 —— 赛博朋克2077 开启态背景整体一块（舰轨结构底退役，布局零变动） (#304)\n- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）\n- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）",
+    "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.12.71"
   },
   "history": [
+    {
+      "versionName": "0.12.70",
+      "versionCode": 239,
+      "tag": "v0.12.70",
+      "date": "2026-12-14",
+      "title": "v0.12.70 —— fix(hud): §20 无边框批次 —— 赛博朋克2077 开启态取消全部边框（布局零变动） (#303)",
+      "notes": [
+        "- fix(hud): §20 无边框批次 —— 赛博朋克2077 开启态取消全部边框（布局零变动） (#303)",
+        "- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）",
+        "- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）"
+      ],
+      "markdown": "- fix(hud): §20 无边框批次 —— 赛博朋克2077 开启态取消全部边框（布局零变动） (#303)\n- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）\n- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）",
+      "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.12.70"
+    },
     {
       "versionName": "0.12.69",
       "versionCode": 238,
@@ -285,20 +299,6 @@
       ],
       "markdown": "- feat(ui): 赛博布局批次 —— 赛博朋克2077开启态整体布局（左舷舰轨，N-UI-008 §14） (#279)\n- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）\n- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）",
       "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.12.51"
-    },
-    {
-      "versionName": "0.12.50",
-      "versionCode": 219,
-      "tag": "v0.12.50",
-      "date": "2026-12-13",
-      "title": "v0.12.50 —— feat(ui): 合并赛博朋克2077与深渊HUD —— 深渊HUD主线 + 强调色随机界面随机触发（N-UI-008 合并批次） (#277)",
-      "notes": [
-        "- feat(ui): 合并赛博朋克2077与深渊HUD —— 深渊HUD主线 + 强调色随机界面随机触发（N-UI-008 合并批次） (#277)",
-        "- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）",
-        "- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）"
-      ],
-      "markdown": "- feat(ui): 合并赛博朋克2077与深渊HUD —— 深渊HUD主线 + 强调色随机界面随机触发（N-UI-008 合并批次） (#277)\n- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）\n- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）",
-      "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.12.50"
     }
   ]
 }
