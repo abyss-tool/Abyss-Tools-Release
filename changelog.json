@@ -1,21 +1,35 @@
 {
   "schema": "abyss-changelog-v1",
-  "generatedAt": "2026-12-13T23:45:50Z",
+  "generatedAt": "2026-12-14T00:53:38Z",
   "latest": {
-    "versionName": "0.12.67",
-    "versionCode": 236,
-    "tag": "v0.12.67",
-    "date": "2026-12-13",
-    "title": "v0.12.67 —— feat(theme): 深渊HUD四档动效融合为「融合动效」并随机界面触发换档 (#299)",
+    "versionName": "0.12.68",
+    "versionCode": 237,
+    "tag": "v0.12.68",
+    "date": "2026-12-14",
+    "title": "v0.12.68 —— feat(polyglot): 新增 Polyglot 生成器（分级白名单 · 流式拼接 · ZIP 偏移修正） (#300)",
     "notes": [
-      "- feat(theme): 深渊HUD四档动效融合为「融合动效」并随机界面触发换档 (#299)",
+      "- feat(polyglot): 新增 Polyglot 生成器（分级白名单 · 流式拼接 · ZIP 偏移修正） (#300)",
       "- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）",
       "- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）"
     ],
-    "markdown": "- feat(theme): 深渊HUD四档动效融合为「融合动效」并随机界面触发换档 (#299)\n- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）\n- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）",
-    "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.12.67"
+    "markdown": "- feat(polyglot): 新增 Polyglot 生成器（分级白名单 · 流式拼接 · ZIP 偏移修正） (#300)\n- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）\n- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）",
+    "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.12.68"
   },
   "history": [
+    {
+      "versionName": "0.12.67",
+      "versionCode": 236,
+      "tag": "v0.12.67",
+      "date": "2026-12-13",
+      "title": "v0.12.67 —— feat(theme): 深渊HUD四档动效融合为「融合动效」并随机界面触发换档 (#299)",
+      "notes": [
+        "- feat(theme): 深渊HUD四档动效融合为「融合动效」并随机界面触发换档 (#299)",
+        "- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）",
+        "- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）"
+      ],
+      "markdown": "- feat(theme): 深渊HUD四档动效融合为「融合动效」并随机界面触发换档 (#299)\n- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）\n- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）",
+      "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.12.67"
+    },
     {
       "versionName": "0.12.66",
       "versionCode": 235,
@@ -285,20 +299,6 @@
       ],
       "markdown": "- feat(ui): 归墟控制台 M2 —— 权限中心收编 + 激活矩阵 + 审计面板 (#275)\n- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）\n- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）",
       "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.12.48"
-    },
-    {
-      "versionName": "0.12.47",
-      "versionCode": 216,
-      "tag": "v0.12.47",
-      "date": "2026-12-12",
-      "title": "v0.12.47 —— feat(ui): N-UI-008 深渊 HUD 独立主题 M5 —— 全局覆盖 + 样貌升级 + 第 22 步门禁",
-      "notes": [
-        "- feat(ui): N-UI-008 深渊 HUD 独立主题 M5 —— 全局覆盖 + 样貌升级 + 第 22 步门禁",
-        "- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）",
-        "- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）"
-      ],
-      "markdown": "- feat(ui): N-UI-008 深渊 HUD 独立主题 M5 —— 全局覆盖 + 样貌升级 + 第 22 步门禁\n- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）\n- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）",
-      "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.12.47"
     }
   ]
 }
