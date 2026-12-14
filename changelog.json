@@ -1,21 +1,35 @@
 {
   "schema": "abyss-changelog-v1",
-  "generatedAt": "2026-12-14T00:53:38Z",
+  "generatedAt": "2026-12-14T04:24:21Z",
   "latest": {
-    "versionName": "0.12.68",
-    "versionCode": 237,
-    "tag": "v0.12.68",
+    "versionName": "0.12.69",
+    "versionCode": 238,
+    "tag": "v0.12.69",
     "date": "2026-12-14",
-    "title": "v0.12.68 —— feat(polyglot): 新增 Polyglot 生成器（分级白名单 · 流式拼接 · ZIP 偏移修正） (#300)",
+    "title": "v0.12.69 —— fix(glass): 液滴「中间两道竖线」根治（触碰弧光横向软边 + 静止弧光门控）与玻璃调校失效可解释化 (#302)",
     "notes": [
-      "- feat(polyglot): 新增 Polyglot 生成器（分级白名单 · 流式拼接 · ZIP 偏移修正） (#300)",
+      "- fix(glass): 液滴「中间两道竖线」根治（触碰弧光横向软边 + 静止弧光门控）与玻璃调校失效可解释化 (#302)",
       "- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）",
       "- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）"
     ],
-    "markdown": "- feat(polyglot): 新增 Polyglot 生成器（分级白名单 · 流式拼接 · ZIP 偏移修正） (#300)\n- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）\n- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）",
-    "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.12.68"
+    "markdown": "- fix(glass): 液滴「中间两道竖线」根治（触碰弧光横向软边 + 静止弧光门控）与玻璃调校失效可解释化 (#302)\n- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）\n- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）",
+    "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.12.69"
   },
   "history": [
+    {
+      "versionName": "0.12.68",
+      "versionCode": 237,
+      "tag": "v0.12.68",
+      "date": "2026-12-14",
+      "title": "v0.12.68 —— feat(polyglot): 新增 Polyglot 生成器（分级白名单 · 流式拼接 · ZIP 偏移修正） (#300)",
+      "notes": [
+        "- feat(polyglot): 新增 Polyglot 生成器（分级白名单 · 流式拼接 · ZIP 偏移修正） (#300)",
+        "- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）",
+        "- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）"
+      ],
+      "markdown": "- feat(polyglot): 新增 Polyglot 生成器（分级白名单 · 流式拼接 · ZIP 偏移修正） (#300)\n- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）\n- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）",
+      "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.12.68"
+    },
     {
       "versionName": "0.12.67",
       "versionCode": 236,
@@ -285,20 +299,6 @@
       ],
       "markdown": "- fix(ui): N-UI-008 深渊 HUD 一级/二级/三级页面全局适配\n- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）\n- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）",
       "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.12.49"
-    },
-    {
-      "versionName": "0.12.48",
-      "versionCode": 217,
-      "tag": "v0.12.48",
-      "date": "2026-12-12",
-      "title": "v0.12.48 —— feat(ui): 归墟控制台 M2 —— 权限中心收编 + 激活矩阵 + 审计面板 (#275)",
-      "notes": [
-        "- feat(ui): 归墟控制台 M2 —— 权限中心收编 + 激活矩阵 + 审计面板 (#275)",
-        "- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）",
-        "- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）"
-      ],
-      "markdown": "- feat(ui): 归墟控制台 M2 —— 权限中心收编 + 激活矩阵 + 审计面板 (#275)\n- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）\n- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）",
-      "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.12.48"
     }
   ]
 }
