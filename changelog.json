@@ -1,21 +1,35 @@
 {
   "schema": "abyss-changelog-v1",
-  "generatedAt": "2026-12-15T09:11:32Z",
+  "generatedAt": "2026-12-15T10:07:21Z",
   "latest": {
-    "versionName": "0.12.74",
-    "versionCode": 243,
-    "tag": "v0.12.74",
+    "versionName": "0.12.75",
+    "versionCode": 244,
+    "tag": "v0.12.75",
     "date": "2026-12-15",
-    "title": "v0.12.74 —— fix(hud): §24 Row 宿主键回收批次 —— 诊断页巨型胶囊遮挡根治（§22/§23 错挂 Row 作用域的 hudRightHand 摘除复位）",
+    "title": "v0.12.75 —— fix(hud): §25 按键右手位深度自检批次 —— 全功能面复扫 6 处真实左舷收口（HUD 主题限定，关闭态零漂移）",
     "notes": [
-      "- fix(hud): §24 Row 宿主键回收批次 —— 诊断页巨型胶囊遮挡根治（§22/§23 错挂 Row 作用域的 hudRightHand 摘除复位）",
-      "- chore(readme): 刷新仓库指标卡 [skip ci]",
-      "- 用户指令「解决这个问题」（2026-12-15 诊断页截图反馈）。CI 全绿（Build & Test / Validate Manifests / PR Guard / PR Title 四任务）。"
+      "- fix(hud): §25 按键右手位深度自检批次 —— 全功能面复扫 6 处真实左舷收口（HUD 主题限定，关闭态零漂移）",
+      "- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）",
+      "- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）"
     ],
-    "markdown": "- fix(hud): §24 Row 宿主键回收批次 —— 诊断页巨型胶囊遮挡根治（§22/§23 错挂 Row 作用域的 hudRightHand 摘除复位）\n- chore(readme): 刷新仓库指标卡 [skip ci]\n- 用户指令「解决这个问题」（2026-12-15 诊断页截图反馈）。CI 全绿（Build & Test / Validate Manifests / PR Guard / PR Title 四任务）。",
-    "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.12.74"
+    "markdown": "- fix(hud): §25 按键右手位深度自检批次 —— 全功能面复扫 6 处真实左舷收口（HUD 主题限定，关闭态零漂移）\n- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）\n- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）",
+    "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.12.75"
   },
   "history": [
+    {
+      "versionName": "0.12.74",
+      "versionCode": 243,
+      "tag": "v0.12.74",
+      "date": "2026-12-15",
+      "title": "v0.12.74 —— fix(hud): §24 Row 宿主键回收批次 —— 诊断页巨型胶囊遮挡根治（§22/§23 错挂 Row 作用域的 hudRightHand 摘除复位）",
+      "notes": [
+        "- fix(hud): §24 Row 宿主键回收批次 —— 诊断页巨型胶囊遮挡根治（§22/§23 错挂 Row 作用域的 hudRightHand 摘除复位）",
+        "- chore(readme): 刷新仓库指标卡 [skip ci]",
+        "- 用户指令「解决这个问题」（2026-12-15 诊断页截图反馈）。CI 全绿（Build & Test / Validate Manifests / PR Guard / PR Title 四任务）。"
+      ],
+      "markdown": "- fix(hud): §24 Row 宿主键回收批次 —— 诊断页巨型胶囊遮挡根治（§22/§23 错挂 Row 作用域的 hudRightHand 摘除复位）\n- chore(readme): 刷新仓库指标卡 [skip ci]\n- 用户指令「解决这个问题」（2026-12-15 诊断页截图反馈）。CI 全绿（Build & Test / Validate Manifests / PR Guard / PR Title 四任务）。",
+      "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.12.74"
+    },
     {
       "versionName": "0.12.73",
       "versionCode": 242,
@@ -285,20 +299,6 @@
       ],
       "markdown": "- feat(core:designsystem): 演出海报 Stompbox Gig 全局主题档（统一设计令牌 + 组件分支 + 设置开关） (#284)\n- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）\n- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）",
       "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.12.55"
-    },
-    {
-      "versionName": "0.12.54",
-      "versionCode": 223,
-      "tag": "v0.12.54",
-      "date": "2026-12-13",
-      "title": "v0.12.54 —— feat(ui): 赛博收口二批 —— 返回键右舷 / 红族鲜艳化（N-UI-008 §16） (#283)",
-      "notes": [
-        "- feat(ui): 赛博收口二批 —— 返回键右舷 / 红族鲜艳化（N-UI-008 §16） (#283)",
-        "- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）",
-        "- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）"
-      ],
-      "markdown": "- feat(ui): 赛博收口二批 —— 返回键右舷 / 红族鲜艳化（N-UI-008 §16） (#283)\n- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）\n- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）",
-      "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.12.54"
     }
   ]
 }
