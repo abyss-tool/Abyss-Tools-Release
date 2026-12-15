@@ -1,21 +1,35 @@
 {
   "schema": "abyss-changelog-v1",
-  "generatedAt": "2026-12-14T09:17:29Z",
+  "generatedAt": "2026-12-15T09:11:32Z",
   "latest": {
-    "versionName": "0.12.73",
-    "versionCode": 242,
-    "tag": "v0.12.73",
-    "date": "2026-12-14",
-    "title": "v0.12.73 —— fix(hud): §23 按键右手位全量收口批次 —— 修复 §22 三大盲区后全仓复扫零遗漏 (#306)",
+    "versionName": "0.12.74",
+    "versionCode": 243,
+    "tag": "v0.12.74",
+    "date": "2026-12-15",
+    "title": "v0.12.74 —— fix(hud): §24 Row 宿主键回收批次 —— 诊断页巨型胶囊遮挡根治（§22/§23 错挂 Row 作用域的 hudRightHand 摘除复位）",
     "notes": [
-      "- fix(hud): §23 按键右手位全量收口批次 —— 修复 §22 三大盲区后全仓复扫零遗漏 (#306)",
-      "- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）",
-      "- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）"
+      "- fix(hud): §24 Row 宿主键回收批次 —— 诊断页巨型胶囊遮挡根治（§22/§23 错挂 Row 作用域的 hudRightHand 摘除复位）",
+      "- chore(readme): 刷新仓库指标卡 [skip ci]",
+      "- 用户指令「解决这个问题」（2026-12-15 诊断页截图反馈）。CI 全绿（Build & Test / Validate Manifests / PR Guard / PR Title 四任务）。"
     ],
-    "markdown": "- fix(hud): §23 按键右手位全量收口批次 —— 修复 §22 三大盲区后全仓复扫零遗漏 (#306)\n- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）\n- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）",
-    "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.12.73"
+    "markdown": "- fix(hud): §24 Row 宿主键回收批次 —— 诊断页巨型胶囊遮挡根治（§22/§23 错挂 Row 作用域的 hudRightHand 摘除复位）\n- chore(readme): 刷新仓库指标卡 [skip ci]\n- 用户指令「解决这个问题」（2026-12-15 诊断页截图反馈）。CI 全绿（Build & Test / Validate Manifests / PR Guard / PR Title 四任务）。",
+    "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.12.74"
   },
   "history": [
+    {
+      "versionName": "0.12.73",
+      "versionCode": 242,
+      "tag": "v0.12.73",
+      "date": "2026-12-14",
+      "title": "v0.12.73 —— fix(hud): §23 按键右手位全量收口批次 —— 修复 §22 三大盲区后全仓复扫零遗漏 (#306)",
+      "notes": [
+        "- fix(hud): §23 按键右手位全量收口批次 —— 修复 §22 三大盲区后全仓复扫零遗漏 (#306)",
+        "- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）",
+        "- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）"
+      ],
+      "markdown": "- fix(hud): §23 按键右手位全量收口批次 —— 修复 §22 三大盲区后全仓复扫零遗漏 (#306)\n- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）\n- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）",
+      "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.12.73"
+    },
     {
       "versionName": "0.12.72",
       "versionCode": 241,
@@ -285,20 +299,6 @@
       ],
       "markdown": "- feat(ui): 赛博收口二批 —— 返回键右舷 / 红族鲜艳化（N-UI-008 §16） (#283)\n- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）\n- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）",
       "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.12.54"
-    },
-    {
-      "versionName": "0.12.53",
-      "versionCode": 222,
-      "tag": "v0.12.53",
-      "date": "2026-12-13",
-      "title": "v0.12.53 —— feat(ui): 赛博收口批次 —— 右舷舰轨 / 开启态直角 / 字色随机去白（N-UI-008 §15） (#280)",
-      "notes": [
-        "- feat(ui): 赛博收口批次 —— 右舷舰轨 / 开启态直角 / 字色随机去白（N-UI-008 §15） (#280)",
-        "- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）",
-        "- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）"
-      ],
-      "markdown": "- feat(ui): 赛博收口批次 —— 右舷舰轨 / 开启态直角 / 字色随机去白（N-UI-008 §15） (#280)\n- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）\n- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）",
-      "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.12.53"
     }
   ]
 }
