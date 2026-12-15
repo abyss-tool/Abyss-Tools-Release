@@ -1,30 +1,30 @@
 {
   "schema": "abyss-version-v1",
-  "versionName": "0.12.74",
-  "versionCode": 243,
-  "tag": "v0.12.74",
-  "publishedAt": "2026-12-15T09:11:32Z",
+  "versionName": "0.12.75",
+  "versionCode": 244,
+  "tag": "v0.12.75",
+  "publishedAt": "2026-12-15T10:07:21Z",
   "channel": "stable",
-  "notes": "- fix(hud): §24 Row 宿主键回收批次 —— 诊断页巨型胶囊遮挡根治（§22/§23 错挂 Row 作用域的 hudRightHand 摘除复位）\n- chore(readme): 刷新仓库指标卡 [skip ci]\n- 用户指令「解决这个问题」（2026-12-15 诊断页截图反馈）。CI 全绿（Build & Test / Validate Manifests / PR Guard / PR Title 四任务）。",
+  "notes": "- fix(hud): §25 按键右手位深度自检批次 —— 全功能面复扫 6 处真实左舷收口（HUD 主题限定，关闭态零漂移）\n- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）\n- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）",
   "download": {
-    "url": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/download/v0.12.74/abyss-tools-v0.12.74.apk",
+    "url": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/download/v0.12.75/abyss-tools-v0.12.75.apk",
     "sizeBytes": 22079295,
-    "sha256": "9663dfdd1194adead4e83d8914db152328929a118ae29b15c99a8a686ed3a0c2"
+    "sha256": "811a8bfcfaf132e545217ca7c68e5c91ebfe0547abbaa22639c186ce710c93ef"
   },
   "patch": {
-    "fromTag": "v0.12.73",
-    "toTag": "v0.12.74",
-    "url": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/download/v0.12.74/abyss-v0.12.73-to-v0.12.74.vcdiff",
-    "sizeBytes": 4554426,
-    "sha256": "fc3641a26f8cba6284dc29d5ab257b795cfbdc89158163bd999a8a9a9a29378a",
-    "baseSha256": "21ec4e335d8546aa144898838b8349bbecdc29d84cf7891d75e03651856eac12",
-    "targetSha256": "9663dfdd1194adead4e83d8914db152328929a118ae29b15c99a8a686ed3a0c2",
+    "fromTag": "v0.12.74",
+    "toTag": "v0.12.75",
+    "url": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/download/v0.12.75/abyss-v0.12.74-to-v0.12.75.vcdiff",
+    "sizeBytes": 4512307,
+    "sha256": "08e21d00e5cc996c933bfa36cd86bf66353a678b06e1efe5212fdd9faa7c8c09",
+    "baseSha256": "9663dfdd1194adead4e83d8914db152328929a118ae29b15c99a8a686ed3a0c2",
+    "targetSha256": "811a8bfcfaf132e545217ca7c68e5c91ebfe0547abbaa22639c186ce710c93ef",
     "compression": "xdelta3-lzma"
   },
   "delivery": {
     "patch": true,
     "full": true,
-    "patchFromTag": "v0.12.73"
+    "patchFromTag": "v0.12.74"
   },
-  "commitSha": "7561e8fb84ebbdc978611cee4862f3f88931f168"
+  "commitSha": "315a3019d988bd2561843f48e719c00e779c5c32"
 }
