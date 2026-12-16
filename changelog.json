@@ -1,21 +1,35 @@
 {
   "schema": "abyss-changelog-v1",
-  "generatedAt": "2026-12-15T10:07:21Z",
+  "generatedAt": "2026-12-16T01:43:23Z",
   "latest": {
-    "versionName": "0.12.75",
-    "versionCode": 244,
-    "tag": "v0.12.75",
-    "date": "2026-12-15",
-    "title": "v0.12.75 —— fix(hud): §25 按键右手位深度自检批次 —— 全功能面复扫 6 处真实左舷收口（HUD 主题限定，关闭态零漂移）",
+    "versionName": "0.12.76",
+    "versionCode": 245,
+    "tag": "v0.12.76",
+    "date": "2026-12-16",
+    "title": "v0.12.76 —— feat(core:designsystem): 液态玻璃去塑料感——边缘聚集膜与宽镜面高光 (#309)",
     "notes": [
-      "- fix(hud): §25 按键右手位深度自检批次 —— 全功能面复扫 6 处真实左舷收口（HUD 主题限定，关闭态零漂移）",
-      "- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）",
-      "- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）"
+      "- feat(core:designsystem): 液态玻璃去塑料感——边缘聚集膜与宽镜面高光 (#309)",
+      "- chore(readme): 刷新仓库指标卡 [skip ci]",
+      "- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）"
     ],
-    "markdown": "- fix(hud): §25 按键右手位深度自检批次 —— 全功能面复扫 6 处真实左舷收口（HUD 主题限定，关闭态零漂移）\n- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）\n- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）",
-    "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.12.75"
+    "markdown": "- feat(core:designsystem): 液态玻璃去塑料感——边缘聚集膜与宽镜面高光 (#309)\n- chore(readme): 刷新仓库指标卡 [skip ci]\n- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）",
+    "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.12.76"
   },
   "history": [
+    {
+      "versionName": "0.12.75",
+      "versionCode": 244,
+      "tag": "v0.12.75",
+      "date": "2026-12-15",
+      "title": "v0.12.75 —— fix(hud): §25 按键右手位深度自检批次 —— 全功能面复扫 6 处真实左舷收口（HUD 主题限定，关闭态零漂移）",
+      "notes": [
+        "- fix(hud): §25 按键右手位深度自检批次 —— 全功能面复扫 6 处真实左舷收口（HUD 主题限定，关闭态零漂移）",
+        "- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）",
+        "- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）"
+      ],
+      "markdown": "- fix(hud): §25 按键右手位深度自检批次 —— 全功能面复扫 6 处真实左舷收口（HUD 主题限定，关闭态零漂移）\n- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）\n- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）",
+      "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.12.75"
+    },
     {
       "versionName": "0.12.74",
       "versionCode": 243,
@@ -285,20 +299,6 @@
       ],
       "markdown": "- feat(core:designsystem): 毛线计数（Tuft Tally）全局主题档（统一设计令牌 + 组件分支 + 设置开关） (#285)\n- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）\n- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）",
       "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.12.56"
-    },
-    {
-      "versionName": "0.12.55",
-      "versionCode": 224,
-      "tag": "v0.12.55",
-      "date": "2026-12-13",
-      "title": "v0.12.55 —— feat(core:designsystem): 演出海报 Stompbox Gig 全局主题档（统一设计令牌 + 组件分支 + 设置开关） (#284)",
-      "notes": [
-        "- feat(core:designsystem): 演出海报 Stompbox Gig 全局主题档（统一设计令牌 + 组件分支 + 设置开关） (#284)",
-        "- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）",
-        "- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）"
-      ],
-      "markdown": "- feat(core:designsystem): 演出海报 Stompbox Gig 全局主题档（统一设计令牌 + 组件分支 + 设置开关） (#284)\n- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）\n- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）",
-      "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.12.55"
     }
   ]
 }
