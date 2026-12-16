@@ -1,21 +1,35 @@
 {
   "schema": "abyss-changelog-v1",
-  "generatedAt": "2026-12-16T03:03:03Z",
+  "generatedAt": "2026-12-16T06:26:13Z",
   "latest": {
-    "versionName": "0.12.77",
-    "versionCode": 246,
-    "tag": "v0.12.77",
+    "versionName": "0.12.78",
+    "versionCode": 247,
+    "tag": "v0.12.78",
     "date": "2026-12-16",
-    "title": "v0.12.77 —— feat(core:designsystem): 液态玻璃参考图对齐——乳白整栏膜与外凸悬浮液滴（N-UI-011） (#310)",
+    "title": "v0.12.78 —— fix(core:designsystem): 液态玻璃乳白膜回退——观感回归，恢复 v0.12.76 半透薄纱基线（N-UI-012） (#311)",
     "notes": [
-      "- feat(core:designsystem): 液态玻璃参考图对齐——乳白整栏膜与外凸悬浮液滴（N-UI-011） (#310)",
+      "- fix(core:designsystem): 液态玻璃乳白膜回退——观感回归，恢复 v0.12.76 半透薄纱基线（N-UI-012） (#311)",
       "- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）",
       "- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）"
     ],
-    "markdown": "- feat(core:designsystem): 液态玻璃参考图对齐——乳白整栏膜与外凸悬浮液滴（N-UI-011） (#310)\n- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）\n- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）",
-    "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.12.77"
+    "markdown": "- fix(core:designsystem): 液态玻璃乳白膜回退——观感回归，恢复 v0.12.76 半透薄纱基线（N-UI-012） (#311)\n- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）\n- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）",
+    "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.12.78"
   },
   "history": [
+    {
+      "versionName": "0.12.77",
+      "versionCode": 246,
+      "tag": "v0.12.77",
+      "date": "2026-12-16",
+      "title": "v0.12.77 —— feat(core:designsystem): 液态玻璃参考图对齐——乳白整栏膜与外凸悬浮液滴（N-UI-011） (#310)",
+      "notes": [
+        "- feat(core:designsystem): 液态玻璃参考图对齐——乳白整栏膜与外凸悬浮液滴（N-UI-011） (#310)",
+        "- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）",
+        "- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）"
+      ],
+      "markdown": "- feat(core:designsystem): 液态玻璃参考图对齐——乳白整栏膜与外凸悬浮液滴（N-UI-011） (#310)\n- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）\n- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）",
+      "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.12.77"
+    },
     {
       "versionName": "0.12.76",
       "versionCode": 245,
@@ -285,20 +299,6 @@
       ],
       "markdown": "- 修复 HUD 系统栏图标在浅色系统 + 近黑画布下的可见性：按实际画布亮度同步明暗图标。\n- 修复 `ChipTone.OK` 在赛博 HUD 下沿用红族主色、成功态被误读为危险的问题；成功态改用独立语义绿。\n- 非 HUD 的 WARN / MAX 静态语义色改为按实际画布亮度判定，不再受系统明暗模式误导。\n- 右手位布局沿用现有右舷舰轨与页头返回键镜像（赛博朋克 2077 开启态）。\n- 修正 v0.12.57 自动发布说明的中文编码，确保更新通道读取到可读文本。",
       "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.12.58"
-    },
-    {
-      "versionName": "0.12.57",
-      "versionCode": 226,
-      "tag": "v0.12.57",
-      "date": "2026-12-13",
-      "title": "v0.12.57 —— fix(theme): ?? HUD ??????????? (#286)",
-      "notes": [
-        "- fix(theme): ?? HUD ??????????? (#286)",
-        "- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）",
-        "- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）"
-      ],
-      "markdown": "- fix(theme): ?? HUD ??????????? (#286)\n- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）\n- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）",
-      "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.12.57"
     }
   ]
 }
