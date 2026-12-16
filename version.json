@@ -1,30 +1,30 @@
 {
   "schema": "abyss-version-v1",
-  "versionName": "0.12.77",
-  "versionCode": 246,
-  "tag": "v0.12.77",
-  "publishedAt": "2026-12-16T03:03:03Z",
+  "versionName": "0.12.78",
+  "versionCode": 247,
+  "tag": "v0.12.78",
+  "publishedAt": "2026-12-16T06:26:13Z",
   "channel": "stable",
-  "notes": "- feat(core:designsystem): 液态玻璃参考图对齐——乳白整栏膜与外凸悬浮液滴（N-UI-011） (#310)\n- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）\n- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）",
+  "notes": "- fix(core:designsystem): 液态玻璃乳白膜回退——观感回归，恢复 v0.12.76 半透薄纱基线（N-UI-012） (#311)\n- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）\n- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）",
   "download": {
-    "url": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/download/v0.12.77/abyss-tools-v0.12.77.apk",
+    "url": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/download/v0.12.78/abyss-tools-v0.12.78.apk",
     "sizeBytes": 22079295,
-    "sha256": "4d018ca9568975c42d7344bc3c1de9562e5fb4ded9f49f26cb5d0e81d37b82a0"
+    "sha256": "a22c251d19f392c9b7d922eb90b55efb2763b1eb335bb5b1c1ad3483f4dda48d"
   },
   "patch": {
-    "fromTag": "v0.12.76",
-    "toTag": "v0.12.77",
-    "url": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/download/v0.12.77/abyss-v0.12.76-to-v0.12.77.vcdiff",
-    "sizeBytes": 4471740,
-    "sha256": "9115cdaaf0bd58f6474ce660d41171d1529b64a8bb8192b92aafc5850dee027e",
-    "baseSha256": "da13d97205cd5efc7f9041614abe22fdcfc4cc3a7521249d7e3611fcf4607c12",
-    "targetSha256": "4d018ca9568975c42d7344bc3c1de9562e5fb4ded9f49f26cb5d0e81d37b82a0",
+    "fromTag": "v0.12.77",
+    "toTag": "v0.12.78",
+    "url": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/download/v0.12.78/abyss-v0.12.77-to-v0.12.78.vcdiff",
+    "sizeBytes": 4498511,
+    "sha256": "faccbb17a3ccd7c0f28da564b615fb5c1c9b7d7d619e314d69f3a0cb9dd73b0c",
+    "baseSha256": "4d018ca9568975c42d7344bc3c1de9562e5fb4ded9f49f26cb5d0e81d37b82a0",
+    "targetSha256": "a22c251d19f392c9b7d922eb90b55efb2763b1eb335bb5b1c1ad3483f4dda48d",
     "compression": "xdelta3-lzma"
   },
   "delivery": {
     "patch": true,
     "full": true,
-    "patchFromTag": "v0.12.76"
+    "patchFromTag": "v0.12.77"
   },
-  "commitSha": "8bdbf41d4eafbcc639180c89f7dd691eed48ae57"
+  "commitSha": "eaf0929787d2f08501d42669eecb2cc3ec1472a2"
 }
