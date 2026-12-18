@@ -1,21 +1,30 @@
 {
   "schema": "abyss-version-v1",
-  "versionName": "0.12.80",
-  "versionCode": 249,
-  "tag": "v0.12.80",
-  "publishedAt": "2026-12-18T13:09:31Z",
+  "versionName": "0.12.81",
+  "versionCode": 250,
+  "tag": "v0.12.81",
+  "publishedAt": "2026-12-18T14:53:04Z",
   "channel": "stable",
-  "notes": "- chore(deps): bump androidx.fragment:fragment-ktx from 1.8.9 to 1.9.1\n- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）\n- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）",
+  "notes": "- docs(readme): 恢复主视觉（被 #255 静默回退）+ README 地标守卫 #313\n- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）\n- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）",
   "download": {
-    "url": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/download/v0.12.80/abyss-tools-v0.12.80.apk",
+    "url": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/download/v0.12.81/abyss-tools-v0.12.81.apk",
     "sizeBytes": 22177703,
-    "sha256": "962a0d1d0d78943f682d3ab534690e4fcf3f6d0ac27cb5727f86791e93150633"
+    "sha256": "47738669e88524f95d1b3bf20c211ff4164fe0dba9cabdc7c14327f23034e11c"
   },
-  "patch": null,
+  "patch": {
+    "fromTag": "v0.12.80",
+    "toTag": "v0.12.81",
+    "url": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/download/v0.12.81/abyss-v0.12.80-to-v0.12.81.vcdiff",
+    "sizeBytes": 4601476,
+    "sha256": "6d21e3245f199fd5cb357f4b8df26cc3bdc90173cd34de6d25c0db721fcee443",
+    "baseSha256": "962a0d1d0d78943f682d3ab534690e4fcf3f6d0ac27cb5727f86791e93150633",
+    "targetSha256": "47738669e88524f95d1b3bf20c211ff4164fe0dba9cabdc7c14327f23034e11c",
+    "compression": "xdelta3-lzma"
+  },
   "delivery": {
-    "patch": false,
+    "patch": true,
     "full": true,
-    "patchFromTag": null
+    "patchFromTag": "v0.12.80"
   },
-  "commitSha": "b7078f4644b4660f2eff7e7ec7014ddc78711600"
+  "commitSha": "a76820ff94433cf6f7cf77c8e2a7c2319a53758c"
 }
