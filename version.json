@@ -1,30 +1,21 @@
 {
   "schema": "abyss-version-v1",
-  "versionName": "0.12.79",
-  "versionCode": 248,
-  "tag": "v0.12.79",
-  "publishedAt": "2026-12-18T13:02:49Z",
+  "versionName": "0.12.80",
+  "versionCode": 249,
+  "tag": "v0.12.80",
+  "publishedAt": "2026-12-18T13:09:31Z",
   "channel": "stable",
-  "notes": "- chore(readme): 刷新仓库指标卡 [skip ci]\n- docs(specs): 验收条款改钉性质不钉绝对数 —— 顺带让 Shell/lang_budget 门禁自报例数\n- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）",
+  "notes": "- chore(deps): bump androidx.fragment:fragment-ktx from 1.8.9 to 1.9.1\n- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）\n- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）",
   "download": {
-    "url": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/download/v0.12.79/abyss-tools-v0.12.79.apk",
-    "sizeBytes": 22079295,
-    "sha256": "957193e9b38221618473fe1d1e8478008bea1bd07cdcddbe175afbcb1b0e86f5"
+    "url": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/download/v0.12.80/abyss-tools-v0.12.80.apk",
+    "sizeBytes": 22177703,
+    "sha256": "962a0d1d0d78943f682d3ab534690e4fcf3f6d0ac27cb5727f86791e93150633"
   },
-  "patch": {
-    "fromTag": "v0.12.78",
-    "toTag": "v0.12.79",
-    "url": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/download/v0.12.79/abyss-v0.12.78-to-v0.12.79.vcdiff",
-    "sizeBytes": 1335976,
-    "sha256": "98e264e4742f9e967bc43fb4df82bcc931d7d7bc0304cd2413aaf64773891e50",
-    "baseSha256": "a22c251d19f392c9b7d922eb90b55efb2763b1eb335bb5b1c1ad3483f4dda48d",
-    "targetSha256": "957193e9b38221618473fe1d1e8478008bea1bd07cdcddbe175afbcb1b0e86f5",
-    "compression": "xdelta3-lzma"
-  },
+  "patch": null,
   "delivery": {
-    "patch": true,
+    "patch": false,
     "full": true,
-    "patchFromTag": "v0.12.78"
+    "patchFromTag": null
   },
-  "commitSha": "0b5e494da1df3eee4e14b68f919c73ff75dc72cc"
+  "commitSha": "b7078f4644b4660f2eff7e7ec7014ddc78711600"
 }
