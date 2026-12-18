@@ -1,21 +1,35 @@
 {
   "schema": "abyss-changelog-v1",
-  "generatedAt": "2026-12-18T13:09:31Z",
+  "generatedAt": "2026-12-18T14:53:04Z",
   "latest": {
-    "versionName": "0.12.80",
-    "versionCode": 249,
-    "tag": "v0.12.80",
+    "versionName": "0.12.81",
+    "versionCode": 250,
+    "tag": "v0.12.81",
     "date": "2026-12-18",
-    "title": "v0.12.80 —— chore(deps): bump androidx.fragment:fragment-ktx from 1.8.9 to 1.9.1",
+    "title": "v0.12.81 —— docs(readme): 恢复主视觉（被 #255 静默回退）+ README 地标守卫 #313",
     "notes": [
-      "- chore(deps): bump androidx.fragment:fragment-ktx from 1.8.9 to 1.9.1",
+      "- docs(readme): 恢复主视觉（被 #255 静默回退）+ README 地标守卫 #313",
       "- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）",
       "- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）"
     ],
-    "markdown": "- chore(deps): bump androidx.fragment:fragment-ktx from 1.8.9 to 1.9.1\n- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）\n- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）",
-    "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.12.80"
+    "markdown": "- docs(readme): 恢复主视觉（被 #255 静默回退）+ README 地标守卫 #313\n- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）\n- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）",
+    "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.12.81"
   },
   "history": [
+    {
+      "versionName": "0.12.80",
+      "versionCode": 249,
+      "tag": "v0.12.80",
+      "date": "2026-12-18",
+      "title": "v0.12.80 —— chore(deps): bump androidx.fragment:fragment-ktx from 1.8.9 to 1.9.1",
+      "notes": [
+        "- chore(deps): bump androidx.fragment:fragment-ktx from 1.8.9 to 1.9.1",
+        "- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）",
+        "- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）"
+      ],
+      "markdown": "- chore(deps): bump androidx.fragment:fragment-ktx from 1.8.9 to 1.9.1\n- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）\n- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）",
+      "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.12.80"
+    },
     {
       "versionName": "0.12.79",
       "versionCode": 248,
@@ -281,20 +295,6 @@
       ],
       "markdown": "- feat(designsystem): 液态玻璃指示器零位移与长按弹性形变（FR-TOUCH-001/002） (#290)\n- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）\n- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）",
       "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.12.61"
-    },
-    {
-      "versionName": "0.12.60",
-      "versionCode": 229,
-      "tag": "v0.12.60",
-      "date": "2026-12-13",
-      "title": "v0.12.60 —— fix(theme): 双主题档精修批次——字族落位、纹理占位接口、硬编码收口、深色对比度修复与下载器 Flaky 根治 (#289)",
-      "notes": [
-        "- fix(theme): 双主题档精修批次——字族落位、纹理占位接口、硬编码收口、深色对比度修复与下载器 Flaky 根治 (#289)",
-        "- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）",
-        "- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）"
-      ],
-      "markdown": "- fix(theme): 双主题档精修批次——字族落位、纹理占位接口、硬编码收口、深色对比度修复与下载器 Flaky 根治 (#289)\n- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）\n- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）",
-      "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.12.60"
     }
   ]
 }
