@@ -1,21 +1,35 @@
 {
   "schema": "abyss-changelog-v1",
-  "generatedAt": "2026-12-18T13:02:49Z",
+  "generatedAt": "2026-12-18T13:09:31Z",
   "latest": {
-    "versionName": "0.12.79",
-    "versionCode": 248,
-    "tag": "v0.12.79",
+    "versionName": "0.12.80",
+    "versionCode": 249,
+    "tag": "v0.12.80",
     "date": "2026-12-18",
-    "title": "v0.12.79 —— chore(readme): 刷新仓库指标卡 [skip ci]",
+    "title": "v0.12.80 —— chore(deps): bump androidx.fragment:fragment-ktx from 1.8.9 to 1.9.1",
     "notes": [
-      "- chore(readme): 刷新仓库指标卡 [skip ci]",
-      "- docs(specs): 验收条款改钉性质不钉绝对数 —— 顺带让 Shell/lang_budget 门禁自报例数",
-      "- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）"
+      "- chore(deps): bump androidx.fragment:fragment-ktx from 1.8.9 to 1.9.1",
+      "- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）",
+      "- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）"
     ],
-    "markdown": "- chore(readme): 刷新仓库指标卡 [skip ci]\n- docs(specs): 验收条款改钉性质不钉绝对数 —— 顺带让 Shell/lang_budget 门禁自报例数\n- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）",
-    "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.12.79"
+    "markdown": "- chore(deps): bump androidx.fragment:fragment-ktx from 1.8.9 to 1.9.1\n- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）\n- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）",
+    "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.12.80"
   },
   "history": [
+    {
+      "versionName": "0.12.79",
+      "versionCode": 248,
+      "tag": "v0.12.79",
+      "date": "2026-12-18",
+      "title": "v0.12.79 —— chore(readme): 刷新仓库指标卡 [skip ci]",
+      "notes": [
+        "- chore(readme): 刷新仓库指标卡 [skip ci]",
+        "- docs(specs): 验收条款改钉性质不钉绝对数 —— 顺带让 Shell/lang_budget 门禁自报例数",
+        "- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）"
+      ],
+      "markdown": "- chore(readme): 刷新仓库指标卡 [skip ci]\n- docs(specs): 验收条款改钉性质不钉绝对数 —— 顺带让 Shell/lang_budget 门禁自报例数\n- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）",
+      "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.12.79"
+    },
     {
       "versionName": "0.12.78",
       "versionCode": 247,
@@ -281,22 +295,6 @@
       ],
       "markdown": "- fix(theme): 双主题档精修批次——字族落位、纹理占位接口、硬编码收口、深色对比度修复与下载器 Flaky 根治 (#289)\n- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）\n- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）",
       "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.12.60"
-    },
-    {
-      "versionName": "0.12.59",
-      "versionCode": 228,
-      "tag": "v0.12.59",
-      "date": "2026-12-13",
-      "title": "v0.12.59 —— 赛博朋克 2077 HUD 开启时切换为实底近黑画布：外观背景 / 应用内壁纸 / 动态背景 / 系统透传在渲染层整体让位，偏好保留且关闭 HUD 即恢复。",
-      "notes": [
-        "- 赛博朋克 2077 HUD 开启时切换为实底近黑画布：外观背景 / 应用内壁纸 / 动态背景 / 系统透传在渲染层整体让位，偏好保留且关闭 HUD 即恢复。",
-        "- HUD 状态语义独立分色：成功绿、信息青、警告琥珀、危险洋红、超高档紫，红族主色不再兼任成功态。",
-        "- HUD 标题 / 标签 / 读数改用等宽机器字阶，正文保持常规字面，数字启用 tabular figures。",
-        "- Snackbar / Tooltip 改为深面板反色，系统栏图标按实际画布亮度同步，避免浅色系统下黑图标叠黑底。",
-        "- 赛博朋克开启态整体布局沿用右舷舰轨与页头返回键右舷镜像；本次发布包含对应实现。"
-      ],
-      "markdown": "- 赛博朋克 2077 HUD 开启时切换为实底近黑画布：外观背景 / 应用内壁纸 / 动态背景 / 系统透传在渲染层整体让位，偏好保留且关闭 HUD 即恢复。\n- HUD 状态语义独立分色：成功绿、信息青、警告琥珀、危险洋红、超高档紫，红族主色不再兼任成功态。\n- HUD 标题 / 标签 / 读数改用等宽机器字阶，正文保持常规字面，数字启用 tabular figures。\n- Snackbar / Tooltip 改为深面板反色，系统栏图标按实际画布亮度同步，避免浅色系统下黑图标叠黑底。\n- 赛博朋克开启态整体布局沿用右舷舰轨与页头返回键右舷镜像；本次发布包含对应实现。",
-      "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.12.59"
     }
   ]
 }
