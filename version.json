@@ -1,30 +1,30 @@
 {
   "schema": "abyss-version-v1",
-  "versionName": "0.12.88",
-  "versionCode": 257,
-  "tag": "v0.12.88",
-  "publishedAt": "2026-12-19T12:33:50Z",
+  "versionName": "0.12.89",
+  "versionCode": 258,
+  "tag": "v0.12.89",
+  "publishedAt": "2026-12-19T14:10:25Z",
   "channel": "stable",
-  "notes": "- feat(core:designsystem): 潮灯（Tide Lamp）全局主题第八档——水色→泡沫白三停渐变画布+奶油卡1.2dp海玻璃描边零投影+深青墨圆体字阶+青蓝/黄油双色纪律+浮动奶油底栏唯一软投影+按压0.98缩放（ARC-020）(#323)\n- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）\n- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）",
+  "notes": "- feat(core:designsystem): 糖果转盘（Candy Wheel）全局主题第九档——五机身糖果塑料画布3%颗粒+近黑显示窗#16161A卡面+像素等宽标题位+环色accent黄/珊瑚/石墨色彩纪律+珍珠中心键选中瓷片+控制环唯一投影black25%/r12/y6+按压0.97缩放（ARC-021） (#324)\n- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）\n- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）",
   "download": {
-    "url": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/download/v0.12.88/abyss-tools-v0.12.88.apk",
-    "sizeBytes": 22341543,
-    "sha256": "36b52d8398f198432455fe9caac816cd03728a24b961e906bc299e11f271a8f1"
+    "url": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/download/v0.12.89/abyss-tools-v0.12.89.apk",
+    "sizeBytes": 22374315,
+    "sha256": "0e62e5c3bf77f472207af896448f654a53018324d1d23e0ac3318a8e68ea4e81"
   },
   "patch": {
-    "fromTag": "v0.12.87",
-    "toTag": "v0.12.88",
-    "url": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/download/v0.12.88/abyss-v0.12.87-to-v0.12.88.vcdiff",
-    "sizeBytes": 4840082,
-    "sha256": "3e192ba62f558941b6cbf9991bc470cd78b8c82a358c958999ce254b5056be57",
-    "baseSha256": "cc2dae9b99ad8ac804d7b981fb8f9582125867c8c6f119e9362bc57823ba3224",
-    "targetSha256": "36b52d8398f198432455fe9caac816cd03728a24b961e906bc299e11f271a8f1",
+    "fromTag": "v0.12.88",
+    "toTag": "v0.12.89",
+    "url": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/download/v0.12.89/abyss-v0.12.88-to-v0.12.89.vcdiff",
+    "sizeBytes": 4880768,
+    "sha256": "49adfe4f93f6c5e35204af26dab588ef92a243d762349d6ab032e77877a2e950",
+    "baseSha256": "36b52d8398f198432455fe9caac816cd03728a24b961e906bc299e11f271a8f1",
+    "targetSha256": "0e62e5c3bf77f472207af896448f654a53018324d1d23e0ac3318a8e68ea4e81",
     "compression": "xdelta3-lzma"
   },
   "delivery": {
     "patch": true,
     "full": true,
-    "patchFromTag": "v0.12.87"
+    "patchFromTag": "v0.12.88"
   },
-  "commitSha": "218b8b4c1a8f9d14a0c7dfc74727c4d5b657d339"
+  "commitSha": "4e8fd074947b4f9eb5568e4e8836a2405891f198"
 }
