@@ -1,15 +1,15 @@
 {
   "schema": "abyss-version-v1",
-  "versionName": "0.12.95",
-  "versionCode": 264,
-  "tag": "v0.12.95",
-  "publishedAt": "2026-12-19T16:13:11Z",
+  "versionName": "0.12.96",
+  "versionCode": 265,
+  "tag": "v0.12.96",
+  "publishedAt": "2026-12-19T16:21:03Z",
   "channel": "stable",
-  "notes": "- feat(syspower): 权限审计 Sheet 头部状态徽章（#326）\n- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）\n- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）",
+  "notes": "- fix(core): 花环月桂负 padding 开机崩溃根治 + 崩溃报告一键下载（#325）\n- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）\n- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）",
   "download": {
-    "url": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/download/v0.12.95/abyss-tools-v0.12.95.apk",
+    "url": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/download/v0.12.96/abyss-tools-v0.12.96.apk",
     "sizeBytes": 23758394,
-    "sha256": "3f3640ee6f70c5865024bfcd06f4e154538cc7749c3fef2a575f443606a95dd1"
+    "sha256": "730e0d1bb66c53a94095a3c1d350bddca24fd2937cebd33c02df38ac2ffcc4ca"
   },
   "patch": null,
   "delivery": {
@@ -17,5 +17,5 @@
     "full": true,
     "patchFromTag": null
   },
-  "commitSha": "4bb4dbe2db0693ef8367c40fc3b06d456b607bd1"
+  "commitSha": "e179986f6b3b791a8c3ea41305306b813cdb8bf6"
 }
