@@ -1,21 +1,35 @@
 {
   "schema": "abyss-changelog-v1",
-  "generatedAt": "2026-12-19T07:51:12Z",
+  "generatedAt": "2026-12-19T08:26:11Z",
   "latest": {
-    "versionName": "0.12.85",
-    "versionCode": 254,
-    "tag": "v0.12.85",
+    "versionName": "0.12.86",
+    "versionCode": 255,
+    "tag": "v0.12.86",
     "date": "2026-12-19",
-    "title": "v0.12.85 —— feat(syspower): 流量策略卡状态徽章（全局开关 + 单应用策略）（#319）",
+    "title": "v0.12.86 —— feat(core:designsystem): 余烬缎带（Ember Ribbon）全局主题第六档——暖黑画布顶缘辉光+熔岩声波缎带紫→洋红→珊瑚→橙→金+琥珀渐变唯一主操作+金=选中态（ARC-018）(#321)",
     "notes": [
-      "- feat(syspower): 流量策略卡状态徽章（全局开关 + 单应用策略）（#319）",
+      "- feat(core:designsystem): 余烬缎带（Ember Ribbon）全局主题第六档——暖黑画布顶缘辉光+熔岩声波缎带紫→洋红→珊瑚→橙→金+琥珀渐变唯一主操作+金=选中态（ARC-018）(#321)",
       "- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）",
       "- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）"
     ],
-    "markdown": "- feat(syspower): 流量策略卡状态徽章（全局开关 + 单应用策略）（#319）\n- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）\n- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）",
-    "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.12.85"
+    "markdown": "- feat(core:designsystem): 余烬缎带（Ember Ribbon）全局主题第六档——暖黑画布顶缘辉光+熔岩声波缎带紫→洋红→珊瑚→橙→金+琥珀渐变唯一主操作+金=选中态（ARC-018）(#321)\n- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）\n- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）",
+    "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.12.86"
   },
   "history": [
+    {
+      "versionName": "0.12.85",
+      "versionCode": 254,
+      "tag": "v0.12.85",
+      "date": "2026-12-19",
+      "title": "v0.12.85 —— feat(syspower): 流量策略卡状态徽章（全局开关 + 单应用策略）（#319）",
+      "notes": [
+        "- feat(syspower): 流量策略卡状态徽章（全局开关 + 单应用策略）（#319）",
+        "- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）",
+        "- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）"
+      ],
+      "markdown": "- feat(syspower): 流量策略卡状态徽章（全局开关 + 单应用策略）（#319）\n- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）\n- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）",
+      "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.12.85"
+    },
     {
       "versionName": "0.12.84",
       "versionCode": 253,
@@ -281,20 +295,6 @@
       ],
       "markdown": "- feat(plugin): PluginBroker 能力白名单注册 antivirus-engine-v1（FEAT-045 P0）\n- CI 通过：Build & Test / Validate Manifests（24 项静态门禁）/ PR Guard / 标题纪律全绿；core:plugin 与 plugin-sdk:plugin-api 单测含新增 4 条 antivirus-engine-v1 契约用例。\n- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）",
       "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.12.66"
-    },
-    {
-      "versionName": "0.12.65",
-      "versionCode": 234,
-      "tag": "v0.12.65",
-      "date": "2026-12-13",
-      "title": "v0.12.65 —— feat(theme): 赛博朋克视觉反馈二批 —— 权限卡鲜艳化 / 装饰去遮挡 / 舰轨居中（N-UI-008 §18） (#297)",
-      "notes": [
-        "- feat(theme): 赛博朋克视觉反馈二批 —— 权限卡鲜艳化 / 装饰去遮挡 / 舰轨居中（N-UI-008 §18） (#297)",
-        "- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）",
-        "- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）"
-      ],
-      "markdown": "- feat(theme): 赛博朋克视觉反馈二批 —— 权限卡鲜艳化 / 装饰去遮挡 / 舰轨居中（N-UI-008 §18） (#297)\n- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）\n- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）",
-      "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.12.65"
     }
   ]
 }
