@@ -1,15 +1,15 @@
 {
   "schema": "abyss-version-v1",
-  "versionName": "0.12.96",
-  "versionCode": 265,
-  "tag": "v0.12.96",
-  "publishedAt": "2026-12-19T16:21:03Z",
+  "versionName": "0.12.97",
+  "versionCode": 266,
+  "tag": "v0.12.97",
+  "publishedAt": "2026-12-19T16:30:14Z",
   "channel": "stable",
-  "notes": "- fix(core): 花环月桂负 padding 开机崩溃根治 + 崩溃报告一键下载（#325）\n- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）\n- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）",
+  "notes": "- feat(downloader): 自适应块大小 + 块表槽位化修窃取索引错位（N-DL-004）(#327)\n- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）\n- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）",
   "download": {
-    "url": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/download/v0.12.96/abyss-tools-v0.12.96.apk",
-    "sizeBytes": 23758394,
-    "sha256": "730e0d1bb66c53a94095a3c1d350bddca24fd2937cebd33c02df38ac2ffcc4ca"
+    "url": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/download/v0.12.97/abyss-tools-v0.12.97.apk",
+    "sizeBytes": 23774778,
+    "sha256": "653cd663a633db4de2afc58f2985a59571814bbbee2bde6151ec768cca929c73"
   },
   "patch": null,
   "delivery": {
@@ -17,5 +17,5 @@
     "full": true,
     "patchFromTag": null
   },
-  "commitSha": "e179986f6b3b791a8c3ea41305306b813cdb8bf6"
+  "commitSha": "d4718660349bdc582e3180e80a41edaeeb9fa5ca"
 }
