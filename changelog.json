@@ -1,21 +1,35 @@
 {
   "schema": "abyss-changelog-v1",
-  "generatedAt": "2026-12-19T16:21:03Z",
+  "generatedAt": "2026-12-19T16:30:14Z",
   "latest": {
-    "versionName": "0.12.96",
-    "versionCode": 265,
-    "tag": "v0.12.96",
+    "versionName": "0.12.97",
+    "versionCode": 266,
+    "tag": "v0.12.97",
     "date": "2026-12-19",
-    "title": "v0.12.96 —— fix(core): 花环月桂负 padding 开机崩溃根治 + 崩溃报告一键下载（#325）",
+    "title": "v0.12.97 —— feat(downloader): 自适应块大小 + 块表槽位化修窃取索引错位（N-DL-004）(#327)",
     "notes": [
-      "- fix(core): 花环月桂负 padding 开机崩溃根治 + 崩溃报告一键下载（#325）",
+      "- feat(downloader): 自适应块大小 + 块表槽位化修窃取索引错位（N-DL-004）(#327)",
       "- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）",
       "- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）"
     ],
-    "markdown": "- fix(core): 花环月桂负 padding 开机崩溃根治 + 崩溃报告一键下载（#325）\n- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）\n- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）",
-    "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.12.96"
+    "markdown": "- feat(downloader): 自适应块大小 + 块表槽位化修窃取索引错位（N-DL-004）(#327)\n- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）\n- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）",
+    "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.12.97"
   },
   "history": [
+    {
+      "versionName": "0.12.96",
+      "versionCode": 265,
+      "tag": "v0.12.96",
+      "date": "2026-12-19",
+      "title": "v0.12.96 —— fix(core): 花环月桂负 padding 开机崩溃根治 + 崩溃报告一键下载（#325）",
+      "notes": [
+        "- fix(core): 花环月桂负 padding 开机崩溃根治 + 崩溃报告一键下载（#325）",
+        "- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）",
+        "- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）"
+      ],
+      "markdown": "- fix(core): 花环月桂负 padding 开机崩溃根治 + 崩溃报告一键下载（#325）\n- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）\n- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）",
+      "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.12.96"
+    },
     {
       "versionName": "0.12.95",
       "versionCode": 264,
@@ -281,20 +295,6 @@
       ],
       "markdown": "- feat(core:designsystem): 液态玻璃参考图对齐——乳白整栏膜与外凸悬浮液滴（N-UI-011） (#310)\n- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）\n- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）",
       "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.12.77"
-    },
-    {
-      "versionName": "0.12.76",
-      "versionCode": 245,
-      "tag": "v0.12.76",
-      "date": "2026-12-16",
-      "title": "v0.12.76 —— feat(core:designsystem): 液态玻璃去塑料感——边缘聚集膜与宽镜面高光 (#309)",
-      "notes": [
-        "- feat(core:designsystem): 液态玻璃去塑料感——边缘聚集膜与宽镜面高光 (#309)",
-        "- chore(readme): 刷新仓库指标卡 [skip ci]",
-        "- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）"
-      ],
-      "markdown": "- feat(core:designsystem): 液态玻璃去塑料感——边缘聚集膜与宽镜面高光 (#309)\n- chore(readme): 刷新仓库指标卡 [skip ci]\n- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）",
-      "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.12.76"
     }
   ]
 }
