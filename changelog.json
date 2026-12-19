@@ -1,21 +1,35 @@
 {
   "schema": "abyss-changelog-v1",
-  "generatedAt": "2026-12-19T15:13:21Z",
+  "generatedAt": "2026-12-19T15:20:44Z",
   "latest": {
-    "versionName": "0.12.92",
-    "versionCode": 261,
-    "tag": "v0.12.92",
+    "versionName": "0.12.93",
+    "versionCode": 262,
+    "tag": "v0.12.93",
     "date": "2026-12-19",
-    "title": "v0.12.92 —— fix(core): 渲染取证与更新链诊断补全（GlassProbe 接回 / 更新链埋点 / 日志去重 / 开机恢复分档）(#320)",
+    "title": "v0.12.93 —— feat(core:preview): 并入文件预览库与分享入口（N-FPV-010）(#315)",
     "notes": [
-      "- fix(core): 渲染取证与更新链诊断补全（GlassProbe 接回 / 更新链埋点 / 日志去重 / 开机恢复分档）(#320)",
+      "- feat(core:preview): 并入文件预览库与分享入口（N-FPV-010）(#315)",
       "- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）",
       "- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）"
     ],
-    "markdown": "- fix(core): 渲染取证与更新链诊断补全（GlassProbe 接回 / 更新链埋点 / 日志去重 / 开机恢复分档）(#320)\n- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）\n- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）",
-    "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.12.92"
+    "markdown": "- feat(core:preview): 并入文件预览库与分享入口（N-FPV-010）(#315)\n- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）\n- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）",
+    "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.12.93"
   },
   "history": [
+    {
+      "versionName": "0.12.92",
+      "versionCode": 261,
+      "tag": "v0.12.92",
+      "date": "2026-12-19",
+      "title": "v0.12.92 —— fix(core): 渲染取证与更新链诊断补全（GlassProbe 接回 / 更新链埋点 / 日志去重 / 开机恢复分档）(#320)",
+      "notes": [
+        "- fix(core): 渲染取证与更新链诊断补全（GlassProbe 接回 / 更新链埋点 / 日志去重 / 开机恢复分档）(#320)",
+        "- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）",
+        "- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）"
+      ],
+      "markdown": "- fix(core): 渲染取证与更新链诊断补全（GlassProbe 接回 / 更新链埋点 / 日志去重 / 开机恢复分档）(#320)\n- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）\n- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）",
+      "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.12.92"
+    },
     {
       "versionName": "0.12.91",
       "versionCode": 260,
@@ -281,20 +295,6 @@
       ],
       "markdown": "- fix(hud): §23 按键右手位全量收口批次 —— 修复 §22 三大盲区后全仓复扫零遗漏 (#306)\n- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）\n- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）",
       "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.12.73"
-    },
-    {
-      "versionName": "0.12.72",
-      "versionCode": 241,
-      "tag": "v0.12.72",
-      "date": "2026-12-14",
-      "title": "v0.12.72 —— fix(hud): §22 按键右手位批次 —— 赛博朋克2077 开启态全部按键迁容器行尾右舷 (#305)",
-      "notes": [
-        "- fix(hud): §22 按键右手位批次 —— 赛博朋克2077 开启态全部按键迁容器行尾右舷 (#305)",
-        "- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）",
-        "- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）"
-      ],
-      "markdown": "- fix(hud): §22 按键右手位批次 —— 赛博朋克2077 开启态全部按键迁容器行尾右舷 (#305)\n- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）\n- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）",
-      "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.12.72"
     }
   ]
 }
