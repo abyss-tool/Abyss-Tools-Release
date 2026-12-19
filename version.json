@@ -1,15 +1,15 @@
 {
   "schema": "abyss-version-v1",
-  "versionName": "0.12.97",
-  "versionCode": 266,
-  "tag": "v0.12.97",
-  "publishedAt": "2026-12-19T16:30:14Z",
+  "versionName": "0.12.98",
+  "versionCode": 267,
+  "tag": "v0.12.98",
+  "publishedAt": "2026-12-19T16:35:50Z",
   "channel": "stable",
-  "notes": "- feat(downloader): 自适应块大小 + 块表槽位化修窃取索引错位（N-DL-004）(#327)\n- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）\n- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）",
+  "notes": "- feat(dashboard): 星月夜视觉卡与权限指示灯条 (#328)\n- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）\n- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）",
   "download": {
-    "url": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/download/v0.12.97/abyss-tools-v0.12.97.apk",
-    "sizeBytes": 23774778,
-    "sha256": "653cd663a633db4de2afc58f2985a59571814bbbee2bde6151ec768cca929c73"
+    "url": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/download/v0.12.98/abyss-tools-v0.12.98.apk",
+    "sizeBytes": 23979850,
+    "sha256": "6c5b0c0ea8024cb1c7622392098e5656dfa57ae97e54a8a4b5244ca878a02e1a"
   },
   "patch": null,
   "delivery": {
@@ -17,5 +17,5 @@
     "full": true,
     "patchFromTag": null
   },
-  "commitSha": "d4718660349bdc582e3180e80a41edaeeb9fa5ca"
+  "commitSha": "389d8466519516649b40ba0634f9f6dec103de0f"
 }
