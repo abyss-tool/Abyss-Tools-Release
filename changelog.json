@@ -1,21 +1,35 @@
 {
   "schema": "abyss-changelog-v1",
-  "generatedAt": "2026-12-19T15:47:09Z",
+  "generatedAt": "2026-12-19T16:13:11Z",
   "latest": {
-    "versionName": "0.12.94",
-    "versionCode": 263,
-    "tag": "v0.12.94",
+    "versionName": "0.12.95",
+    "versionCode": 264,
+    "tag": "v0.12.95",
     "date": "2026-12-19",
-    "title": "v0.12.94 —— feat(anur): 引入 anurjs 模块生态（ANUR-1）(#282)",
+    "title": "v0.12.95 —— feat(syspower): 权限审计 Sheet 头部状态徽章（#326）",
     "notes": [
-      "- feat(anur): 引入 anurjs 模块生态（ANUR-1）(#282)",
+      "- feat(syspower): 权限审计 Sheet 头部状态徽章（#326）",
       "- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）",
       "- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）"
     ],
-    "markdown": "- feat(anur): 引入 anurjs 模块生态（ANUR-1）(#282)\n- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）\n- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）",
-    "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.12.94"
+    "markdown": "- feat(syspower): 权限审计 Sheet 头部状态徽章（#326）\n- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）\n- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）",
+    "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.12.95"
   },
   "history": [
+    {
+      "versionName": "0.12.94",
+      "versionCode": 263,
+      "tag": "v0.12.94",
+      "date": "2026-12-19",
+      "title": "v0.12.94 —— feat(anur): 引入 anurjs 模块生态（ANUR-1）(#282)",
+      "notes": [
+        "- feat(anur): 引入 anurjs 模块生态（ANUR-1）(#282)",
+        "- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）",
+        "- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）"
+      ],
+      "markdown": "- feat(anur): 引入 anurjs 模块生态（ANUR-1）(#282)\n- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）\n- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）",
+      "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.12.94"
+    },
     {
       "versionName": "0.12.93",
       "versionCode": 262,
@@ -281,20 +295,6 @@
       ],
       "markdown": "- fix(hud): §25 按键右手位深度自检批次 —— 全功能面复扫 6 处真实左舷收口（HUD 主题限定，关闭态零漂移）\n- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）\n- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）",
       "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.12.75"
-    },
-    {
-      "versionName": "0.12.74",
-      "versionCode": 243,
-      "tag": "v0.12.74",
-      "date": "2026-12-15",
-      "title": "v0.12.74 —— fix(hud): §24 Row 宿主键回收批次 —— 诊断页巨型胶囊遮挡根治（§22/§23 错挂 Row 作用域的 hudRightHand 摘除复位）",
-      "notes": [
-        "- fix(hud): §24 Row 宿主键回收批次 —— 诊断页巨型胶囊遮挡根治（§22/§23 错挂 Row 作用域的 hudRightHand 摘除复位）",
-        "- chore(readme): 刷新仓库指标卡 [skip ci]",
-        "- 用户指令「解决这个问题」（2026-12-15 诊断页截图反馈）。CI 全绿（Build & Test / Validate Manifests / PR Guard / PR Title 四任务）。"
-      ],
-      "markdown": "- fix(hud): §24 Row 宿主键回收批次 —— 诊断页巨型胶囊遮挡根治（§22/§23 错挂 Row 作用域的 hudRightHand 摘除复位）\n- chore(readme): 刷新仓库指标卡 [skip ci]\n- 用户指令「解决这个问题」（2026-12-15 诊断页截图反馈）。CI 全绿（Build & Test / Validate Manifests / PR Guard / PR Title 四任务）。",
-      "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.12.74"
     }
   ]
 }
