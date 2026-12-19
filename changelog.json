@@ -1,21 +1,35 @@
 {
   "schema": "abyss-changelog-v1",
-  "generatedAt": "2026-12-18T18:27:11Z",
+  "generatedAt": "2026-12-19T05:54:19Z",
   "latest": {
-    "versionName": "0.12.83",
-    "versionCode": 252,
-    "tag": "v0.12.83",
-    "date": "2026-12-18",
-    "title": "v0.12.83 —— fix(core:designsystem): 赛博朋克主题观感校准——方格栅格回归可见+暗阶减黑提亮（N-UI-008 §27） (#317)",
+    "versionName": "0.12.84",
+    "versionCode": 253,
+    "tag": "v0.12.84",
+    "date": "2026-12-19",
+    "title": "v0.12.84 —— feat(core:designsystem): 花环月桂（Posy Laurel）全局主题第五档——米白画布日光放射+无描边白卡柔影+珊瑚唯一主操作+月桂加冕大数字+扇贝形家族（ARC-017）(#318)",
     "notes": [
-      "- fix(core:designsystem): 赛博朋克主题观感校准——方格栅格回归可见+暗阶减黑提亮（N-UI-008 §27） (#317)",
+      "- feat(core:designsystem): 花环月桂（Posy Laurel）全局主题第五档——米白画布日光放射+无描边白卡柔影+珊瑚唯一主操作+月桂加冕大数字+扇贝形家族（ARC-017）(#318)",
       "- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）",
       "- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）"
     ],
-    "markdown": "- fix(core:designsystem): 赛博朋克主题观感校准——方格栅格回归可见+暗阶减黑提亮（N-UI-008 §27） (#317)\n- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）\n- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）",
-    "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.12.83"
+    "markdown": "- feat(core:designsystem): 花环月桂（Posy Laurel）全局主题第五档——米白画布日光放射+无描边白卡柔影+珊瑚唯一主操作+月桂加冕大数字+扇贝形家族（ARC-017）(#318)\n- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）\n- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）",
+    "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.12.84"
   },
   "history": [
+    {
+      "versionName": "0.12.83",
+      "versionCode": 252,
+      "tag": "v0.12.83",
+      "date": "2026-12-18",
+      "title": "v0.12.83 —— fix(core:designsystem): 赛博朋克主题观感校准——方格栅格回归可见+暗阶减黑提亮（N-UI-008 §27） (#317)",
+      "notes": [
+        "- fix(core:designsystem): 赛博朋克主题观感校准——方格栅格回归可见+暗阶减黑提亮（N-UI-008 §27） (#317)",
+        "- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）",
+        "- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）"
+      ],
+      "markdown": "- fix(core:designsystem): 赛博朋克主题观感校准——方格栅格回归可见+暗阶减黑提亮（N-UI-008 §27） (#317)\n- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）\n- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）",
+      "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.12.83"
+    },
     {
       "versionName": "0.12.82",
       "versionCode": 251,
@@ -281,20 +295,6 @@
       ],
       "markdown": "- feat(theme): 赛博朋克2077三图视觉精化批次（N-UI-008 §17）—— 断口锁定框 / 点阵数据流带 / ZONE 警示牌 / 分段数据条 / 双语微标签 (#293)\n- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）\n- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）",
       "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.12.64"
-    },
-    {
-      "versionName": "0.12.63",
-      "versionCode": 232,
-      "tag": "v0.12.63",
-      "date": "2026-12-13",
-      "title": "v0.12.63 —— fix(glass): 液态玻璃显示异常修复 —— 折射边缘拖影根治、流光色温贯通与触碰弧光按压门控（对齐 iOS 原生观感） (#292)",
-      "notes": [
-        "- fix(glass): 液态玻璃显示异常修复 —— 折射边缘拖影根治、流光色温贯通与触碰弧光按压门控（对齐 iOS 原生观感） (#292)",
-        "- chore(readme): 刷新贡献热力蛇 [skip ci]",
-        "- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）"
-      ],
-      "markdown": "- fix(glass): 液态玻璃显示异常修复 —— 折射边缘拖影根治、流光色温贯通与触碰弧光按压门控（对齐 iOS 原生观感） (#292)\n- chore(readme): 刷新贡献热力蛇 [skip ci]\n- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）",
-      "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.12.63"
     }
   ]
 }
