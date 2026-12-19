@@ -1,30 +1,30 @@
 {
   "schema": "abyss-version-v1",
-  "versionName": "0.12.85",
-  "versionCode": 254,
-  "tag": "v0.12.85",
-  "publishedAt": "2026-12-19T07:51:12Z",
+  "versionName": "0.12.86",
+  "versionCode": 255,
+  "tag": "v0.12.86",
+  "publishedAt": "2026-12-19T08:26:11Z",
   "channel": "stable",
-  "notes": "- feat(syspower): 流量策略卡状态徽章（全局开关 + 单应用策略）（#319）\n- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）\n- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）",
+  "notes": "- feat(core:designsystem): 余烬缎带（Ember Ribbon）全局主题第六档——暖黑画布顶缘辉光+熔岩声波缎带紫→洋红→珊瑚→橙→金+琥珀渐变唯一主操作+金=选中态（ARC-018）(#321)\n- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）\n- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）",
   "download": {
-    "url": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/download/v0.12.85/abyss-tools-v0.12.85.apk",
-    "sizeBytes": 22210471,
-    "sha256": "9cbf246a39eb1372d36a048fc141832ff7701b91bb58c2e0285de4fa6c93e2b8"
+    "url": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/download/v0.12.86/abyss-tools-v0.12.86.apk",
+    "sizeBytes": 22259623,
+    "sha256": "0ef8b27b859dd561f50cd6fdd303879b4da205ca9532ff3731144aa1bbcdba5c"
   },
   "patch": {
-    "fromTag": "v0.12.84",
-    "toTag": "v0.12.85",
-    "url": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/download/v0.12.85/abyss-v0.12.84-to-v0.12.85.vcdiff",
-    "sizeBytes": 4672760,
-    "sha256": "c345bd36b2b00650f4bb8338fdb140bcf47a02ba549d042faebb844261ccc91c",
-    "baseSha256": "53a8297daed58b4d4daaa27bb6f3dedb0a4dbc040f9ca9f3ab12004fe47bb5d5",
-    "targetSha256": "9cbf246a39eb1372d36a048fc141832ff7701b91bb58c2e0285de4fa6c93e2b8",
+    "fromTag": "v0.12.85",
+    "toTag": "v0.12.86",
+    "url": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/download/v0.12.86/abyss-v0.12.85-to-v0.12.86.vcdiff",
+    "sizeBytes": 4759068,
+    "sha256": "b8d890d5a80a6d9dbbcbddb1522ea7af5d607f80868ecefc5127461914f417bc",
+    "baseSha256": "9cbf246a39eb1372d36a048fc141832ff7701b91bb58c2e0285de4fa6c93e2b8",
+    "targetSha256": "0ef8b27b859dd561f50cd6fdd303879b4da205ca9532ff3731144aa1bbcdba5c",
     "compression": "xdelta3-lzma"
   },
   "delivery": {
     "patch": true,
     "full": true,
-    "patchFromTag": "v0.12.84"
+    "patchFromTag": "v0.12.85"
   },
-  "commitSha": "2f3d49a9f9e875ee3b12cbfb2c36bb4b00a960f0"
+  "commitSha": "c8e28fad604fbc32d87d240ab02ae90f3ffbdfc5"
 }
