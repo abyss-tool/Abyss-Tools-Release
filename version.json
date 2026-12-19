@@ -1,30 +1,30 @@
 {
   "schema": "abyss-version-v1",
-  "versionName": "0.12.91",
-  "versionCode": 260,
-  "tag": "v0.12.91",
-  "publishedAt": "2026-12-19T15:07:59Z",
+  "versionName": "0.12.92",
+  "versionCode": 261,
+  "tag": "v0.12.92",
+  "publishedAt": "2026-12-19T15:13:21Z",
   "channel": "stable",
-  "notes": "- feat(downloader): 工作窃取治尾块拖尾 —— 空闲 worker 切走慢块尾半段（N-DL-003）(#314)\n- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）\n- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）",
+  "notes": "- fix(core): 渲染取证与更新链诊断补全（GlassProbe 接回 / 更新链埋点 / 日志去重 / 开机恢复分档）(#320)\n- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）\n- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）",
   "download": {
-    "url": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/download/v0.12.91/abyss-tools-v0.12.91.apk",
+    "url": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/download/v0.12.92/abyss-tools-v0.12.92.apk",
     "sizeBytes": 22689806,
-    "sha256": "06a4df986af61154a0baec84b839e185e1da48f00fd859a94eec38f13a11983b"
+    "sha256": "8a667be598b328602bdcaf4b0521b452b70f78fee876cef5261eed6bec21b3ae"
   },
   "patch": {
-    "fromTag": "v0.12.90",
-    "toTag": "v0.12.91",
-    "url": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/download/v0.12.91/abyss-v0.12.90-to-v0.12.91.vcdiff",
-    "sizeBytes": 4866025,
-    "sha256": "28af4a1a94c7eac98d71414444bbaa83e3bf00747d7653c72931ecd67e98ab05",
-    "baseSha256": "808d3e8aa33c572aa15d234991e664150438d0e8bdf91a903ebe60c065aee435",
-    "targetSha256": "06a4df986af61154a0baec84b839e185e1da48f00fd859a94eec38f13a11983b",
+    "fromTag": "v0.12.91",
+    "toTag": "v0.12.92",
+    "url": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/download/v0.12.92/abyss-v0.12.91-to-v0.12.92.vcdiff",
+    "sizeBytes": 4882440,
+    "sha256": "e477f4d1b8e557b381a0dd9b2d287a9149635c83388259fc93538f9d84a57ac8",
+    "baseSha256": "06a4df986af61154a0baec84b839e185e1da48f00fd859a94eec38f13a11983b",
+    "targetSha256": "8a667be598b328602bdcaf4b0521b452b70f78fee876cef5261eed6bec21b3ae",
     "compression": "xdelta3-lzma"
   },
   "delivery": {
     "patch": true,
     "full": true,
-    "patchFromTag": "v0.12.90"
+    "patchFromTag": "v0.12.91"
   },
-  "commitSha": "3f2013096a72df7df55d500d31fe4b8fbc74d8a1"
+  "commitSha": "236e9ea2ac2d41cc394ede8ca7676e5eed96ce81"
 }
