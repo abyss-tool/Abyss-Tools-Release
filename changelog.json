@@ -1,21 +1,35 @@
 {
   "schema": "abyss-changelog-v1",
-  "generatedAt": "2026-12-19T12:33:50Z",
+  "generatedAt": "2026-12-19T14:10:25Z",
   "latest": {
-    "versionName": "0.12.88",
-    "versionCode": 257,
-    "tag": "v0.12.88",
+    "versionName": "0.12.89",
+    "versionCode": 258,
+    "tag": "v0.12.89",
     "date": "2026-12-19",
-    "title": "v0.12.88 —— feat(core:designsystem): 潮灯（Tide Lamp）全局主题第八档——水色→泡沫白三停渐变画布+奶油卡1.2dp海玻璃描边零投影+深青墨圆体字阶+青蓝/黄油双色纪律+浮动奶油底栏唯一软投影+按压0.98缩放（ARC-020）(#323)",
+    "title": "v0.12.89 —— feat(core:designsystem): 糖果转盘（Candy Wheel）全局主题第九档——五机身糖果塑料画布3%颗粒+近黑显示窗#16161A卡面+像素等宽标题位+环色accent黄/珊瑚/石墨色彩纪律+珍珠中心键选中瓷片+控制环唯一投影black25%/r12/y6+按压0.97缩放（ARC-021） (#324)",
     "notes": [
-      "- feat(core:designsystem): 潮灯（Tide Lamp）全局主题第八档——水色→泡沫白三停渐变画布+奶油卡1.2dp海玻璃描边零投影+深青墨圆体字阶+青蓝/黄油双色纪律+浮动奶油底栏唯一软投影+按压0.98缩放（ARC-020）(#323)",
+      "- feat(core:designsystem): 糖果转盘（Candy Wheel）全局主题第九档——五机身糖果塑料画布3%颗粒+近黑显示窗#16161A卡面+像素等宽标题位+环色accent黄/珊瑚/石墨色彩纪律+珍珠中心键选中瓷片+控制环唯一投影black25%/r12/y6+按压0.97缩放（ARC-021） (#324)",
       "- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）",
       "- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）"
     ],
-    "markdown": "- feat(core:designsystem): 潮灯（Tide Lamp）全局主题第八档——水色→泡沫白三停渐变画布+奶油卡1.2dp海玻璃描边零投影+深青墨圆体字阶+青蓝/黄油双色纪律+浮动奶油底栏唯一软投影+按压0.98缩放（ARC-020）(#323)\n- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）\n- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）",
-    "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.12.88"
+    "markdown": "- feat(core:designsystem): 糖果转盘（Candy Wheel）全局主题第九档——五机身糖果塑料画布3%颗粒+近黑显示窗#16161A卡面+像素等宽标题位+环色accent黄/珊瑚/石墨色彩纪律+珍珠中心键选中瓷片+控制环唯一投影black25%/r12/y6+按压0.97缩放（ARC-021） (#324)\n- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）\n- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）",
+    "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.12.89"
   },
   "history": [
+    {
+      "versionName": "0.12.88",
+      "versionCode": 257,
+      "tag": "v0.12.88",
+      "date": "2026-12-19",
+      "title": "v0.12.88 —— feat(core:designsystem): 潮灯（Tide Lamp）全局主题第八档——水色→泡沫白三停渐变画布+奶油卡1.2dp海玻璃描边零投影+深青墨圆体字阶+青蓝/黄油双色纪律+浮动奶油底栏唯一软投影+按压0.98缩放（ARC-020）(#323)",
+      "notes": [
+        "- feat(core:designsystem): 潮灯（Tide Lamp）全局主题第八档——水色→泡沫白三停渐变画布+奶油卡1.2dp海玻璃描边零投影+深青墨圆体字阶+青蓝/黄油双色纪律+浮动奶油底栏唯一软投影+按压0.98缩放（ARC-020）(#323)",
+        "- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）",
+        "- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）"
+      ],
+      "markdown": "- feat(core:designsystem): 潮灯（Tide Lamp）全局主题第八档——水色→泡沫白三停渐变画布+奶油卡1.2dp海玻璃描边零投影+深青墨圆体字阶+青蓝/黄油双色纪律+浮动奶油底栏唯一软投影+按压0.98缩放（ARC-020）(#323)\n- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）\n- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）",
+      "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.12.88"
+    },
     {
       "versionName": "0.12.87",
       "versionCode": 256,
@@ -281,20 +295,6 @@
       ],
       "markdown": "- fix(glass): 液滴「中间两道竖线」根治（触碰弧光横向软边 + 静止弧光门控）与玻璃调校失效可解释化 (#302)\n- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）\n- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）",
       "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.12.69"
-    },
-    {
-      "versionName": "0.12.68",
-      "versionCode": 237,
-      "tag": "v0.12.68",
-      "date": "2026-12-14",
-      "title": "v0.12.68 —— feat(polyglot): 新增 Polyglot 生成器（分级白名单 · 流式拼接 · ZIP 偏移修正） (#300)",
-      "notes": [
-        "- feat(polyglot): 新增 Polyglot 生成器（分级白名单 · 流式拼接 · ZIP 偏移修正） (#300)",
-        "- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）",
-        "- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）"
-      ],
-      "markdown": "- feat(polyglot): 新增 Polyglot 生成器（分级白名单 · 流式拼接 · ZIP 偏移修正） (#300)\n- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）\n- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）",
-      "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.12.68"
     }
   ]
 }
