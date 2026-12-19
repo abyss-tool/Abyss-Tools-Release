@@ -1,21 +1,35 @@
 {
   "schema": "abyss-changelog-v1",
-  "generatedAt": "2026-12-19T15:02:29Z",
+  "generatedAt": "2026-12-19T15:07:59Z",
   "latest": {
-    "versionName": "0.12.90",
-    "versionCode": 259,
-    "tag": "v0.12.90",
+    "versionName": "0.12.91",
+    "versionCode": 260,
+    "tag": "v0.12.91",
     "date": "2026-12-19",
-    "title": "v0.12.90 —— chore(deps): bump com.google.android.material:material from 1.13.0 to 1.14.0 (#294)",
+    "title": "v0.12.91 —— feat(downloader): 工作窃取治尾块拖尾 —— 空闲 worker 切走慢块尾半段（N-DL-003）(#314)",
     "notes": [
-      "- chore(deps): bump com.google.android.material:material from 1.13.0 to 1.14.0 (#294)",
+      "- feat(downloader): 工作窃取治尾块拖尾 —— 空闲 worker 切走慢块尾半段（N-DL-003）(#314)",
       "- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）",
       "- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）"
     ],
-    "markdown": "- chore(deps): bump com.google.android.material:material from 1.13.0 to 1.14.0 (#294)\n- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）\n- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）",
-    "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.12.90"
+    "markdown": "- feat(downloader): 工作窃取治尾块拖尾 —— 空闲 worker 切走慢块尾半段（N-DL-003）(#314)\n- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）\n- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）",
+    "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.12.91"
   },
   "history": [
+    {
+      "versionName": "0.12.90",
+      "versionCode": 259,
+      "tag": "v0.12.90",
+      "date": "2026-12-19",
+      "title": "v0.12.90 —— chore(deps): bump com.google.android.material:material from 1.13.0 to 1.14.0 (#294)",
+      "notes": [
+        "- chore(deps): bump com.google.android.material:material from 1.13.0 to 1.14.0 (#294)",
+        "- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）",
+        "- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）"
+      ],
+      "markdown": "- chore(deps): bump com.google.android.material:material from 1.13.0 to 1.14.0 (#294)\n- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）\n- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）",
+      "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.12.90"
+    },
     {
       "versionName": "0.12.89",
       "versionCode": 258,
@@ -281,20 +295,6 @@
       ],
       "markdown": "- fix(hud): §21 背景单件批次 —— 赛博朋克2077 开启态背景整体一块（舰轨结构底退役，布局零变动） (#304)\n- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）\n- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）",
       "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.12.71"
-    },
-    {
-      "versionName": "0.12.70",
-      "versionCode": 239,
-      "tag": "v0.12.70",
-      "date": "2026-12-14",
-      "title": "v0.12.70 —— fix(hud): §20 无边框批次 —— 赛博朋克2077 开启态取消全部边框（布局零变动） (#303)",
-      "notes": [
-        "- fix(hud): §20 无边框批次 —— 赛博朋克2077 开启态取消全部边框（布局零变动） (#303)",
-        "- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）",
-        "- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）"
-      ],
-      "markdown": "- fix(hud): §20 无边框批次 —— 赛博朋克2077 开启态取消全部边框（布局零变动） (#303)\n- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）\n- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）",
-      "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.12.70"
     }
   ]
 }
