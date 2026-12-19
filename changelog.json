@@ -1,21 +1,35 @@
 {
   "schema": "abyss-changelog-v1",
-  "generatedAt": "2026-12-19T08:26:11Z",
+  "generatedAt": "2026-12-19T10:35:49Z",
   "latest": {
-    "versionName": "0.12.86",
-    "versionCode": 255,
-    "tag": "v0.12.86",
+    "versionName": "0.12.87",
+    "versionCode": 256,
+    "tag": "v0.12.87",
     "date": "2026-12-19",
-    "title": "v0.12.86 —— feat(core:designsystem): 余烬缎带（Ember Ribbon）全局主题第六档——暖黑画布顶缘辉光+熔岩声波缎带紫→洋红→珊瑚→橙→金+琥珀渐变唯一主操作+金=选中态（ARC-018）(#321)",
+    "title": "v0.12.87 —— feat(core:designsystem): 象牙潮汐（Ivory Tide）全局主题第七档——暖象牙纸+衬线正文+潮汐即状态蓝/腮红/沙金+半透白胶囊三圆主控制器+发丝线纸面无盒+按压0.6暗化（ARC-019）(#322)",
     "notes": [
-      "- feat(core:designsystem): 余烬缎带（Ember Ribbon）全局主题第六档——暖黑画布顶缘辉光+熔岩声波缎带紫→洋红→珊瑚→橙→金+琥珀渐变唯一主操作+金=选中态（ARC-018）(#321)",
-      "- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）",
-      "- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）"
+      "- feat(core:designsystem): 象牙潮汐（Ivory Tide）全局主题第七档——暖象牙纸+衬线正文+潮汐即状态蓝/腮红/沙金+半透白胶囊三圆主控制器+发丝线纸面无盒+按压0.6暗化（ARC-019）(#322)",
+      "- chore(readme): 刷新仓库指标卡 [skip ci]",
+      "- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）"
     ],
-    "markdown": "- feat(core:designsystem): 余烬缎带（Ember Ribbon）全局主题第六档——暖黑画布顶缘辉光+熔岩声波缎带紫→洋红→珊瑚→橙→金+琥珀渐变唯一主操作+金=选中态（ARC-018）(#321)\n- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）\n- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）",
-    "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.12.86"
+    "markdown": "- feat(core:designsystem): 象牙潮汐（Ivory Tide）全局主题第七档——暖象牙纸+衬线正文+潮汐即状态蓝/腮红/沙金+半透白胶囊三圆主控制器+发丝线纸面无盒+按压0.6暗化（ARC-019）(#322)\n- chore(readme): 刷新仓库指标卡 [skip ci]\n- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）",
+    "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.12.87"
   },
   "history": [
+    {
+      "versionName": "0.12.86",
+      "versionCode": 255,
+      "tag": "v0.12.86",
+      "date": "2026-12-19",
+      "title": "v0.12.86 —— feat(core:designsystem): 余烬缎带（Ember Ribbon）全局主题第六档——暖黑画布顶缘辉光+熔岩声波缎带紫→洋红→珊瑚→橙→金+琥珀渐变唯一主操作+金=选中态（ARC-018）(#321)",
+      "notes": [
+        "- feat(core:designsystem): 余烬缎带（Ember Ribbon）全局主题第六档——暖黑画布顶缘辉光+熔岩声波缎带紫→洋红→珊瑚→橙→金+琥珀渐变唯一主操作+金=选中态（ARC-018）(#321)",
+        "- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）",
+        "- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）"
+      ],
+      "markdown": "- feat(core:designsystem): 余烬缎带（Ember Ribbon）全局主题第六档——暖黑画布顶缘辉光+熔岩声波缎带紫→洋红→珊瑚→橙→金+琥珀渐变唯一主操作+金=选中态（ARC-018）(#321)\n- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）\n- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）",
+      "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.12.86"
+    },
     {
       "versionName": "0.12.85",
       "versionCode": 254,
@@ -281,20 +295,6 @@
       ],
       "markdown": "- feat(theme): 深渊HUD四档动效融合为「融合动效」并随机界面触发换档 (#299)\n- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）\n- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）",
       "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.12.67"
-    },
-    {
-      "versionName": "0.12.66",
-      "versionCode": 235,
-      "tag": "v0.12.66",
-      "date": "2026-12-13",
-      "title": "v0.12.66 —— feat(plugin): PluginBroker 能力白名单注册 antivirus-engine-v1（FEAT-045 P0）",
-      "notes": [
-        "- feat(plugin): PluginBroker 能力白名单注册 antivirus-engine-v1（FEAT-045 P0）",
-        "- CI 通过：Build & Test / Validate Manifests（24 项静态门禁）/ PR Guard / 标题纪律全绿；core:plugin 与 plugin-sdk:plugin-api 单测含新增 4 条 antivirus-engine-v1 契约用例。",
-        "- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）"
-      ],
-      "markdown": "- feat(plugin): PluginBroker 能力白名单注册 antivirus-engine-v1（FEAT-045 P0）\n- CI 通过：Build & Test / Validate Manifests（24 项静态门禁）/ PR Guard / 标题纪律全绿；core:plugin 与 plugin-sdk:plugin-api 单测含新增 4 条 antivirus-engine-v1 契约用例。\n- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）",
-      "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.12.66"
     }
   ]
 }
