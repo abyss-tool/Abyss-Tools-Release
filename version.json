@@ -1,15 +1,15 @@
 {
   "schema": "abyss-version-v1",
-  "versionName": "0.12.94",
-  "versionCode": 263,
-  "tag": "v0.12.94",
-  "publishedAt": "2026-12-19T15:47:09Z",
+  "versionName": "0.12.95",
+  "versionCode": 264,
+  "tag": "v0.12.95",
+  "publishedAt": "2026-12-19T16:13:11Z",
   "channel": "stable",
-  "notes": "- feat(anur): 引入 anurjs 模块生态（ANUR-1）(#282)\n- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）\n- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）",
+  "notes": "- feat(syspower): 权限审计 Sheet 头部状态徽章（#326）\n- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）\n- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）",
   "download": {
-    "url": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/download/v0.12.94/abyss-tools-v0.12.94.apk",
-    "sizeBytes": 23758390,
-    "sha256": "a5b04111785fe418fd08c17ab6a6e1d15f385f40b772a534a465e87b8c4dd5b3"
+    "url": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/download/v0.12.95/abyss-tools-v0.12.95.apk",
+    "sizeBytes": 23758394,
+    "sha256": "3f3640ee6f70c5865024bfcd06f4e154538cc7749c3fef2a575f443606a95dd1"
   },
   "patch": null,
   "delivery": {
@@ -17,5 +17,5 @@
     "full": true,
     "patchFromTag": null
   },
-  "commitSha": "141123b608151738e1c1cdda4780eed8479e5c67"
+  "commitSha": "4bb4dbe2db0693ef8367c40fc3b06d456b607bd1"
 }
