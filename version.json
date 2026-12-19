@@ -1,30 +1,21 @@
 {
   "schema": "abyss-version-v1",
-  "versionName": "0.12.89",
-  "versionCode": 258,
-  "tag": "v0.12.89",
-  "publishedAt": "2026-12-19T14:10:25Z",
+  "versionName": "0.12.90",
+  "versionCode": 259,
+  "tag": "v0.12.90",
+  "publishedAt": "2026-12-19T15:02:29Z",
   "channel": "stable",
-  "notes": "- feat(core:designsystem): 糖果转盘（Candy Wheel）全局主题第九档——五机身糖果塑料画布3%颗粒+近黑显示窗#16161A卡面+像素等宽标题位+环色accent黄/珊瑚/石墨色彩纪律+珍珠中心键选中瓷片+控制环唯一投影black25%/r12/y6+按压0.97缩放（ARC-021） (#324)\n- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）\n- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）",
+  "notes": "- chore(deps): bump com.google.android.material:material from 1.13.0 to 1.14.0 (#294)\n- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）\n- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）",
   "download": {
-    "url": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/download/v0.12.89/abyss-tools-v0.12.89.apk",
-    "sizeBytes": 22374315,
-    "sha256": "0e62e5c3bf77f472207af896448f654a53018324d1d23e0ac3318a8e68ea4e81"
+    "url": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/download/v0.12.90/abyss-tools-v0.12.90.apk",
+    "sizeBytes": 22689806,
+    "sha256": "808d3e8aa33c572aa15d234991e664150438d0e8bdf91a903ebe60c065aee435"
   },
-  "patch": {
-    "fromTag": "v0.12.88",
-    "toTag": "v0.12.89",
-    "url": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/download/v0.12.89/abyss-v0.12.88-to-v0.12.89.vcdiff",
-    "sizeBytes": 4880768,
-    "sha256": "49adfe4f93f6c5e35204af26dab588ef92a243d762349d6ab032e77877a2e950",
-    "baseSha256": "36b52d8398f198432455fe9caac816cd03728a24b961e906bc299e11f271a8f1",
-    "targetSha256": "0e62e5c3bf77f472207af896448f654a53018324d1d23e0ac3318a8e68ea4e81",
-    "compression": "xdelta3-lzma"
-  },
+  "patch": null,
   "delivery": {
-    "patch": true,
+    "patch": false,
     "full": true,
-    "patchFromTag": "v0.12.88"
+    "patchFromTag": null
   },
-  "commitSha": "4e8fd074947b4f9eb5568e4e8836a2405891f198"
+  "commitSha": "e7ac7eecaee0007b9c5137e19f53545fc4040b38"
 }
