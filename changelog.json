@@ -1,21 +1,35 @@
 {
   "schema": "abyss-changelog-v1",
-  "generatedAt": "2026-12-19T05:54:19Z",
+  "generatedAt": "2026-12-19T07:51:12Z",
   "latest": {
-    "versionName": "0.12.84",
-    "versionCode": 253,
-    "tag": "v0.12.84",
+    "versionName": "0.12.85",
+    "versionCode": 254,
+    "tag": "v0.12.85",
     "date": "2026-12-19",
-    "title": "v0.12.84 —— feat(core:designsystem): 花环月桂（Posy Laurel）全局主题第五档——米白画布日光放射+无描边白卡柔影+珊瑚唯一主操作+月桂加冕大数字+扇贝形家族（ARC-017）(#318)",
+    "title": "v0.12.85 —— feat(syspower): 流量策略卡状态徽章（全局开关 + 单应用策略）（#319）",
     "notes": [
-      "- feat(core:designsystem): 花环月桂（Posy Laurel）全局主题第五档——米白画布日光放射+无描边白卡柔影+珊瑚唯一主操作+月桂加冕大数字+扇贝形家族（ARC-017）(#318)",
+      "- feat(syspower): 流量策略卡状态徽章（全局开关 + 单应用策略）（#319）",
       "- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）",
       "- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）"
     ],
-    "markdown": "- feat(core:designsystem): 花环月桂（Posy Laurel）全局主题第五档——米白画布日光放射+无描边白卡柔影+珊瑚唯一主操作+月桂加冕大数字+扇贝形家族（ARC-017）(#318)\n- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）\n- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）",
-    "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.12.84"
+    "markdown": "- feat(syspower): 流量策略卡状态徽章（全局开关 + 单应用策略）（#319）\n- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）\n- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）",
+    "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.12.85"
   },
   "history": [
+    {
+      "versionName": "0.12.84",
+      "versionCode": 253,
+      "tag": "v0.12.84",
+      "date": "2026-12-19",
+      "title": "v0.12.84 —— feat(core:designsystem): 花环月桂（Posy Laurel）全局主题第五档——米白画布日光放射+无描边白卡柔影+珊瑚唯一主操作+月桂加冕大数字+扇贝形家族（ARC-017）(#318)",
+      "notes": [
+        "- feat(core:designsystem): 花环月桂（Posy Laurel）全局主题第五档——米白画布日光放射+无描边白卡柔影+珊瑚唯一主操作+月桂加冕大数字+扇贝形家族（ARC-017）(#318)",
+        "- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）",
+        "- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）"
+      ],
+      "markdown": "- feat(core:designsystem): 花环月桂（Posy Laurel）全局主题第五档——米白画布日光放射+无描边白卡柔影+珊瑚唯一主操作+月桂加冕大数字+扇贝形家族（ARC-017）(#318)\n- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）\n- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）",
+      "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.12.84"
+    },
     {
       "versionName": "0.12.83",
       "versionCode": 252,
@@ -281,20 +295,6 @@
       ],
       "markdown": "- feat(theme): 赛博朋克视觉反馈二批 —— 权限卡鲜艳化 / 装饰去遮挡 / 舰轨居中（N-UI-008 §18） (#297)\n- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）\n- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）",
       "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.12.65"
-    },
-    {
-      "versionName": "0.12.64",
-      "versionCode": 233,
-      "tag": "v0.12.64",
-      "date": "2026-12-13",
-      "title": "v0.12.64 —— feat(theme): 赛博朋克2077三图视觉精化批次（N-UI-008 §17）—— 断口锁定框 / 点阵数据流带 / ZONE 警示牌 / 分段数据条 / 双语微标签 (#293)",
-      "notes": [
-        "- feat(theme): 赛博朋克2077三图视觉精化批次（N-UI-008 §17）—— 断口锁定框 / 点阵数据流带 / ZONE 警示牌 / 分段数据条 / 双语微标签 (#293)",
-        "- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）",
-        "- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）"
-      ],
-      "markdown": "- feat(theme): 赛博朋克2077三图视觉精化批次（N-UI-008 §17）—— 断口锁定框 / 点阵数据流带 / ZONE 警示牌 / 分段数据条 / 双语微标签 (#293)\n- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）\n- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）",
-      "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.12.64"
     }
   ]
 }
