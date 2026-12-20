@@ -1,21 +1,37 @@
 {
   "schema": "abyss-changelog-v1",
-  "generatedAt": "2026-12-20T17:33:18Z",
+  "generatedAt": "2026-12-20T19:42:24Z",
   "latest": {
-    "versionName": "0.12.106",
-    "versionCode": 275,
-    "tag": "v0.12.106",
+    "versionName": "0.12.107",
+    "versionCode": 276,
+    "tag": "v0.12.107",
     "date": "2026-12-20",
-    "title": "v0.12.106 —— build(tools): 本地门禁第 27 步 · 状态栏能力边界门禁（statusbar_scope_gate）",
+    "title": "v0.12.107 —— docs(spec): N-UI-008 §28 视频贴近重构批次登记与地标追加",
     "notes": [
-      "- build(tools): 本地门禁第 27 步 · 状态栏能力边界门禁（statusbar_scope_gate）",
-      "- build(tools): 本地门禁第 27 步状态栏能力边界门禁（N-SBAR-001 / ADR-021）",
-      "- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）"
+      "- docs(spec): N-UI-008 §28 视频贴近重构批次登记与地标追加",
+      "- feat(settings): HUD 主题卡改「区域 // ZONE」区域牌与迷你预览",
+      "- feat(app:shell): 深渊 HUD 紧凑宽度导航改底部舰坞派发（展开宽度保留右侧舰桥栏）",
+      "- feat(core:designsystem): HUD §28 视频贴近重构（面板锁定框 / 切角阶梯 / 随强调色派生面板底 / 底部舰坞 / 顶栏读数雷达）",
+      "- HUD §28 视频贴近重构（面板锁定框 / 切角阶梯 / 底部舰坞 / 顶栏雷达）"
     ],
-    "markdown": "- build(tools): 本地门禁第 27 步 · 状态栏能力边界门禁（statusbar_scope_gate）\n- build(tools): 本地门禁第 27 步状态栏能力边界门禁（N-SBAR-001 / ADR-021）\n- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）",
-    "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.12.106"
+    "markdown": "- docs(spec): N-UI-008 §28 视频贴近重构批次登记与地标追加\n- feat(settings): HUD 主题卡改「区域 // ZONE」区域牌与迷你预览\n- feat(app:shell): 深渊 HUD 紧凑宽度导航改底部舰坞派发（展开宽度保留右侧舰桥栏）\n- feat(core:designsystem): HUD §28 视频贴近重构（面板锁定框 / 切角阶梯 / 随强调色派生面板底 / 底部舰坞 / 顶栏读数雷达）\n- HUD §28 视频贴近重构（面板锁定框 / 切角阶梯 / 底部舰坞 / 顶栏雷达）",
+    "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.12.107"
   },
   "history": [
+    {
+      "versionName": "0.12.106",
+      "versionCode": 275,
+      "tag": "v0.12.106",
+      "date": "2026-12-20",
+      "title": "v0.12.106 —— build(tools): 本地门禁第 27 步 · 状态栏能力边界门禁（statusbar_scope_gate）",
+      "notes": [
+        "- build(tools): 本地门禁第 27 步 · 状态栏能力边界门禁（statusbar_scope_gate）",
+        "- build(tools): 本地门禁第 27 步状态栏能力边界门禁（N-SBAR-001 / ADR-021）",
+        "- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）"
+      ],
+      "markdown": "- build(tools): 本地门禁第 27 步 · 状态栏能力边界门禁（statusbar_scope_gate）\n- build(tools): 本地门禁第 27 步状态栏能力边界门禁（N-SBAR-001 / ADR-021）\n- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）",
+      "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.12.106"
+    },
     {
       "versionName": "0.12.105",
       "versionCode": 274,
@@ -282,20 +298,6 @@
       ],
       "markdown": "- feat(core:designsystem): 象牙潮汐（Ivory Tide）全局主题第七档——暖象牙纸+衬线正文+潮汐即状态蓝/腮红/沙金+半透白胶囊三圆主控制器+发丝线纸面无盒+按压0.6暗化（ARC-019）(#322)\n- chore(readme): 刷新仓库指标卡 [skip ci]\n- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）",
       "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.12.87"
-    },
-    {
-      "versionName": "0.12.86",
-      "versionCode": 255,
-      "tag": "v0.12.86",
-      "date": "2026-12-19",
-      "title": "v0.12.86 —— feat(core:designsystem): 余烬缎带（Ember Ribbon）全局主题第六档——暖黑画布顶缘辉光+熔岩声波缎带紫→洋红→珊瑚→橙→金+琥珀渐变唯一主操作+金=选中态（ARC-018）(#321)",
-      "notes": [
-        "- feat(core:designsystem): 余烬缎带（Ember Ribbon）全局主题第六档——暖黑画布顶缘辉光+熔岩声波缎带紫→洋红→珊瑚→橙→金+琥珀渐变唯一主操作+金=选中态（ARC-018）(#321)",
-        "- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）",
-        "- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）"
-      ],
-      "markdown": "- feat(core:designsystem): 余烬缎带（Ember Ribbon）全局主题第六档——暖黑画布顶缘辉光+熔岩声波缎带紫→洋红→珊瑚→橙→金+琥珀渐变唯一主操作+金=选中态（ARC-018）(#321)\n- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）\n- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）",
-      "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.12.86"
     }
   ]
 }
