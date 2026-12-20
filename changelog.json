@@ -1,21 +1,35 @@
 {
   "schema": "abyss-changelog-v1",
-  "generatedAt": "2026-12-20T14:17:13Z",
+  "generatedAt": "2026-12-20T15:47:29Z",
   "latest": {
-    "versionName": "0.12.103",
-    "versionCode": 272,
-    "tag": "v0.12.103",
+    "versionName": "0.12.104",
+    "versionCode": 273,
+    "tag": "v0.12.104",
     "date": "2026-12-20",
-    "title": "v0.12.103 —— feat(downloader): 蜂窝 / 省电分场景限速（N-DL-005）",
+    "title": "v0.12.104 —— feat(nexus): 归墟授权点收回宿主（双读窗口）并收口运行态",
     "notes": [
-      "- feat(downloader): 蜂窝 / 省电分场景限速（N-DL-005）",
+      "- feat(nexus): 归墟授权点收回宿主（双读窗口）并收口运行态",
       "- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）",
       "- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）"
     ],
-    "markdown": "- feat(downloader): 蜂窝 / 省电分场景限速（N-DL-005）\n- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）\n- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）",
-    "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.12.103"
+    "markdown": "- feat(nexus): 归墟授权点收回宿主（双读窗口）并收口运行态\n- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）\n- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）",
+    "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.12.104"
   },
   "history": [
+    {
+      "versionName": "0.12.103",
+      "versionCode": 272,
+      "tag": "v0.12.103",
+      "date": "2026-12-20",
+      "title": "v0.12.103 —— feat(downloader): 蜂窝 / 省电分场景限速（N-DL-005）",
+      "notes": [
+        "- feat(downloader): 蜂窝 / 省电分场景限速（N-DL-005）",
+        "- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）",
+        "- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）"
+      ],
+      "markdown": "- feat(downloader): 蜂窝 / 省电分场景限速（N-DL-005）\n- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）\n- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）",
+      "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.12.103"
+    },
     {
       "versionName": "0.12.102",
       "versionCode": 271,
@@ -281,20 +295,6 @@
       ],
       "markdown": "- feat(core:designsystem): 花环月桂（Posy Laurel）全局主题第五档——米白画布日光放射+无描边白卡柔影+珊瑚唯一主操作+月桂加冕大数字+扇贝形家族（ARC-017）(#318)\n- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）\n- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）",
       "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.12.84"
-    },
-    {
-      "versionName": "0.12.83",
-      "versionCode": 252,
-      "tag": "v0.12.83",
-      "date": "2026-12-18",
-      "title": "v0.12.83 —— fix(core:designsystem): 赛博朋克主题观感校准——方格栅格回归可见+暗阶减黑提亮（N-UI-008 §27） (#317)",
-      "notes": [
-        "- fix(core:designsystem): 赛博朋克主题观感校准——方格栅格回归可见+暗阶减黑提亮（N-UI-008 §27） (#317)",
-        "- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）",
-        "- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）"
-      ],
-      "markdown": "- fix(core:designsystem): 赛博朋克主题观感校准——方格栅格回归可见+暗阶减黑提亮（N-UI-008 §27） (#317)\n- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）\n- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）",
-      "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.12.83"
     }
   ]
 }
