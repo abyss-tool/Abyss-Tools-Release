@@ -1,15 +1,15 @@
 {
   "schema": "abyss-version-v1",
-  "versionName": "0.12.99",
-  "versionCode": 268,
-  "tag": "v0.12.99",
-  "publishedAt": "2026-12-20T05:11:08Z",
+  "versionName": "0.12.100",
+  "versionCode": 269,
+  "tag": "v0.12.100",
+  "publishedAt": "2026-12-20T05:34:42Z",
   "channel": "stable",
-  "notes": "- feat(shizukukit): 历史面板加类型过滤 chips（#330）\n- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）\n- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）",
+  "notes": "- fix(dashboard): 回滚星月夜视觉卡以止血 v0.12.98 开机闪退 (#333)\n- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）\n- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）",
   "download": {
-    "url": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/download/v0.12.99/abyss-tools-v0.12.99.apk",
-    "sizeBytes": 23979846,
-    "sha256": "8a07401cb0453d6c89604a15ac2c5f5fcf53f3d0c4352774197fd4a1ff88e7d0"
+    "url": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/download/v0.12.100/abyss-tools-v0.12.100.apk",
+    "sizeBytes": 23774778,
+    "sha256": "ad64e2f73541bc9e2c98a32b7122c76bf1dcbb16dfc9c7c69da5fe35d241d627"
   },
   "patch": null,
   "delivery": {
@@ -17,5 +17,5 @@
     "full": true,
     "patchFromTag": null
   },
-  "commitSha": "6202edbcc5253f249ced5f78bb75326f4663ebcd"
+  "commitSha": "d450633a4e921c5b10c276c5d19e3387f52a4ff9"
 }
