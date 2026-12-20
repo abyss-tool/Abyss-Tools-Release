@@ -1,21 +1,35 @@
 {
   "schema": "abyss-changelog-v1",
-  "generatedAt": "2026-12-20T05:34:42Z",
+  "generatedAt": "2026-12-20T07:49:19Z",
   "latest": {
-    "versionName": "0.12.100",
-    "versionCode": 269,
-    "tag": "v0.12.100",
+    "versionName": "0.12.101",
+    "versionCode": 270,
+    "tag": "v0.12.101",
     "date": "2026-12-20",
-    "title": "v0.12.100 —— fix(dashboard): 回滚星月夜视觉卡以止血 v0.12.98 开机闪退 (#333)",
+    "title": "v0.12.101 —— test(designsystem): 外观分区七套标本同屏组合冒烟（明暗双档 + 糖果五机身）(#335)",
     "notes": [
-      "- fix(dashboard): 回滚星月夜视觉卡以止血 v0.12.98 开机闪退 (#333)",
+      "- test(designsystem): 外观分区七套标本同屏组合冒烟（明暗双档 + 糖果五机身）(#335)",
       "- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）",
       "- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）"
     ],
-    "markdown": "- fix(dashboard): 回滚星月夜视觉卡以止血 v0.12.98 开机闪退 (#333)\n- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）\n- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）",
-    "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.12.100"
+    "markdown": "- test(designsystem): 外观分区七套标本同屏组合冒烟（明暗双档 + 糖果五机身）(#335)\n- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）\n- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）",
+    "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.12.101"
   },
   "history": [
+    {
+      "versionName": "0.12.100",
+      "versionCode": 269,
+      "tag": "v0.12.100",
+      "date": "2026-12-20",
+      "title": "v0.12.100 —— fix(dashboard): 回滚星月夜视觉卡以止血 v0.12.98 开机闪退 (#333)",
+      "notes": [
+        "- fix(dashboard): 回滚星月夜视觉卡以止血 v0.12.98 开机闪退 (#333)",
+        "- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）",
+        "- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）"
+      ],
+      "markdown": "- fix(dashboard): 回滚星月夜视觉卡以止血 v0.12.98 开机闪退 (#333)\n- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）\n- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）",
+      "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.12.100"
+    },
     {
       "versionName": "0.12.99",
       "versionCode": 268,
@@ -281,20 +295,6 @@
       ],
       "markdown": "- docs(readme): 恢复主视觉（被 #255 静默回退）+ README 地标守卫 #313\n- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）\n- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）",
       "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.12.81"
-    },
-    {
-      "versionName": "0.12.80",
-      "versionCode": 249,
-      "tag": "v0.12.80",
-      "date": "2026-12-18",
-      "title": "v0.12.80 —— chore(deps): bump androidx.fragment:fragment-ktx from 1.8.9 to 1.9.1",
-      "notes": [
-        "- chore(deps): bump androidx.fragment:fragment-ktx from 1.8.9 to 1.9.1",
-        "- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）",
-        "- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）"
-      ],
-      "markdown": "- chore(deps): bump androidx.fragment:fragment-ktx from 1.8.9 to 1.9.1\n- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）\n- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）",
-      "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.12.80"
     }
   ]
 }
