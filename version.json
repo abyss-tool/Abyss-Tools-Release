@@ -1,15 +1,15 @@
 {
   "schema": "abyss-version-v1",
-  "versionName": "0.12.106",
-  "versionCode": 275,
-  "tag": "v0.12.106",
-  "publishedAt": "2026-12-20T17:33:18Z",
+  "versionName": "0.12.107",
+  "versionCode": 276,
+  "tag": "v0.12.107",
+  "publishedAt": "2026-12-20T19:42:24Z",
   "channel": "stable",
-  "notes": "- build(tools): 本地门禁第 27 步 · 状态栏能力边界门禁（statusbar_scope_gate）\n- build(tools): 本地门禁第 27 步状态栏能力边界门禁（N-SBAR-001 / ADR-021）\n- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）",
+  "notes": "- docs(spec): N-UI-008 §28 视频贴近重构批次登记与地标追加\n- feat(settings): HUD 主题卡改「区域 // ZONE」区域牌与迷你预览\n- feat(app:shell): 深渊 HUD 紧凑宽度导航改底部舰坞派发（展开宽度保留右侧舰桥栏）\n- feat(core:designsystem): HUD §28 视频贴近重构（面板锁定框 / 切角阶梯 / 随强调色派生面板底 / 底部舰坞 / 顶栏读数雷达）\n- HUD §28 视频贴近重构（面板锁定框 / 切角阶梯 / 底部舰坞 / 顶栏雷达）",
   "download": {
-    "url": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/download/v0.12.106/abyss-tools-v0.12.106.apk",
-    "sizeBytes": 24057902,
-    "sha256": "3d4fd435075730c7a6a438b487bf974de46996231b82ccb6f95d43b4b6b774be"
+    "url": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/download/v0.12.107/abyss-tools-v0.12.107.apk",
+    "sizeBytes": 24090670,
+    "sha256": "42a7233104349d1f8dfcf296a85f77cb677fe1578b92154429ddfa8813daf1e0"
   },
   "patch": null,
   "delivery": {
@@ -17,5 +17,5 @@
     "full": true,
     "patchFromTag": null
   },
-  "commitSha": "03b63eaba4195b8b1b258dab9dca943ca92b6889"
+  "commitSha": "77d7e438e7ea6f57acc08b9ef708699ecf6f1468"
 }
