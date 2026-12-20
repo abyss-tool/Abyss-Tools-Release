@@ -1,22 +1,36 @@
 {
   "schema": "abyss-changelog-v1",
-  "generatedAt": "2026-12-20T17:20:43Z",
+  "generatedAt": "2026-12-20T17:33:18Z",
   "latest": {
-    "versionName": "0.12.105",
-    "versionCode": 274,
-    "tag": "v0.12.105",
+    "versionName": "0.12.106",
+    "versionCode": 275,
+    "tag": "v0.12.106",
     "date": "2026-12-20",
-    "title": "v0.12.105 —— docs(spec): 状态栏调整控制规格五份与索引登记（N-SBAR-001 / FEAT-049 / ADR-021 / DC-023 / QA-011）",
+    "title": "v0.12.106 —— build(tools): 本地门禁第 27 步 · 状态栏能力边界门禁（statusbar_scope_gate）",
     "notes": [
-      "- docs(spec): 状态栏调整控制规格五份与索引登记（N-SBAR-001 / FEAT-049 / ADR-021 / DC-023 / QA-011）",
-      "- feat(feature:statusbar): 状态栏调整 Android 落地与功能页（引擎服务 / 通知行 / 磁贴 / 小组件 / 歌词 / 逐方式读回断言）",
-      "- feat(core:statusbar): 状态栏调整纯 JVM 内核（DC-023 契约 · 17 种启动方式 · 决策纯函数 · 农历官方表派生年表）",
-      "- feat(statusbar): 状态栏调整控制（N-SBAR-001 · 十项功能 · 17 种启动方式 · 逐方式读回断言）"
+      "- build(tools): 本地门禁第 27 步 · 状态栏能力边界门禁（statusbar_scope_gate）",
+      "- build(tools): 本地门禁第 27 步状态栏能力边界门禁（N-SBAR-001 / ADR-021）",
+      "- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）"
     ],
-    "markdown": "- docs(spec): 状态栏调整控制规格五份与索引登记（N-SBAR-001 / FEAT-049 / ADR-021 / DC-023 / QA-011）\n- feat(feature:statusbar): 状态栏调整 Android 落地与功能页（引擎服务 / 通知行 / 磁贴 / 小组件 / 歌词 / 逐方式读回断言）\n- feat(core:statusbar): 状态栏调整纯 JVM 内核（DC-023 契约 · 17 种启动方式 · 决策纯函数 · 农历官方表派生年表）\n- feat(statusbar): 状态栏调整控制（N-SBAR-001 · 十项功能 · 17 种启动方式 · 逐方式读回断言）",
-    "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.12.105"
+    "markdown": "- build(tools): 本地门禁第 27 步 · 状态栏能力边界门禁（statusbar_scope_gate）\n- build(tools): 本地门禁第 27 步状态栏能力边界门禁（N-SBAR-001 / ADR-021）\n- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）",
+    "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.12.106"
   },
   "history": [
+    {
+      "versionName": "0.12.105",
+      "versionCode": 274,
+      "tag": "v0.12.105",
+      "date": "2026-12-20",
+      "title": "v0.12.105 —— docs(spec): 状态栏调整控制规格五份与索引登记（N-SBAR-001 / FEAT-049 / ADR-021 / DC-023 / QA-011）",
+      "notes": [
+        "- docs(spec): 状态栏调整控制规格五份与索引登记（N-SBAR-001 / FEAT-049 / ADR-021 / DC-023 / QA-011）",
+        "- feat(feature:statusbar): 状态栏调整 Android 落地与功能页（引擎服务 / 通知行 / 磁贴 / 小组件 / 歌词 / 逐方式读回断言）",
+        "- feat(core:statusbar): 状态栏调整纯 JVM 内核（DC-023 契约 · 17 种启动方式 · 决策纯函数 · 农历官方表派生年表）",
+        "- feat(statusbar): 状态栏调整控制（N-SBAR-001 · 十项功能 · 17 种启动方式 · 逐方式读回断言）"
+      ],
+      "markdown": "- docs(spec): 状态栏调整控制规格五份与索引登记（N-SBAR-001 / FEAT-049 / ADR-021 / DC-023 / QA-011）\n- feat(feature:statusbar): 状态栏调整 Android 落地与功能页（引擎服务 / 通知行 / 磁贴 / 小组件 / 歌词 / 逐方式读回断言）\n- feat(core:statusbar): 状态栏调整纯 JVM 内核（DC-023 契约 · 17 种启动方式 · 决策纯函数 · 农历官方表派生年表）\n- feat(statusbar): 状态栏调整控制（N-SBAR-001 · 十项功能 · 17 种启动方式 · 逐方式读回断言）",
+      "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.12.105"
+    },
     {
       "versionName": "0.12.104",
       "versionCode": 273,
@@ -282,20 +296,6 @@
       ],
       "markdown": "- feat(core:designsystem): 余烬缎带（Ember Ribbon）全局主题第六档——暖黑画布顶缘辉光+熔岩声波缎带紫→洋红→珊瑚→橙→金+琥珀渐变唯一主操作+金=选中态（ARC-018）(#321)\n- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）\n- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）",
       "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.12.86"
-    },
-    {
-      "versionName": "0.12.85",
-      "versionCode": 254,
-      "tag": "v0.12.85",
-      "date": "2026-12-19",
-      "title": "v0.12.85 —— feat(syspower): 流量策略卡状态徽章（全局开关 + 单应用策略）（#319）",
-      "notes": [
-        "- feat(syspower): 流量策略卡状态徽章（全局开关 + 单应用策略）（#319）",
-        "- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）",
-        "- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）"
-      ],
-      "markdown": "- feat(syspower): 流量策略卡状态徽章（全局开关 + 单应用策略）（#319）\n- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）\n- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）",
-      "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.12.85"
     }
   ]
 }
