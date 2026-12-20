@@ -1,15 +1,15 @@
 {
   "schema": "abyss-version-v1",
-  "versionName": "0.12.102",
-  "versionCode": 271,
-  "tag": "v0.12.102",
-  "publishedAt": "2026-12-20T09:48:22Z",
+  "versionName": "0.12.103",
+  "versionCode": 272,
+  "tag": "v0.12.103",
+  "publishedAt": "2026-12-20T14:17:13Z",
   "channel": "stable",
-  "notes": "- fix(anur): 绑定模板正则转义闭合花括号，修复 Android ICU 启动闪退 (#336)\n- chore(readme): 刷新贡献热力蛇 [skip ci]\n- chore(readme): 刷新仓库指标卡 [skip ci]",
+  "notes": "- feat(downloader): 蜂窝 / 省电分场景限速（N-DL-005）\n- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）\n- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）",
   "download": {
-    "url": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/download/v0.12.102/abyss-tools-v0.12.102.apk",
+    "url": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/download/v0.12.103/abyss-tools-v0.12.103.apk",
     "sizeBytes": 23774778,
-    "sha256": "7b228e472d2c3b70100921937a0167d2a9bef4522744516e4f67effcddaafb12"
+    "sha256": "2bcab326954caaff9bc9003433b12ed2a463d2e020dee582c6ef56adfaad09dd"
   },
   "patch": null,
   "delivery": {
@@ -17,5 +17,5 @@
     "full": true,
     "patchFromTag": null
   },
-  "commitSha": "b8f12f96bf27e579b0c14d191f28ded8e34bd906"
+  "commitSha": "0774353d44dec4169f2044e84e0f66711d2502ca"
 }
