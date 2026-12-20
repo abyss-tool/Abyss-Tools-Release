@@ -1,15 +1,15 @@
 {
   "schema": "abyss-version-v1",
-  "versionName": "0.12.101",
-  "versionCode": 270,
-  "tag": "v0.12.101",
-  "publishedAt": "2026-12-20T07:49:19Z",
+  "versionName": "0.12.102",
+  "versionCode": 271,
+  "tag": "v0.12.102",
+  "publishedAt": "2026-12-20T09:48:22Z",
   "channel": "stable",
-  "notes": "- test(designsystem): 外观分区七套标本同屏组合冒烟（明暗双档 + 糖果五机身）(#335)\n- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）\n- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）",
+  "notes": "- fix(anur): 绑定模板正则转义闭合花括号，修复 Android ICU 启动闪退 (#336)\n- chore(readme): 刷新贡献热力蛇 [skip ci]\n- chore(readme): 刷新仓库指标卡 [skip ci]",
   "download": {
-    "url": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/download/v0.12.101/abyss-tools-v0.12.101.apk",
+    "url": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/download/v0.12.102/abyss-tools-v0.12.102.apk",
     "sizeBytes": 23774778,
-    "sha256": "b7c667960f04b6ada83b73e56a6ee640df70c2b58a34ab62793d424425efb1b4"
+    "sha256": "7b228e472d2c3b70100921937a0167d2a9bef4522744516e4f67effcddaafb12"
   },
   "patch": null,
   "delivery": {
@@ -17,5 +17,5 @@
     "full": true,
     "patchFromTag": null
   },
-  "commitSha": "bb03ae848483942c85a00bcccd6c8ae7939bca84"
+  "commitSha": "b8f12f96bf27e579b0c14d191f28ded8e34bd906"
 }
