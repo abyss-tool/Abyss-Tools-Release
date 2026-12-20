@@ -1,15 +1,15 @@
 {
   "schema": "abyss-version-v1",
-  "versionName": "0.12.103",
-  "versionCode": 272,
-  "tag": "v0.12.103",
-  "publishedAt": "2026-12-20T14:17:13Z",
+  "versionName": "0.12.104",
+  "versionCode": 273,
+  "tag": "v0.12.104",
+  "publishedAt": "2026-12-20T15:47:29Z",
   "channel": "stable",
-  "notes": "- feat(downloader): 蜂窝 / 省电分场景限速（N-DL-005）\n- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）\n- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）",
+  "notes": "- feat(nexus): 归墟授权点收回宿主（双读窗口）并收口运行态\n- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）\n- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）",
   "download": {
-    "url": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/download/v0.12.103/abyss-tools-v0.12.103.apk",
-    "sizeBytes": 23774778,
-    "sha256": "2bcab326954caaff9bc9003433b12ed2a463d2e020dee582c6ef56adfaad09dd"
+    "url": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/download/v0.12.104/abyss-tools-v0.12.104.apk",
+    "sizeBytes": 23791162,
+    "sha256": "fee9edf0022435385639a0a88c38ea942089e04290b6eb6411687ed2d65e990e"
   },
   "patch": null,
   "delivery": {
@@ -17,5 +17,5 @@
     "full": true,
     "patchFromTag": null
   },
-  "commitSha": "0774353d44dec4169f2044e84e0f66711d2502ca"
+  "commitSha": "0eed3d9b98d26a741ab864a68af9eb17fcb8ce2e"
 }
