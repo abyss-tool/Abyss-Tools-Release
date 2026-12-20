@@ -1,15 +1,15 @@
 {
   "schema": "abyss-version-v1",
-  "versionName": "0.12.104",
-  "versionCode": 273,
-  "tag": "v0.12.104",
-  "publishedAt": "2026-12-20T15:47:29Z",
+  "versionName": "0.12.105",
+  "versionCode": 274,
+  "tag": "v0.12.105",
+  "publishedAt": "2026-12-20T17:20:43Z",
   "channel": "stable",
-  "notes": "- feat(nexus): 归墟授权点收回宿主（双读窗口）并收口运行态\n- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）\n- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）",
+  "notes": "- docs(spec): 状态栏调整控制规格五份与索引登记（N-SBAR-001 / FEAT-049 / ADR-021 / DC-023 / QA-011）\n- feat(feature:statusbar): 状态栏调整 Android 落地与功能页（引擎服务 / 通知行 / 磁贴 / 小组件 / 歌词 / 逐方式读回断言）\n- feat(core:statusbar): 状态栏调整纯 JVM 内核（DC-023 契约 · 17 种启动方式 · 决策纯函数 · 农历官方表派生年表）\n- feat(statusbar): 状态栏调整控制（N-SBAR-001 · 十项功能 · 17 种启动方式 · 逐方式读回断言）",
   "download": {
-    "url": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/download/v0.12.104/abyss-tools-v0.12.104.apk",
-    "sizeBytes": 23791162,
-    "sha256": "fee9edf0022435385639a0a88c38ea942089e04290b6eb6411687ed2d65e990e"
+    "url": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/download/v0.12.105/abyss-tools-v0.12.105.apk",
+    "sizeBytes": 24057902,
+    "sha256": "acfb0238eb17fa116bf43504f2e18f0cd71a4e62c3e66046f3ec7240b4a9a32d"
   },
   "patch": null,
   "delivery": {
@@ -17,5 +17,5 @@
     "full": true,
     "patchFromTag": null
   },
-  "commitSha": "0eed3d9b98d26a741ab864a68af9eb17fcb8ce2e"
+  "commitSha": "09e4a0bbdc160d0843678abaf7b21b7ab5f51330"
 }
