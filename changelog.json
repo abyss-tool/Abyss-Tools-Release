@@ -1,21 +1,36 @@
 {
   "schema": "abyss-changelog-v1",
-  "generatedAt": "2026-12-20T15:47:29Z",
+  "generatedAt": "2026-12-20T17:20:43Z",
   "latest": {
-    "versionName": "0.12.104",
-    "versionCode": 273,
-    "tag": "v0.12.104",
+    "versionName": "0.12.105",
+    "versionCode": 274,
+    "tag": "v0.12.105",
     "date": "2026-12-20",
-    "title": "v0.12.104 —— feat(nexus): 归墟授权点收回宿主（双读窗口）并收口运行态",
+    "title": "v0.12.105 —— docs(spec): 状态栏调整控制规格五份与索引登记（N-SBAR-001 / FEAT-049 / ADR-021 / DC-023 / QA-011）",
     "notes": [
-      "- feat(nexus): 归墟授权点收回宿主（双读窗口）并收口运行态",
-      "- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）",
-      "- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）"
+      "- docs(spec): 状态栏调整控制规格五份与索引登记（N-SBAR-001 / FEAT-049 / ADR-021 / DC-023 / QA-011）",
+      "- feat(feature:statusbar): 状态栏调整 Android 落地与功能页（引擎服务 / 通知行 / 磁贴 / 小组件 / 歌词 / 逐方式读回断言）",
+      "- feat(core:statusbar): 状态栏调整纯 JVM 内核（DC-023 契约 · 17 种启动方式 · 决策纯函数 · 农历官方表派生年表）",
+      "- feat(statusbar): 状态栏调整控制（N-SBAR-001 · 十项功能 · 17 种启动方式 · 逐方式读回断言）"
     ],
-    "markdown": "- feat(nexus): 归墟授权点收回宿主（双读窗口）并收口运行态\n- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）\n- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）",
-    "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.12.104"
+    "markdown": "- docs(spec): 状态栏调整控制规格五份与索引登记（N-SBAR-001 / FEAT-049 / ADR-021 / DC-023 / QA-011）\n- feat(feature:statusbar): 状态栏调整 Android 落地与功能页（引擎服务 / 通知行 / 磁贴 / 小组件 / 歌词 / 逐方式读回断言）\n- feat(core:statusbar): 状态栏调整纯 JVM 内核（DC-023 契约 · 17 种启动方式 · 决策纯函数 · 农历官方表派生年表）\n- feat(statusbar): 状态栏调整控制（N-SBAR-001 · 十项功能 · 17 种启动方式 · 逐方式读回断言）",
+    "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.12.105"
   },
   "history": [
+    {
+      "versionName": "0.12.104",
+      "versionCode": 273,
+      "tag": "v0.12.104",
+      "date": "2026-12-20",
+      "title": "v0.12.104 —— feat(nexus): 归墟授权点收回宿主（双读窗口）并收口运行态",
+      "notes": [
+        "- feat(nexus): 归墟授权点收回宿主（双读窗口）并收口运行态",
+        "- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）",
+        "- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）"
+      ],
+      "markdown": "- feat(nexus): 归墟授权点收回宿主（双读窗口）并收口运行态\n- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）\n- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）",
+      "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.12.104"
+    },
     {
       "versionName": "0.12.103",
       "versionCode": 272,
@@ -281,20 +296,6 @@
       ],
       "markdown": "- feat(syspower): 流量策略卡状态徽章（全局开关 + 单应用策略）（#319）\n- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）\n- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）",
       "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.12.85"
-    },
-    {
-      "versionName": "0.12.84",
-      "versionCode": 253,
-      "tag": "v0.12.84",
-      "date": "2026-12-19",
-      "title": "v0.12.84 —— feat(core:designsystem): 花环月桂（Posy Laurel）全局主题第五档——米白画布日光放射+无描边白卡柔影+珊瑚唯一主操作+月桂加冕大数字+扇贝形家族（ARC-017）(#318)",
-      "notes": [
-        "- feat(core:designsystem): 花环月桂（Posy Laurel）全局主题第五档——米白画布日光放射+无描边白卡柔影+珊瑚唯一主操作+月桂加冕大数字+扇贝形家族（ARC-017）(#318)",
-        "- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）",
-        "- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）"
-      ],
-      "markdown": "- feat(core:designsystem): 花环月桂（Posy Laurel）全局主题第五档——米白画布日光放射+无描边白卡柔影+珊瑚唯一主操作+月桂加冕大数字+扇贝形家族（ARC-017）(#318)\n- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）\n- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）",
-      "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.12.84"
     }
   ]
 }
