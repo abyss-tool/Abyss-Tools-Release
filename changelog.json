@@ -1,21 +1,35 @@
 {
   "schema": "abyss-changelog-v1",
-  "generatedAt": "2026-12-19T16:35:50Z",
+  "generatedAt": "2026-12-20T05:11:08Z",
   "latest": {
-    "versionName": "0.12.98",
-    "versionCode": 267,
-    "tag": "v0.12.98",
-    "date": "2026-12-19",
-    "title": "v0.12.98 —— feat(dashboard): 星月夜视觉卡与权限指示灯条 (#328)",
+    "versionName": "0.12.99",
+    "versionCode": 268,
+    "tag": "v0.12.99",
+    "date": "2026-12-20",
+    "title": "v0.12.99 —— feat(shizukukit): 历史面板加类型过滤 chips（#330）",
     "notes": [
-      "- feat(dashboard): 星月夜视觉卡与权限指示灯条 (#328)",
+      "- feat(shizukukit): 历史面板加类型过滤 chips（#330）",
       "- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）",
       "- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）"
     ],
-    "markdown": "- feat(dashboard): 星月夜视觉卡与权限指示灯条 (#328)\n- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）\n- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）",
-    "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.12.98"
+    "markdown": "- feat(shizukukit): 历史面板加类型过滤 chips（#330）\n- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）\n- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）",
+    "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.12.99"
   },
   "history": [
+    {
+      "versionName": "0.12.98",
+      "versionCode": 267,
+      "tag": "v0.12.98",
+      "date": "2026-12-19",
+      "title": "v0.12.98 —— feat(dashboard): 星月夜视觉卡与权限指示灯条 (#328)",
+      "notes": [
+        "- feat(dashboard): 星月夜视觉卡与权限指示灯条 (#328)",
+        "- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）",
+        "- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）"
+      ],
+      "markdown": "- feat(dashboard): 星月夜视觉卡与权限指示灯条 (#328)\n- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）\n- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）",
+      "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.12.98"
+    },
     {
       "versionName": "0.12.97",
       "versionCode": 266,
@@ -281,20 +295,6 @@
       ],
       "markdown": "- chore(readme): 刷新仓库指标卡 [skip ci]\n- docs(specs): 验收条款改钉性质不钉绝对数 —— 顺带让 Shell/lang_budget 门禁自报例数\n- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）",
       "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.12.79"
-    },
-    {
-      "versionName": "0.12.78",
-      "versionCode": 247,
-      "tag": "v0.12.78",
-      "date": "2026-12-16",
-      "title": "v0.12.78 —— fix(core:designsystem): 液态玻璃乳白膜回退——观感回归，恢复 v0.12.76 半透薄纱基线（N-UI-012） (#311)",
-      "notes": [
-        "- fix(core:designsystem): 液态玻璃乳白膜回退——观感回归，恢复 v0.12.76 半透薄纱基线（N-UI-012） (#311)",
-        "- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）",
-        "- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）"
-      ],
-      "markdown": "- fix(core:designsystem): 液态玻璃乳白膜回退——观感回归，恢复 v0.12.76 半透薄纱基线（N-UI-012） (#311)\n- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）\n- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）",
-      "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.12.78"
     }
   ]
 }
