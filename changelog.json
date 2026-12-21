@@ -1,24 +1,38 @@
 {
   "schema": "abyss-changelog-v1",
-  "generatedAt": "2026-12-21T13:17:15Z",
+  "generatedAt": "2026-12-21T18:11:09Z",
   "latest": {
-    "versionName": "0.12.108",
-    "versionCode": 277,
-    "tag": "v0.12.108",
+    "versionName": "0.12.109",
+    "versionCode": 278,
+    "tag": "v0.12.109",
     "date": "2026-12-21",
-    "title": "v0.12.108 —— feat(core:plugin): Abyss Substratum M0 · 扩展点注册表与能力协商（HOST_API v3） (#346)",
+    "title": "v0.12.109 —— fix(install): 主壳按插件发布指纹集合校验插件签名（修复已发布插件被拒连接） (#347)",
     "notes": [
-      "- feat(core:plugin): Abyss Substratum M0 · 扩展点注册表与能力协商（HOST_API v3） (#346)",
-      "- test(core:plugin): 修正三条新用例的预期（CI 单测红灯）",
-      "- fix(feature:plugins): 扩展点分区的 remember 移入 item 作用域（LazyColumn 内容lambda 非 @Composable）",
-      "- fix(core:plugin): 协商诊断码可空性收口（CI 编译红灯）并归位网关注释",
-      "- feat(core:plugin): Abyss Substratum M0 · 扩展点注册表与能力协商（HOST_API v3）",
-      "- chore(readme): 刷新仓库指标卡 [skip ci]"
+      "- fix(install): 主壳按插件发布指纹集合校验插件签名（修复已发布插件被拒连接） (#347)",
+      "- fix(install): 主壳按插件发布指纹集合校验插件签名（修复已发布插件被拒连接）",
+      "- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）"
     ],
-    "markdown": "- feat(core:plugin): Abyss Substratum M0 · 扩展点注册表与能力协商（HOST_API v3） (#346)\n- test(core:plugin): 修正三条新用例的预期（CI 单测红灯）\n- fix(feature:plugins): 扩展点分区的 remember 移入 item 作用域（LazyColumn 内容lambda 非 @Composable）\n- fix(core:plugin): 协商诊断码可空性收口（CI 编译红灯）并归位网关注释\n- feat(core:plugin): Abyss Substratum M0 · 扩展点注册表与能力协商（HOST_API v3）\n- chore(readme): 刷新仓库指标卡 [skip ci]",
-    "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.12.108"
+    "markdown": "- fix(install): 主壳按插件发布指纹集合校验插件签名（修复已发布插件被拒连接） (#347)\n- fix(install): 主壳按插件发布指纹集合校验插件签名（修复已发布插件被拒连接）\n- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）",
+    "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.12.109"
   },
   "history": [
+    {
+      "versionName": "0.12.108",
+      "versionCode": 277,
+      "tag": "v0.12.108",
+      "date": "2026-12-21",
+      "title": "v0.12.108 —— feat(core:plugin): Abyss Substratum M0 · 扩展点注册表与能力协商（HOST_API v3） (#346)",
+      "notes": [
+        "- feat(core:plugin): Abyss Substratum M0 · 扩展点注册表与能力协商（HOST_API v3） (#346)",
+        "- test(core:plugin): 修正三条新用例的预期（CI 单测红灯）",
+        "- fix(feature:plugins): 扩展点分区的 remember 移入 item 作用域（LazyColumn 内容lambda 非 @Composable）",
+        "- fix(core:plugin): 协商诊断码可空性收口（CI 编译红灯）并归位网关注释",
+        "- feat(core:plugin): Abyss Substratum M0 · 扩展点注册表与能力协商（HOST_API v3）",
+        "- chore(readme): 刷新仓库指标卡 [skip ci]"
+      ],
+      "markdown": "- feat(core:plugin): Abyss Substratum M0 · 扩展点注册表与能力协商（HOST_API v3） (#346)\n- test(core:plugin): 修正三条新用例的预期（CI 单测红灯）\n- fix(feature:plugins): 扩展点分区的 remember 移入 item 作用域（LazyColumn 内容lambda 非 @Composable）\n- fix(core:plugin): 协商诊断码可空性收口（CI 编译红灯）并归位网关注释\n- feat(core:plugin): Abyss Substratum M0 · 扩展点注册表与能力协商（HOST_API v3）\n- chore(readme): 刷新仓库指标卡 [skip ci]",
+      "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.12.108"
+    },
     {
       "versionName": "0.12.107",
       "versionCode": 276,
@@ -287,20 +301,6 @@
       ],
       "markdown": "- feat(core:designsystem): 糖果转盘（Candy Wheel）全局主题第九档——五机身糖果塑料画布3%颗粒+近黑显示窗#16161A卡面+像素等宽标题位+环色accent黄/珊瑚/石墨色彩纪律+珍珠中心键选中瓷片+控制环唯一投影black25%/r12/y6+按压0.97缩放（ARC-021） (#324)\n- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）\n- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）",
       "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.12.89"
-    },
-    {
-      "versionName": "0.12.88",
-      "versionCode": 257,
-      "tag": "v0.12.88",
-      "date": "2026-12-19",
-      "title": "v0.12.88 —— feat(core:designsystem): 潮灯（Tide Lamp）全局主题第八档——水色→泡沫白三停渐变画布+奶油卡1.2dp海玻璃描边零投影+深青墨圆体字阶+青蓝/黄油双色纪律+浮动奶油底栏唯一软投影+按压0.98缩放（ARC-020）(#323)",
-      "notes": [
-        "- feat(core:designsystem): 潮灯（Tide Lamp）全局主题第八档——水色→泡沫白三停渐变画布+奶油卡1.2dp海玻璃描边零投影+深青墨圆体字阶+青蓝/黄油双色纪律+浮动奶油底栏唯一软投影+按压0.98缩放（ARC-020）(#323)",
-        "- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）",
-        "- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）"
-      ],
-      "markdown": "- feat(core:designsystem): 潮灯（Tide Lamp）全局主题第八档——水色→泡沫白三停渐变画布+奶油卡1.2dp海玻璃描边零投影+深青墨圆体字阶+青蓝/黄油双色纪律+浮动奶油底栏唯一软投影+按压0.98缩放（ARC-020）(#323)\n- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）\n- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）",
-      "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.12.88"
     }
   ]
 }
