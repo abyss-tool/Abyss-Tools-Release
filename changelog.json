@@ -1,21 +1,35 @@
 {
   "schema": "abyss-changelog-v1",
-  "generatedAt": "2026-12-21T18:11:09Z",
+  "generatedAt": "2026-12-21T21:41:54Z",
   "latest": {
-    "versionName": "0.12.109",
-    "versionCode": 278,
-    "tag": "v0.12.109",
+    "versionName": "0.12.110",
+    "versionCode": 279,
+    "tag": "v0.12.110",
     "date": "2026-12-21",
-    "title": "v0.12.109 —— fix(install): 主壳按插件发布指纹集合校验插件签名（修复已发布插件被拒连接） (#347)",
+    "title": "v0.12.110 —— docs(spec): N-UI-013 液态玻璃 v3 液态透镜拉伸吸附重构规格登记",
     "notes": [
-      "- fix(install): 主壳按插件发布指纹集合校验插件签名（修复已发布插件被拒连接） (#347)",
-      "- fix(install): 主壳按插件发布指纹集合校验插件签名（修复已发布插件被拒连接）",
-      "- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）"
+      "- docs(spec): N-UI-013 液态玻璃 v3 液态透镜拉伸吸附重构规格登记",
+      "- feat(core:designsystem): 液态玻璃 v3 · 液态透镜拉伸吸附重构（N-UI-013）",
+      "- feat(core:designsystem): 液态玻璃 v3 液态透镜拉伸吸附重构（N-UI-013）"
     ],
-    "markdown": "- fix(install): 主壳按插件发布指纹集合校验插件签名（修复已发布插件被拒连接） (#347)\n- fix(install): 主壳按插件发布指纹集合校验插件签名（修复已发布插件被拒连接）\n- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）",
-    "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.12.109"
+    "markdown": "- docs(spec): N-UI-013 液态玻璃 v3 液态透镜拉伸吸附重构规格登记\n- feat(core:designsystem): 液态玻璃 v3 · 液态透镜拉伸吸附重构（N-UI-013）\n- feat(core:designsystem): 液态玻璃 v3 液态透镜拉伸吸附重构（N-UI-013）",
+    "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.12.110"
   },
   "history": [
+    {
+      "versionName": "0.12.109",
+      "versionCode": 278,
+      "tag": "v0.12.109",
+      "date": "2026-12-21",
+      "title": "v0.12.109 —— fix(install): 主壳按插件发布指纹集合校验插件签名（修复已发布插件被拒连接） (#347)",
+      "notes": [
+        "- fix(install): 主壳按插件发布指纹集合校验插件签名（修复已发布插件被拒连接） (#347)",
+        "- fix(install): 主壳按插件发布指纹集合校验插件签名（修复已发布插件被拒连接）",
+        "- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）"
+      ],
+      "markdown": "- fix(install): 主壳按插件发布指纹集合校验插件签名（修复已发布插件被拒连接） (#347)\n- fix(install): 主壳按插件发布指纹集合校验插件签名（修复已发布插件被拒连接）\n- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）",
+      "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.12.109"
+    },
     {
       "versionName": "0.12.108",
       "versionCode": 277,
@@ -287,20 +301,6 @@
       ],
       "markdown": "- chore(deps): bump com.google.android.material:material from 1.13.0 to 1.14.0 (#294)\n- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）\n- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）",
       "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.12.90"
-    },
-    {
-      "versionName": "0.12.89",
-      "versionCode": 258,
-      "tag": "v0.12.89",
-      "date": "2026-12-19",
-      "title": "v0.12.89 —— feat(core:designsystem): 糖果转盘（Candy Wheel）全局主题第九档——五机身糖果塑料画布3%颗粒+近黑显示窗#16161A卡面+像素等宽标题位+环色accent黄/珊瑚/石墨色彩纪律+珍珠中心键选中瓷片+控制环唯一投影black25%/r12/y6+按压0.97缩放（ARC-021） (#324)",
-      "notes": [
-        "- feat(core:designsystem): 糖果转盘（Candy Wheel）全局主题第九档——五机身糖果塑料画布3%颗粒+近黑显示窗#16161A卡面+像素等宽标题位+环色accent黄/珊瑚/石墨色彩纪律+珍珠中心键选中瓷片+控制环唯一投影black25%/r12/y6+按压0.97缩放（ARC-021） (#324)",
-        "- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）",
-        "- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）"
-      ],
-      "markdown": "- feat(core:designsystem): 糖果转盘（Candy Wheel）全局主题第九档——五机身糖果塑料画布3%颗粒+近黑显示窗#16161A卡面+像素等宽标题位+环色accent黄/珊瑚/石墨色彩纪律+珍珠中心键选中瓷片+控制环唯一投影black25%/r12/y6+按压0.97缩放（ARC-021） (#324)\n- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）\n- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）",
-      "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.12.89"
     }
   ]
 }
