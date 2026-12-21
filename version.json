@@ -1,15 +1,15 @@
 {
   "schema": "abyss-version-v1",
-  "versionName": "0.12.107",
-  "versionCode": 276,
-  "tag": "v0.12.107",
-  "publishedAt": "2026-12-20T19:42:24Z",
+  "versionName": "0.12.108",
+  "versionCode": 277,
+  "tag": "v0.12.108",
+  "publishedAt": "2026-12-21T13:17:15Z",
   "channel": "stable",
-  "notes": "- docs(spec): N-UI-008 §28 视频贴近重构批次登记与地标追加\n- feat(settings): HUD 主题卡改「区域 // ZONE」区域牌与迷你预览\n- feat(app:shell): 深渊 HUD 紧凑宽度导航改底部舰坞派发（展开宽度保留右侧舰桥栏）\n- feat(core:designsystem): HUD §28 视频贴近重构（面板锁定框 / 切角阶梯 / 随强调色派生面板底 / 底部舰坞 / 顶栏读数雷达）\n- HUD §28 视频贴近重构（面板锁定框 / 切角阶梯 / 底部舰坞 / 顶栏雷达）",
+  "notes": "- feat(core:plugin): Abyss Substratum M0 · 扩展点注册表与能力协商（HOST_API v3） (#346)\n- test(core:plugin): 修正三条新用例的预期（CI 单测红灯）\n- fix(feature:plugins): 扩展点分区的 remember 移入 item 作用域（LazyColumn 内容lambda 非 @Composable）\n- fix(core:plugin): 协商诊断码可空性收口（CI 编译红灯）并归位网关注释\n- feat(core:plugin): Abyss Substratum M0 · 扩展点注册表与能力协商（HOST_API v3）\n- chore(readme): 刷新仓库指标卡 [skip ci]",
   "download": {
-    "url": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/download/v0.12.107/abyss-tools-v0.12.107.apk",
-    "sizeBytes": 24090670,
-    "sha256": "42a7233104349d1f8dfcf296a85f77cb677fe1578b92154429ddfa8813daf1e0"
+    "url": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/download/v0.12.108/abyss-tools-v0.12.108.apk",
+    "sizeBytes": 24107054,
+    "sha256": "3d1f684a0f51e70418ef1d0067061290e527e76bbb88f9406efaad7828714e12"
   },
   "patch": null,
   "delivery": {
@@ -17,5 +17,5 @@
     "full": true,
     "patchFromTag": null
   },
-  "commitSha": "77d7e438e7ea6f57acc08b9ef708699ecf6f1468"
+  "commitSha": "b2c323be6350dc78fbcda76208b56442c0c79de1"
 }
