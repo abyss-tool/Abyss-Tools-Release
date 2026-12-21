@@ -1,21 +1,35 @@
 {
   "schema": "abyss-changelog-v1",
-  "generatedAt": "2026-12-21T23:38:30Z",
+  "generatedAt": "2026-12-21T23:47:42Z",
   "latest": {
-    "versionName": "0.12.111",
-    "versionCode": 280,
-    "tag": "v0.12.111",
+    "versionName": "0.12.112",
+    "versionCode": 281,
+    "tag": "v0.12.112",
     "date": "2026-12-21",
-    "title": "v0.12.111 —— fix(update): 热补丁体积门禁按实测重标定 0.25 → 0.5，修复 v0.12.93 起差分连续被拒发",
+    "title": "v0.12.112 —— fix(core:update): AUTO 档补丁链成本守卫 —— 链合计字节不低于整包时改走整包",
     "notes": [
-      "- fix(update): 热补丁体积门禁按实测重标定 0.25 → 0.5，修复 v0.12.93 起差分连续被拒发",
-      "- fix(update): 热补丁体积门禁按实测重标定 0.25 → 0.5，修复 v0.12.93 起差分连续被拒发 (#349)",
+      "- fix(core:update): AUTO 档补丁链成本守卫 —— 链合计字节不低于整包时改走整包",
+      "- fix(core:update): AUTO 档补丁链成本守卫 —— 链合计字节不低于整包时改走整包 (#350)",
       "- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）"
     ],
-    "markdown": "- fix(update): 热补丁体积门禁按实测重标定 0.25 → 0.5，修复 v0.12.93 起差分连续被拒发\n- fix(update): 热补丁体积门禁按实测重标定 0.25 → 0.5，修复 v0.12.93 起差分连续被拒发 (#349)\n- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）",
-    "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.12.111"
+    "markdown": "- fix(core:update): AUTO 档补丁链成本守卫 —— 链合计字节不低于整包时改走整包\n- fix(core:update): AUTO 档补丁链成本守卫 —— 链合计字节不低于整包时改走整包 (#350)\n- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）",
+    "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.12.112"
   },
   "history": [
+    {
+      "versionName": "0.12.111",
+      "versionCode": 280,
+      "tag": "v0.12.111",
+      "date": "2026-12-21",
+      "title": "v0.12.111 —— fix(update): 热补丁体积门禁按实测重标定 0.25 → 0.5，修复 v0.12.93 起差分连续被拒发",
+      "notes": [
+        "- fix(update): 热补丁体积门禁按实测重标定 0.25 → 0.5，修复 v0.12.93 起差分连续被拒发",
+        "- fix(update): 热补丁体积门禁按实测重标定 0.25 → 0.5，修复 v0.12.93 起差分连续被拒发 (#349)",
+        "- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）"
+      ],
+      "markdown": "- fix(update): 热补丁体积门禁按实测重标定 0.25 → 0.5，修复 v0.12.93 起差分连续被拒发\n- fix(update): 热补丁体积门禁按实测重标定 0.25 → 0.5，修复 v0.12.93 起差分连续被拒发 (#349)\n- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）",
+      "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.12.111"
+    },
     {
       "versionName": "0.12.110",
       "versionCode": 279,
@@ -287,20 +301,6 @@
       ],
       "markdown": "- fix(core): 渲染取证与更新链诊断补全（GlassProbe 接回 / 更新链埋点 / 日志去重 / 开机恢复分档）(#320)\n- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）\n- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）",
       "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.12.92"
-    },
-    {
-      "versionName": "0.12.91",
-      "versionCode": 260,
-      "tag": "v0.12.91",
-      "date": "2026-12-19",
-      "title": "v0.12.91 —— feat(downloader): 工作窃取治尾块拖尾 —— 空闲 worker 切走慢块尾半段（N-DL-003）(#314)",
-      "notes": [
-        "- feat(downloader): 工作窃取治尾块拖尾 —— 空闲 worker 切走慢块尾半段（N-DL-003）(#314)",
-        "- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）",
-        "- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）"
-      ],
-      "markdown": "- feat(downloader): 工作窃取治尾块拖尾 —— 空闲 worker 切走慢块尾半段（N-DL-003）(#314)\n- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）\n- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）",
-      "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.12.91"
     }
   ]
 }
