@@ -1,23 +1,40 @@
 {
   "schema": "abyss-changelog-v1",
-  "generatedAt": "2026-12-20T19:42:24Z",
+  "generatedAt": "2026-12-21T13:17:15Z",
   "latest": {
-    "versionName": "0.12.107",
-    "versionCode": 276,
-    "tag": "v0.12.107",
-    "date": "2026-12-20",
-    "title": "v0.12.107 —— docs(spec): N-UI-008 §28 视频贴近重构批次登记与地标追加",
+    "versionName": "0.12.108",
+    "versionCode": 277,
+    "tag": "v0.12.108",
+    "date": "2026-12-21",
+    "title": "v0.12.108 —— feat(core:plugin): Abyss Substratum M0 · 扩展点注册表与能力协商（HOST_API v3） (#346)",
     "notes": [
-      "- docs(spec): N-UI-008 §28 视频贴近重构批次登记与地标追加",
-      "- feat(settings): HUD 主题卡改「区域 // ZONE」区域牌与迷你预览",
-      "- feat(app:shell): 深渊 HUD 紧凑宽度导航改底部舰坞派发（展开宽度保留右侧舰桥栏）",
-      "- feat(core:designsystem): HUD §28 视频贴近重构（面板锁定框 / 切角阶梯 / 随强调色派生面板底 / 底部舰坞 / 顶栏读数雷达）",
-      "- HUD §28 视频贴近重构（面板锁定框 / 切角阶梯 / 底部舰坞 / 顶栏雷达）"
+      "- feat(core:plugin): Abyss Substratum M0 · 扩展点注册表与能力协商（HOST_API v3） (#346)",
+      "- test(core:plugin): 修正三条新用例的预期（CI 单测红灯）",
+      "- fix(feature:plugins): 扩展点分区的 remember 移入 item 作用域（LazyColumn 内容lambda 非 @Composable）",
+      "- fix(core:plugin): 协商诊断码可空性收口（CI 编译红灯）并归位网关注释",
+      "- feat(core:plugin): Abyss Substratum M0 · 扩展点注册表与能力协商（HOST_API v3）",
+      "- chore(readme): 刷新仓库指标卡 [skip ci]"
     ],
-    "markdown": "- docs(spec): N-UI-008 §28 视频贴近重构批次登记与地标追加\n- feat(settings): HUD 主题卡改「区域 // ZONE」区域牌与迷你预览\n- feat(app:shell): 深渊 HUD 紧凑宽度导航改底部舰坞派发（展开宽度保留右侧舰桥栏）\n- feat(core:designsystem): HUD §28 视频贴近重构（面板锁定框 / 切角阶梯 / 随强调色派生面板底 / 底部舰坞 / 顶栏读数雷达）\n- HUD §28 视频贴近重构（面板锁定框 / 切角阶梯 / 底部舰坞 / 顶栏雷达）",
-    "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.12.107"
+    "markdown": "- feat(core:plugin): Abyss Substratum M0 · 扩展点注册表与能力协商（HOST_API v3） (#346)\n- test(core:plugin): 修正三条新用例的预期（CI 单测红灯）\n- fix(feature:plugins): 扩展点分区的 remember 移入 item 作用域（LazyColumn 内容lambda 非 @Composable）\n- fix(core:plugin): 协商诊断码可空性收口（CI 编译红灯）并归位网关注释\n- feat(core:plugin): Abyss Substratum M0 · 扩展点注册表与能力协商（HOST_API v3）\n- chore(readme): 刷新仓库指标卡 [skip ci]",
+    "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.12.108"
   },
   "history": [
+    {
+      "versionName": "0.12.107",
+      "versionCode": 276,
+      "tag": "v0.12.107",
+      "date": "2026-12-20",
+      "title": "v0.12.107 —— docs(spec): N-UI-008 §28 视频贴近重构批次登记与地标追加",
+      "notes": [
+        "- docs(spec): N-UI-008 §28 视频贴近重构批次登记与地标追加",
+        "- feat(settings): HUD 主题卡改「区域 // ZONE」区域牌与迷你预览",
+        "- feat(app:shell): 深渊 HUD 紧凑宽度导航改底部舰坞派发（展开宽度保留右侧舰桥栏）",
+        "- feat(core:designsystem): HUD §28 视频贴近重构（面板锁定框 / 切角阶梯 / 随强调色派生面板底 / 底部舰坞 / 顶栏读数雷达）",
+        "- HUD §28 视频贴近重构（面板锁定框 / 切角阶梯 / 底部舰坞 / 顶栏雷达）"
+      ],
+      "markdown": "- docs(spec): N-UI-008 §28 视频贴近重构批次登记与地标追加\n- feat(settings): HUD 主题卡改「区域 // ZONE」区域牌与迷你预览\n- feat(app:shell): 深渊 HUD 紧凑宽度导航改底部舰坞派发（展开宽度保留右侧舰桥栏）\n- feat(core:designsystem): HUD §28 视频贴近重构（面板锁定框 / 切角阶梯 / 随强调色派生面板底 / 底部舰坞 / 顶栏读数雷达）\n- HUD §28 视频贴近重构（面板锁定框 / 切角阶梯 / 底部舰坞 / 顶栏雷达）",
+      "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.12.107"
+    },
     {
       "versionName": "0.12.106",
       "versionCode": 275,
@@ -284,20 +301,6 @@
       ],
       "markdown": "- feat(core:designsystem): 潮灯（Tide Lamp）全局主题第八档——水色→泡沫白三停渐变画布+奶油卡1.2dp海玻璃描边零投影+深青墨圆体字阶+青蓝/黄油双色纪律+浮动奶油底栏唯一软投影+按压0.98缩放（ARC-020）(#323)\n- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）\n- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）",
       "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.12.88"
-    },
-    {
-      "versionName": "0.12.87",
-      "versionCode": 256,
-      "tag": "v0.12.87",
-      "date": "2026-12-19",
-      "title": "v0.12.87 —— feat(core:designsystem): 象牙潮汐（Ivory Tide）全局主题第七档——暖象牙纸+衬线正文+潮汐即状态蓝/腮红/沙金+半透白胶囊三圆主控制器+发丝线纸面无盒+按压0.6暗化（ARC-019）(#322)",
-      "notes": [
-        "- feat(core:designsystem): 象牙潮汐（Ivory Tide）全局主题第七档——暖象牙纸+衬线正文+潮汐即状态蓝/腮红/沙金+半透白胶囊三圆主控制器+发丝线纸面无盒+按压0.6暗化（ARC-019）(#322)",
-        "- chore(readme): 刷新仓库指标卡 [skip ci]",
-        "- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）"
-      ],
-      "markdown": "- feat(core:designsystem): 象牙潮汐（Ivory Tide）全局主题第七档——暖象牙纸+衬线正文+潮汐即状态蓝/腮红/沙金+半透白胶囊三圆主控制器+发丝线纸面无盒+按压0.6暗化（ARC-019）(#322)\n- chore(readme): 刷新仓库指标卡 [skip ci]\n- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）",
-      "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.12.87"
     }
   ]
 }
