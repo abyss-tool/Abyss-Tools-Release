@@ -1,21 +1,30 @@
 {
   "schema": "abyss-version-v1",
-  "versionName": "0.12.110",
-  "versionCode": 279,
-  "tag": "v0.12.110",
-  "publishedAt": "2026-12-21T21:41:54Z",
+  "versionName": "0.12.111",
+  "versionCode": 280,
+  "tag": "v0.12.111",
+  "publishedAt": "2026-12-21T23:38:30Z",
   "channel": "stable",
-  "notes": "- docs(spec): N-UI-013 液态玻璃 v3 液态透镜拉伸吸附重构规格登记\n- feat(core:designsystem): 液态玻璃 v3 · 液态透镜拉伸吸附重构（N-UI-013）\n- feat(core:designsystem): 液态玻璃 v3 液态透镜拉伸吸附重构（N-UI-013）",
+  "notes": "- fix(update): 热补丁体积门禁按实测重标定 0.25 → 0.5，修复 v0.12.93 起差分连续被拒发\n- fix(update): 热补丁体积门禁按实测重标定 0.25 → 0.5，修复 v0.12.93 起差分连续被拒发 (#349)\n- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）",
   "download": {
-    "url": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/download/v0.12.110/abyss-tools-v0.12.110.apk",
+    "url": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/download/v0.12.111/abyss-tools-v0.12.111.apk",
     "sizeBytes": 24107054,
-    "sha256": "a3a5a7aba32f94b531ac892e3ef6beb2d6bade612cbd5aab71399bebf4acd014"
+    "sha256": "7f007d6e2db47f60fab78df86914def6b379132637449a4eedf72fe48dbcd651"
   },
-  "patch": null,
+  "patch": {
+    "fromTag": "v0.12.110",
+    "toTag": "v0.12.111",
+    "url": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/download/v0.12.111/abyss-v0.12.110-to-v0.12.111.vcdiff",
+    "sizeBytes": 5414556,
+    "sha256": "f5bb83074d2c11113562b652676ef679d3bb101eb320bf35959b3f2f8da83624",
+    "baseSha256": "a3a5a7aba32f94b531ac892e3ef6beb2d6bade612cbd5aab71399bebf4acd014",
+    "targetSha256": "7f007d6e2db47f60fab78df86914def6b379132637449a4eedf72fe48dbcd651",
+    "compression": "xdelta3-lzma"
+  },
   "delivery": {
-    "patch": false,
+    "patch": true,
     "full": true,
-    "patchFromTag": null
+    "patchFromTag": "v0.12.110"
   },
-  "commitSha": "2b707b70a26f3914f6959c628eb5650bebab0e68"
+  "commitSha": "d8931258c079692c1e515c761892be04f285601e"
 }
