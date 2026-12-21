@@ -1,15 +1,15 @@
 {
   "schema": "abyss-version-v1",
-  "versionName": "0.12.108",
-  "versionCode": 277,
-  "tag": "v0.12.108",
-  "publishedAt": "2026-12-21T13:17:15Z",
+  "versionName": "0.12.109",
+  "versionCode": 278,
+  "tag": "v0.12.109",
+  "publishedAt": "2026-12-21T18:11:09Z",
   "channel": "stable",
-  "notes": "- feat(core:plugin): Abyss Substratum M0 · 扩展点注册表与能力协商（HOST_API v3） (#346)\n- test(core:plugin): 修正三条新用例的预期（CI 单测红灯）\n- fix(feature:plugins): 扩展点分区的 remember 移入 item 作用域（LazyColumn 内容lambda 非 @Composable）\n- fix(core:plugin): 协商诊断码可空性收口（CI 编译红灯）并归位网关注释\n- feat(core:plugin): Abyss Substratum M0 · 扩展点注册表与能力协商（HOST_API v3）\n- chore(readme): 刷新仓库指标卡 [skip ci]",
+  "notes": "- fix(install): 主壳按插件发布指纹集合校验插件签名（修复已发布插件被拒连接） (#347)\n- fix(install): 主壳按插件发布指纹集合校验插件签名（修复已发布插件被拒连接）\n- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）",
   "download": {
-    "url": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/download/v0.12.108/abyss-tools-v0.12.108.apk",
+    "url": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/download/v0.12.109/abyss-tools-v0.12.109.apk",
     "sizeBytes": 24107054,
-    "sha256": "3d1f684a0f51e70418ef1d0067061290e527e76bbb88f9406efaad7828714e12"
+    "sha256": "c4aa4daa6c9f1670e8cdae4f81dcca0725d6feff4a0ae9c583a11e1807db7b65"
   },
   "patch": null,
   "delivery": {
@@ -17,5 +17,5 @@
     "full": true,
     "patchFromTag": null
   },
-  "commitSha": "b2c323be6350dc78fbcda76208b56442c0c79de1"
+  "commitSha": "7297ebfe2fbd31cf0011426b0b0183c03164dc2b"
 }
