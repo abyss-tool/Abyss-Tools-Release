@@ -1,21 +1,35 @@
 {
   "schema": "abyss-changelog-v1",
-  "generatedAt": "2026-12-22T01:30:14Z",
+  "generatedAt": "2026-12-22T02:05:20Z",
   "latest": {
-    "versionName": "0.12.113",
-    "versionCode": 282,
-    "tag": "v0.12.113",
+    "versionName": "0.12.114",
+    "versionCode": 283,
+    "tag": "v0.12.114",
     "date": "2026-12-22",
-    "title": "v0.12.113 —— docs(spec): 赛博2077等宽层换装裁决登记——OFL 授权声明与 N-UI-009 §4.3 修订记录",
+    "title": "v0.12.114 —— feat(core:designsystem): 赛博朋克2077 HUD 等宽字族字重梯补全——四字重全档真实字形（N-UI-009 §4.3 修订第二批）",
     "notes": [
-      "- docs(spec): 赛博2077等宽层换装裁决登记——OFL 授权声明与 N-UI-009 §4.3 修订记录",
-      "- feat(core:designsystem): 赛博朋克2077 HUD 等宽层换装 JetBrains Mono 特殊字族（N-UI-009 §4.3 修订）",
-      "- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）"
+      "- feat(core:designsystem): 赛博朋克2077 HUD 等宽字族字重梯补全——四字重全档真实字形（N-UI-009 §4.3 修订第二批）",
+      "- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）",
+      "- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）"
     ],
-    "markdown": "- docs(spec): 赛博2077等宽层换装裁决登记——OFL 授权声明与 N-UI-009 §4.3 修订记录\n- feat(core:designsystem): 赛博朋克2077 HUD 等宽层换装 JetBrains Mono 特殊字族（N-UI-009 §4.3 修订）\n- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）",
-    "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.12.113"
+    "markdown": "- feat(core:designsystem): 赛博朋克2077 HUD 等宽字族字重梯补全——四字重全档真实字形（N-UI-009 §4.3 修订第二批）\n- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）\n- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）",
+    "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.12.114"
   },
   "history": [
+    {
+      "versionName": "0.12.113",
+      "versionCode": 282,
+      "tag": "v0.12.113",
+      "date": "2026-12-22",
+      "title": "v0.12.113 —— docs(spec): 赛博2077等宽层换装裁决登记——OFL 授权声明与 N-UI-009 §4.3 修订记录",
+      "notes": [
+        "- docs(spec): 赛博2077等宽层换装裁决登记——OFL 授权声明与 N-UI-009 §4.3 修订记录",
+        "- feat(core:designsystem): 赛博朋克2077 HUD 等宽层换装 JetBrains Mono 特殊字族（N-UI-009 §4.3 修订）",
+        "- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）"
+      ],
+      "markdown": "- docs(spec): 赛博2077等宽层换装裁决登记——OFL 授权声明与 N-UI-009 §4.3 修订记录\n- feat(core:designsystem): 赛博朋克2077 HUD 等宽层换装 JetBrains Mono 特殊字族（N-UI-009 §4.3 修订）\n- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）",
+      "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.12.113"
+    },
     {
       "versionName": "0.12.112",
       "versionCode": 281,
@@ -287,20 +301,6 @@
       ],
       "markdown": "- feat(anur): 引入 anurjs 模块生态（ANUR-1）(#282)\n- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）\n- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）",
       "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.12.94"
-    },
-    {
-      "versionName": "0.12.93",
-      "versionCode": 262,
-      "tag": "v0.12.93",
-      "date": "2026-12-19",
-      "title": "v0.12.93 —— feat(core:preview): 并入文件预览库与分享入口（N-FPV-010）(#315)",
-      "notes": [
-        "- feat(core:preview): 并入文件预览库与分享入口（N-FPV-010）(#315)",
-        "- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）",
-        "- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）"
-      ],
-      "markdown": "- feat(core:preview): 并入文件预览库与分享入口（N-FPV-010）(#315)\n- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）\n- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）",
-      "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.12.93"
     }
   ]
 }
