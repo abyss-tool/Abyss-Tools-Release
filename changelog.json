@@ -1,21 +1,35 @@
 {
   "schema": "abyss-changelog-v1",
-  "generatedAt": "2026-12-22T02:05:20Z",
+  "generatedAt": "2026-12-22T16:36:58Z",
   "latest": {
-    "versionName": "0.12.114",
-    "versionCode": 283,
-    "tag": "v0.12.114",
+    "versionName": "0.12.115",
+    "versionCode": 284,
+    "tag": "v0.12.115",
     "date": "2026-12-22",
-    "title": "v0.12.114 —— feat(core:designsystem): 赛博朋克2077 HUD 等宽字族字重梯补全——四字重全档真实字形（N-UI-009 §4.3 修订第二批）",
+    "title": "v0.12.115 —— fix(core:designsystem): 液态玻璃透镜「太长」根治——可见滞后上限 1 槽收紧为半槽（N-UI-013 §2.1 修订）",
     "notes": [
-      "- feat(core:designsystem): 赛博朋克2077 HUD 等宽字族字重梯补全——四字重全档真实字形（N-UI-009 §4.3 修订第二批）",
-      "- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）",
-      "- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）"
+      "- fix(core:designsystem): 液态玻璃透镜「太长」根治——可见滞后上限 1 槽收紧为半槽（N-UI-013 §2.1 修订）",
+      "- chore(readme): 刷新仓库指标卡 [skip ci]",
+      "- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）"
     ],
-    "markdown": "- feat(core:designsystem): 赛博朋克2077 HUD 等宽字族字重梯补全——四字重全档真实字形（N-UI-009 §4.3 修订第二批）\n- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）\n- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）",
-    "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.12.114"
+    "markdown": "- fix(core:designsystem): 液态玻璃透镜「太长」根治——可见滞后上限 1 槽收紧为半槽（N-UI-013 §2.1 修订）\n- chore(readme): 刷新仓库指标卡 [skip ci]\n- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）",
+    "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.12.115"
   },
   "history": [
+    {
+      "versionName": "0.12.114",
+      "versionCode": 283,
+      "tag": "v0.12.114",
+      "date": "2026-12-22",
+      "title": "v0.12.114 —— feat(core:designsystem): 赛博朋克2077 HUD 等宽字族字重梯补全——四字重全档真实字形（N-UI-009 §4.3 修订第二批）",
+      "notes": [
+        "- feat(core:designsystem): 赛博朋克2077 HUD 等宽字族字重梯补全——四字重全档真实字形（N-UI-009 §4.3 修订第二批）",
+        "- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）",
+        "- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）"
+      ],
+      "markdown": "- feat(core:designsystem): 赛博朋克2077 HUD 等宽字族字重梯补全——四字重全档真实字形（N-UI-009 §4.3 修订第二批）\n- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）\n- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）",
+      "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.12.114"
+    },
     {
       "versionName": "0.12.113",
       "versionCode": 282,
@@ -287,20 +301,6 @@
       ],
       "markdown": "- feat(syspower): 权限审计 Sheet 头部状态徽章（#326）\n- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）\n- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）",
       "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.12.95"
-    },
-    {
-      "versionName": "0.12.94",
-      "versionCode": 263,
-      "tag": "v0.12.94",
-      "date": "2026-12-19",
-      "title": "v0.12.94 —— feat(anur): 引入 anurjs 模块生态（ANUR-1）(#282)",
-      "notes": [
-        "- feat(anur): 引入 anurjs 模块生态（ANUR-1）(#282)",
-        "- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）",
-        "- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）"
-      ],
-      "markdown": "- feat(anur): 引入 anurjs 模块生态（ANUR-1）(#282)\n- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）\n- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）",
-      "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.12.94"
     }
   ]
 }
