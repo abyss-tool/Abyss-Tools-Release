@@ -1,21 +1,35 @@
 {
   "schema": "abyss-changelog-v1",
-  "generatedAt": "2026-12-21T23:47:42Z",
+  "generatedAt": "2026-12-22T01:30:14Z",
   "latest": {
-    "versionName": "0.12.112",
-    "versionCode": 281,
-    "tag": "v0.12.112",
-    "date": "2026-12-21",
-    "title": "v0.12.112 —— fix(core:update): AUTO 档补丁链成本守卫 —— 链合计字节不低于整包时改走整包",
+    "versionName": "0.12.113",
+    "versionCode": 282,
+    "tag": "v0.12.113",
+    "date": "2026-12-22",
+    "title": "v0.12.113 —— docs(spec): 赛博2077等宽层换装裁决登记——OFL 授权声明与 N-UI-009 §4.3 修订记录",
     "notes": [
-      "- fix(core:update): AUTO 档补丁链成本守卫 —— 链合计字节不低于整包时改走整包",
-      "- fix(core:update): AUTO 档补丁链成本守卫 —— 链合计字节不低于整包时改走整包 (#350)",
+      "- docs(spec): 赛博2077等宽层换装裁决登记——OFL 授权声明与 N-UI-009 §4.3 修订记录",
+      "- feat(core:designsystem): 赛博朋克2077 HUD 等宽层换装 JetBrains Mono 特殊字族（N-UI-009 §4.3 修订）",
       "- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）"
     ],
-    "markdown": "- fix(core:update): AUTO 档补丁链成本守卫 —— 链合计字节不低于整包时改走整包\n- fix(core:update): AUTO 档补丁链成本守卫 —— 链合计字节不低于整包时改走整包 (#350)\n- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）",
-    "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.12.112"
+    "markdown": "- docs(spec): 赛博2077等宽层换装裁决登记——OFL 授权声明与 N-UI-009 §4.3 修订记录\n- feat(core:designsystem): 赛博朋克2077 HUD 等宽层换装 JetBrains Mono 特殊字族（N-UI-009 §4.3 修订）\n- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）",
+    "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.12.113"
   },
   "history": [
+    {
+      "versionName": "0.12.112",
+      "versionCode": 281,
+      "tag": "v0.12.112",
+      "date": "2026-12-21",
+      "title": "v0.12.112 —— fix(core:update): AUTO 档补丁链成本守卫 —— 链合计字节不低于整包时改走整包",
+      "notes": [
+        "- fix(core:update): AUTO 档补丁链成本守卫 —— 链合计字节不低于整包时改走整包",
+        "- fix(core:update): AUTO 档补丁链成本守卫 —— 链合计字节不低于整包时改走整包 (#350)",
+        "- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）"
+      ],
+      "markdown": "- fix(core:update): AUTO 档补丁链成本守卫 —— 链合计字节不低于整包时改走整包\n- fix(core:update): AUTO 档补丁链成本守卫 —— 链合计字节不低于整包时改走整包 (#350)\n- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）",
+      "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.12.112"
+    },
     {
       "versionName": "0.12.111",
       "versionCode": 280,
@@ -287,20 +301,6 @@
       ],
       "markdown": "- feat(core:preview): 并入文件预览库与分享入口（N-FPV-010）(#315)\n- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）\n- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）",
       "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.12.93"
-    },
-    {
-      "versionName": "0.12.92",
-      "versionCode": 261,
-      "tag": "v0.12.92",
-      "date": "2026-12-19",
-      "title": "v0.12.92 —— fix(core): 渲染取证与更新链诊断补全（GlassProbe 接回 / 更新链埋点 / 日志去重 / 开机恢复分档）(#320)",
-      "notes": [
-        "- fix(core): 渲染取证与更新链诊断补全（GlassProbe 接回 / 更新链埋点 / 日志去重 / 开机恢复分档）(#320)",
-        "- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）",
-        "- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）"
-      ],
-      "markdown": "- fix(core): 渲染取证与更新链诊断补全（GlassProbe 接回 / 更新链埋点 / 日志去重 / 开机恢复分档）(#320)\n- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）\n- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）",
-      "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.12.92"
     }
   ]
 }
