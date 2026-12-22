@@ -1,30 +1,30 @@
 {
   "schema": "abyss-version-v1",
-  "versionName": "0.12.112",
-  "versionCode": 281,
-  "tag": "v0.12.112",
-  "publishedAt": "2026-12-21T23:47:42Z",
+  "versionName": "0.12.113",
+  "versionCode": 282,
+  "tag": "v0.12.113",
+  "publishedAt": "2026-12-22T01:30:14Z",
   "channel": "stable",
-  "notes": "- fix(core:update): AUTO 档补丁链成本守卫 —— 链合计字节不低于整包时改走整包\n- fix(core:update): AUTO 档补丁链成本守卫 —— 链合计字节不低于整包时改走整包 (#350)\n- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）",
+  "notes": "- docs(spec): 赛博2077等宽层换装裁决登记——OFL 授权声明与 N-UI-009 §4.3 修订记录\n- feat(core:designsystem): 赛博朋克2077 HUD 等宽层换装 JetBrains Mono 特殊字族（N-UI-009 §4.3 修订）\n- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）",
   "download": {
-    "url": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/download/v0.12.112/abyss-tools-v0.12.112.apk",
-    "sizeBytes": 24107054,
-    "sha256": "bbb805911679c92e951c69be65bd3739c1e1f67d0de8af8ab22013ebc98512b0"
+    "url": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/download/v0.12.113/abyss-tools-v0.12.113.apk",
+    "sizeBytes": 24141274,
+    "sha256": "bd9b8115648aae2ada12a90bd26adbd36b21e86859caacd18167713dfbfa5317"
   },
   "patch": {
-    "fromTag": "v0.12.111",
-    "toTag": "v0.12.112",
-    "url": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/download/v0.12.112/abyss-v0.12.111-to-v0.12.112.vcdiff",
-    "sizeBytes": 8745289,
-    "sha256": "fe550e22207f95891f79241853498b56ff6069ba7bce7248157fbcdfc647cfb9",
-    "baseSha256": "7f007d6e2db47f60fab78df86914def6b379132637449a4eedf72fe48dbcd651",
-    "targetSha256": "bbb805911679c92e951c69be65bd3739c1e1f67d0de8af8ab22013ebc98512b0",
+    "fromTag": "v0.12.112",
+    "toTag": "v0.12.113",
+    "url": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/download/v0.12.113/abyss-v0.12.112-to-v0.12.113.vcdiff",
+    "sizeBytes": 8959157,
+    "sha256": "e39e9e6cedee0cd6eff5c6903931de0b96408fdb5a4913230a41c3567de3a658",
+    "baseSha256": "bbb805911679c92e951c69be65bd3739c1e1f67d0de8af8ab22013ebc98512b0",
+    "targetSha256": "bd9b8115648aae2ada12a90bd26adbd36b21e86859caacd18167713dfbfa5317",
     "compression": "xdelta3-lzma"
   },
   "delivery": {
     "patch": true,
     "full": true,
-    "patchFromTag": "v0.12.111"
+    "patchFromTag": "v0.12.112"
   },
-  "commitSha": "877d257a897cbf31e836a7424f67c8b828d4e6c4"
+  "commitSha": "3f2aae2e73b0eb5b65e49e265c418032123eb253"
 }
