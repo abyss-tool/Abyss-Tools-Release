@@ -1,21 +1,35 @@
 {
   "schema": "abyss-changelog-v1",
-  "generatedAt": "2026-12-22T16:36:58Z",
+  "generatedAt": "2026-12-22T18:42:54Z",
   "latest": {
-    "versionName": "0.12.115",
-    "versionCode": 284,
-    "tag": "v0.12.115",
+    "versionName": "0.12.116",
+    "versionCode": 285,
+    "tag": "v0.12.116",
     "date": "2026-12-22",
-    "title": "v0.12.115 —— fix(core:designsystem): 液态玻璃透镜「太长」根治——可见滞后上限 1 槽收紧为半槽（N-UI-013 §2.1 修订）",
+    "title": "v0.12.116 —— docs(spec): N-UI-008 §29 海报贴近批次登记与地标追加",
     "notes": [
-      "- fix(core:designsystem): 液态玻璃透镜「太长」根治——可见滞后上限 1 槽收紧为半槽（N-UI-013 §2.1 修订）",
-      "- chore(readme): 刷新仓库指标卡 [skip ci]",
+      "- docs(spec): N-UI-008 §29 海报贴近批次登记与地标追加",
+      "- feat(core:designsystem): HUD §29 海报贴近批次（RAM 插槽排 / 面板霓虹辉光）",
       "- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）"
     ],
-    "markdown": "- fix(core:designsystem): 液态玻璃透镜「太长」根治——可见滞后上限 1 槽收紧为半槽（N-UI-013 §2.1 修订）\n- chore(readme): 刷新仓库指标卡 [skip ci]\n- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）",
-    "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.12.115"
+    "markdown": "- docs(spec): N-UI-008 §29 海报贴近批次登记与地标追加\n- feat(core:designsystem): HUD §29 海报贴近批次（RAM 插槽排 / 面板霓虹辉光）\n- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）",
+    "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.12.116"
   },
   "history": [
+    {
+      "versionName": "0.12.115",
+      "versionCode": 284,
+      "tag": "v0.12.115",
+      "date": "2026-12-22",
+      "title": "v0.12.115 —— fix(core:designsystem): 液态玻璃透镜「太长」根治——可见滞后上限 1 槽收紧为半槽（N-UI-013 §2.1 修订）",
+      "notes": [
+        "- fix(core:designsystem): 液态玻璃透镜「太长」根治——可见滞后上限 1 槽收紧为半槽（N-UI-013 §2.1 修订）",
+        "- chore(readme): 刷新仓库指标卡 [skip ci]",
+        "- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）"
+      ],
+      "markdown": "- fix(core:designsystem): 液态玻璃透镜「太长」根治——可见滞后上限 1 槽收紧为半槽（N-UI-013 §2.1 修订）\n- chore(readme): 刷新仓库指标卡 [skip ci]\n- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）",
+      "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.12.115"
+    },
     {
       "versionName": "0.12.114",
       "versionCode": 283,
@@ -287,20 +301,6 @@
       ],
       "markdown": "- fix(core): 花环月桂负 padding 开机崩溃根治 + 崩溃报告一键下载（#325）\n- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）\n- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）",
       "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.12.96"
-    },
-    {
-      "versionName": "0.12.95",
-      "versionCode": 264,
-      "tag": "v0.12.95",
-      "date": "2026-12-19",
-      "title": "v0.12.95 —— feat(syspower): 权限审计 Sheet 头部状态徽章（#326）",
-      "notes": [
-        "- feat(syspower): 权限审计 Sheet 头部状态徽章（#326）",
-        "- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）",
-        "- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）"
-      ],
-      "markdown": "- feat(syspower): 权限审计 Sheet 头部状态徽章（#326）\n- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）\n- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）",
-      "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.12.95"
     }
   ]
 }
