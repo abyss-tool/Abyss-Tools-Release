@@ -1,22 +1,37 @@
 {
   "schema": "abyss-changelog-v1",
-  "generatedAt": "2026-12-23T21:12:08Z",
+  "generatedAt": "2026-12-23T21:37:35Z",
   "latest": {
-    "versionName": "0.12.125",
-    "versionCode": 294,
-    "tag": "v0.12.125",
+    "versionName": "0.12.126",
+    "versionCode": 295,
+    "tag": "v0.12.126",
     "date": "2026-12-23",
-    "title": "v0.12.125 —— docs(spec): N-LSND-001 局域网互传规格说明书 + 索引登记 + 地标（382 份）",
+    "title": "v0.12.126 —— docs(spec): N-ZIP-001 压缩档实验室规格说明书 + 索引登记 + 地标（383 份）",
     "notes": [
-      "- docs(spec): N-LSND-001 局域网互传规格说明书 + 索引登记 + 地标（382 份）",
-      "- feat(feature:lantransfer): 功能页与双壳接线 + 工具目录登记（N-LSND-001）",
-      "- feat(feature:lantransfer): 纯 JVM 协议内核 + 模块登记（N-LSND-001）",
-      "- feat(feature:lantransfer): 局域网互传（N-LSND-001：LocalSend v2 兼容收发 / 接收确认 / 分享链接）"
+      "- docs(spec): N-ZIP-001 压缩档实验室规格说明书 + 索引登记 + 地标（383 份）",
+      "- feat(feature:archivelab): 功能页与双壳接线 + 工具目录登记（N-ZIP-001）",
+      "- feat(feature:archivelab): 纯 JVM 安全闸与读写内核 + 模块登记（N-ZIP-001）",
+      "- feat(feature:archivelab): 压缩档实验室（N-ZIP-001：魔数识别 / fail-closed 解压闸 / 密码 zip / 压缩导出）"
     ],
-    "markdown": "- docs(spec): N-LSND-001 局域网互传规格说明书 + 索引登记 + 地标（382 份）\n- feat(feature:lantransfer): 功能页与双壳接线 + 工具目录登记（N-LSND-001）\n- feat(feature:lantransfer): 纯 JVM 协议内核 + 模块登记（N-LSND-001）\n- feat(feature:lantransfer): 局域网互传（N-LSND-001：LocalSend v2 兼容收发 / 接收确认 / 分享链接）",
-    "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.12.125"
+    "markdown": "- docs(spec): N-ZIP-001 压缩档实验室规格说明书 + 索引登记 + 地标（383 份）\n- feat(feature:archivelab): 功能页与双壳接线 + 工具目录登记（N-ZIP-001）\n- feat(feature:archivelab): 纯 JVM 安全闸与读写内核 + 模块登记（N-ZIP-001）\n- feat(feature:archivelab): 压缩档实验室（N-ZIP-001：魔数识别 / fail-closed 解压闸 / 密码 zip / 压缩导出）",
+    "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.12.126"
   },
   "history": [
+    {
+      "versionName": "0.12.125",
+      "versionCode": 294,
+      "tag": "v0.12.125",
+      "date": "2026-12-23",
+      "title": "v0.12.125 —— docs(spec): N-LSND-001 局域网互传规格说明书 + 索引登记 + 地标（382 份）",
+      "notes": [
+        "- docs(spec): N-LSND-001 局域网互传规格说明书 + 索引登记 + 地标（382 份）",
+        "- feat(feature:lantransfer): 功能页与双壳接线 + 工具目录登记（N-LSND-001）",
+        "- feat(feature:lantransfer): 纯 JVM 协议内核 + 模块登记（N-LSND-001）",
+        "- feat(feature:lantransfer): 局域网互传（N-LSND-001：LocalSend v2 兼容收发 / 接收确认 / 分享链接）"
+      ],
+      "markdown": "- docs(spec): N-LSND-001 局域网互传规格说明书 + 索引登记 + 地标（382 份）\n- feat(feature:lantransfer): 功能页与双壳接线 + 工具目录登记（N-LSND-001）\n- feat(feature:lantransfer): 纯 JVM 协议内核 + 模块登记（N-LSND-001）\n- feat(feature:lantransfer): 局域网互传（N-LSND-001：LocalSend v2 兼容收发 / 接收确认 / 分享链接）",
+      "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.12.125"
+    },
     {
       "versionName": "0.12.124",
       "versionCode": 293,
@@ -295,21 +310,6 @@
       ],
       "markdown": "- build(tools): 本地门禁第 27 步 · 状态栏能力边界门禁（statusbar_scope_gate）\n- build(tools): 本地门禁第 27 步状态栏能力边界门禁（N-SBAR-001 / ADR-021）\n- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）",
       "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.12.106"
-    },
-    {
-      "versionName": "0.12.105",
-      "versionCode": 274,
-      "tag": "v0.12.105",
-      "date": "2026-12-20",
-      "title": "v0.12.105 —— docs(spec): 状态栏调整控制规格五份与索引登记（N-SBAR-001 / FEAT-049 / ADR-021 / DC-023 / QA-011）",
-      "notes": [
-        "- docs(spec): 状态栏调整控制规格五份与索引登记（N-SBAR-001 / FEAT-049 / ADR-021 / DC-023 / QA-011）",
-        "- feat(feature:statusbar): 状态栏调整 Android 落地与功能页（引擎服务 / 通知行 / 磁贴 / 小组件 / 歌词 / 逐方式读回断言）",
-        "- feat(core:statusbar): 状态栏调整纯 JVM 内核（DC-023 契约 · 17 种启动方式 · 决策纯函数 · 农历官方表派生年表）",
-        "- feat(statusbar): 状态栏调整控制（N-SBAR-001 · 十项功能 · 17 种启动方式 · 逐方式读回断言）"
-      ],
-      "markdown": "- docs(spec): 状态栏调整控制规格五份与索引登记（N-SBAR-001 / FEAT-049 / ADR-021 / DC-023 / QA-011）\n- feat(feature:statusbar): 状态栏调整 Android 落地与功能页（引擎服务 / 通知行 / 磁贴 / 小组件 / 歌词 / 逐方式读回断言）\n- feat(core:statusbar): 状态栏调整纯 JVM 内核（DC-023 契约 · 17 种启动方式 · 决策纯函数 · 农历官方表派生年表）\n- feat(statusbar): 状态栏调整控制（N-SBAR-001 · 十项功能 · 17 种启动方式 · 逐方式读回断言）",
-      "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.12.105"
     }
   ]
 }
