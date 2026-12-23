@@ -1,21 +1,30 @@
 {
   "schema": "abyss-version-v1",
-  "versionName": "0.12.118",
-  "versionCode": 287,
-  "tag": "v0.12.118",
-  "publishedAt": "2026-12-23T19:02:53Z",
+  "versionName": "0.12.119",
+  "versionCode": 288,
+  "tag": "v0.12.119",
+  "publishedAt": "2026-12-23T19:27:42Z",
   "channel": "stable",
-  "notes": "- docs(spec): N-LOG-001 Logcat 查看器规格说明书 + 索引登记 + 地标（375 份）\n- feat(feature:logcat): 功能页与双壳接线 + 工具目录登记（N-LOG-001）\n- feat(feature:logcat): 纯 JVM 解析与查询内核 + 模块登记（N-LOG-001）\n- feat(feature:logcat): Logcat 查看器（N-LOG-001：dump 窗口 + 级别过滤 + 自动跟随 + 导出分享）",
+  "notes": "- docs(spec): 战略级发现落地（N-NET-001 §9 VPN 槽位架构约束 + 低 targetSdk 安装口径）\n- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）\n- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）",
   "download": {
-    "url": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/download/v0.12.118/abyss-tools-v0.12.118.apk",
+    "url": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/download/v0.12.119/abyss-tools-v0.12.119.apk",
     "sizeBytes": 24224782,
-    "sha256": "0c287f56582b5c86c445f19f60e212dfdd68612e4a47fa49f05d29a49e4c1405"
+    "sha256": "04be3be4822f3327f0a58c745fab04f018be771bdbe2d58686a471a09404b113"
   },
-  "patch": null,
+  "patch": {
+    "fromTag": "v0.12.118",
+    "toTag": "v0.12.119",
+    "url": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/download/v0.12.119/abyss-v0.12.118-to-v0.12.119.vcdiff",
+    "sizeBytes": 8553872,
+    "sha256": "9cf5839cac385f5d7ded1cc16e30f338600c2a29c8803d539f99ca0a87683ebb",
+    "baseSha256": "0c287f56582b5c86c445f19f60e212dfdd68612e4a47fa49f05d29a49e4c1405",
+    "targetSha256": "04be3be4822f3327f0a58c745fab04f018be771bdbe2d58686a471a09404b113",
+    "compression": "xdelta3-lzma"
+  },
   "delivery": {
-    "patch": false,
+    "patch": true,
     "full": true,
-    "patchFromTag": null
+    "patchFromTag": "v0.12.118"
   },
-  "commitSha": "2ad4b49158243ad19e1e099704e4c4a3fd10db99"
+  "commitSha": "a1cbed4db31467fa1c117eb805ef7922633702b5"
 }
