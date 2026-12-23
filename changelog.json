@@ -1,21 +1,39 @@
 {
   "schema": "abyss-changelog-v1",
-  "generatedAt": "2026-12-22T18:42:54Z",
+  "generatedAt": "2026-12-23T15:58:51Z",
   "latest": {
-    "versionName": "0.12.116",
-    "versionCode": 285,
-    "tag": "v0.12.116",
-    "date": "2026-12-22",
-    "title": "v0.12.116 —— docs(spec): N-UI-008 §29 海报贴近批次登记与地标追加",
+    "versionName": "0.12.117",
+    "versionCode": 286,
+    "tag": "v0.12.117",
+    "date": "2026-12-23",
+    "title": "v0.12.117 —— fix(core:designsystem): N-UI-014 编译修正（EdgeMembraneAlpha 随宿主函数升 public · drawscope translate 扩展导入）",
     "notes": [
-      "- docs(spec): N-UI-008 §29 海报贴近批次登记与地标追加",
-      "- feat(core:designsystem): HUD §29 海报贴近批次（RAM 插槽排 / 面板霓虹辉光）",
-      "- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）"
+      "- fix(core:designsystem): N-UI-014 编译修正（EdgeMembraneAlpha 随宿主函数升 public · drawscope translate 扩展导入）",
+      "- feat(app): N-UI-014 守恒单点接线（背景统计滞回注入）与设置页玻璃卡提示态",
+      "- feat(core:designsystem): N-UI-014 F3/F4/F5 观感修复接线（膜阶差平滑带 + 共享 chrome/透镜边 + 整栏双层投影）",
+      "- feat(core:designsystem): N-UI-014 F1/F2 守恒纯函数层（可读性自动层下限 + 玻璃感状态机）与 AC-01~03 单测",
+      "- docs(spec): N-UI-014 液态玻璃观感修复登记与契约同步（373→374 / 111→112；ARC-005 §4 chrome 兑现注记；QA-003 追加 T-17~T-20）",
+      "- chore(readme): 刷新仓库指标卡 [skip ci]",
+      "- feat(core:designsystem): N-UI-014 液态玻璃观感修复（视频基准对齐）"
     ],
-    "markdown": "- docs(spec): N-UI-008 §29 海报贴近批次登记与地标追加\n- feat(core:designsystem): HUD §29 海报贴近批次（RAM 插槽排 / 面板霓虹辉光）\n- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）",
-    "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.12.116"
+    "markdown": "- fix(core:designsystem): N-UI-014 编译修正（EdgeMembraneAlpha 随宿主函数升 public · drawscope translate 扩展导入）\n- feat(app): N-UI-014 守恒单点接线（背景统计滞回注入）与设置页玻璃卡提示态\n- feat(core:designsystem): N-UI-014 F3/F4/F5 观感修复接线（膜阶差平滑带 + 共享 chrome/透镜边 + 整栏双层投影）\n- feat(core:designsystem): N-UI-014 F1/F2 守恒纯函数层（可读性自动层下限 + 玻璃感状态机）与 AC-01~03 单测\n- docs(spec): N-UI-014 液态玻璃观感修复登记与契约同步（373→374 / 111→112；ARC-005 §4 chrome 兑现注记；QA-003 追加 T-17~T-20）\n- chore(readme): 刷新仓库指标卡 [skip ci]\n- feat(core:designsystem): N-UI-014 液态玻璃观感修复（视频基准对齐）",
+    "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.12.117"
   },
   "history": [
+    {
+      "versionName": "0.12.116",
+      "versionCode": 285,
+      "tag": "v0.12.116",
+      "date": "2026-12-22",
+      "title": "v0.12.116 —— docs(spec): N-UI-008 §29 海报贴近批次登记与地标追加",
+      "notes": [
+        "- docs(spec): N-UI-008 §29 海报贴近批次登记与地标追加",
+        "- feat(core:designsystem): HUD §29 海报贴近批次（RAM 插槽排 / 面板霓虹辉光）",
+        "- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）"
+      ],
+      "markdown": "- docs(spec): N-UI-008 §29 海报贴近批次登记与地标追加\n- feat(core:designsystem): HUD §29 海报贴近批次（RAM 插槽排 / 面板霓虹辉光）\n- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）",
+      "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.12.116"
+    },
     {
       "versionName": "0.12.115",
       "versionCode": 284,
@@ -287,20 +305,6 @@
       ],
       "markdown": "- feat(downloader): 自适应块大小 + 块表槽位化修窃取索引错位（N-DL-004）(#327)\n- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）\n- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）",
       "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.12.97"
-    },
-    {
-      "versionName": "0.12.96",
-      "versionCode": 265,
-      "tag": "v0.12.96",
-      "date": "2026-12-19",
-      "title": "v0.12.96 —— fix(core): 花环月桂负 padding 开机崩溃根治 + 崩溃报告一键下载（#325）",
-      "notes": [
-        "- fix(core): 花环月桂负 padding 开机崩溃根治 + 崩溃报告一键下载（#325）",
-        "- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）",
-        "- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）"
-      ],
-      "markdown": "- fix(core): 花环月桂负 padding 开机崩溃根治 + 崩溃报告一键下载（#325）\n- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）\n- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）",
-      "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.12.96"
     }
   ]
 }
