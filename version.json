@@ -1,30 +1,30 @@
 {
   "schema": "abyss-version-v1",
-  "versionName": "0.12.116",
-  "versionCode": 285,
-  "tag": "v0.12.116",
-  "publishedAt": "2026-12-22T18:42:54Z",
+  "versionName": "0.12.117",
+  "versionCode": 286,
+  "tag": "v0.12.117",
+  "publishedAt": "2026-12-23T15:58:51Z",
   "channel": "stable",
-  "notes": "- docs(spec): N-UI-008 §29 海报贴近批次登记与地标追加\n- feat(core:designsystem): HUD §29 海报贴近批次（RAM 插槽排 / 面板霓虹辉光）\n- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）",
+  "notes": "- fix(core:designsystem): N-UI-014 编译修正（EdgeMembraneAlpha 随宿主函数升 public · drawscope translate 扩展导入）\n- feat(app): N-UI-014 守恒单点接线（背景统计滞回注入）与设置页玻璃卡提示态\n- feat(core:designsystem): N-UI-014 F3/F4/F5 观感修复接线（膜阶差平滑带 + 共享 chrome/透镜边 + 整栏双层投影）\n- feat(core:designsystem): N-UI-014 F1/F2 守恒纯函数层（可读性自动层下限 + 玻璃感状态机）与 AC-01~03 单测\n- docs(spec): N-UI-014 液态玻璃观感修复登记与契约同步（373→374 / 111→112；ARC-005 §4 chrome 兑现注记；QA-003 追加 T-17~T-20）\n- chore(readme): 刷新仓库指标卡 [skip ci]\n- feat(core:designsystem): N-UI-014 液态玻璃观感修复（视频基准对齐）",
   "download": {
-    "url": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/download/v0.12.116/abyss-tools-v0.12.116.apk",
+    "url": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/download/v0.12.117/abyss-tools-v0.12.117.apk",
     "sizeBytes": 24191986,
-    "sha256": "374921f24c2c6ead53993e03a8ca88e43f967334410fdf1a191bf66cb76e4f18"
+    "sha256": "31f565e9f2df8d081c49f6e9d86a8ffe67624ca2bf444a221d404f0c7916af4c"
   },
   "patch": {
-    "fromTag": "v0.12.115",
-    "toTag": "v0.12.116",
-    "url": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/download/v0.12.116/abyss-v0.12.115-to-v0.12.116.vcdiff",
-    "sizeBytes": 8797087,
-    "sha256": "22e1be47bca9e46a27957b9d192502248355f540a8000baa5c95020d6c660d76",
-    "baseSha256": "c9cfe25fcbe7b46888494c1f9c89de18edd6cde0f32e19f32c8e28528e6357cc",
-    "targetSha256": "374921f24c2c6ead53993e03a8ca88e43f967334410fdf1a191bf66cb76e4f18",
+    "fromTag": "v0.12.116",
+    "toTag": "v0.12.117",
+    "url": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/download/v0.12.117/abyss-v0.12.116-to-v0.12.117.vcdiff",
+    "sizeBytes": 8959990,
+    "sha256": "795eb80d2d776b70abf19d93400d604f2947f4c5df085bc77e5ad0c8cd2eb4f6",
+    "baseSha256": "374921f24c2c6ead53993e03a8ca88e43f967334410fdf1a191bf66cb76e4f18",
+    "targetSha256": "31f565e9f2df8d081c49f6e9d86a8ffe67624ca2bf444a221d404f0c7916af4c",
     "compression": "xdelta3-lzma"
   },
   "delivery": {
     "patch": true,
     "full": true,
-    "patchFromTag": "v0.12.115"
+    "patchFromTag": "v0.12.116"
   },
-  "commitSha": "a4af4c5012eb485d248013f316c32bef3d7cb116"
+  "commitSha": "5248b95e3aefe357689e598cf1c6445cbed1774e"
 }
