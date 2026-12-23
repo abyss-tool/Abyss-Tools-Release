@@ -1,21 +1,35 @@
 {
   "schema": "abyss-changelog-v1",
-  "generatedAt": "2026-12-23T19:27:42Z",
+  "generatedAt": "2026-12-23T19:38:24Z",
   "latest": {
-    "versionName": "0.12.119",
-    "versionCode": 288,
-    "tag": "v0.12.119",
+    "versionName": "0.12.120",
+    "versionCode": 289,
+    "tag": "v0.12.120",
     "date": "2026-12-23",
-    "title": "v0.12.119 —— docs(spec): 战略级发现落地（N-NET-001 §9 VPN 槽位架构约束 + 低 targetSdk 安装口径）",
+    "title": "v0.12.120 —— merge: 系统清理套件（N-DBL-001 预装应用清理 + N-CLN-001 存储清理）",
     "notes": [
-      "- docs(spec): 战略级发现落地（N-NET-001 §9 VPN 槽位架构约束 + 低 targetSdk 安装口径）",
-      "- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）",
-      "- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）"
+      "- merge: 系统清理套件（N-DBL-001 预装应用清理 + N-CLN-001 存储清理）",
+      "- feat(system): 系统清理套件（N-DBL-001 预装应用清理 + N-CLN-001 存储清理）",
+      "- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）"
     ],
-    "markdown": "- docs(spec): 战略级发现落地（N-NET-001 §9 VPN 槽位架构约束 + 低 targetSdk 安装口径）\n- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）\n- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）",
-    "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.12.119"
+    "markdown": "- merge: 系统清理套件（N-DBL-001 预装应用清理 + N-CLN-001 存储清理）\n- feat(system): 系统清理套件（N-DBL-001 预装应用清理 + N-CLN-001 存储清理）\n- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）",
+    "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.12.120"
   },
   "history": [
+    {
+      "versionName": "0.12.119",
+      "versionCode": 288,
+      "tag": "v0.12.119",
+      "date": "2026-12-23",
+      "title": "v0.12.119 —— docs(spec): 战略级发现落地（N-NET-001 §9 VPN 槽位架构约束 + 低 targetSdk 安装口径）",
+      "notes": [
+        "- docs(spec): 战略级发现落地（N-NET-001 §9 VPN 槽位架构约束 + 低 targetSdk 安装口径）",
+        "- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）",
+        "- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）"
+      ],
+      "markdown": "- docs(spec): 战略级发现落地（N-NET-001 §9 VPN 槽位架构约束 + 低 targetSdk 安装口径）\n- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）\n- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）",
+      "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.12.119"
+    },
     {
       "versionName": "0.12.118",
       "versionCode": 287,
@@ -292,20 +306,6 @@
       ],
       "markdown": "- fix(dashboard): 回滚星月夜视觉卡以止血 v0.12.98 开机闪退 (#333)\n- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）\n- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）",
       "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.12.100"
-    },
-    {
-      "versionName": "0.12.99",
-      "versionCode": 268,
-      "tag": "v0.12.99",
-      "date": "2026-12-20",
-      "title": "v0.12.99 —— feat(shizukukit): 历史面板加类型过滤 chips（#330）",
-      "notes": [
-        "- feat(shizukukit): 历史面板加类型过滤 chips（#330）",
-        "- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）",
-        "- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）"
-      ],
-      "markdown": "- feat(shizukukit): 历史面板加类型过滤 chips（#330）\n- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）\n- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）",
-      "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.12.99"
     }
   ]
 }
