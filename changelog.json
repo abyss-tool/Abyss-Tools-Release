@@ -1,22 +1,37 @@
 {
   "schema": "abyss-changelog-v1",
-  "generatedAt": "2026-12-23T20:39:29Z",
+  "generatedAt": "2026-12-23T20:50:36Z",
   "latest": {
-    "versionName": "0.12.123",
-    "versionCode": 292,
-    "tag": "v0.12.123",
+    "versionName": "0.12.124",
+    "versionCode": 293,
+    "tag": "v0.12.124",
     "date": "2026-12-23",
-    "title": "v0.12.123 —— docs(spec): N-IMG-001 图像实验室规格说明书 + 索引登记 + 地标（376 份）",
+    "title": "v0.12.124 —— docs(spec): N-AUPD-001 侧载应用更新跟踪器规格 + 索引登记 + 地标（376 份）",
     "notes": [
-      "- docs(spec): N-IMG-001 图像实验室规格说明书 + 索引登记 + 地标（376 份）",
-      "- feat(feature:imagelab): 功能页与双壳接线 + 工具目录登记（N-IMG-001）",
-      "- feat(feature:imagelab): 纯 JVM 编排与 EXIF 内核 + 模块登记（N-IMG-001）",
-      "- feat(feature:imagelab): 图像实验室（N-IMG-001：缩放 / 格式 / 裁剪 / EXIF / 导出分享）"
+      "- docs(spec): N-AUPD-001 侧载应用更新跟踪器规格 + 索引登记 + 地标（376 份）",
+      "- feat(feature:appupdate): 功能页与双壳接线 + 工具目录登记（N-AUPD-001）",
+      "- feat(feature:appupdate): 纯 JVM 内核与传输层 + 模块登记（N-AUPD-001）",
+      "- feat(feature:appupdate): 侧载应用更新跟踪器（N-AUPD-001：GitHub Releases 源 + 签名指纹校验 + 安装闭环）"
     ],
-    "markdown": "- docs(spec): N-IMG-001 图像实验室规格说明书 + 索引登记 + 地标（376 份）\n- feat(feature:imagelab): 功能页与双壳接线 + 工具目录登记（N-IMG-001）\n- feat(feature:imagelab): 纯 JVM 编排与 EXIF 内核 + 模块登记（N-IMG-001）\n- feat(feature:imagelab): 图像实验室（N-IMG-001：缩放 / 格式 / 裁剪 / EXIF / 导出分享）",
-    "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.12.123"
+    "markdown": "- docs(spec): N-AUPD-001 侧载应用更新跟踪器规格 + 索引登记 + 地标（376 份）\n- feat(feature:appupdate): 功能页与双壳接线 + 工具目录登记（N-AUPD-001）\n- feat(feature:appupdate): 纯 JVM 内核与传输层 + 模块登记（N-AUPD-001）\n- feat(feature:appupdate): 侧载应用更新跟踪器（N-AUPD-001：GitHub Releases 源 + 签名指纹校验 + 安装闭环）",
+    "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.12.124"
   },
   "history": [
+    {
+      "versionName": "0.12.123",
+      "versionCode": 292,
+      "tag": "v0.12.123",
+      "date": "2026-12-23",
+      "title": "v0.12.123 —— docs(spec): N-IMG-001 图像实验室规格说明书 + 索引登记 + 地标（376 份）",
+      "notes": [
+        "- docs(spec): N-IMG-001 图像实验室规格说明书 + 索引登记 + 地标（376 份）",
+        "- feat(feature:imagelab): 功能页与双壳接线 + 工具目录登记（N-IMG-001）",
+        "- feat(feature:imagelab): 纯 JVM 编排与 EXIF 内核 + 模块登记（N-IMG-001）",
+        "- feat(feature:imagelab): 图像实验室（N-IMG-001：缩放 / 格式 / 裁剪 / EXIF / 导出分享）"
+      ],
+      "markdown": "- docs(spec): N-IMG-001 图像实验室规格说明书 + 索引登记 + 地标（376 份）\n- feat(feature:imagelab): 功能页与双壳接线 + 工具目录登记（N-IMG-001）\n- feat(feature:imagelab): 纯 JVM 编排与 EXIF 内核 + 模块登记（N-IMG-001）\n- feat(feature:imagelab): 图像实验室（N-IMG-001：缩放 / 格式 / 裁剪 / EXIF / 导出分享）",
+      "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.12.123"
+    },
     {
       "versionName": "0.12.122",
       "versionCode": 291,
@@ -294,20 +309,6 @@
       ],
       "markdown": "- feat(nexus): 归墟授权点收回宿主（双读窗口）并收口运行态\n- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）\n- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）",
       "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.12.104"
-    },
-    {
-      "versionName": "0.12.103",
-      "versionCode": 272,
-      "tag": "v0.12.103",
-      "date": "2026-12-20",
-      "title": "v0.12.103 —— feat(downloader): 蜂窝 / 省电分场景限速（N-DL-005）",
-      "notes": [
-        "- feat(downloader): 蜂窝 / 省电分场景限速（N-DL-005）",
-        "- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）",
-        "- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）"
-      ],
-      "markdown": "- feat(downloader): 蜂窝 / 省电分场景限速（N-DL-005）\n- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）\n- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）",
-      "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.12.103"
     }
   ]
 }
