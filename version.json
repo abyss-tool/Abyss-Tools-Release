@@ -1,30 +1,30 @@
 {
   "schema": "abyss-version-v1",
-  "versionName": "0.12.124",
-  "versionCode": 293,
-  "tag": "v0.12.124",
-  "publishedAt": "2026-12-23T20:50:36Z",
+  "versionName": "0.12.125",
+  "versionCode": 294,
+  "tag": "v0.12.125",
+  "publishedAt": "2026-12-23T21:12:08Z",
   "channel": "stable",
-  "notes": "- docs(spec): N-AUPD-001 侧载应用更新跟踪器规格 + 索引登记 + 地标（376 份）\n- feat(feature:appupdate): 功能页与双壳接线 + 工具目录登记（N-AUPD-001）\n- feat(feature:appupdate): 纯 JVM 内核与传输层 + 模块登记（N-AUPD-001）\n- feat(feature:appupdate): 侧载应用更新跟踪器（N-AUPD-001：GitHub Releases 源 + 签名指纹校验 + 安装闭环）",
+  "notes": "- docs(spec): N-LSND-001 局域网互传规格说明书 + 索引登记 + 地标（382 份）\n- feat(feature:lantransfer): 功能页与双壳接线 + 工具目录登记（N-LSND-001）\n- feat(feature:lantransfer): 纯 JVM 协议内核 + 模块登记（N-LSND-001）\n- feat(feature:lantransfer): 局域网互传（N-LSND-001：LocalSend v2 兼容收发 / 接收确认 / 分享链接）",
   "download": {
-    "url": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/download/v0.12.124/abyss-tools-v0.12.124.apk",
-    "sizeBytes": 24487016,
-    "sha256": "e721d3b440bb6b3568502fca32de05eabecbf194cd217289ec030ac8f98e8d3c"
+    "url": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/download/v0.12.125/abyss-tools-v0.12.125.apk",
+    "sizeBytes": 24634576,
+    "sha256": "38d4c1eb4c2dd098fd414719cd62ccf0244813694facb69941399665dd7d65c7"
   },
   "patch": {
-    "fromTag": "v0.12.123",
-    "toTag": "v0.12.124",
-    "url": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/download/v0.12.124/abyss-v0.12.123-to-v0.12.124.vcdiff",
-    "sizeBytes": 8728426,
-    "sha256": "3900e19304e94e12f04f0cca3cc6f9258ac9bfad6f0cdde4af8d52bb6b82e32d",
-    "baseSha256": "e290312510ccd143d39a7f23ff43a7f36ae014912680d140a511d771f60ef1ca",
-    "targetSha256": "e721d3b440bb6b3568502fca32de05eabecbf194cd217289ec030ac8f98e8d3c",
+    "fromTag": "v0.12.124",
+    "toTag": "v0.12.125",
+    "url": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/download/v0.12.125/abyss-v0.12.124-to-v0.12.125.vcdiff",
+    "sizeBytes": 8885825,
+    "sha256": "cb683ebaf49e50fa8d33daa461ba20ae51e213d985ac5064ac29cf1965647090",
+    "baseSha256": "e721d3b440bb6b3568502fca32de05eabecbf194cd217289ec030ac8f98e8d3c",
+    "targetSha256": "38d4c1eb4c2dd098fd414719cd62ccf0244813694facb69941399665dd7d65c7",
     "compression": "xdelta3-lzma"
   },
   "delivery": {
     "patch": true,
     "full": true,
-    "patchFromTag": "v0.12.123"
+    "patchFromTag": "v0.12.124"
   },
-  "commitSha": "aff68035dd326da4b12fa53a3a6d0e4a5f565cc5"
+  "commitSha": "05862bb0580be042c7e501f1dc7161a8fe328f2d"
 }
