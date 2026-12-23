@@ -1,21 +1,36 @@
 {
   "schema": "abyss-changelog-v1",
-  "generatedAt": "2026-12-23T19:38:24Z",
+  "generatedAt": "2026-12-23T20:10:55Z",
   "latest": {
-    "versionName": "0.12.120",
-    "versionCode": 289,
-    "tag": "v0.12.120",
+    "versionName": "0.12.121",
+    "versionCode": 290,
+    "tag": "v0.12.121",
     "date": "2026-12-23",
-    "title": "v0.12.120 —— merge: 系统清理套件（N-DBL-001 预装应用清理 + N-CLN-001 存储清理）",
+    "title": "v0.12.121 —— docs(spec): N-TAPI-001 termux-api 兼容命令面规格说明书 + 索引登记 + 地标（378 份）",
     "notes": [
-      "- merge: 系统清理套件（N-DBL-001 预装应用清理 + N-CLN-001 存储清理）",
-      "- feat(system): 系统清理套件（N-DBL-001 预装应用清理 + N-CLN-001 存储清理）",
-      "- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）"
+      "- docs(spec): N-TAPI-001 termux-api 兼容命令面规格说明书 + 索引登记 + 地标（378 份）",
+      "- feat(feature:terminal): 终端命令入口接线 termux-api 兼容层（N-TAPI-001）",
+      "- feat(feature:terminal): termux-api 兼容命令面内核与单测（N-TAPI-001）",
+      "- feat(terminal): termux-api 兼容命令面（N-TAPI-001：内置终端识别 8 个 termux-* 动词）"
     ],
-    "markdown": "- merge: 系统清理套件（N-DBL-001 预装应用清理 + N-CLN-001 存储清理）\n- feat(system): 系统清理套件（N-DBL-001 预装应用清理 + N-CLN-001 存储清理）\n- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）",
-    "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.12.120"
+    "markdown": "- docs(spec): N-TAPI-001 termux-api 兼容命令面规格说明书 + 索引登记 + 地标（378 份）\n- feat(feature:terminal): 终端命令入口接线 termux-api 兼容层（N-TAPI-001）\n- feat(feature:terminal): termux-api 兼容命令面内核与单测（N-TAPI-001）\n- feat(terminal): termux-api 兼容命令面（N-TAPI-001：内置终端识别 8 个 termux-* 动词）",
+    "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.12.121"
   },
   "history": [
+    {
+      "versionName": "0.12.120",
+      "versionCode": 289,
+      "tag": "v0.12.120",
+      "date": "2026-12-23",
+      "title": "v0.12.120 —— merge: 系统清理套件（N-DBL-001 预装应用清理 + N-CLN-001 存储清理）",
+      "notes": [
+        "- merge: 系统清理套件（N-DBL-001 预装应用清理 + N-CLN-001 存储清理）",
+        "- feat(system): 系统清理套件（N-DBL-001 预装应用清理 + N-CLN-001 存储清理）",
+        "- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）"
+      ],
+      "markdown": "- merge: 系统清理套件（N-DBL-001 预装应用清理 + N-CLN-001 存储清理）\n- feat(system): 系统清理套件（N-DBL-001 预装应用清理 + N-CLN-001 存储清理）\n- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）",
+      "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.12.120"
+    },
     {
       "versionName": "0.12.119",
       "versionCode": 288,
@@ -292,20 +307,6 @@
       ],
       "markdown": "- test(designsystem): 外观分区七套标本同屏组合冒烟（明暗双档 + 糖果五机身）(#335)\n- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）\n- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）",
       "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.12.101"
-    },
-    {
-      "versionName": "0.12.100",
-      "versionCode": 269,
-      "tag": "v0.12.100",
-      "date": "2026-12-20",
-      "title": "v0.12.100 —— fix(dashboard): 回滚星月夜视觉卡以止血 v0.12.98 开机闪退 (#333)",
-      "notes": [
-        "- fix(dashboard): 回滚星月夜视觉卡以止血 v0.12.98 开机闪退 (#333)",
-        "- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）",
-        "- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）"
-      ],
-      "markdown": "- fix(dashboard): 回滚星月夜视觉卡以止血 v0.12.98 开机闪退 (#333)\n- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）\n- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）",
-      "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.12.100"
     }
   ]
 }
