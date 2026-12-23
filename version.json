@@ -1,21 +1,30 @@
 {
   "schema": "abyss-version-v1",
-  "versionName": "0.12.123",
-  "versionCode": 292,
-  "tag": "v0.12.123",
-  "publishedAt": "2026-12-23T20:39:29Z",
+  "versionName": "0.12.124",
+  "versionCode": 293,
+  "tag": "v0.12.124",
+  "publishedAt": "2026-12-23T20:50:36Z",
   "channel": "stable",
-  "notes": "- docs(spec): N-IMG-001 图像实验室规格说明书 + 索引登记 + 地标（376 份）\n- feat(feature:imagelab): 功能页与双壳接线 + 工具目录登记（N-IMG-001）\n- feat(feature:imagelab): 纯 JVM 编排与 EXIF 内核 + 模块登记（N-IMG-001）\n- feat(feature:imagelab): 图像实验室（N-IMG-001：缩放 / 格式 / 裁剪 / EXIF / 导出分享）",
+  "notes": "- docs(spec): N-AUPD-001 侧载应用更新跟踪器规格 + 索引登记 + 地标（376 份）\n- feat(feature:appupdate): 功能页与双壳接线 + 工具目录登记（N-AUPD-001）\n- feat(feature:appupdate): 纯 JVM 内核与传输层 + 模块登记（N-AUPD-001）\n- feat(feature:appupdate): 侧载应用更新跟踪器（N-AUPD-001：GitHub Releases 源 + 签名指纹校验 + 安装闭环）",
   "download": {
-    "url": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/download/v0.12.123/abyss-tools-v0.12.123.apk",
-    "sizeBytes": 24388716,
-    "sha256": "e290312510ccd143d39a7f23ff43a7f36ae014912680d140a511d771f60ef1ca"
+    "url": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/download/v0.12.124/abyss-tools-v0.12.124.apk",
+    "sizeBytes": 24487016,
+    "sha256": "e721d3b440bb6b3568502fca32de05eabecbf194cd217289ec030ac8f98e8d3c"
   },
-  "patch": null,
+  "patch": {
+    "fromTag": "v0.12.123",
+    "toTag": "v0.12.124",
+    "url": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/download/v0.12.124/abyss-v0.12.123-to-v0.12.124.vcdiff",
+    "sizeBytes": 8728426,
+    "sha256": "3900e19304e94e12f04f0cca3cc6f9258ac9bfad6f0cdde4af8d52bb6b82e32d",
+    "baseSha256": "e290312510ccd143d39a7f23ff43a7f36ae014912680d140a511d771f60ef1ca",
+    "targetSha256": "e721d3b440bb6b3568502fca32de05eabecbf194cd217289ec030ac8f98e8d3c",
+    "compression": "xdelta3-lzma"
+  },
   "delivery": {
-    "patch": false,
+    "patch": true,
     "full": true,
-    "patchFromTag": null
+    "patchFromTag": "v0.12.123"
   },
-  "commitSha": "e090ad98b39cad7c29c0b4227a4911615e7571c5"
+  "commitSha": "aff68035dd326da4b12fa53a3a6d0e4a5f565cc5"
 }
