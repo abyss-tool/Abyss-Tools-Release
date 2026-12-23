@@ -1,30 +1,30 @@
 {
   "schema": "abyss-version-v1",
-  "versionName": "0.12.127",
-  "versionCode": 296,
-  "tag": "v0.12.127",
-  "publishedAt": "2026-12-23T21:46:14Z",
+  "versionName": "0.12.128",
+  "versionCode": 297,
+  "tag": "v0.12.128",
+  "publishedAt": "2026-12-23T21:58:48Z",
   "channel": "stable",
-  "notes": "- docs(spec): N-CLP-001 剪贴板历史规格说明书 + 索引登记 + 地标（384 份）\n- feat(feature:clipboard): 剪贴板历史页与双壳接线 + 工具目录登记（N-CLP-001）\n- feat(feature:clipboard): 纯 JVM 历史内核与后台通道网关 + 单测（N-CLP-001）\n- feat(feature:clipboard): 剪贴板历史（N-CLP-001：前台零权限记录 / Shizuku 用户服务后台记录 / 置顶与过滤）",
+  "notes": "- docs(spec): 规格总数说明去重（N-DBL-001 / N-CLN-001 / N-TAPI-001 / N-ANG-001 / N-IMG-001 重复条目）\n- docs(spec): 规格总数说明去重（索引说明段在合并冲突中被重复拼接）\n- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）",
   "download": {
-    "url": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/download/v0.12.127/abyss-tools-v0.12.127.apk",
+    "url": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/download/v0.12.128/abyss-tools-v0.12.128.apk",
     "sizeBytes": 25905394,
-    "sha256": "7463ef06991a4cc1d55e88ba9946eddb72ddf8563a10b88277a6524314c9c0e7"
+    "sha256": "5b241a9c7ee93a3c8185501cbe404e3fdb04030ad2961c0a9ebf2702bb7746ef"
   },
   "patch": {
-    "fromTag": "v0.12.126",
-    "toTag": "v0.12.127",
-    "url": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/download/v0.12.127/abyss-v0.12.126-to-v0.12.127.vcdiff",
-    "sizeBytes": 9062000,
-    "sha256": "9617f0d94ad1bba48c3168dadb3a497a34ccd195b80ba6687c8d903d87ebe5aa",
-    "baseSha256": "73d233da155b3074dfde90318f0aac7555d4d8f3bcb4510c9bd7ca7279806a4c",
-    "targetSha256": "7463ef06991a4cc1d55e88ba9946eddb72ddf8563a10b88277a6524314c9c0e7",
+    "fromTag": "v0.12.127",
+    "toTag": "v0.12.128",
+    "url": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/download/v0.12.128/abyss-v0.12.127-to-v0.12.128.vcdiff",
+    "sizeBytes": 8824304,
+    "sha256": "1272a34c55c633e8188a79e5983a3f3e9801f252bb0b7e974fc8b055c2b107d3",
+    "baseSha256": "7463ef06991a4cc1d55e88ba9946eddb72ddf8563a10b88277a6524314c9c0e7",
+    "targetSha256": "5b241a9c7ee93a3c8185501cbe404e3fdb04030ad2961c0a9ebf2702bb7746ef",
     "compression": "xdelta3-lzma"
   },
   "delivery": {
     "patch": true,
     "full": true,
-    "patchFromTag": "v0.12.126"
+    "patchFromTag": "v0.12.127"
   },
-  "commitSha": "b9d879c052068b40a54391f28867bbbec6b3db54"
+  "commitSha": "a99f84128343baa07a8b1ae9ea283848dbc75b5e"
 }
