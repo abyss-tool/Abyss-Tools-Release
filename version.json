@@ -1,30 +1,21 @@
 {
   "schema": "abyss-version-v1",
-  "versionName": "0.12.122",
-  "versionCode": 291,
-  "tag": "v0.12.122",
-  "publishedAt": "2026-12-23T20:22:33Z",
+  "versionName": "0.12.123",
+  "versionCode": 292,
+  "tag": "v0.12.123",
+  "publishedAt": "2026-12-23T20:39:29Z",
   "channel": "stable",
-  "notes": "- docs(spec): N-ANG-001 anur 触发器预设库规格说明书 + 索引登记 + 地标（379 份）\n- feat(core:anur): 触发器预设库 + 接线台速查区（N-ANG-001）\n- feat(core:anur): anur 触发器预设库 + 接线台速查区（N-ANG-001：19 条系统广播预设）",
+  "notes": "- docs(spec): N-IMG-001 图像实验室规格说明书 + 索引登记 + 地标（376 份）\n- feat(feature:imagelab): 功能页与双壳接线 + 工具目录登记（N-IMG-001）\n- feat(feature:imagelab): 纯 JVM 编排与 EXIF 内核 + 模块登记（N-IMG-001）\n- feat(feature:imagelab): 图像实验室（N-IMG-001：缩放 / 格式 / 裁剪 / EXIF / 导出分享）",
   "download": {
-    "url": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/download/v0.12.122/abyss-tools-v0.12.122.apk",
-    "sizeBytes": 24306702,
-    "sha256": "4721fbf001c68b3d9878de723d5c24e95eb2e3d13d6eead41e94f89683bbb93d"
+    "url": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/download/v0.12.123/abyss-tools-v0.12.123.apk",
+    "sizeBytes": 24388716,
+    "sha256": "e290312510ccd143d39a7f23ff43a7f36ae014912680d140a511d771f60ef1ca"
   },
-  "patch": {
-    "fromTag": "v0.12.121",
-    "toTag": "v0.12.122",
-    "url": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/download/v0.12.122/abyss-v0.12.121-to-v0.12.122.vcdiff",
-    "sizeBytes": 8943436,
-    "sha256": "71eab9daf5080bd15f069f3d7824b81be056dd480d23cc968b6e30ff86cb22a9",
-    "baseSha256": "4d0fa4fb65a9be68c43cb6129f0ddd6b586046e9b46637441f8864eee500df46",
-    "targetSha256": "4721fbf001c68b3d9878de723d5c24e95eb2e3d13d6eead41e94f89683bbb93d",
-    "compression": "xdelta3-lzma"
-  },
+  "patch": null,
   "delivery": {
-    "patch": true,
+    "patch": false,
     "full": true,
-    "patchFromTag": "v0.12.121"
+    "patchFromTag": null
   },
-  "commitSha": "d55b7d4534c4989d5b75fc3824d01c3ba7fdd8e1"
+  "commitSha": "e090ad98b39cad7c29c0b4227a4911615e7571c5"
 }
