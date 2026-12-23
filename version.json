@@ -1,30 +1,21 @@
 {
   "schema": "abyss-version-v1",
-  "versionName": "0.12.117",
-  "versionCode": 286,
-  "tag": "v0.12.117",
-  "publishedAt": "2026-12-23T15:58:51Z",
+  "versionName": "0.12.118",
+  "versionCode": 287,
+  "tag": "v0.12.118",
+  "publishedAt": "2026-12-23T19:02:53Z",
   "channel": "stable",
-  "notes": "- fix(core:designsystem): N-UI-014 编译修正（EdgeMembraneAlpha 随宿主函数升 public · drawscope translate 扩展导入）\n- feat(app): N-UI-014 守恒单点接线（背景统计滞回注入）与设置页玻璃卡提示态\n- feat(core:designsystem): N-UI-014 F3/F4/F5 观感修复接线（膜阶差平滑带 + 共享 chrome/透镜边 + 整栏双层投影）\n- feat(core:designsystem): N-UI-014 F1/F2 守恒纯函数层（可读性自动层下限 + 玻璃感状态机）与 AC-01~03 单测\n- docs(spec): N-UI-014 液态玻璃观感修复登记与契约同步（373→374 / 111→112；ARC-005 §4 chrome 兑现注记；QA-003 追加 T-17~T-20）\n- chore(readme): 刷新仓库指标卡 [skip ci]\n- feat(core:designsystem): N-UI-014 液态玻璃观感修复（视频基准对齐）",
+  "notes": "- docs(spec): N-LOG-001 Logcat 查看器规格说明书 + 索引登记 + 地标（375 份）\n- feat(feature:logcat): 功能页与双壳接线 + 工具目录登记（N-LOG-001）\n- feat(feature:logcat): 纯 JVM 解析与查询内核 + 模块登记（N-LOG-001）\n- feat(feature:logcat): Logcat 查看器（N-LOG-001：dump 窗口 + 级别过滤 + 自动跟随 + 导出分享）",
   "download": {
-    "url": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/download/v0.12.117/abyss-tools-v0.12.117.apk",
-    "sizeBytes": 24191986,
-    "sha256": "31f565e9f2df8d081c49f6e9d86a8ffe67624ca2bf444a221d404f0c7916af4c"
+    "url": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/download/v0.12.118/abyss-tools-v0.12.118.apk",
+    "sizeBytes": 24224782,
+    "sha256": "0c287f56582b5c86c445f19f60e212dfdd68612e4a47fa49f05d29a49e4c1405"
   },
-  "patch": {
-    "fromTag": "v0.12.116",
-    "toTag": "v0.12.117",
-    "url": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/download/v0.12.117/abyss-v0.12.116-to-v0.12.117.vcdiff",
-    "sizeBytes": 8959990,
-    "sha256": "795eb80d2d776b70abf19d93400d604f2947f4c5df085bc77e5ad0c8cd2eb4f6",
-    "baseSha256": "374921f24c2c6ead53993e03a8ca88e43f967334410fdf1a191bf66cb76e4f18",
-    "targetSha256": "31f565e9f2df8d081c49f6e9d86a8ffe67624ca2bf444a221d404f0c7916af4c",
-    "compression": "xdelta3-lzma"
-  },
+  "patch": null,
   "delivery": {
-    "patch": true,
+    "patch": false,
     "full": true,
-    "patchFromTag": "v0.12.116"
+    "patchFromTag": null
   },
-  "commitSha": "5248b95e3aefe357689e598cf1c6445cbed1774e"
+  "commitSha": "2ad4b49158243ad19e1e099704e4c4a3fd10db99"
 }
