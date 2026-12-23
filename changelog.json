@@ -1,22 +1,36 @@
 {
   "schema": "abyss-changelog-v1",
-  "generatedAt": "2026-12-23T19:02:53Z",
+  "generatedAt": "2026-12-23T19:27:42Z",
   "latest": {
-    "versionName": "0.12.118",
-    "versionCode": 287,
-    "tag": "v0.12.118",
+    "versionName": "0.12.119",
+    "versionCode": 288,
+    "tag": "v0.12.119",
     "date": "2026-12-23",
-    "title": "v0.12.118 —— docs(spec): N-LOG-001 Logcat 查看器规格说明书 + 索引登记 + 地标（375 份）",
+    "title": "v0.12.119 —— docs(spec): 战略级发现落地（N-NET-001 §9 VPN 槽位架构约束 + 低 targetSdk 安装口径）",
     "notes": [
-      "- docs(spec): N-LOG-001 Logcat 查看器规格说明书 + 索引登记 + 地标（375 份）",
-      "- feat(feature:logcat): 功能页与双壳接线 + 工具目录登记（N-LOG-001）",
-      "- feat(feature:logcat): 纯 JVM 解析与查询内核 + 模块登记（N-LOG-001）",
-      "- feat(feature:logcat): Logcat 查看器（N-LOG-001：dump 窗口 + 级别过滤 + 自动跟随 + 导出分享）"
+      "- docs(spec): 战略级发现落地（N-NET-001 §9 VPN 槽位架构约束 + 低 targetSdk 安装口径）",
+      "- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）",
+      "- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）"
     ],
-    "markdown": "- docs(spec): N-LOG-001 Logcat 查看器规格说明书 + 索引登记 + 地标（375 份）\n- feat(feature:logcat): 功能页与双壳接线 + 工具目录登记（N-LOG-001）\n- feat(feature:logcat): 纯 JVM 解析与查询内核 + 模块登记（N-LOG-001）\n- feat(feature:logcat): Logcat 查看器（N-LOG-001：dump 窗口 + 级别过滤 + 自动跟随 + 导出分享）",
-    "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.12.118"
+    "markdown": "- docs(spec): 战略级发现落地（N-NET-001 §9 VPN 槽位架构约束 + 低 targetSdk 安装口径）\n- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）\n- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）",
+    "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.12.119"
   },
   "history": [
+    {
+      "versionName": "0.12.118",
+      "versionCode": 287,
+      "tag": "v0.12.118",
+      "date": "2026-12-23",
+      "title": "v0.12.118 —— docs(spec): N-LOG-001 Logcat 查看器规格说明书 + 索引登记 + 地标（375 份）",
+      "notes": [
+        "- docs(spec): N-LOG-001 Logcat 查看器规格说明书 + 索引登记 + 地标（375 份）",
+        "- feat(feature:logcat): 功能页与双壳接线 + 工具目录登记（N-LOG-001）",
+        "- feat(feature:logcat): 纯 JVM 解析与查询内核 + 模块登记（N-LOG-001）",
+        "- feat(feature:logcat): Logcat 查看器（N-LOG-001：dump 窗口 + 级别过滤 + 自动跟随 + 导出分享）"
+      ],
+      "markdown": "- docs(spec): N-LOG-001 Logcat 查看器规格说明书 + 索引登记 + 地标（375 份）\n- feat(feature:logcat): 功能页与双壳接线 + 工具目录登记（N-LOG-001）\n- feat(feature:logcat): 纯 JVM 解析与查询内核 + 模块登记（N-LOG-001）\n- feat(feature:logcat): Logcat 查看器（N-LOG-001：dump 窗口 + 级别过滤 + 自动跟随 + 导出分享）",
+      "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.12.118"
+    },
     {
       "versionName": "0.12.117",
       "versionCode": 286,
@@ -292,20 +306,6 @@
       ],
       "markdown": "- feat(shizukukit): 历史面板加类型过滤 chips（#330）\n- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）\n- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）",
       "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.12.99"
-    },
-    {
-      "versionName": "0.12.98",
-      "versionCode": 267,
-      "tag": "v0.12.98",
-      "date": "2026-12-19",
-      "title": "v0.12.98 —— feat(dashboard): 星月夜视觉卡与权限指示灯条 (#328)",
-      "notes": [
-        "- feat(dashboard): 星月夜视觉卡与权限指示灯条 (#328)",
-        "- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）",
-        "- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）"
-      ],
-      "markdown": "- feat(dashboard): 星月夜视觉卡与权限指示灯条 (#328)\n- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）\n- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）",
-      "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.12.98"
     }
   ]
 }
