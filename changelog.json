@@ -1,21 +1,36 @@
 {
   "schema": "abyss-changelog-v1",
-  "generatedAt": "2026-12-23T20:22:33Z",
+  "generatedAt": "2026-12-23T20:39:29Z",
   "latest": {
-    "versionName": "0.12.122",
-    "versionCode": 291,
-    "tag": "v0.12.122",
+    "versionName": "0.12.123",
+    "versionCode": 292,
+    "tag": "v0.12.123",
     "date": "2026-12-23",
-    "title": "v0.12.122 —— docs(spec): N-ANG-001 anur 触发器预设库规格说明书 + 索引登记 + 地标（379 份）",
+    "title": "v0.12.123 —— docs(spec): N-IMG-001 图像实验室规格说明书 + 索引登记 + 地标（376 份）",
     "notes": [
-      "- docs(spec): N-ANG-001 anur 触发器预设库规格说明书 + 索引登记 + 地标（379 份）",
-      "- feat(core:anur): 触发器预设库 + 接线台速查区（N-ANG-001）",
-      "- feat(core:anur): anur 触发器预设库 + 接线台速查区（N-ANG-001：19 条系统广播预设）"
+      "- docs(spec): N-IMG-001 图像实验室规格说明书 + 索引登记 + 地标（376 份）",
+      "- feat(feature:imagelab): 功能页与双壳接线 + 工具目录登记（N-IMG-001）",
+      "- feat(feature:imagelab): 纯 JVM 编排与 EXIF 内核 + 模块登记（N-IMG-001）",
+      "- feat(feature:imagelab): 图像实验室（N-IMG-001：缩放 / 格式 / 裁剪 / EXIF / 导出分享）"
     ],
-    "markdown": "- docs(spec): N-ANG-001 anur 触发器预设库规格说明书 + 索引登记 + 地标（379 份）\n- feat(core:anur): 触发器预设库 + 接线台速查区（N-ANG-001）\n- feat(core:anur): anur 触发器预设库 + 接线台速查区（N-ANG-001：19 条系统广播预设）",
-    "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.12.122"
+    "markdown": "- docs(spec): N-IMG-001 图像实验室规格说明书 + 索引登记 + 地标（376 份）\n- feat(feature:imagelab): 功能页与双壳接线 + 工具目录登记（N-IMG-001）\n- feat(feature:imagelab): 纯 JVM 编排与 EXIF 内核 + 模块登记（N-IMG-001）\n- feat(feature:imagelab): 图像实验室（N-IMG-001：缩放 / 格式 / 裁剪 / EXIF / 导出分享）",
+    "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.12.123"
   },
   "history": [
+    {
+      "versionName": "0.12.122",
+      "versionCode": 291,
+      "tag": "v0.12.122",
+      "date": "2026-12-23",
+      "title": "v0.12.122 —— docs(spec): N-ANG-001 anur 触发器预设库规格说明书 + 索引登记 + 地标（379 份）",
+      "notes": [
+        "- docs(spec): N-ANG-001 anur 触发器预设库规格说明书 + 索引登记 + 地标（379 份）",
+        "- feat(core:anur): 触发器预设库 + 接线台速查区（N-ANG-001）",
+        "- feat(core:anur): anur 触发器预设库 + 接线台速查区（N-ANG-001：19 条系统广播预设）"
+      ],
+      "markdown": "- docs(spec): N-ANG-001 anur 触发器预设库规格说明书 + 索引登记 + 地标（379 份）\n- feat(core:anur): 触发器预设库 + 接线台速查区（N-ANG-001）\n- feat(core:anur): anur 触发器预设库 + 接线台速查区（N-ANG-001：19 条系统广播预设）",
+      "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.12.122"
+    },
     {
       "versionName": "0.12.121",
       "versionCode": 290,
@@ -293,20 +308,6 @@
       ],
       "markdown": "- feat(downloader): 蜂窝 / 省电分场景限速（N-DL-005）\n- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）\n- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）",
       "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.12.103"
-    },
-    {
-      "versionName": "0.12.102",
-      "versionCode": 271,
-      "tag": "v0.12.102",
-      "date": "2026-12-20",
-      "title": "v0.12.102 —— fix(anur): 绑定模板正则转义闭合花括号，修复 Android ICU 启动闪退 (#336)",
-      "notes": [
-        "- fix(anur): 绑定模板正则转义闭合花括号，修复 Android ICU 启动闪退 (#336)",
-        "- chore(readme): 刷新贡献热力蛇 [skip ci]",
-        "- chore(readme): 刷新仓库指标卡 [skip ci]"
-      ],
-      "markdown": "- fix(anur): 绑定模板正则转义闭合花括号，修复 Android ICU 启动闪退 (#336)\n- chore(readme): 刷新贡献热力蛇 [skip ci]\n- chore(readme): 刷新仓库指标卡 [skip ci]",
-      "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.12.102"
     }
   ]
 }
