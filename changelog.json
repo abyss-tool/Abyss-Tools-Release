@@ -1,21 +1,35 @@
 {
   "schema": "abyss-changelog-v1",
-  "generatedAt": "2026-12-24T01:12:45Z",
+  "generatedAt": "2026-12-24T05:22:19Z",
   "latest": {
-    "versionName": "0.12.130",
-    "versionCode": 299,
-    "tag": "v0.12.130",
+    "versionName": "0.12.131",
+    "versionCode": 300,
+    "tag": "v0.12.131",
     "date": "2026-12-24",
-    "title": "v0.12.130 —— build(tools): 本地门禁第 28 步 · 状态栏重叠裁决门禁（statusbar_overlap_gate）",
+    "title": "v0.12.131 —— feat(designsystem): 赛博主题§30高对比霓虹重构（高对比/硬朗几何/霓虹实色/CRT扫描线）(#369)",
     "notes": [
-      "- build(tools): 本地门禁第 28 步 · 状态栏重叠裁决门禁（statusbar_overlap_gate）",
+      "- feat(designsystem): 赛博主题§30高对比霓虹重构（高对比/硬朗几何/霓虹实色/CRT扫描线）(#369)",
       "- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）",
       "- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）"
     ],
-    "markdown": "- build(tools): 本地门禁第 28 步 · 状态栏重叠裁决门禁（statusbar_overlap_gate）\n- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）\n- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）",
-    "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.12.130"
+    "markdown": "- feat(designsystem): 赛博主题§30高对比霓虹重构（高对比/硬朗几何/霓虹实色/CRT扫描线）(#369)\n- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）\n- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）",
+    "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.12.131"
   },
   "history": [
+    {
+      "versionName": "0.12.130",
+      "versionCode": 299,
+      "tag": "v0.12.130",
+      "date": "2026-12-24",
+      "title": "v0.12.130 —— build(tools): 本地门禁第 28 步 · 状态栏重叠裁决门禁（statusbar_overlap_gate）",
+      "notes": [
+        "- build(tools): 本地门禁第 28 步 · 状态栏重叠裁决门禁（statusbar_overlap_gate）",
+        "- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）",
+        "- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）"
+      ],
+      "markdown": "- build(tools): 本地门禁第 28 步 · 状态栏重叠裁决门禁（statusbar_overlap_gate）\n- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）\n- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）",
+      "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.12.130"
+    },
     {
       "versionName": "0.12.129",
       "versionCode": 298,
@@ -295,20 +309,6 @@
       ],
       "markdown": "- fix(update): 热补丁体积门禁按实测重标定 0.25 → 0.5，修复 v0.12.93 起差分连续被拒发\n- fix(update): 热补丁体积门禁按实测重标定 0.25 → 0.5，修复 v0.12.93 起差分连续被拒发 (#349)\n- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）",
       "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.12.111"
-    },
-    {
-      "versionName": "0.12.110",
-      "versionCode": 279,
-      "tag": "v0.12.110",
-      "date": "2026-12-21",
-      "title": "v0.12.110 —— docs(spec): N-UI-013 液态玻璃 v3 液态透镜拉伸吸附重构规格登记",
-      "notes": [
-        "- docs(spec): N-UI-013 液态玻璃 v3 液态透镜拉伸吸附重构规格登记",
-        "- feat(core:designsystem): 液态玻璃 v3 · 液态透镜拉伸吸附重构（N-UI-013）",
-        "- feat(core:designsystem): 液态玻璃 v3 液态透镜拉伸吸附重构（N-UI-013）"
-      ],
-      "markdown": "- docs(spec): N-UI-013 液态玻璃 v3 液态透镜拉伸吸附重构规格登记\n- feat(core:designsystem): 液态玻璃 v3 · 液态透镜拉伸吸附重构（N-UI-013）\n- feat(core:designsystem): 液态玻璃 v3 液态透镜拉伸吸附重构（N-UI-013）",
-      "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.12.110"
     }
   ]
 }
