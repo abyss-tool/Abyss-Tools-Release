@@ -1,21 +1,35 @@
 {
   "schema": "abyss-changelog-v1",
-  "generatedAt": "2026-12-24T11:14:05Z",
+  "generatedAt": "2026-12-24T15:40:27Z",
   "latest": {
-    "versionName": "0.12.135",
-    "versionCode": 304,
-    "tag": "v0.12.135",
+    "versionName": "0.12.136",
+    "versionCode": 305,
+    "tag": "v0.12.136",
     "date": "2026-12-24",
-    "title": "v0.12.135 —— docs(spec): N-DO-002 规格登记与索引联动（#301 根治批次）",
+    "title": "v0.12.136 —— fix(ui): 连续画布壳键强转崩溃根治（N-UI-016 v3 · issue #374）",
     "notes": [
-      "- docs(spec): N-DO-002 规格登记与索引联动（#301 根治批次）",
-      "- test(syspower): 停用读回契约单测 +9 例（N-DO-002）",
-      "- fix(syspower): 设备管理员停用读回断言与所有者分流（N-DO-002 · issue #301）"
+      "- fix(ui): 连续画布壳键强转崩溃根治（N-UI-016 v3 · issue #374）",
+      "- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）",
+      "- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）"
     ],
-    "markdown": "- docs(spec): N-DO-002 规格登记与索引联动（#301 根治批次）\n- test(syspower): 停用读回契约单测 +9 例（N-DO-002）\n- fix(syspower): 设备管理员停用读回断言与所有者分流（N-DO-002 · issue #301）",
-    "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.12.135"
+    "markdown": "- fix(ui): 连续画布壳键强转崩溃根治（N-UI-016 v3 · issue #374）\n- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）\n- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）",
+    "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.12.136"
   },
   "history": [
+    {
+      "versionName": "0.12.135",
+      "versionCode": 304,
+      "tag": "v0.12.135",
+      "date": "2026-12-24",
+      "title": "v0.12.135 —— docs(spec): N-DO-002 规格登记与索引联动（#301 根治批次）",
+      "notes": [
+        "- docs(spec): N-DO-002 规格登记与索引联动（#301 根治批次）",
+        "- test(syspower): 停用读回契约单测 +9 例（N-DO-002）",
+        "- fix(syspower): 设备管理员停用读回断言与所有者分流（N-DO-002 · issue #301）"
+      ],
+      "markdown": "- docs(spec): N-DO-002 规格登记与索引联动（#301 根治批次）\n- test(syspower): 停用读回契约单测 +9 例（N-DO-002）\n- fix(syspower): 设备管理员停用读回断言与所有者分流（N-DO-002 · issue #301）",
+      "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.12.135"
+    },
     {
       "versionName": "0.12.134",
       "versionCode": 303,
@@ -295,20 +309,6 @@
       ],
       "markdown": "- docs(spec): N-UI-008 §29 海报贴近批次登记与地标追加\n- feat(core:designsystem): HUD §29 海报贴近批次（RAM 插槽排 / 面板霓虹辉光）\n- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）",
       "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.12.116"
-    },
-    {
-      "versionName": "0.12.115",
-      "versionCode": 284,
-      "tag": "v0.12.115",
-      "date": "2026-12-22",
-      "title": "v0.12.115 —— fix(core:designsystem): 液态玻璃透镜「太长」根治——可见滞后上限 1 槽收紧为半槽（N-UI-013 §2.1 修订）",
-      "notes": [
-        "- fix(core:designsystem): 液态玻璃透镜「太长」根治——可见滞后上限 1 槽收紧为半槽（N-UI-013 §2.1 修订）",
-        "- chore(readme): 刷新仓库指标卡 [skip ci]",
-        "- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）"
-      ],
-      "markdown": "- fix(core:designsystem): 液态玻璃透镜「太长」根治——可见滞后上限 1 槽收紧为半槽（N-UI-013 §2.1 修订）\n- chore(readme): 刷新仓库指标卡 [skip ci]\n- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）",
-      "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.12.115"
     }
   ]
 }
