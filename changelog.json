@@ -1,21 +1,38 @@
 {
   "schema": "abyss-changelog-v1",
-  "generatedAt": "2026-12-23T21:58:48Z",
+  "generatedAt": "2026-12-24T01:01:58Z",
   "latest": {
-    "versionName": "0.12.128",
-    "versionCode": 297,
-    "tag": "v0.12.128",
-    "date": "2026-12-23",
-    "title": "v0.12.128 —— docs(spec): 规格总数说明去重（N-DBL-001 / N-CLN-001 / N-TAPI-001 / N-ANG-001 / N-IMG-001 重复条目）",
+    "versionName": "0.12.129",
+    "versionCode": 298,
+    "tag": "v0.12.129",
+    "date": "2026-12-24",
+    "title": "v0.12.129 —— docs(spec): N-SBAR-002 状态栏重叠冲突消解与联动规格修订",
     "notes": [
-      "- docs(spec): 规格总数说明去重（N-DBL-001 / N-CLN-001 / N-TAPI-001 / N-ANG-001 / N-IMG-001 重复条目）",
-      "- docs(spec): 规格总数说明去重（索引说明段在合并冲突中被重复拼接）",
-      "- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）"
+      "- docs(spec): N-SBAR-002 状态栏重叠冲突消解与联动规格修订",
+      "- feat(feature:statusbar): 重叠裁决卡与占用区校准对话框（N-SBAR-002 M2）",
+      "- fix(feature:statusbar): 覆盖层几何避让、单活所有权与读回断言（N-SBAR-002 M1）",
+      "- feat(core:statusbar): 读回覆盖口径、迁移模式派生与带指纹校验（N-SBAR-002 M0 续）",
+      "- feat(core:statusbar): 状态栏重叠裁决内核与契约 v1.1.0（N-SBAR-002 M0）",
+      "- fix(statusbar): 状态栏覆盖层与原状态栏重叠冲突消解（N-SBAR-002）"
     ],
-    "markdown": "- docs(spec): 规格总数说明去重（N-DBL-001 / N-CLN-001 / N-TAPI-001 / N-ANG-001 / N-IMG-001 重复条目）\n- docs(spec): 规格总数说明去重（索引说明段在合并冲突中被重复拼接）\n- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）",
-    "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.12.128"
+    "markdown": "- docs(spec): N-SBAR-002 状态栏重叠冲突消解与联动规格修订\n- feat(feature:statusbar): 重叠裁决卡与占用区校准对话框（N-SBAR-002 M2）\n- fix(feature:statusbar): 覆盖层几何避让、单活所有权与读回断言（N-SBAR-002 M1）\n- feat(core:statusbar): 读回覆盖口径、迁移模式派生与带指纹校验（N-SBAR-002 M0 续）\n- feat(core:statusbar): 状态栏重叠裁决内核与契约 v1.1.0（N-SBAR-002 M0）\n- fix(statusbar): 状态栏覆盖层与原状态栏重叠冲突消解（N-SBAR-002）",
+    "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.12.129"
   },
   "history": [
+    {
+      "versionName": "0.12.128",
+      "versionCode": 297,
+      "tag": "v0.12.128",
+      "date": "2026-12-23",
+      "title": "v0.12.128 —— docs(spec): 规格总数说明去重（N-DBL-001 / N-CLN-001 / N-TAPI-001 / N-ANG-001 / N-IMG-001 重复条目）",
+      "notes": [
+        "- docs(spec): 规格总数说明去重（N-DBL-001 / N-CLN-001 / N-TAPI-001 / N-ANG-001 / N-IMG-001 重复条目）",
+        "- docs(spec): 规格总数说明去重（索引说明段在合并冲突中被重复拼接）",
+        "- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）"
+      ],
+      "markdown": "- docs(spec): 规格总数说明去重（N-DBL-001 / N-CLN-001 / N-TAPI-001 / N-ANG-001 / N-IMG-001 重复条目）\n- docs(spec): 规格总数说明去重（索引说明段在合并冲突中被重复拼接）\n- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）",
+      "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.12.128"
+    },
     {
       "versionName": "0.12.127",
       "versionCode": 296,
@@ -292,23 +309,6 @@
       ],
       "markdown": "- fix(install): 主壳按插件发布指纹集合校验插件签名（修复已发布插件被拒连接） (#347)\n- fix(install): 主壳按插件发布指纹集合校验插件签名（修复已发布插件被拒连接）\n- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）",
       "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.12.109"
-    },
-    {
-      "versionName": "0.12.108",
-      "versionCode": 277,
-      "tag": "v0.12.108",
-      "date": "2026-12-21",
-      "title": "v0.12.108 —— feat(core:plugin): Abyss Substratum M0 · 扩展点注册表与能力协商（HOST_API v3） (#346)",
-      "notes": [
-        "- feat(core:plugin): Abyss Substratum M0 · 扩展点注册表与能力协商（HOST_API v3） (#346)",
-        "- test(core:plugin): 修正三条新用例的预期（CI 单测红灯）",
-        "- fix(feature:plugins): 扩展点分区的 remember 移入 item 作用域（LazyColumn 内容lambda 非 @Composable）",
-        "- fix(core:plugin): 协商诊断码可空性收口（CI 编译红灯）并归位网关注释",
-        "- feat(core:plugin): Abyss Substratum M0 · 扩展点注册表与能力协商（HOST_API v3）",
-        "- chore(readme): 刷新仓库指标卡 [skip ci]"
-      ],
-      "markdown": "- feat(core:plugin): Abyss Substratum M0 · 扩展点注册表与能力协商（HOST_API v3） (#346)\n- test(core:plugin): 修正三条新用例的预期（CI 单测红灯）\n- fix(feature:plugins): 扩展点分区的 remember 移入 item 作用域（LazyColumn 内容lambda 非 @Composable）\n- fix(core:plugin): 协商诊断码可空性收口（CI 编译红灯）并归位网关注释\n- feat(core:plugin): Abyss Substratum M0 · 扩展点注册表与能力协商（HOST_API v3）\n- chore(readme): 刷新仓库指标卡 [skip ci]",
-      "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.12.108"
     }
   ]
 }
