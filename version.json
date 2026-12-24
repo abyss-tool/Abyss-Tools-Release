@@ -1,30 +1,30 @@
 {
   "schema": "abyss-version-v1",
-  "versionName": "0.12.128",
-  "versionCode": 297,
-  "tag": "v0.12.128",
-  "publishedAt": "2026-12-23T21:58:48Z",
+  "versionName": "0.12.129",
+  "versionCode": 298,
+  "tag": "v0.12.129",
+  "publishedAt": "2026-12-24T01:01:58Z",
   "channel": "stable",
-  "notes": "- docs(spec): 规格总数说明去重（N-DBL-001 / N-CLN-001 / N-TAPI-001 / N-ANG-001 / N-IMG-001 重复条目）\n- docs(spec): 规格总数说明去重（索引说明段在合并冲突中被重复拼接）\n- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）",
+  "notes": "- docs(spec): N-SBAR-002 状态栏重叠冲突消解与联动规格修订\n- feat(feature:statusbar): 重叠裁决卡与占用区校准对话框（N-SBAR-002 M2）\n- fix(feature:statusbar): 覆盖层几何避让、单活所有权与读回断言（N-SBAR-002 M1）\n- feat(core:statusbar): 读回覆盖口径、迁移模式派生与带指纹校验（N-SBAR-002 M0 续）\n- feat(core:statusbar): 状态栏重叠裁决内核与契约 v1.1.0（N-SBAR-002 M0）\n- fix(statusbar): 状态栏覆盖层与原状态栏重叠冲突消解（N-SBAR-002）",
   "download": {
-    "url": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/download/v0.12.128/abyss-tools-v0.12.128.apk",
-    "sizeBytes": 25905394,
-    "sha256": "5b241a9c7ee93a3c8185501cbe404e3fdb04030ad2961c0a9ebf2702bb7746ef"
+    "url": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/download/v0.12.129/abyss-tools-v0.12.129.apk",
+    "sizeBytes": 26003698,
+    "sha256": "5ea3db9cbf185625179ef7d766a22464fa50f823c5d5be141197f508d793948d"
   },
   "patch": {
-    "fromTag": "v0.12.127",
-    "toTag": "v0.12.128",
-    "url": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/download/v0.12.128/abyss-v0.12.127-to-v0.12.128.vcdiff",
-    "sizeBytes": 8824304,
-    "sha256": "1272a34c55c633e8188a79e5983a3f3e9801f252bb0b7e974fc8b055c2b107d3",
-    "baseSha256": "7463ef06991a4cc1d55e88ba9946eddb72ddf8563a10b88277a6524314c9c0e7",
-    "targetSha256": "5b241a9c7ee93a3c8185501cbe404e3fdb04030ad2961c0a9ebf2702bb7746ef",
+    "fromTag": "v0.12.128",
+    "toTag": "v0.12.129",
+    "url": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/download/v0.12.129/abyss-v0.12.128-to-v0.12.129.vcdiff",
+    "sizeBytes": 10673836,
+    "sha256": "b9319736668f2c80075a232bb6a002ca037a695b542ef15cb157c96a75803344",
+    "baseSha256": "5b241a9c7ee93a3c8185501cbe404e3fdb04030ad2961c0a9ebf2702bb7746ef",
+    "targetSha256": "5ea3db9cbf185625179ef7d766a22464fa50f823c5d5be141197f508d793948d",
     "compression": "xdelta3-lzma"
   },
   "delivery": {
     "patch": true,
     "full": true,
-    "patchFromTag": "v0.12.127"
+    "patchFromTag": "v0.12.128"
   },
-  "commitSha": "a99f84128343baa07a8b1ae9ea283848dbc75b5e"
+  "commitSha": "14cdc1beb67b4a27a479452d87c1b5eafe54cdd9"
 }
