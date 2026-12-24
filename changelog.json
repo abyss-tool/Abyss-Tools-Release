@@ -1,21 +1,35 @@
 {
   "schema": "abyss-changelog-v1",
-  "generatedAt": "2026-12-24T05:22:19Z",
+  "generatedAt": "2026-12-24T07:28:59Z",
   "latest": {
-    "versionName": "0.12.131",
-    "versionCode": 300,
-    "tag": "v0.12.131",
+    "versionName": "0.12.132",
+    "versionCode": 301,
+    "tag": "v0.12.132",
     "date": "2026-12-24",
-    "title": "v0.12.131 —— feat(designsystem): 赛博主题§30高对比霓虹重构（高对比/硬朗几何/霓虹实色/CRT扫描线）(#369)",
+    "title": "v0.12.132 —— feat(ui): 底栏拖动换页无缝过渡（N-UI-015）",
     "notes": [
-      "- feat(designsystem): 赛博主题§30高对比霓虹重构（高对比/硬朗几何/霓虹实色/CRT扫描线）(#369)",
+      "- feat(ui): 底栏拖动换页无缝过渡（N-UI-015）",
       "- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）",
       "- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）"
     ],
-    "markdown": "- feat(designsystem): 赛博主题§30高对比霓虹重构（高对比/硬朗几何/霓虹实色/CRT扫描线）(#369)\n- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）\n- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）",
-    "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.12.131"
+    "markdown": "- feat(ui): 底栏拖动换页无缝过渡（N-UI-015）\n- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）\n- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）",
+    "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.12.132"
   },
   "history": [
+    {
+      "versionName": "0.12.131",
+      "versionCode": 300,
+      "tag": "v0.12.131",
+      "date": "2026-12-24",
+      "title": "v0.12.131 —— feat(designsystem): 赛博主题§30高对比霓虹重构（高对比/硬朗几何/霓虹实色/CRT扫描线）(#369)",
+      "notes": [
+        "- feat(designsystem): 赛博主题§30高对比霓虹重构（高对比/硬朗几何/霓虹实色/CRT扫描线）(#369)",
+        "- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）",
+        "- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）"
+      ],
+      "markdown": "- feat(designsystem): 赛博主题§30高对比霓虹重构（高对比/硬朗几何/霓虹实色/CRT扫描线）(#369)\n- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）\n- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）",
+      "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.12.131"
+    },
     {
       "versionName": "0.12.130",
       "versionCode": 299,
@@ -295,20 +309,6 @@
       ],
       "markdown": "- fix(core:update): AUTO 档补丁链成本守卫 —— 链合计字节不低于整包时改走整包\n- fix(core:update): AUTO 档补丁链成本守卫 —— 链合计字节不低于整包时改走整包 (#350)\n- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）",
       "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.12.112"
-    },
-    {
-      "versionName": "0.12.111",
-      "versionCode": 280,
-      "tag": "v0.12.111",
-      "date": "2026-12-21",
-      "title": "v0.12.111 —— fix(update): 热补丁体积门禁按实测重标定 0.25 → 0.5，修复 v0.12.93 起差分连续被拒发",
-      "notes": [
-        "- fix(update): 热补丁体积门禁按实测重标定 0.25 → 0.5，修复 v0.12.93 起差分连续被拒发",
-        "- fix(update): 热补丁体积门禁按实测重标定 0.25 → 0.5，修复 v0.12.93 起差分连续被拒发 (#349)",
-        "- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）"
-      ],
-      "markdown": "- fix(update): 热补丁体积门禁按实测重标定 0.25 → 0.5，修复 v0.12.93 起差分连续被拒发\n- fix(update): 热补丁体积门禁按实测重标定 0.25 → 0.5，修复 v0.12.93 起差分连续被拒发 (#349)\n- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）",
-      "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.12.111"
     }
   ]
 }
