@@ -1,21 +1,35 @@
 {
   "schema": "abyss-changelog-v1",
-  "generatedAt": "2026-12-24T10:26:26Z",
+  "generatedAt": "2026-12-24T11:14:05Z",
   "latest": {
-    "versionName": "0.12.134",
-    "versionCode": 303,
-    "tag": "v0.12.134",
+    "versionName": "0.12.135",
+    "versionCode": 304,
+    "tag": "v0.12.135",
     "date": "2026-12-24",
-    "title": "v0.12.134 —— fix(ui): 底栏拖动手势锁死三层根治（N-UI-016 v2）",
+    "title": "v0.12.135 —— docs(spec): N-DO-002 规格登记与索引联动（#301 根治批次）",
     "notes": [
-      "- fix(ui): 底栏拖动手势锁死三层根治（N-UI-016 v2）",
-      "- chore(readme): 刷新仓库指标卡 [skip ci]",
-      "- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）"
+      "- docs(spec): N-DO-002 规格登记与索引联动（#301 根治批次）",
+      "- test(syspower): 停用读回契约单测 +9 例（N-DO-002）",
+      "- fix(syspower): 设备管理员停用读回断言与所有者分流（N-DO-002 · issue #301）"
     ],
-    "markdown": "- fix(ui): 底栏拖动手势锁死三层根治（N-UI-016 v2）\n- chore(readme): 刷新仓库指标卡 [skip ci]\n- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）",
-    "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.12.134"
+    "markdown": "- docs(spec): N-DO-002 规格登记与索引联动（#301 根治批次）\n- test(syspower): 停用读回契约单测 +9 例（N-DO-002）\n- fix(syspower): 设备管理员停用读回断言与所有者分流（N-DO-002 · issue #301）",
+    "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.12.135"
   },
   "history": [
+    {
+      "versionName": "0.12.134",
+      "versionCode": 303,
+      "tag": "v0.12.134",
+      "date": "2026-12-24",
+      "title": "v0.12.134 —— fix(ui): 底栏拖动手势锁死三层根治（N-UI-016 v2）",
+      "notes": [
+        "- fix(ui): 底栏拖动手势锁死三层根治（N-UI-016 v2）",
+        "- chore(readme): 刷新仓库指标卡 [skip ci]",
+        "- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）"
+      ],
+      "markdown": "- fix(ui): 底栏拖动手势锁死三层根治（N-UI-016 v2）\n- chore(readme): 刷新仓库指标卡 [skip ci]\n- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）",
+      "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.12.134"
+    },
     {
       "versionName": "0.12.133",
       "versionCode": 302,
@@ -295,20 +309,6 @@
       ],
       "markdown": "- fix(core:designsystem): 液态玻璃透镜「太长」根治——可见滞后上限 1 槽收紧为半槽（N-UI-013 §2.1 修订）\n- chore(readme): 刷新仓库指标卡 [skip ci]\n- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）",
       "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.12.115"
-    },
-    {
-      "versionName": "0.12.114",
-      "versionCode": 283,
-      "tag": "v0.12.114",
-      "date": "2026-12-22",
-      "title": "v0.12.114 —— feat(core:designsystem): 赛博朋克2077 HUD 等宽字族字重梯补全——四字重全档真实字形（N-UI-009 §4.3 修订第二批）",
-      "notes": [
-        "- feat(core:designsystem): 赛博朋克2077 HUD 等宽字族字重梯补全——四字重全档真实字形（N-UI-009 §4.3 修订第二批）",
-        "- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）",
-        "- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）"
-      ],
-      "markdown": "- feat(core:designsystem): 赛博朋克2077 HUD 等宽字族字重梯补全——四字重全档真实字形（N-UI-009 §4.3 修订第二批）\n- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）\n- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）",
-      "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.12.114"
     }
   ]
 }
