@@ -1,25 +1,39 @@
 {
   "schema": "abyss-changelog-v1",
-  "generatedAt": "2026-12-25T11:50:59Z",
+  "generatedAt": "2026-12-25T12:11:29Z",
   "latest": {
-    "versionName": "0.12.141",
-    "versionCode": 310,
-    "tag": "v0.12.141",
+    "versionName": "0.12.142",
+    "versionCode": 311,
+    "tag": "v0.12.142",
     "date": "2026-12-25",
-    "title": "v0.12.141 —— chore(readme): 刷新仓库指标卡 [skip ci]",
+    "title": "v0.12.142 —— feat(disguise): 伪装策略 UI 接线与多路命令编排（N-DSG-002/003） (#337)",
     "notes": [
-      "- chore(readme): 刷新仓库指标卡 [skip ci]",
-      "- fix(feature:filemgr): 操作结果横幅上提根列 —— 三子页通知同屏可见（N-FM-001 自查修正）",
-      "- fix(feature:filemgr): 回收站目录载荷三处收口（N-FM-001 自查修正）",
-      "- docs(spec): 登记 M1「文件中枢」三规格（N-FM-001 / N-QENV-001 / N-RECV-001）并同步索引、README、自检方案与 QA-008 追溯，对标方案文档落仓",
-      "- feat(feature:dashboard): 存储用量卡 —— 共享卷 StatFs 读数 + 全域视图直达文件管理器（N-FM-001 M1 · §6.5）",
-      "- feat(feature:filemgr): 双通道文件管理器 —— 三通道值模型 / 双栏自适应 / ls·stat·df·find 多 ROM 解析器 / WriteGuard 红名单与 VerifiedAction 五类写动作 / 回收站与快速环境子功能（N-FM-001 · N-QENV-001 · N-RECV-001）",
-      "- feat: M1 文件中枢 —— 双通道文件管理器 + 快速环境 + 回收站 + 仪表盘存储卡（N-FM-001 · N-QENV-001 · N-RECV-001）"
+      "- feat(disguise): 伪装策略 UI 接线与多路命令编排（N-DSG-002/003） (#337)",
+      "- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）",
+      "- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）"
     ],
-    "markdown": "- chore(readme): 刷新仓库指标卡 [skip ci]\n- fix(feature:filemgr): 操作结果横幅上提根列 —— 三子页通知同屏可见（N-FM-001 自查修正）\n- fix(feature:filemgr): 回收站目录载荷三处收口（N-FM-001 自查修正）\n- docs(spec): 登记 M1「文件中枢」三规格（N-FM-001 / N-QENV-001 / N-RECV-001）并同步索引、README、自检方案与 QA-008 追溯，对标方案文档落仓\n- feat(feature:dashboard): 存储用量卡 —— 共享卷 StatFs 读数 + 全域视图直达文件管理器（N-FM-001 M1 · §6.5）\n- feat(feature:filemgr): 双通道文件管理器 —— 三通道值模型 / 双栏自适应 / ls·stat·df·find 多 ROM 解析器 / WriteGuard 红名单与 VerifiedAction 五类写动作 / 回收站与快速环境子功能（N-FM-001 · N-QENV-001 · N-RECV-001）\n- feat: M1 文件中枢 —— 双通道文件管理器 + 快速环境 + 回收站 + 仪表盘存储卡（N-FM-001 · N-QENV-001 · N-RECV-001）",
-    "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.12.141"
+    "markdown": "- feat(disguise): 伪装策略 UI 接线与多路命令编排（N-DSG-002/003） (#337)\n- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）\n- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）",
+    "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.12.142"
   },
   "history": [
+    {
+      "versionName": "0.12.141",
+      "versionCode": 310,
+      "tag": "v0.12.141",
+      "date": "2026-12-25",
+      "title": "v0.12.141 —— chore(readme): 刷新仓库指标卡 [skip ci]",
+      "notes": [
+        "- chore(readme): 刷新仓库指标卡 [skip ci]",
+        "- fix(feature:filemgr): 操作结果横幅上提根列 —— 三子页通知同屏可见（N-FM-001 自查修正）",
+        "- fix(feature:filemgr): 回收站目录载荷三处收口（N-FM-001 自查修正）",
+        "- docs(spec): 登记 M1「文件中枢」三规格（N-FM-001 / N-QENV-001 / N-RECV-001）并同步索引、README、自检方案与 QA-008 追溯，对标方案文档落仓",
+        "- feat(feature:dashboard): 存储用量卡 —— 共享卷 StatFs 读数 + 全域视图直达文件管理器（N-FM-001 M1 · §6.5）",
+        "- feat(feature:filemgr): 双通道文件管理器 —— 三通道值模型 / 双栏自适应 / ls·stat·df·find 多 ROM 解析器 / WriteGuard 红名单与 VerifiedAction 五类写动作 / 回收站与快速环境子功能（N-FM-001 · N-QENV-001 · N-RECV-001）",
+        "- feat: M1 文件中枢 —— 双通道文件管理器 + 快速环境 + 回收站 + 仪表盘存储卡（N-FM-001 · N-QENV-001 · N-RECV-001）"
+      ],
+      "markdown": "- chore(readme): 刷新仓库指标卡 [skip ci]\n- fix(feature:filemgr): 操作结果横幅上提根列 —— 三子页通知同屏可见（N-FM-001 自查修正）\n- fix(feature:filemgr): 回收站目录载荷三处收口（N-FM-001 自查修正）\n- docs(spec): 登记 M1「文件中枢」三规格（N-FM-001 / N-QENV-001 / N-RECV-001）并同步索引、README、自检方案与 QA-008 追溯，对标方案文档落仓\n- feat(feature:dashboard): 存储用量卡 —— 共享卷 StatFs 读数 + 全域视图直达文件管理器（N-FM-001 M1 · §6.5）\n- feat(feature:filemgr): 双通道文件管理器 —— 三通道值模型 / 双栏自适应 / ls·stat·df·find 多 ROM 解析器 / WriteGuard 红名单与 VerifiedAction 五类写动作 / 回收站与快速环境子功能（N-FM-001 · N-QENV-001 · N-RECV-001）\n- feat: M1 文件中枢 —— 双通道文件管理器 + 快速环境 + 回收站 + 仪表盘存储卡（N-FM-001 · N-QENV-001 · N-RECV-001）",
+      "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.12.141"
+    },
     {
       "versionName": "0.12.140",
       "versionCode": 309,
@@ -296,21 +310,6 @@
       ],
       "markdown": "- docs(spec): N-ANG-001 anur 触发器预设库规格说明书 + 索引登记 + 地标（379 份）\n- feat(core:anur): 触发器预设库 + 接线台速查区（N-ANG-001）\n- feat(core:anur): anur 触发器预设库 + 接线台速查区（N-ANG-001：19 条系统广播预设）",
       "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.12.122"
-    },
-    {
-      "versionName": "0.12.121",
-      "versionCode": 290,
-      "tag": "v0.12.121",
-      "date": "2026-12-23",
-      "title": "v0.12.121 —— docs(spec): N-TAPI-001 termux-api 兼容命令面规格说明书 + 索引登记 + 地标（378 份）",
-      "notes": [
-        "- docs(spec): N-TAPI-001 termux-api 兼容命令面规格说明书 + 索引登记 + 地标（378 份）",
-        "- feat(feature:terminal): 终端命令入口接线 termux-api 兼容层（N-TAPI-001）",
-        "- feat(feature:terminal): termux-api 兼容命令面内核与单测（N-TAPI-001）",
-        "- feat(terminal): termux-api 兼容命令面（N-TAPI-001：内置终端识别 8 个 termux-* 动词）"
-      ],
-      "markdown": "- docs(spec): N-TAPI-001 termux-api 兼容命令面规格说明书 + 索引登记 + 地标（378 份）\n- feat(feature:terminal): 终端命令入口接线 termux-api 兼容层（N-TAPI-001）\n- feat(feature:terminal): termux-api 兼容命令面内核与单测（N-TAPI-001）\n- feat(terminal): termux-api 兼容命令面（N-TAPI-001：内置终端识别 8 个 termux-* 动词）",
-      "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.12.121"
     }
   ]
 }
