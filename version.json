@@ -1,15 +1,15 @@
 {
   "schema": "abyss-version-v1",
-  "versionName": "0.12.145",
-  "versionCode": 314,
-  "tag": "v0.12.145",
-  "publishedAt": "2026-12-25T12:56:54Z",
+  "versionName": "0.12.146",
+  "versionCode": 315,
+  "tag": "v0.12.146",
+  "publishedAt": "2026-12-25T13:35:13Z",
   "channel": "stable",
-  "notes": "- feat: M2 数据透视 —— SQLite 查看器 + ELF 检查器 + 进程监视器 + SetEdit（N-SQLV-001 · N-ELF-001 · N-PMON-001 · N-SETE-001）\n- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）\n- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）",
+  "notes": "- docs(spec): 登记 M3「开发者工作台」四规格并同步索引、QA-008、README 与自检方案\n- feat(core:common): M3「开发者工作台」三工具登记与双壳接线（N-WPV-001 · N-HFS-001 · N-ENCR-001）\n- feat(feature:archivelab): 压缩包密码库与解压自动填充联动（N-PWV-001 · §6.4）\n- feat(feature:filecrypt): 文件加密与解密 —— abyssenc-v1 容器与探针快拒（N-ENCR-001）\n- feat(feature:weblab): 网页预览工作室 + HTTP 文件服务器双工具（N-WPV-001 · N-HFS-001）\n- feat: M3 开发者工作台 —— 网页预览工作室 + HTTP 文件服务器 + 文件加密 + 压缩包密码库（N-WPV-001 · N-HFS-001 · N-ENCR-001 · N-PWV-001）",
   "download": {
-    "url": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/download/v0.12.145/abyss-tools-v0.12.145.apk",
-    "sizeBytes": 26610677,
-    "sha256": "1a741a0d5c090ce0f7d621f295907acbccd06e2ca46e7cca369f15309fc9f3e0"
+    "url": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/download/v0.12.146/abyss-tools-v0.12.146.apk",
+    "sizeBytes": 26708981,
+    "sha256": "83bdb751d85f659e62804a9e9f386dd1d657b650bdecfbf0040fe2d46ba7f2bf"
   },
   "patch": null,
   "delivery": {
@@ -18,7 +18,7 @@
     "patchFromTag": null
   },
   "channelHealth": {
-    "latestTag": "v0.12.145",
+    "latestTag": "v0.12.146",
     "ingress": 0,
     "aggregates": 0,
     "skipReason": "ratio-over-gate",
@@ -26,5 +26,5 @@
       "ratio-over-gate": 7
     }
   },
-  "commitSha": "930b0ad0d15e3644fd2a7a863c3233f458dd1a42"
+  "commitSha": "46484bfba8313b182a31270ff42e3456d44a5502"
 }
