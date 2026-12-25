@@ -1,24 +1,38 @@
 {
   "schema": "abyss-changelog-v1",
-  "generatedAt": "2026-12-25T14:26:16Z",
+  "generatedAt": "2026-12-25T15:05:53Z",
   "latest": {
-    "versionName": "0.12.147",
-    "versionCode": 316,
-    "tag": "v0.12.147",
+    "versionName": "0.12.148",
+    "versionCode": 317,
+    "tag": "v0.12.148",
     "date": "2026-12-25",
-    "title": "v0.12.147 —— docs(spec): 登记 M4「智能外联」三规格并同步索引、QA-008、README 与自检方案",
+    "title": "v0.12.148 —— refactor(feature:onboarding): M3 Expressive 重做新手引导并移除 emoji (#384)",
     "notes": [
-      "- docs(spec): 登记 M4「智能外联」三规格并同步索引、QA-008、README 与自检方案",
-      "- feat(core:common): M4「智能外联」三工具登记与双壳接线（N-UIA-001 · N-COLP-001 · N-MCP-001）",
-      "- feat(feature:mcplab): MCP 设备能力服务 —— 只读外联三重闸门（N-MCP-001）",
-      "- feat(feature:picklab): 取色器 —— 图片拖动准星取色与保序历史（N-COLP-001）",
-      "- feat(feature:uianalyzer): UI 层级分析 —— uiautomator dump 快照与纯 JVM XML 树解析（N-UIA-001）",
-      "- feat: M4 智能外联 —— UI 层级分析 + 取色器 + MCP 能力服务（N-UIA-001 · N-COLP-001 · N-MCP-001）"
+      "- refactor(feature:onboarding): M3 Expressive 重做新手引导并移除 emoji (#384)",
+      "- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）",
+      "- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）"
     ],
-    "markdown": "- docs(spec): 登记 M4「智能外联」三规格并同步索引、QA-008、README 与自检方案\n- feat(core:common): M4「智能外联」三工具登记与双壳接线（N-UIA-001 · N-COLP-001 · N-MCP-001）\n- feat(feature:mcplab): MCP 设备能力服务 —— 只读外联三重闸门（N-MCP-001）\n- feat(feature:picklab): 取色器 —— 图片拖动准星取色与保序历史（N-COLP-001）\n- feat(feature:uianalyzer): UI 层级分析 —— uiautomator dump 快照与纯 JVM XML 树解析（N-UIA-001）\n- feat: M4 智能外联 —— UI 层级分析 + 取色器 + MCP 能力服务（N-UIA-001 · N-COLP-001 · N-MCP-001）",
-    "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.12.147"
+    "markdown": "- refactor(feature:onboarding): M3 Expressive 重做新手引导并移除 emoji (#384)\n- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）\n- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）",
+    "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.12.148"
   },
   "history": [
+    {
+      "versionName": "0.12.147",
+      "versionCode": 316,
+      "tag": "v0.12.147",
+      "date": "2026-12-25",
+      "title": "v0.12.147 —— docs(spec): 登记 M4「智能外联」三规格并同步索引、QA-008、README 与自检方案",
+      "notes": [
+        "- docs(spec): 登记 M4「智能外联」三规格并同步索引、QA-008、README 与自检方案",
+        "- feat(core:common): M4「智能外联」三工具登记与双壳接线（N-UIA-001 · N-COLP-001 · N-MCP-001）",
+        "- feat(feature:mcplab): MCP 设备能力服务 —— 只读外联三重闸门（N-MCP-001）",
+        "- feat(feature:picklab): 取色器 —— 图片拖动准星取色与保序历史（N-COLP-001）",
+        "- feat(feature:uianalyzer): UI 层级分析 —— uiautomator dump 快照与纯 JVM XML 树解析（N-UIA-001）",
+        "- feat: M4 智能外联 —— UI 层级分析 + 取色器 + MCP 能力服务（N-UIA-001 · N-COLP-001 · N-MCP-001）"
+      ],
+      "markdown": "- docs(spec): 登记 M4「智能外联」三规格并同步索引、QA-008、README 与自检方案\n- feat(core:common): M4「智能外联」三工具登记与双壳接线（N-UIA-001 · N-COLP-001 · N-MCP-001）\n- feat(feature:mcplab): MCP 设备能力服务 —— 只读外联三重闸门（N-MCP-001）\n- feat(feature:picklab): 取色器 —— 图片拖动准星取色与保序历史（N-COLP-001）\n- feat(feature:uianalyzer): UI 层级分析 —— uiautomator dump 快照与纯 JVM XML 树解析（N-UIA-001）\n- feat: M4 智能外联 —— UI 层级分析 + 取色器 + MCP 能力服务（N-UIA-001 · N-COLP-001 · N-MCP-001）",
+      "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.12.147"
+    },
     {
       "versionName": "0.12.146",
       "versionCode": 315,
@@ -297,21 +311,6 @@
       ],
       "markdown": "- docs(spec): 规格总数说明去重（N-DBL-001 / N-CLN-001 / N-TAPI-001 / N-ANG-001 / N-IMG-001 重复条目）\n- docs(spec): 规格总数说明去重（索引说明段在合并冲突中被重复拼接）\n- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）",
       "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.12.128"
-    },
-    {
-      "versionName": "0.12.127",
-      "versionCode": 296,
-      "tag": "v0.12.127",
-      "date": "2026-12-23",
-      "title": "v0.12.127 —— docs(spec): N-CLP-001 剪贴板历史规格说明书 + 索引登记 + 地标（384 份）",
-      "notes": [
-        "- docs(spec): N-CLP-001 剪贴板历史规格说明书 + 索引登记 + 地标（384 份）",
-        "- feat(feature:clipboard): 剪贴板历史页与双壳接线 + 工具目录登记（N-CLP-001）",
-        "- feat(feature:clipboard): 纯 JVM 历史内核与后台通道网关 + 单测（N-CLP-001）",
-        "- feat(feature:clipboard): 剪贴板历史（N-CLP-001：前台零权限记录 / Shizuku 用户服务后台记录 / 置顶与过滤）"
-      ],
-      "markdown": "- docs(spec): N-CLP-001 剪贴板历史规格说明书 + 索引登记 + 地标（384 份）\n- feat(feature:clipboard): 剪贴板历史页与双壳接线 + 工具目录登记（N-CLP-001）\n- feat(feature:clipboard): 纯 JVM 历史内核与后台通道网关 + 单测（N-CLP-001）\n- feat(feature:clipboard): 剪贴板历史（N-CLP-001：前台零权限记录 / Shizuku 用户服务后台记录 / 置顶与过滤）",
-      "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.12.127"
     }
   ]
 }
