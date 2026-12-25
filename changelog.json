@@ -1,25 +1,42 @@
 {
   "schema": "abyss-changelog-v1",
-  "generatedAt": "2026-12-25T17:49:40Z",
+  "generatedAt": "2026-12-25T19:26:29Z",
   "latest": {
-    "versionName": "0.12.150",
-    "versionCode": 319,
-    "tag": "v0.12.150",
+    "versionName": "0.12.151",
+    "versionCode": 320,
+    "tag": "v0.12.151",
     "date": "2026-12-25",
-    "title": "v0.12.150 —— fix(app): 补 NexusGrantPolicy 导入（归墟门面指纹装配）",
+    "title": "v0.12.151 —— docs(spec): 登记 N-SCN-002 / DC-025 / QA-013 并同步索引、追溯矩阵与 README",
     "notes": [
-      "- fix(app): 补 NexusGrantPolicy 导入（归墟门面指纹装配）",
-      "- docs(nexus): 实施进度登记 M4 PR 编号（#388）",
-      "- docs(spec): 登记 N-NXS-001 M4 仪表盘接入、功能页接线迁移与 grant 复用",
-      "- fix(ui): 授权引导文案指向仪表盘归墟引擎卡并细化引擎读数（N-NXS-001 M4）",
-      "- feat(ui): 归墟功能前置到仪表盘并升为独立路由页（N-NXS-001 M4）",
-      "- feat(nexus): 功能页全量接线归墟门面与 grant 复用（N-NXS-002 / I-10）",
-      "- feat(ui): 归墟功能前置仪表盘并全量接线归墟门面（N-NXS-001 M4 / I-10）"
+      "- docs(spec): 登记 N-SCN-002 / DC-025 / QA-013 并同步索引、追溯矩阵与 README",
+      "- feat(tools): N-SCN-002 · 第 32 步 scenario_v2_gate 门禁与地标登记",
+      "- feat(app): N-SCN-002 M4 · 场景引擎 v2 页面、灰度开关与双壳接线",
+      "- feat(feature:syspower): N-SCN-002 M1-M3 · 六轴引擎、单应用覆写、会话还原与自动套用",
+      "- feat(feature:syspower): N-SCN-002 M0 · DC-025 契约、校验矩阵、迁移桥与 v2 夹具镜像",
+      "- feat(feature:syspower): 场景性能引擎增强与单应用覆写（N-SCN-002 · DC-025）"
     ],
-    "markdown": "- fix(app): 补 NexusGrantPolicy 导入（归墟门面指纹装配）\n- docs(nexus): 实施进度登记 M4 PR 编号（#388）\n- docs(spec): 登记 N-NXS-001 M4 仪表盘接入、功能页接线迁移与 grant 复用\n- fix(ui): 授权引导文案指向仪表盘归墟引擎卡并细化引擎读数（N-NXS-001 M4）\n- feat(ui): 归墟功能前置到仪表盘并升为独立路由页（N-NXS-001 M4）\n- feat(nexus): 功能页全量接线归墟门面与 grant 复用（N-NXS-002 / I-10）\n- feat(ui): 归墟功能前置仪表盘并全量接线归墟门面（N-NXS-001 M4 / I-10）",
-    "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.12.150"
+    "markdown": "- docs(spec): 登记 N-SCN-002 / DC-025 / QA-013 并同步索引、追溯矩阵与 README\n- feat(tools): N-SCN-002 · 第 32 步 scenario_v2_gate 门禁与地标登记\n- feat(app): N-SCN-002 M4 · 场景引擎 v2 页面、灰度开关与双壳接线\n- feat(feature:syspower): N-SCN-002 M1-M3 · 六轴引擎、单应用覆写、会话还原与自动套用\n- feat(feature:syspower): N-SCN-002 M0 · DC-025 契约、校验矩阵、迁移桥与 v2 夹具镜像\n- feat(feature:syspower): 场景性能引擎增强与单应用覆写（N-SCN-002 · DC-025）",
+    "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.12.151"
   },
   "history": [
+    {
+      "versionName": "0.12.150",
+      "versionCode": 319,
+      "tag": "v0.12.150",
+      "date": "2026-12-25",
+      "title": "v0.12.150 —— fix(app): 补 NexusGrantPolicy 导入（归墟门面指纹装配）",
+      "notes": [
+        "- fix(app): 补 NexusGrantPolicy 导入（归墟门面指纹装配）",
+        "- docs(nexus): 实施进度登记 M4 PR 编号（#388）",
+        "- docs(spec): 登记 N-NXS-001 M4 仪表盘接入、功能页接线迁移与 grant 复用",
+        "- fix(ui): 授权引导文案指向仪表盘归墟引擎卡并细化引擎读数（N-NXS-001 M4）",
+        "- feat(ui): 归墟功能前置到仪表盘并升为独立路由页（N-NXS-001 M4）",
+        "- feat(nexus): 功能页全量接线归墟门面与 grant 复用（N-NXS-002 / I-10）",
+        "- feat(ui): 归墟功能前置仪表盘并全量接线归墟门面（N-NXS-001 M4 / I-10）"
+      ],
+      "markdown": "- fix(app): 补 NexusGrantPolicy 导入（归墟门面指纹装配）\n- docs(nexus): 实施进度登记 M4 PR 编号（#388）\n- docs(spec): 登记 N-NXS-001 M4 仪表盘接入、功能页接线迁移与 grant 复用\n- fix(ui): 授权引导文案指向仪表盘归墟引擎卡并细化引擎读数（N-NXS-001 M4）\n- feat(ui): 归墟功能前置到仪表盘并升为独立路由页（N-NXS-001 M4）\n- feat(nexus): 功能页全量接线归墟门面与 grant 复用（N-NXS-002 / I-10）\n- feat(ui): 归墟功能前置仪表盘并全量接线归墟门面（N-NXS-001 M4 / I-10）",
+      "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.12.150"
+    },
     {
       "versionName": "0.12.149",
       "versionCode": 318,
@@ -303,20 +320,6 @@
       ],
       "markdown": "- feat(designsystem): 赛博主题§30高对比霓虹重构（高对比/硬朗几何/霓虹实色/CRT扫描线）(#369)\n- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）\n- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）",
       "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.12.131"
-    },
-    {
-      "versionName": "0.12.130",
-      "versionCode": 299,
-      "tag": "v0.12.130",
-      "date": "2026-12-24",
-      "title": "v0.12.130 —— build(tools): 本地门禁第 28 步 · 状态栏重叠裁决门禁（statusbar_overlap_gate）",
-      "notes": [
-        "- build(tools): 本地门禁第 28 步 · 状态栏重叠裁决门禁（statusbar_overlap_gate）",
-        "- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）",
-        "- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）"
-      ],
-      "markdown": "- build(tools): 本地门禁第 28 步 · 状态栏重叠裁决门禁（statusbar_overlap_gate）\n- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）\n- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）",
-      "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.12.130"
     }
   ]
 }
