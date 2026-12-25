@@ -1,36 +1,32 @@
 {
   "schema": "abyss-channel-health-v1",
   "verdict": "DEGRADED",
-  "latestTag": "v0.12.142",
-  "versionCode": 311,
-  "publishedAt": "2026-12-25T12:10:32Z",
-  "fullSizeBytes": 26282262,
+  "latestTag": "v0.12.143",
+  "versionCode": 312,
+  "publishedAt": "2026-12-25T12:43:05Z",
+  "fullSizeBytes": 26397517,
   "delivery": {
     "patch": true,
     "full": true,
-    "patchFromTag": "v0.12.141"
+    "patchFromTag": "v0.12.142"
   },
   "skipReason": null,
-  "legs": 29,
+  "legs": 30,
   "aggregates": 5,
   "ingressToLatest": 5,
   "window": 8,
   "windowReachability": {
-    "v0.12.134": {
-      "hops": 1,
-      "chainBytes": 10961925
-    },
     "v0.12.135": {
       "hops": 1,
-      "chainBytes": 10961886
+      "chainBytes": 11075139
     },
     "v0.12.136": {
       "hops": 1,
-      "chainBytes": 10962048
+      "chainBytes": 11074761
     },
     "v0.12.137": {
       "hops": 1,
-      "chainBytes": 10960940
+      "chainBytes": 11075754
     },
     "v0.12.138": {
       "hops": null,
@@ -46,7 +42,11 @@
     },
     "v0.12.141": {
       "hops": 1,
-      "chainBytes": 8999530
+      "chainBytes": 10961756
+    },
+    "v0.12.142": {
+      "hops": 1,
+      "chainBytes": 10741006
     }
   },
   "reachableBases": 5,
@@ -60,12 +60,12 @@
   },
   "unexplainedUnreachable": 0,
   "tagCount": 13,
-  "indexBytes": 15127,
+  "indexBytes": 15470,
   "indexLimitBytes": 32768,
   "patchRatio": {
-    "min": 0.333,
-    "median": 0.345,
-    "max": 0.417
+    "min": 0.332,
+    "median": 0.344,
+    "max": 0.42
   },
   "assetsVerified": true,
   "failures": [],
