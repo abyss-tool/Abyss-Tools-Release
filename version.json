@@ -1,30 +1,39 @@
 {
   "schema": "abyss-version-v1",
-  "versionName": "0.12.147",
-  "versionCode": 316,
-  "tag": "v0.12.147",
-  "publishedAt": "2026-12-25T14:25:54Z",
+  "versionName": "0.12.148",
+  "versionCode": 317,
+  "tag": "v0.12.148",
+  "publishedAt": "2026-12-25T15:05:37Z",
   "channel": "stable",
-  "notes": "- docs(spec): 登记 M4「智能外联」三规格并同步索引、QA-008、README 与自检方案\n- feat(core:common): M4「智能外联」三工具登记与双壳接线（N-UIA-001 · N-COLP-001 · N-MCP-001）\n- feat(feature:mcplab): MCP 设备能力服务 —— 只读外联三重闸门（N-MCP-001）\n- feat(feature:picklab): 取色器 —— 图片拖动准星取色与保序历史（N-COLP-001）\n- feat(feature:uianalyzer): UI 层级分析 —— uiautomator dump 快照与纯 JVM XML 树解析（N-UIA-001）\n- feat: M4 智能外联 —— UI 层级分析 + 取色器 + MCP 能力服务（N-UIA-001 · N-COLP-001 · N-MCP-001）",
+  "notes": "- refactor(feature:onboarding): M3 Expressive 重做新手引导并移除 emoji (#384)\n- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）\n- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）",
   "download": {
-    "url": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/download/v0.12.147/abyss-tools-v0.12.147.apk",
-    "sizeBytes": 26774521,
-    "sha256": "42dd0dd711836b43d0799f25f6cbad1f776a4f7454caa5a6d06042e7e6d39b77"
+    "url": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/download/v0.12.148/abyss-tools-v0.12.148.apk",
+    "sizeBytes": 26790901,
+    "sha256": "f88f2cdf7aa5fb4dd7f0cd5749a35fc882e698614a8d063f634eb13deb3377f6"
   },
-  "patch": null,
+  "patch": {
+    "fromTag": "v0.12.147",
+    "toTag": "v0.12.148",
+    "url": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/download/v0.12.148/abyss-v0.12.147-to-v0.12.148.vcdiff",
+    "sizeBytes": 8993320,
+    "sha256": "7cf91be741ae0897fc578e3269a6994d919355f5b99d88ae2155f9734d3d0894",
+    "baseSha256": "42dd0dd711836b43d0799f25f6cbad1f776a4f7454caa5a6d06042e7e6d39b77",
+    "targetSha256": "f88f2cdf7aa5fb4dd7f0cd5749a35fc882e698614a8d063f634eb13deb3377f6",
+    "compression": "xdelta3-lzma"
+  },
   "delivery": {
-    "patch": false,
+    "patch": true,
     "full": true,
-    "patchFromTag": null
+    "patchFromTag": "v0.12.147"
   },
   "channelHealth": {
-    "latestTag": "v0.12.147",
-    "ingress": 1,
-    "aggregates": 1,
-    "skipReason": "ratio-over-gate",
+    "latestTag": "v0.12.148",
+    "ingress": 2,
+    "aggregates": 2,
+    "skipReason": null,
     "aggregateSkips": {
       "ratio-over-gate": 6
     }
   },
-  "commitSha": "06dbe11e20cfd90e582870e5647f2cd245d142ac"
+  "commitSha": "4b88b8276a7dc05b2c4bfd54b0f9674ce6f463c4"
 }
