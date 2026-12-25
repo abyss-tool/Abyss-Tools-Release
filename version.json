@@ -1,15 +1,15 @@
 {
   "schema": "abyss-version-v1",
-  "versionName": "0.12.146",
-  "versionCode": 315,
-  "tag": "v0.12.146",
-  "publishedAt": "2026-12-25T13:35:13Z",
+  "versionName": "0.12.147",
+  "versionCode": 316,
+  "tag": "v0.12.147",
+  "publishedAt": "2026-12-25T14:25:54Z",
   "channel": "stable",
-  "notes": "- docs(spec): 登记 M3「开发者工作台」四规格并同步索引、QA-008、README 与自检方案\n- feat(core:common): M3「开发者工作台」三工具登记与双壳接线（N-WPV-001 · N-HFS-001 · N-ENCR-001）\n- feat(feature:archivelab): 压缩包密码库与解压自动填充联动（N-PWV-001 · §6.4）\n- feat(feature:filecrypt): 文件加密与解密 —— abyssenc-v1 容器与探针快拒（N-ENCR-001）\n- feat(feature:weblab): 网页预览工作室 + HTTP 文件服务器双工具（N-WPV-001 · N-HFS-001）\n- feat: M3 开发者工作台 —— 网页预览工作室 + HTTP 文件服务器 + 文件加密 + 压缩包密码库（N-WPV-001 · N-HFS-001 · N-ENCR-001 · N-PWV-001）",
+  "notes": "- docs(spec): 登记 M4「智能外联」三规格并同步索引、QA-008、README 与自检方案\n- feat(core:common): M4「智能外联」三工具登记与双壳接线（N-UIA-001 · N-COLP-001 · N-MCP-001）\n- feat(feature:mcplab): MCP 设备能力服务 —— 只读外联三重闸门（N-MCP-001）\n- feat(feature:picklab): 取色器 —— 图片拖动准星取色与保序历史（N-COLP-001）\n- feat(feature:uianalyzer): UI 层级分析 —— uiautomator dump 快照与纯 JVM XML 树解析（N-UIA-001）\n- feat: M4 智能外联 —— UI 层级分析 + 取色器 + MCP 能力服务（N-UIA-001 · N-COLP-001 · N-MCP-001）",
   "download": {
-    "url": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/download/v0.12.146/abyss-tools-v0.12.146.apk",
-    "sizeBytes": 26708981,
-    "sha256": "83bdb751d85f659e62804a9e9f386dd1d657b650bdecfbf0040fe2d46ba7f2bf"
+    "url": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/download/v0.12.147/abyss-tools-v0.12.147.apk",
+    "sizeBytes": 26774521,
+    "sha256": "42dd0dd711836b43d0799f25f6cbad1f776a4f7454caa5a6d06042e7e6d39b77"
   },
   "patch": null,
   "delivery": {
@@ -18,13 +18,13 @@
     "patchFromTag": null
   },
   "channelHealth": {
-    "latestTag": "v0.12.146",
-    "ingress": 0,
-    "aggregates": 0,
+    "latestTag": "v0.12.147",
+    "ingress": 1,
+    "aggregates": 1,
     "skipReason": "ratio-over-gate",
     "aggregateSkips": {
-      "ratio-over-gate": 7
+      "ratio-over-gate": 6
     }
   },
-  "commitSha": "46484bfba8313b182a31270ff42e3456d44a5502"
+  "commitSha": "06dbe11e20cfd90e582870e5647f2cd245d142ac"
 }
