@@ -1,32 +1,28 @@
 {
   "schema": "abyss-channel-health-v1",
   "verdict": "DEGRADED",
-  "latestTag": "v0.12.143",
-  "versionCode": 312,
-  "publishedAt": "2026-12-25T12:43:05Z",
-  "fullSizeBytes": 26397517,
+  "latestTag": "v0.12.144",
+  "versionCode": 313,
+  "publishedAt": "2026-12-25T12:49:36Z",
+  "fullSizeBytes": 26414069,
   "delivery": {
-    "patch": true,
+    "patch": false,
     "full": true,
-    "patchFromTag": "v0.12.142"
+    "patchFromTag": null
   },
-  "skipReason": null,
-  "legs": 30,
-  "aggregates": 5,
-  "ingressToLatest": 5,
+  "skipReason": "ratio-over-gate",
+  "legs": 26,
+  "aggregates": 0,
+  "ingressToLatest": 0,
   "window": 8,
   "windowReachability": {
-    "v0.12.135": {
-      "hops": 1,
-      "chainBytes": 11075139
-    },
     "v0.12.136": {
-      "hops": 1,
-      "chainBytes": 11074761
+      "hops": null,
+      "chainBytes": 0
     },
     "v0.12.137": {
-      "hops": 1,
-      "chainBytes": 11075754
+      "hops": null,
+      "chainBytes": 0
     },
     "v0.12.138": {
       "hops": null,
@@ -41,35 +37,44 @@
       "chainBytes": 0
     },
     "v0.12.141": {
-      "hops": 1,
-      "chainBytes": 10961756
+      "hops": null,
+      "chainBytes": 0
     },
     "v0.12.142": {
-      "hops": 1,
-      "chainBytes": 10741006
+      "hops": null,
+      "chainBytes": 0
+    },
+    "v0.12.143": {
+      "hops": null,
+      "chainBytes": 0
     }
   },
-  "reachableBases": 5,
+  "reachableBases": 0,
   "unreachableBases": [
+    "v0.12.136",
+    "v0.12.137",
     "v0.12.138",
     "v0.12.139",
-    "v0.12.140"
+    "v0.12.140",
+    "v0.12.141",
+    "v0.12.142",
+    "v0.12.143"
   ],
   "aggregateSkips": {
-    "ratio-over-gate": 3
+    "ratio-over-gate": 7
   },
   "unexplainedUnreachable": 0,
   "tagCount": 13,
-  "indexBytes": 15470,
+  "indexBytes": 11505,
   "indexLimitBytes": 32768,
   "patchRatio": {
     "min": 0.332,
-    "median": 0.344,
-    "max": 0.42
+    "median": 0.41,
+    "max": 0.419
   },
   "assetsVerified": true,
   "failures": [],
   "warnings": [
-    "窗口内 3/8 个基座不可达：v0.12.138, v0.12.139, v0.12.140 —— 已解释（聚合腿 ratio-over-gate ×3）"
+    "latestTag v0.12.144 无差分入边 —— 已解释降级（skipReason=ratio-over-gate），本版整包交付"
   ]
 }
