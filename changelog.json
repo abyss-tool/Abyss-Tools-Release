@@ -1,26 +1,44 @@
 {
   "schema": "abyss-changelog-v1",
-  "generatedAt": "2026-12-25T16:19:44Z",
+  "generatedAt": "2026-12-25T17:49:40Z",
   "latest": {
-    "versionName": "0.12.149",
-    "versionCode": 318,
-    "tag": "v0.12.149",
+    "versionName": "0.12.150",
+    "versionCode": 319,
+    "tag": "v0.12.150",
     "date": "2026-12-25",
-    "title": "v0.12.149 —— docs(spec): 登记 N-PRW-001 提权工作台并同步索引、QA-008、ARC-011 与地标",
+    "title": "v0.12.150 —— fix(app): 补 NexusGrantPolicy 导入（归墟门面指纹装配）",
     "notes": [
-      "- docs(spec): 登记 N-PRW-001 提权工作台并同步索引、QA-008、ARC-011 与地标",
-      "- feat(app): 双壳接线提权工作台（N-PRW-001）",
-      "- feat(app): SHIZUKU_ACTIVATION 引导分支与 ULTRA 文案同步（N-PRW-001）",
-      "- feat(feature:settings): 权限分区挂提权工作台卡（N-PRW-001）",
-      "- feat(core:designsystem): 提权工作台卡与 Shizuku 四态行（N-PRW-001）",
-      "- feat(core:common): 提权工作台派生态 WorkbenchState（N-PRW-001）",
-      "- fix(core:common): ULTRA 伪装生效判定修正为 EFFECTIVE（N-DO-001 已落地）",
-      "- feat: 提权工作台 —— 五档阶梯 / Shizuku 四态 / 解锁计数 / ULTRA 生效修正（N-PRW-001）"
+      "- fix(app): 补 NexusGrantPolicy 导入（归墟门面指纹装配）",
+      "- docs(nexus): 实施进度登记 M4 PR 编号（#388）",
+      "- docs(spec): 登记 N-NXS-001 M4 仪表盘接入、功能页接线迁移与 grant 复用",
+      "- fix(ui): 授权引导文案指向仪表盘归墟引擎卡并细化引擎读数（N-NXS-001 M4）",
+      "- feat(ui): 归墟功能前置到仪表盘并升为独立路由页（N-NXS-001 M4）",
+      "- feat(nexus): 功能页全量接线归墟门面与 grant 复用（N-NXS-002 / I-10）",
+      "- feat(ui): 归墟功能前置仪表盘并全量接线归墟门面（N-NXS-001 M4 / I-10）"
     ],
-    "markdown": "- docs(spec): 登记 N-PRW-001 提权工作台并同步索引、QA-008、ARC-011 与地标\n- feat(app): 双壳接线提权工作台（N-PRW-001）\n- feat(app): SHIZUKU_ACTIVATION 引导分支与 ULTRA 文案同步（N-PRW-001）\n- feat(feature:settings): 权限分区挂提权工作台卡（N-PRW-001）\n- feat(core:designsystem): 提权工作台卡与 Shizuku 四态行（N-PRW-001）\n- feat(core:common): 提权工作台派生态 WorkbenchState（N-PRW-001）\n- fix(core:common): ULTRA 伪装生效判定修正为 EFFECTIVE（N-DO-001 已落地）\n- feat: 提权工作台 —— 五档阶梯 / Shizuku 四态 / 解锁计数 / ULTRA 生效修正（N-PRW-001）",
-    "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.12.149"
+    "markdown": "- fix(app): 补 NexusGrantPolicy 导入（归墟门面指纹装配）\n- docs(nexus): 实施进度登记 M4 PR 编号（#388）\n- docs(spec): 登记 N-NXS-001 M4 仪表盘接入、功能页接线迁移与 grant 复用\n- fix(ui): 授权引导文案指向仪表盘归墟引擎卡并细化引擎读数（N-NXS-001 M4）\n- feat(ui): 归墟功能前置到仪表盘并升为独立路由页（N-NXS-001 M4）\n- feat(nexus): 功能页全量接线归墟门面与 grant 复用（N-NXS-002 / I-10）\n- feat(ui): 归墟功能前置仪表盘并全量接线归墟门面（N-NXS-001 M4 / I-10）",
+    "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.12.150"
   },
   "history": [
+    {
+      "versionName": "0.12.149",
+      "versionCode": 318,
+      "tag": "v0.12.149",
+      "date": "2026-12-25",
+      "title": "v0.12.149 —— docs(spec): 登记 N-PRW-001 提权工作台并同步索引、QA-008、ARC-011 与地标",
+      "notes": [
+        "- docs(spec): 登记 N-PRW-001 提权工作台并同步索引、QA-008、ARC-011 与地标",
+        "- feat(app): 双壳接线提权工作台（N-PRW-001）",
+        "- feat(app): SHIZUKU_ACTIVATION 引导分支与 ULTRA 文案同步（N-PRW-001）",
+        "- feat(feature:settings): 权限分区挂提权工作台卡（N-PRW-001）",
+        "- feat(core:designsystem): 提权工作台卡与 Shizuku 四态行（N-PRW-001）",
+        "- feat(core:common): 提权工作台派生态 WorkbenchState（N-PRW-001）",
+        "- fix(core:common): ULTRA 伪装生效判定修正为 EFFECTIVE（N-DO-001 已落地）",
+        "- feat: 提权工作台 —— 五档阶梯 / Shizuku 四态 / 解锁计数 / ULTRA 生效修正（N-PRW-001）"
+      ],
+      "markdown": "- docs(spec): 登记 N-PRW-001 提权工作台并同步索引、QA-008、ARC-011 与地标\n- feat(app): 双壳接线提权工作台（N-PRW-001）\n- feat(app): SHIZUKU_ACTIVATION 引导分支与 ULTRA 文案同步（N-PRW-001）\n- feat(feature:settings): 权限分区挂提权工作台卡（N-PRW-001）\n- feat(core:designsystem): 提权工作台卡与 Shizuku 四态行（N-PRW-001）\n- feat(core:common): 提权工作台派生态 WorkbenchState（N-PRW-001）\n- fix(core:common): ULTRA 伪装生效判定修正为 EFFECTIVE（N-DO-001 已落地）\n- feat: 提权工作台 —— 五档阶梯 / Shizuku 四态 / 解锁计数 / ULTRA 生效修正（N-PRW-001）",
+      "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.12.149"
+    },
     {
       "versionName": "0.12.148",
       "versionCode": 317,
@@ -299,23 +317,6 @@
       ],
       "markdown": "- build(tools): 本地门禁第 28 步 · 状态栏重叠裁决门禁（statusbar_overlap_gate）\n- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）\n- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）",
       "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.12.130"
-    },
-    {
-      "versionName": "0.12.129",
-      "versionCode": 298,
-      "tag": "v0.12.129",
-      "date": "2026-12-24",
-      "title": "v0.12.129 —— docs(spec): N-SBAR-002 状态栏重叠冲突消解与联动规格修订",
-      "notes": [
-        "- docs(spec): N-SBAR-002 状态栏重叠冲突消解与联动规格修订",
-        "- feat(feature:statusbar): 重叠裁决卡与占用区校准对话框（N-SBAR-002 M2）",
-        "- fix(feature:statusbar): 覆盖层几何避让、单活所有权与读回断言（N-SBAR-002 M1）",
-        "- feat(core:statusbar): 读回覆盖口径、迁移模式派生与带指纹校验（N-SBAR-002 M0 续）",
-        "- feat(core:statusbar): 状态栏重叠裁决内核与契约 v1.1.0（N-SBAR-002 M0）",
-        "- fix(statusbar): 状态栏覆盖层与原状态栏重叠冲突消解（N-SBAR-002）"
-      ],
-      "markdown": "- docs(spec): N-SBAR-002 状态栏重叠冲突消解与联动规格修订\n- feat(feature:statusbar): 重叠裁决卡与占用区校准对话框（N-SBAR-002 M2）\n- fix(feature:statusbar): 覆盖层几何避让、单活所有权与读回断言（N-SBAR-002 M1）\n- feat(core:statusbar): 读回覆盖口径、迁移模式派生与带指纹校验（N-SBAR-002 M0 续）\n- feat(core:statusbar): 状态栏重叠裁决内核与契约 v1.1.0（N-SBAR-002 M0）\n- fix(statusbar): 状态栏覆盖层与原状态栏重叠冲突消解（N-SBAR-002）",
-      "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.12.129"
     }
   ]
 }
