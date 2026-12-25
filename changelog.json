@@ -1,23 +1,37 @@
 {
   "schema": "abyss-changelog-v1",
-  "generatedAt": "2026-12-25T00:12:24Z",
+  "generatedAt": "2026-12-25T04:36:08Z",
   "latest": {
-    "versionName": "0.12.137",
-    "versionCode": 306,
-    "tag": "v0.12.137",
+    "versionName": "0.12.138",
+    "versionCode": 307,
+    "tag": "v0.12.138",
     "date": "2026-12-25",
-    "title": "v0.12.137 —— docs(selfcheck): 全仓自检方案 v4 与 L6 真机验收清单入库",
+    "title": "v0.12.138 —— docs(spec): 登记 N-NET-002 网络优化规格并同步目录、架构与地标",
     "notes": [
-      "- docs(selfcheck): 全仓自检方案 v4 与 L6 真机验收清单入库",
-      "- docs(readme): 本地门禁步骤表补齐 27–28，模块数与 compileSdk 刷新",
-      "- chore(tools): 全仓自检一键编排 verify_selfcheck.sh",
-      "- chore(tools): 主壳 APK 体积门禁移植（apk_size_gate · SRS-104 FR-003）",
-      "- chore(tools): 全仓自检编排脚本与 L6 真机验收清单入库"
+      "- docs(spec): 登记 N-NET-002 网络优化规格并同步目录、架构与地标",
+      "- feat(feature:netaudit): 流量审计合并升级为网络优化三页签（N-NET-002）",
+      "- feat(core:shell): 网络诊断命令面与策略写入动作工厂（N-NET-002）"
     ],
-    "markdown": "- docs(selfcheck): 全仓自检方案 v4 与 L6 真机验收清单入库\n- docs(readme): 本地门禁步骤表补齐 27–28，模块数与 compileSdk 刷新\n- chore(tools): 全仓自检一键编排 verify_selfcheck.sh\n- chore(tools): 主壳 APK 体积门禁移植（apk_size_gate · SRS-104 FR-003）\n- chore(tools): 全仓自检编排脚本与 L6 真机验收清单入库",
-    "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.12.137"
+    "markdown": "- docs(spec): 登记 N-NET-002 网络优化规格并同步目录、架构与地标\n- feat(feature:netaudit): 流量审计合并升级为网络优化三页签（N-NET-002）\n- feat(core:shell): 网络诊断命令面与策略写入动作工厂（N-NET-002）",
+    "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.12.138"
   },
   "history": [
+    {
+      "versionName": "0.12.137",
+      "versionCode": 306,
+      "tag": "v0.12.137",
+      "date": "2026-12-25",
+      "title": "v0.12.137 —— docs(selfcheck): 全仓自检方案 v4 与 L6 真机验收清单入库",
+      "notes": [
+        "- docs(selfcheck): 全仓自检方案 v4 与 L6 真机验收清单入库",
+        "- docs(readme): 本地门禁步骤表补齐 27–28，模块数与 compileSdk 刷新",
+        "- chore(tools): 全仓自检一键编排 verify_selfcheck.sh",
+        "- chore(tools): 主壳 APK 体积门禁移植（apk_size_gate · SRS-104 FR-003）",
+        "- chore(tools): 全仓自检编排脚本与 L6 真机验收清单入库"
+      ],
+      "markdown": "- docs(selfcheck): 全仓自检方案 v4 与 L6 真机验收清单入库\n- docs(readme): 本地门禁步骤表补齐 27–28，模块数与 compileSdk 刷新\n- chore(tools): 全仓自检一键编排 verify_selfcheck.sh\n- chore(tools): 主壳 APK 体积门禁移植（apk_size_gate · SRS-104 FR-003）\n- chore(tools): 全仓自检编排脚本与 L6 真机验收清单入库",
+      "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.12.137"
+    },
     {
       "versionName": "0.12.136",
       "versionCode": 305,
@@ -293,24 +307,6 @@
       ],
       "markdown": "- docs(spec): N-LOG-001 Logcat 查看器规格说明书 + 索引登记 + 地标（375 份）\n- feat(feature:logcat): 功能页与双壳接线 + 工具目录登记（N-LOG-001）\n- feat(feature:logcat): 纯 JVM 解析与查询内核 + 模块登记（N-LOG-001）\n- feat(feature:logcat): Logcat 查看器（N-LOG-001：dump 窗口 + 级别过滤 + 自动跟随 + 导出分享）",
       "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.12.118"
-    },
-    {
-      "versionName": "0.12.117",
-      "versionCode": 286,
-      "tag": "v0.12.117",
-      "date": "2026-12-23",
-      "title": "v0.12.117 —— fix(core:designsystem): N-UI-014 编译修正（EdgeMembraneAlpha 随宿主函数升 public · drawscope translate 扩展导入）",
-      "notes": [
-        "- fix(core:designsystem): N-UI-014 编译修正（EdgeMembraneAlpha 随宿主函数升 public · drawscope translate 扩展导入）",
-        "- feat(app): N-UI-014 守恒单点接线（背景统计滞回注入）与设置页玻璃卡提示态",
-        "- feat(core:designsystem): N-UI-014 F3/F4/F5 观感修复接线（膜阶差平滑带 + 共享 chrome/透镜边 + 整栏双层投影）",
-        "- feat(core:designsystem): N-UI-014 F1/F2 守恒纯函数层（可读性自动层下限 + 玻璃感状态机）与 AC-01~03 单测",
-        "- docs(spec): N-UI-014 液态玻璃观感修复登记与契约同步（373→374 / 111→112；ARC-005 §4 chrome 兑现注记；QA-003 追加 T-17~T-20）",
-        "- chore(readme): 刷新仓库指标卡 [skip ci]",
-        "- feat(core:designsystem): N-UI-014 液态玻璃观感修复（视频基准对齐）"
-      ],
-      "markdown": "- fix(core:designsystem): N-UI-014 编译修正（EdgeMembraneAlpha 随宿主函数升 public · drawscope translate 扩展导入）\n- feat(app): N-UI-014 守恒单点接线（背景统计滞回注入）与设置页玻璃卡提示态\n- feat(core:designsystem): N-UI-014 F3/F4/F5 观感修复接线（膜阶差平滑带 + 共享 chrome/透镜边 + 整栏双层投影）\n- feat(core:designsystem): N-UI-014 F1/F2 守恒纯函数层（可读性自动层下限 + 玻璃感状态机）与 AC-01~03 单测\n- docs(spec): N-UI-014 液态玻璃观感修复登记与契约同步（373→374 / 111→112；ARC-005 §4 chrome 兑现注记；QA-003 追加 T-17~T-20）\n- chore(readme): 刷新仓库指标卡 [skip ci]\n- feat(core:designsystem): N-UI-014 液态玻璃观感修复（视频基准对齐）",
-      "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.12.117"
     }
   ]
 }
