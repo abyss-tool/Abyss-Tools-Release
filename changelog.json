@@ -1,21 +1,38 @@
 {
   "schema": "abyss-changelog-v1",
-  "generatedAt": "2026-12-25T12:57:04Z",
+  "generatedAt": "2026-12-25T13:35:23Z",
   "latest": {
-    "versionName": "0.12.145",
-    "versionCode": 314,
-    "tag": "v0.12.145",
+    "versionName": "0.12.146",
+    "versionCode": 315,
+    "tag": "v0.12.146",
     "date": "2026-12-25",
-    "title": "v0.12.145 —— feat: M2 数据透视 —— SQLite 查看器 + ELF 检查器 + 进程监视器 + SetEdit（N-SQLV-001 · N-ELF-001 · N-PMON-001 · N-SETE-001）",
+    "title": "v0.12.146 —— docs(spec): 登记 M3「开发者工作台」四规格并同步索引、QA-008、README 与自检方案",
     "notes": [
-      "- feat: M2 数据透视 —— SQLite 查看器 + ELF 检查器 + 进程监视器 + SetEdit（N-SQLV-001 · N-ELF-001 · N-PMON-001 · N-SETE-001）",
-      "- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）",
-      "- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）"
+      "- docs(spec): 登记 M3「开发者工作台」四规格并同步索引、QA-008、README 与自检方案",
+      "- feat(core:common): M3「开发者工作台」三工具登记与双壳接线（N-WPV-001 · N-HFS-001 · N-ENCR-001）",
+      "- feat(feature:archivelab): 压缩包密码库与解压自动填充联动（N-PWV-001 · §6.4）",
+      "- feat(feature:filecrypt): 文件加密与解密 —— abyssenc-v1 容器与探针快拒（N-ENCR-001）",
+      "- feat(feature:weblab): 网页预览工作室 + HTTP 文件服务器双工具（N-WPV-001 · N-HFS-001）",
+      "- feat: M3 开发者工作台 —— 网页预览工作室 + HTTP 文件服务器 + 文件加密 + 压缩包密码库（N-WPV-001 · N-HFS-001 · N-ENCR-001 · N-PWV-001）"
     ],
-    "markdown": "- feat: M2 数据透视 —— SQLite 查看器 + ELF 检查器 + 进程监视器 + SetEdit（N-SQLV-001 · N-ELF-001 · N-PMON-001 · N-SETE-001）\n- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）\n- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）",
-    "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.12.145"
+    "markdown": "- docs(spec): 登记 M3「开发者工作台」四规格并同步索引、QA-008、README 与自检方案\n- feat(core:common): M3「开发者工作台」三工具登记与双壳接线（N-WPV-001 · N-HFS-001 · N-ENCR-001）\n- feat(feature:archivelab): 压缩包密码库与解压自动填充联动（N-PWV-001 · §6.4）\n- feat(feature:filecrypt): 文件加密与解密 —— abyssenc-v1 容器与探针快拒（N-ENCR-001）\n- feat(feature:weblab): 网页预览工作室 + HTTP 文件服务器双工具（N-WPV-001 · N-HFS-001）\n- feat: M3 开发者工作台 —— 网页预览工作室 + HTTP 文件服务器 + 文件加密 + 压缩包密码库（N-WPV-001 · N-HFS-001 · N-ENCR-001 · N-PWV-001）",
+    "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.12.146"
   },
   "history": [
+    {
+      "versionName": "0.12.145",
+      "versionCode": 314,
+      "tag": "v0.12.145",
+      "date": "2026-12-25",
+      "title": "v0.12.145 —— feat: M2 数据透视 —— SQLite 查看器 + ELF 检查器 + 进程监视器 + SetEdit（N-SQLV-001 · N-ELF-001 · N-PMON-001 · N-SETE-001）",
+      "notes": [
+        "- feat: M2 数据透视 —— SQLite 查看器 + ELF 检查器 + 进程监视器 + SetEdit（N-SQLV-001 · N-ELF-001 · N-PMON-001 · N-SETE-001）",
+        "- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）",
+        "- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）"
+      ],
+      "markdown": "- feat: M2 数据透视 —— SQLite 查看器 + ELF 检查器 + 进程监视器 + SetEdit（N-SQLV-001 · N-ELF-001 · N-PMON-001 · N-SETE-001）\n- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）\n- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）",
+      "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.12.145"
+    },
     {
       "versionName": "0.12.144",
       "versionCode": 313,
@@ -293,21 +310,6 @@
       ],
       "markdown": "- docs(spec): N-ZIP-001 压缩档实验室规格说明书 + 索引登记 + 地标（383 份）\n- feat(feature:archivelab): 功能页与双壳接线 + 工具目录登记（N-ZIP-001）\n- feat(feature:archivelab): 纯 JVM 安全闸与读写内核 + 模块登记（N-ZIP-001）\n- feat(feature:archivelab): 压缩档实验室（N-ZIP-001：魔数识别 / fail-closed 解压闸 / 密码 zip / 压缩导出）",
       "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.12.126"
-    },
-    {
-      "versionName": "0.12.125",
-      "versionCode": 294,
-      "tag": "v0.12.125",
-      "date": "2026-12-23",
-      "title": "v0.12.125 —— docs(spec): N-LSND-001 局域网互传规格说明书 + 索引登记 + 地标（382 份）",
-      "notes": [
-        "- docs(spec): N-LSND-001 局域网互传规格说明书 + 索引登记 + 地标（382 份）",
-        "- feat(feature:lantransfer): 功能页与双壳接线 + 工具目录登记（N-LSND-001）",
-        "- feat(feature:lantransfer): 纯 JVM 协议内核 + 模块登记（N-LSND-001）",
-        "- feat(feature:lantransfer): 局域网互传（N-LSND-001：LocalSend v2 兼容收发 / 接收确认 / 分享链接）"
-      ],
-      "markdown": "- docs(spec): N-LSND-001 局域网互传规格说明书 + 索引登记 + 地标（382 份）\n- feat(feature:lantransfer): 功能页与双壳接线 + 工具目录登记（N-LSND-001）\n- feat(feature:lantransfer): 纯 JVM 协议内核 + 模块登记（N-LSND-001）\n- feat(feature:lantransfer): 局域网互传（N-LSND-001：LocalSend v2 兼容收发 / 接收确认 / 分享链接）",
-      "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.12.125"
     }
   ]
 }
