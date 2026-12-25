@@ -1,21 +1,40 @@
 {
   "schema": "abyss-changelog-v1",
-  "generatedAt": "2026-12-25T15:05:53Z",
+  "generatedAt": "2026-12-25T16:19:44Z",
   "latest": {
-    "versionName": "0.12.148",
-    "versionCode": 317,
-    "tag": "v0.12.148",
+    "versionName": "0.12.149",
+    "versionCode": 318,
+    "tag": "v0.12.149",
     "date": "2026-12-25",
-    "title": "v0.12.148 —— refactor(feature:onboarding): M3 Expressive 重做新手引导并移除 emoji (#384)",
+    "title": "v0.12.149 —— docs(spec): 登记 N-PRW-001 提权工作台并同步索引、QA-008、ARC-011 与地标",
     "notes": [
-      "- refactor(feature:onboarding): M3 Expressive 重做新手引导并移除 emoji (#384)",
-      "- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）",
-      "- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）"
+      "- docs(spec): 登记 N-PRW-001 提权工作台并同步索引、QA-008、ARC-011 与地标",
+      "- feat(app): 双壳接线提权工作台（N-PRW-001）",
+      "- feat(app): SHIZUKU_ACTIVATION 引导分支与 ULTRA 文案同步（N-PRW-001）",
+      "- feat(feature:settings): 权限分区挂提权工作台卡（N-PRW-001）",
+      "- feat(core:designsystem): 提权工作台卡与 Shizuku 四态行（N-PRW-001）",
+      "- feat(core:common): 提权工作台派生态 WorkbenchState（N-PRW-001）",
+      "- fix(core:common): ULTRA 伪装生效判定修正为 EFFECTIVE（N-DO-001 已落地）",
+      "- feat: 提权工作台 —— 五档阶梯 / Shizuku 四态 / 解锁计数 / ULTRA 生效修正（N-PRW-001）"
     ],
-    "markdown": "- refactor(feature:onboarding): M3 Expressive 重做新手引导并移除 emoji (#384)\n- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）\n- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）",
-    "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.12.148"
+    "markdown": "- docs(spec): 登记 N-PRW-001 提权工作台并同步索引、QA-008、ARC-011 与地标\n- feat(app): 双壳接线提权工作台（N-PRW-001）\n- feat(app): SHIZUKU_ACTIVATION 引导分支与 ULTRA 文案同步（N-PRW-001）\n- feat(feature:settings): 权限分区挂提权工作台卡（N-PRW-001）\n- feat(core:designsystem): 提权工作台卡与 Shizuku 四态行（N-PRW-001）\n- feat(core:common): 提权工作台派生态 WorkbenchState（N-PRW-001）\n- fix(core:common): ULTRA 伪装生效判定修正为 EFFECTIVE（N-DO-001 已落地）\n- feat: 提权工作台 —— 五档阶梯 / Shizuku 四态 / 解锁计数 / ULTRA 生效修正（N-PRW-001）",
+    "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.12.149"
   },
   "history": [
+    {
+      "versionName": "0.12.148",
+      "versionCode": 317,
+      "tag": "v0.12.148",
+      "date": "2026-12-25",
+      "title": "v0.12.148 —— refactor(feature:onboarding): M3 Expressive 重做新手引导并移除 emoji (#384)",
+      "notes": [
+        "- refactor(feature:onboarding): M3 Expressive 重做新手引导并移除 emoji (#384)",
+        "- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）",
+        "- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）"
+      ],
+      "markdown": "- refactor(feature:onboarding): M3 Expressive 重做新手引导并移除 emoji (#384)\n- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）\n- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）",
+      "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.12.148"
+    },
     {
       "versionName": "0.12.147",
       "versionCode": 316,
@@ -297,20 +316,6 @@
       ],
       "markdown": "- docs(spec): N-SBAR-002 状态栏重叠冲突消解与联动规格修订\n- feat(feature:statusbar): 重叠裁决卡与占用区校准对话框（N-SBAR-002 M2）\n- fix(feature:statusbar): 覆盖层几何避让、单活所有权与读回断言（N-SBAR-002 M1）\n- feat(core:statusbar): 读回覆盖口径、迁移模式派生与带指纹校验（N-SBAR-002 M0 续）\n- feat(core:statusbar): 状态栏重叠裁决内核与契约 v1.1.0（N-SBAR-002 M0）\n- fix(statusbar): 状态栏覆盖层与原状态栏重叠冲突消解（N-SBAR-002）",
       "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.12.129"
-    },
-    {
-      "versionName": "0.12.128",
-      "versionCode": 297,
-      "tag": "v0.12.128",
-      "date": "2026-12-23",
-      "title": "v0.12.128 —— docs(spec): 规格总数说明去重（N-DBL-001 / N-CLN-001 / N-TAPI-001 / N-ANG-001 / N-IMG-001 重复条目）",
-      "notes": [
-        "- docs(spec): 规格总数说明去重（N-DBL-001 / N-CLN-001 / N-TAPI-001 / N-ANG-001 / N-IMG-001 重复条目）",
-        "- docs(spec): 规格总数说明去重（索引说明段在合并冲突中被重复拼接）",
-        "- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）"
-      ],
-      "markdown": "- docs(spec): 规格总数说明去重（N-DBL-001 / N-CLN-001 / N-TAPI-001 / N-ANG-001 / N-IMG-001 重复条目）\n- docs(spec): 规格总数说明去重（索引说明段在合并冲突中被重复拼接）\n- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）",
-      "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.12.128"
     }
   ]
 }
