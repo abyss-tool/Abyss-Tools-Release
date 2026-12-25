@@ -1,78 +1,75 @@
 {
   "schema": "abyss-channel-health-v1",
   "verdict": "DEGRADED",
-  "latestTag": "v0.12.140",
-  "versionCode": 309,
-  "publishedAt": "2026-12-25T06:54:46Z",
-  "fullSizeBytes": 26118390,
+  "latestTag": "v0.12.141",
+  "versionCode": 310,
+  "publishedAt": "2026-12-25T11:50:14Z",
+  "fullSizeBytes": 26265878,
   "delivery": {
-    "patch": true,
+    "patch": false,
     "full": true,
-    "patchFromTag": "v0.12.139"
+    "patchFromTag": null
   },
-  "skipReason": null,
-  "legs": 27,
-  "aggregates": 2,
-  "ingressToLatest": 2,
+  "skipReason": "ratio-over-gate",
+  "legs": 28,
+  "aggregates": 5,
+  "ingressToLatest": 5,
   "window": 8,
   "windowReachability": {
-    "v0.12.132": {
-      "hops": null,
-      "chainBytes": 0
-    },
     "v0.12.133": {
-      "hops": null,
-      "chainBytes": 0
+      "hops": 1,
+      "chainBytes": 10941386
     },
     "v0.12.134": {
-      "hops": null,
-      "chainBytes": 0
+      "hops": 1,
+      "chainBytes": 10940998
     },
     "v0.12.135": {
-      "hops": null,
-      "chainBytes": 0
+      "hops": 1,
+      "chainBytes": 10940557
     },
     "v0.12.136": {
-      "hops": null,
-      "chainBytes": 0
+      "hops": 1,
+      "chainBytes": 10940276
     },
     "v0.12.137": {
+      "hops": 1,
+      "chainBytes": 10939810
+    },
+    "v0.12.138": {
       "hops": null,
       "chainBytes": 0
     },
-    "v0.12.138": {
-      "hops": 1,
-      "chainBytes": 9082968
-    },
     "v0.12.139": {
-      "hops": 1,
-      "chainBytes": 8856612
+      "hops": null,
+      "chainBytes": 0
+    },
+    "v0.12.140": {
+      "hops": null,
+      "chainBytes": 0
     }
   },
-  "reachableBases": 2,
+  "reachableBases": 5,
   "unreachableBases": [
-    "v0.12.132",
-    "v0.12.133",
-    "v0.12.134",
-    "v0.12.135",
-    "v0.12.136",
-    "v0.12.137"
+    "v0.12.138",
+    "v0.12.139",
+    "v0.12.140"
   ],
   "aggregateSkips": {
-    "ratio-over-gate": 6
+    "ratio-over-gate": 2
   },
   "unexplainedUnreachable": 0,
   "tagCount": 13,
-  "indexBytes": 13198,
+  "indexBytes": 14758,
   "indexLimitBytes": 32768,
   "patchRatio": {
-    "min": 0.335,
-    "median": 0.346,
-    "max": 0.41
+    "min": 0.333,
+    "median": 0.344,
+    "max": 0.417
   },
   "assetsVerified": true,
   "failures": [],
   "warnings": [
-    "窗口内 6/8 个基座不可达：v0.12.132, v0.12.133, v0.12.134, v0.12.135, v0.12.136, v0.12.137 —— 已解释（聚合腿 ratio-over-gate ×6）"
+    "窗口内 3/8 个基座不可达：v0.12.138, v0.12.139, v0.12.140 —— 已解释（直达腿 skipReason=ratio-over-gate; 聚合腿 ratio-over-gate ×2）"
   ]
 }
