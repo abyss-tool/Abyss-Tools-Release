@@ -1,30 +1,21 @@
 {
   "schema": "abyss-version-v1",
-  "versionName": "0.12.137",
-  "versionCode": 306,
-  "tag": "v0.12.137",
-  "publishedAt": "2026-12-25T00:12:24Z",
+  "versionName": "0.12.138",
+  "versionCode": 307,
+  "tag": "v0.12.138",
+  "publishedAt": "2026-12-25T04:36:08Z",
   "channel": "stable",
-  "notes": "- docs(selfcheck): 全仓自检方案 v4 与 L6 真机验收清单入库\n- docs(readme): 本地门禁步骤表补齐 27–28，模块数与 compileSdk 刷新\n- chore(tools): 全仓自检一键编排 verify_selfcheck.sh\n- chore(tools): 主壳 APK 体积门禁移植（apk_size_gate · SRS-104 FR-003）\n- chore(tools): 全仓自检编排脚本与 L6 真机验收清单入库",
+  "notes": "- docs(spec): 登记 N-NET-002 网络优化规格并同步目录、架构与地标\n- feat(feature:netaudit): 流量审计合并升级为网络优化三页签（N-NET-002）\n- feat(core:shell): 网络诊断命令面与策略写入动作工厂（N-NET-002）",
   "download": {
-    "url": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/download/v0.12.137/abyss-tools-v0.12.137.apk",
-    "sizeBytes": 26020086,
-    "sha256": "8e4b13ec61a6cbf5061dd1b1cf690ccba30640db6896ff15eb5a38ab91dcb692"
+    "url": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/download/v0.12.138/abyss-tools-v0.12.138.apk",
+    "sizeBytes": 26102006,
+    "sha256": "f5147595084fc19d6c04a06919816d7011d8a3301dcf68ad436aa02e81ea45d5"
   },
-  "patch": {
-    "fromTag": "v0.12.136",
-    "toTag": "v0.12.137",
-    "url": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/download/v0.12.137/abyss-v0.12.136-to-v0.12.137.vcdiff",
-    "sizeBytes": 8783216,
-    "sha256": "8c5f99ab0d6411941eaac22dd07f258f025b6d9c6e37b241195fa621b7b9a818",
-    "baseSha256": "40ddfeca179999d8b9229dd23a1ad12119cd8ffaca20a5992449ea2b82113ff2",
-    "targetSha256": "8e4b13ec61a6cbf5061dd1b1cf690ccba30640db6896ff15eb5a38ab91dcb692",
-    "compression": "xdelta3-lzma"
-  },
+  "patch": null,
   "delivery": {
-    "patch": true,
+    "patch": false,
     "full": true,
-    "patchFromTag": "v0.12.136"
+    "patchFromTag": null
   },
-  "commitSha": "c71ac1499950dc508609db4b1a45ee98a3b90063"
+  "commitSha": "c28ee5e7dd6992c3da06ad4862e2190850751620"
 }
