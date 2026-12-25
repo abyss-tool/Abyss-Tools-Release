@@ -1,24 +1,41 @@
 {
   "schema": "abyss-changelog-v1",
-  "generatedAt": "2026-12-25T13:35:23Z",
+  "generatedAt": "2026-12-25T14:26:16Z",
   "latest": {
-    "versionName": "0.12.146",
-    "versionCode": 315,
-    "tag": "v0.12.146",
+    "versionName": "0.12.147",
+    "versionCode": 316,
+    "tag": "v0.12.147",
     "date": "2026-12-25",
-    "title": "v0.12.146 —— docs(spec): 登记 M3「开发者工作台」四规格并同步索引、QA-008、README 与自检方案",
+    "title": "v0.12.147 —— docs(spec): 登记 M4「智能外联」三规格并同步索引、QA-008、README 与自检方案",
     "notes": [
-      "- docs(spec): 登记 M3「开发者工作台」四规格并同步索引、QA-008、README 与自检方案",
-      "- feat(core:common): M3「开发者工作台」三工具登记与双壳接线（N-WPV-001 · N-HFS-001 · N-ENCR-001）",
-      "- feat(feature:archivelab): 压缩包密码库与解压自动填充联动（N-PWV-001 · §6.4）",
-      "- feat(feature:filecrypt): 文件加密与解密 —— abyssenc-v1 容器与探针快拒（N-ENCR-001）",
-      "- feat(feature:weblab): 网页预览工作室 + HTTP 文件服务器双工具（N-WPV-001 · N-HFS-001）",
-      "- feat: M3 开发者工作台 —— 网页预览工作室 + HTTP 文件服务器 + 文件加密 + 压缩包密码库（N-WPV-001 · N-HFS-001 · N-ENCR-001 · N-PWV-001）"
+      "- docs(spec): 登记 M4「智能外联」三规格并同步索引、QA-008、README 与自检方案",
+      "- feat(core:common): M4「智能外联」三工具登记与双壳接线（N-UIA-001 · N-COLP-001 · N-MCP-001）",
+      "- feat(feature:mcplab): MCP 设备能力服务 —— 只读外联三重闸门（N-MCP-001）",
+      "- feat(feature:picklab): 取色器 —— 图片拖动准星取色与保序历史（N-COLP-001）",
+      "- feat(feature:uianalyzer): UI 层级分析 —— uiautomator dump 快照与纯 JVM XML 树解析（N-UIA-001）",
+      "- feat: M4 智能外联 —— UI 层级分析 + 取色器 + MCP 能力服务（N-UIA-001 · N-COLP-001 · N-MCP-001）"
     ],
-    "markdown": "- docs(spec): 登记 M3「开发者工作台」四规格并同步索引、QA-008、README 与自检方案\n- feat(core:common): M3「开发者工作台」三工具登记与双壳接线（N-WPV-001 · N-HFS-001 · N-ENCR-001）\n- feat(feature:archivelab): 压缩包密码库与解压自动填充联动（N-PWV-001 · §6.4）\n- feat(feature:filecrypt): 文件加密与解密 —— abyssenc-v1 容器与探针快拒（N-ENCR-001）\n- feat(feature:weblab): 网页预览工作室 + HTTP 文件服务器双工具（N-WPV-001 · N-HFS-001）\n- feat: M3 开发者工作台 —— 网页预览工作室 + HTTP 文件服务器 + 文件加密 + 压缩包密码库（N-WPV-001 · N-HFS-001 · N-ENCR-001 · N-PWV-001）",
-    "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.12.146"
+    "markdown": "- docs(spec): 登记 M4「智能外联」三规格并同步索引、QA-008、README 与自检方案\n- feat(core:common): M4「智能外联」三工具登记与双壳接线（N-UIA-001 · N-COLP-001 · N-MCP-001）\n- feat(feature:mcplab): MCP 设备能力服务 —— 只读外联三重闸门（N-MCP-001）\n- feat(feature:picklab): 取色器 —— 图片拖动准星取色与保序历史（N-COLP-001）\n- feat(feature:uianalyzer): UI 层级分析 —— uiautomator dump 快照与纯 JVM XML 树解析（N-UIA-001）\n- feat: M4 智能外联 —— UI 层级分析 + 取色器 + MCP 能力服务（N-UIA-001 · N-COLP-001 · N-MCP-001）",
+    "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.12.147"
   },
   "history": [
+    {
+      "versionName": "0.12.146",
+      "versionCode": 315,
+      "tag": "v0.12.146",
+      "date": "2026-12-25",
+      "title": "v0.12.146 —— docs(spec): 登记 M3「开发者工作台」四规格并同步索引、QA-008、README 与自检方案",
+      "notes": [
+        "- docs(spec): 登记 M3「开发者工作台」四规格并同步索引、QA-008、README 与自检方案",
+        "- feat(core:common): M3「开发者工作台」三工具登记与双壳接线（N-WPV-001 · N-HFS-001 · N-ENCR-001）",
+        "- feat(feature:archivelab): 压缩包密码库与解压自动填充联动（N-PWV-001 · §6.4）",
+        "- feat(feature:filecrypt): 文件加密与解密 —— abyssenc-v1 容器与探针快拒（N-ENCR-001）",
+        "- feat(feature:weblab): 网页预览工作室 + HTTP 文件服务器双工具（N-WPV-001 · N-HFS-001）",
+        "- feat: M3 开发者工作台 —— 网页预览工作室 + HTTP 文件服务器 + 文件加密 + 压缩包密码库（N-WPV-001 · N-HFS-001 · N-ENCR-001 · N-PWV-001）"
+      ],
+      "markdown": "- docs(spec): 登记 M3「开发者工作台」四规格并同步索引、QA-008、README 与自检方案\n- feat(core:common): M3「开发者工作台」三工具登记与双壳接线（N-WPV-001 · N-HFS-001 · N-ENCR-001）\n- feat(feature:archivelab): 压缩包密码库与解压自动填充联动（N-PWV-001 · §6.4）\n- feat(feature:filecrypt): 文件加密与解密 —— abyssenc-v1 容器与探针快拒（N-ENCR-001）\n- feat(feature:weblab): 网页预览工作室 + HTTP 文件服务器双工具（N-WPV-001 · N-HFS-001）\n- feat: M3 开发者工作台 —— 网页预览工作室 + HTTP 文件服务器 + 文件加密 + 压缩包密码库（N-WPV-001 · N-HFS-001 · N-ENCR-001 · N-PWV-001）",
+      "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.12.146"
+    },
     {
       "versionName": "0.12.145",
       "versionCode": 314,
@@ -295,21 +312,6 @@
       ],
       "markdown": "- docs(spec): N-CLP-001 剪贴板历史规格说明书 + 索引登记 + 地标（384 份）\n- feat(feature:clipboard): 剪贴板历史页与双壳接线 + 工具目录登记（N-CLP-001）\n- feat(feature:clipboard): 纯 JVM 历史内核与后台通道网关 + 单测（N-CLP-001）\n- feat(feature:clipboard): 剪贴板历史（N-CLP-001：前台零权限记录 / Shizuku 用户服务后台记录 / 置顶与过滤）",
       "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.12.127"
-    },
-    {
-      "versionName": "0.12.126",
-      "versionCode": 295,
-      "tag": "v0.12.126",
-      "date": "2026-12-23",
-      "title": "v0.12.126 —— docs(spec): N-ZIP-001 压缩档实验室规格说明书 + 索引登记 + 地标（383 份）",
-      "notes": [
-        "- docs(spec): N-ZIP-001 压缩档实验室规格说明书 + 索引登记 + 地标（383 份）",
-        "- feat(feature:archivelab): 功能页与双壳接线 + 工具目录登记（N-ZIP-001）",
-        "- feat(feature:archivelab): 纯 JVM 安全闸与读写内核 + 模块登记（N-ZIP-001）",
-        "- feat(feature:archivelab): 压缩档实验室（N-ZIP-001：魔数识别 / fail-closed 解压闸 / 密码 zip / 压缩导出）"
-      ],
-      "markdown": "- docs(spec): N-ZIP-001 压缩档实验室规格说明书 + 索引登记 + 地标（383 份）\n- feat(feature:archivelab): 功能页与双壳接线 + 工具目录登记（N-ZIP-001）\n- feat(feature:archivelab): 纯 JVM 安全闸与读写内核 + 模块登记（N-ZIP-001）\n- feat(feature:archivelab): 压缩档实验室（N-ZIP-001：魔数识别 / fail-closed 解压闸 / 密码 zip / 压缩导出）",
-      "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.12.126"
     }
   ]
 }
