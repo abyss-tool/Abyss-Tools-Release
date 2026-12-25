@@ -1,21 +1,35 @@
 {
   "schema": "abyss-changelog-v1",
-  "generatedAt": "2026-12-25T12:49:46Z",
+  "generatedAt": "2026-12-25T12:57:04Z",
   "latest": {
-    "versionName": "0.12.144",
-    "versionCode": 313,
-    "tag": "v0.12.144",
+    "versionName": "0.12.145",
+    "versionCode": 314,
+    "tag": "v0.12.145",
     "date": "2026-12-25",
-    "title": "v0.12.144 —— chore(deps): bump androidx.core:core-ktx from 1.15.0 to 1.20.0 (#343)",
+    "title": "v0.12.145 —— feat: M2 数据透视 —— SQLite 查看器 + ELF 检查器 + 进程监视器 + SetEdit（N-SQLV-001 · N-ELF-001 · N-PMON-001 · N-SETE-001）",
     "notes": [
-      "- chore(deps): bump androidx.core:core-ktx from 1.15.0 to 1.20.0 (#343)",
-      "- chore(deps): bump androidx.fragment:fragment-ktx from 1.9.1 to 1.9.2 (#342)",
-      "- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）"
+      "- feat: M2 数据透视 —— SQLite 查看器 + ELF 检查器 + 进程监视器 + SetEdit（N-SQLV-001 · N-ELF-001 · N-PMON-001 · N-SETE-001）",
+      "- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）",
+      "- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）"
     ],
-    "markdown": "- chore(deps): bump androidx.core:core-ktx from 1.15.0 to 1.20.0 (#343)\n- chore(deps): bump androidx.fragment:fragment-ktx from 1.9.1 to 1.9.2 (#342)\n- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）",
-    "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.12.144"
+    "markdown": "- feat: M2 数据透视 —— SQLite 查看器 + ELF 检查器 + 进程监视器 + SetEdit（N-SQLV-001 · N-ELF-001 · N-PMON-001 · N-SETE-001）\n- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）\n- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）",
+    "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.12.145"
   },
   "history": [
+    {
+      "versionName": "0.12.144",
+      "versionCode": 313,
+      "tag": "v0.12.144",
+      "date": "2026-12-25",
+      "title": "v0.12.144 —— chore(deps): bump androidx.core:core-ktx from 1.15.0 to 1.20.0 (#343)",
+      "notes": [
+        "- chore(deps): bump androidx.core:core-ktx from 1.15.0 to 1.20.0 (#343)",
+        "- chore(deps): bump androidx.fragment:fragment-ktx from 1.9.1 to 1.9.2 (#342)",
+        "- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）"
+      ],
+      "markdown": "- chore(deps): bump androidx.core:core-ktx from 1.15.0 to 1.20.0 (#343)\n- chore(deps): bump androidx.fragment:fragment-ktx from 1.9.1 to 1.9.2 (#342)\n- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）",
+      "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.12.144"
+    },
     {
       "versionName": "0.12.143",
       "versionCode": 312,
@@ -294,21 +308,6 @@
       ],
       "markdown": "- docs(spec): N-LSND-001 局域网互传规格说明书 + 索引登记 + 地标（382 份）\n- feat(feature:lantransfer): 功能页与双壳接线 + 工具目录登记（N-LSND-001）\n- feat(feature:lantransfer): 纯 JVM 协议内核 + 模块登记（N-LSND-001）\n- feat(feature:lantransfer): 局域网互传（N-LSND-001：LocalSend v2 兼容收发 / 接收确认 / 分享链接）",
       "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.12.125"
-    },
-    {
-      "versionName": "0.12.124",
-      "versionCode": 293,
-      "tag": "v0.12.124",
-      "date": "2026-12-23",
-      "title": "v0.12.124 —— docs(spec): N-AUPD-001 侧载应用更新跟踪器规格 + 索引登记 + 地标（376 份）",
-      "notes": [
-        "- docs(spec): N-AUPD-001 侧载应用更新跟踪器规格 + 索引登记 + 地标（376 份）",
-        "- feat(feature:appupdate): 功能页与双壳接线 + 工具目录登记（N-AUPD-001）",
-        "- feat(feature:appupdate): 纯 JVM 内核与传输层 + 模块登记（N-AUPD-001）",
-        "- feat(feature:appupdate): 侧载应用更新跟踪器（N-AUPD-001：GitHub Releases 源 + 签名指纹校验 + 安装闭环）"
-      ],
-      "markdown": "- docs(spec): N-AUPD-001 侧载应用更新跟踪器规格 + 索引登记 + 地标（376 份）\n- feat(feature:appupdate): 功能页与双壳接线 + 工具目录登记（N-AUPD-001）\n- feat(feature:appupdate): 纯 JVM 内核与传输层 + 模块登记（N-AUPD-001）\n- feat(feature:appupdate): 侧载应用更新跟踪器（N-AUPD-001：GitHub Releases 源 + 签名指纹校验 + 安装闭环）",
-      "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.12.124"
     }
   ]
 }
