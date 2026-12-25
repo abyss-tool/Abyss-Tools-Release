@@ -1,39 +1,30 @@
 {
   "schema": "abyss-version-v1",
-  "versionName": "0.12.140",
-  "versionCode": 309,
-  "tag": "v0.12.140",
-  "publishedAt": "2026-12-25T06:54:46Z",
+  "versionName": "0.12.141",
+  "versionCode": 310,
+  "tag": "v0.12.141",
+  "publishedAt": "2026-12-25T11:50:14Z",
   "channel": "stable",
-  "notes": "- fix(tools): 通道健康登记聚合腿诚实跳过并在门禁对账，DEGRADED 不再显示为步骤失败（N-UPD-006）\n- fix(update): 通道健康登记聚合腿诚实跳过并在门禁对账，DEGRADED 不再显示为步骤失败（N-UPD-006）\n- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）",
+  "notes": "- chore(readme): 刷新仓库指标卡 [skip ci]\n- fix(feature:filemgr): 操作结果横幅上提根列 —— 三子页通知同屏可见（N-FM-001 自查修正）\n- fix(feature:filemgr): 回收站目录载荷三处收口（N-FM-001 自查修正）\n- docs(spec): 登记 M1「文件中枢」三规格（N-FM-001 / N-QENV-001 / N-RECV-001）并同步索引、README、自检方案与 QA-008 追溯，对标方案文档落仓\n- feat(feature:dashboard): 存储用量卡 —— 共享卷 StatFs 读数 + 全域视图直达文件管理器（N-FM-001 M1 · §6.5）\n- feat(feature:filemgr): 双通道文件管理器 —— 三通道值模型 / 双栏自适应 / ls·stat·df·find 多 ROM 解析器 / WriteGuard 红名单与 VerifiedAction 五类写动作 / 回收站与快速环境子功能（N-FM-001 · N-QENV-001 · N-RECV-001）\n- feat: M1 文件中枢 —— 双通道文件管理器 + 快速环境 + 回收站 + 仪表盘存储卡（N-FM-001 · N-QENV-001 · N-RECV-001）",
   "download": {
-    "url": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/download/v0.12.140/abyss-tools-v0.12.140.apk",
-    "sizeBytes": 26118390,
-    "sha256": "aa11fbb8ea8382fa44770949926945f086d2206729a0de6d76b3dcd2e37956df"
+    "url": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/download/v0.12.141/abyss-tools-v0.12.141.apk",
+    "sizeBytes": 26265878,
+    "sha256": "360cc2290e5d25c5dd1848dba0a9f5dc9a3d61fafc5f3f7cef406f723bdc1b61"
   },
-  "patch": {
-    "fromTag": "v0.12.139",
-    "toTag": "v0.12.140",
-    "url": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/download/v0.12.140/abyss-v0.12.139-to-v0.12.140.vcdiff",
-    "sizeBytes": 8856612,
-    "sha256": "863aa51236701b5b84f1f9eb959f050db8bf3f8607d4a951faf8b6d0cc55474e",
-    "baseSha256": "5b66fc7a3a6292d1883007f447f12d80e4d397ace8254d4c5a9701054736996e",
-    "targetSha256": "aa11fbb8ea8382fa44770949926945f086d2206729a0de6d76b3dcd2e37956df",
-    "compression": "xdelta3-lzma"
-  },
+  "patch": null,
   "delivery": {
-    "patch": true,
+    "patch": false,
     "full": true,
-    "patchFromTag": "v0.12.139"
+    "patchFromTag": null
   },
   "channelHealth": {
-    "latestTag": "v0.12.140",
-    "ingress": 2,
-    "aggregates": 2,
-    "skipReason": null,
+    "latestTag": "v0.12.141",
+    "ingress": 5,
+    "aggregates": 5,
+    "skipReason": "ratio-over-gate",
     "aggregateSkips": {
-      "ratio-over-gate": 6
+      "ratio-over-gate": 2
     }
   },
-  "commitSha": "54ba2028be0d9a76f5c32e667c32239a33a08ec3"
+  "commitSha": "2cf69d0ee6db6a1e7008411c8328d283b588f356"
 }
