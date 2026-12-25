@@ -1,39 +1,39 @@
 {
   "schema": "abyss-version-v1",
-  "versionName": "0.12.150",
-  "versionCode": 319,
-  "tag": "v0.12.150",
-  "publishedAt": "2026-12-25T17:49:11Z",
+  "versionName": "0.12.151",
+  "versionCode": 320,
+  "tag": "v0.12.151",
+  "publishedAt": "2026-12-25T19:25:53Z",
   "channel": "stable",
-  "notes": "- fix(app): 补 NexusGrantPolicy 导入（归墟门面指纹装配）\n- docs(nexus): 实施进度登记 M4 PR 编号（#388）\n- docs(spec): 登记 N-NXS-001 M4 仪表盘接入、功能页接线迁移与 grant 复用\n- fix(ui): 授权引导文案指向仪表盘归墟引擎卡并细化引擎读数（N-NXS-001 M4）\n- feat(ui): 归墟功能前置到仪表盘并升为独立路由页（N-NXS-001 M4）\n- feat(nexus): 功能页全量接线归墟门面与 grant 复用（N-NXS-002 / I-10）\n- feat(ui): 归墟功能前置仪表盘并全量接线归墟门面（N-NXS-001 M4 / I-10）",
+  "notes": "- docs(spec): 登记 N-SCN-002 / DC-025 / QA-013 并同步索引、追溯矩阵与 README\n- feat(tools): N-SCN-002 · 第 32 步 scenario_v2_gate 门禁与地标登记\n- feat(app): N-SCN-002 M4 · 场景引擎 v2 页面、灰度开关与双壳接线\n- feat(feature:syspower): N-SCN-002 M1-M3 · 六轴引擎、单应用覆写、会话还原与自动套用\n- feat(feature:syspower): N-SCN-002 M0 · DC-025 契约、校验矩阵、迁移桥与 v2 夹具镜像\n- feat(feature:syspower): 场景性能引擎增强与单应用覆写（N-SCN-002 · DC-025）",
   "download": {
-    "url": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/download/v0.12.150/abyss-tools-v0.12.150.apk",
-    "sizeBytes": 26823669,
-    "sha256": "12b7bb739f3c4d7d9da24fada562c9377315b89341014973905cb2ac4c81a5ea"
+    "url": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/download/v0.12.151/abyss-tools-v0.12.151.apk",
+    "sizeBytes": 27003893,
+    "sha256": "cb774db9940372eaa1564011cd604d6661cb8e854f31c06d2650226e27fc4f62"
   },
   "patch": {
-    "fromTag": "v0.12.149",
-    "toTag": "v0.12.150",
-    "url": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/download/v0.12.150/abyss-v0.12.149-to-v0.12.150.vcdiff",
-    "sizeBytes": 9225550,
-    "sha256": "1a5dd65f40d044dd7bb54ea8f8acde8fa41d76839d95ac46433f2994b585f3e3",
-    "baseSha256": "ff63fce7d11c595dec41867bba8d6510f00814214e4f17f300f9ea3f2115e980",
-    "targetSha256": "12b7bb739f3c4d7d9da24fada562c9377315b89341014973905cb2ac4c81a5ea",
+    "fromTag": "v0.12.150",
+    "toTag": "v0.12.151",
+    "url": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/download/v0.12.151/abyss-v0.12.150-to-v0.12.151.vcdiff",
+    "sizeBytes": 11560932,
+    "sha256": "183f67b9e835159c80581db9d3533c0745ebb8959d9e6b000845769ff0b30fb9",
+    "baseSha256": "12b7bb739f3c4d7d9da24fada562c9377315b89341014973905cb2ac4c81a5ea",
+    "targetSha256": "cb774db9940372eaa1564011cd604d6661cb8e854f31c06d2650226e27fc4f62",
     "compression": "xdelta3-lzma"
   },
   "delivery": {
     "patch": true,
     "full": true,
-    "patchFromTag": "v0.12.149"
+    "patchFromTag": "v0.12.150"
   },
   "channelHealth": {
-    "latestTag": "v0.12.150",
-    "ingress": 4,
-    "aggregates": 4,
+    "latestTag": "v0.12.151",
+    "ingress": 5,
+    "aggregates": 5,
     "skipReason": null,
     "aggregateSkips": {
-      "ratio-over-gate": 4
+      "ratio-over-gate": 3
     }
   },
-  "commitSha": "183aa954283f56e7adfdf7fd4dde1b12ad011c19"
+  "commitSha": "9e40b05d8d717a7d8c257b36e896661957bd4b0c"
 }
