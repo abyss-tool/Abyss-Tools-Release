@@ -1,22 +1,36 @@
 {
   "schema": "abyss-changelog-v1",
-  "generatedAt": "2026-12-25T06:33:36Z",
+  "generatedAt": "2026-12-25T06:54:59Z",
   "latest": {
-    "versionName": "0.12.139",
-    "versionCode": 308,
-    "tag": "v0.12.139",
+    "versionName": "0.12.140",
+    "versionCode": 309,
+    "tag": "v0.12.140",
     "date": "2026-12-25",
-    "title": "v0.12.139 —— docs(spec): 登记 N-UPD-006 热补丁通道止血规格并同步通道规范、目录、README 与地标",
+    "title": "v0.12.140 —— fix(tools): 通道健康登记聚合腿诚实跳过并在门禁对账，DEGRADED 不再显示为步骤失败（N-UPD-006）",
     "notes": [
-      "- docs(spec): 登记 N-UPD-006 热补丁通道止血规格并同步通道规范、目录、README 与地标",
-      "- feat(core:update): 清单批量验签与协商缓存开关、窗口外归因及校验与合成耗时采集（N-UPD-006）",
-      "- feat(tools): 热补丁通道止血发布侧 —— 差分腿编排、体积门禁双判据、热索引滚动窗口与发布后可达性门禁（N-UPD-006）",
-      "- feat(update): 热补丁通道止血 —— 发布后可达性门禁、自动补发与热索引滚动窗口（N-UPD-006）"
+      "- fix(tools): 通道健康登记聚合腿诚实跳过并在门禁对账，DEGRADED 不再显示为步骤失败（N-UPD-006）",
+      "- fix(update): 通道健康登记聚合腿诚实跳过并在门禁对账，DEGRADED 不再显示为步骤失败（N-UPD-006）",
+      "- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）"
     ],
-    "markdown": "- docs(spec): 登记 N-UPD-006 热补丁通道止血规格并同步通道规范、目录、README 与地标\n- feat(core:update): 清单批量验签与协商缓存开关、窗口外归因及校验与合成耗时采集（N-UPD-006）\n- feat(tools): 热补丁通道止血发布侧 —— 差分腿编排、体积门禁双判据、热索引滚动窗口与发布后可达性门禁（N-UPD-006）\n- feat(update): 热补丁通道止血 —— 发布后可达性门禁、自动补发与热索引滚动窗口（N-UPD-006）",
-    "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.12.139"
+    "markdown": "- fix(tools): 通道健康登记聚合腿诚实跳过并在门禁对账，DEGRADED 不再显示为步骤失败（N-UPD-006）\n- fix(update): 通道健康登记聚合腿诚实跳过并在门禁对账，DEGRADED 不再显示为步骤失败（N-UPD-006）\n- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）",
+    "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.12.140"
   },
   "history": [
+    {
+      "versionName": "0.12.139",
+      "versionCode": 308,
+      "tag": "v0.12.139",
+      "date": "2026-12-25",
+      "title": "v0.12.139 —— docs(spec): 登记 N-UPD-006 热补丁通道止血规格并同步通道规范、目录、README 与地标",
+      "notes": [
+        "- docs(spec): 登记 N-UPD-006 热补丁通道止血规格并同步通道规范、目录、README 与地标",
+        "- feat(core:update): 清单批量验签与协商缓存开关、窗口外归因及校验与合成耗时采集（N-UPD-006）",
+        "- feat(tools): 热补丁通道止血发布侧 —— 差分腿编排、体积门禁双判据、热索引滚动窗口与发布后可达性门禁（N-UPD-006）",
+        "- feat(update): 热补丁通道止血 —— 发布后可达性门禁、自动补发与热索引滚动窗口（N-UPD-006）"
+      ],
+      "markdown": "- docs(spec): 登记 N-UPD-006 热补丁通道止血规格并同步通道规范、目录、README 与地标\n- feat(core:update): 清单批量验签与协商缓存开关、窗口外归因及校验与合成耗时采集（N-UPD-006）\n- feat(tools): 热补丁通道止血发布侧 —— 差分腿编排、体积门禁双判据、热索引滚动窗口与发布后可达性门禁（N-UPD-006）\n- feat(update): 热补丁通道止血 —— 发布后可达性门禁、自动补发与热索引滚动窗口（N-UPD-006）",
+      "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.12.139"
+    },
     {
       "versionName": "0.12.138",
       "versionCode": 307,
@@ -293,20 +307,6 @@
       ],
       "markdown": "- merge: 系统清理套件（N-DBL-001 预装应用清理 + N-CLN-001 存储清理）\n- feat(system): 系统清理套件（N-DBL-001 预装应用清理 + N-CLN-001 存储清理）\n- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）",
       "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.12.120"
-    },
-    {
-      "versionName": "0.12.119",
-      "versionCode": 288,
-      "tag": "v0.12.119",
-      "date": "2026-12-23",
-      "title": "v0.12.119 —— docs(spec): 战略级发现落地（N-NET-001 §9 VPN 槽位架构约束 + 低 targetSdk 安装口径）",
-      "notes": [
-        "- docs(spec): 战略级发现落地（N-NET-001 §9 VPN 槽位架构约束 + 低 targetSdk 安装口径）",
-        "- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）",
-        "- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）"
-      ],
-      "markdown": "- docs(spec): 战略级发现落地（N-NET-001 §9 VPN 槽位架构约束 + 低 targetSdk 安装口径）\n- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）\n- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）",
-      "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.12.119"
     }
   ]
 }
