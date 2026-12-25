@@ -1,21 +1,35 @@
 {
   "schema": "abyss-changelog-v1",
-  "generatedAt": "2026-12-25T12:11:29Z",
+  "generatedAt": "2026-12-25T12:43:26Z",
   "latest": {
-    "versionName": "0.12.142",
-    "versionCode": 311,
-    "tag": "v0.12.142",
+    "versionName": "0.12.143",
+    "versionCode": 312,
+    "tag": "v0.12.143",
     "date": "2026-12-25",
-    "title": "v0.12.142 —— feat(disguise): 伪装策略 UI 接线与多路命令编排（N-DSG-002/003） (#337)",
+    "title": "v0.12.143 —— chore(deps): bump org.mozilla:rhino from 1.8.1 to 1.9.3 (#340)",
     "notes": [
-      "- feat(disguise): 伪装策略 UI 接线与多路命令编排（N-DSG-002/003） (#337)",
+      "- chore(deps): bump org.mozilla:rhino from 1.8.1 to 1.9.3 (#340)",
       "- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）",
       "- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）"
     ],
-    "markdown": "- feat(disguise): 伪装策略 UI 接线与多路命令编排（N-DSG-002/003） (#337)\n- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）\n- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）",
-    "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.12.142"
+    "markdown": "- chore(deps): bump org.mozilla:rhino from 1.8.1 to 1.9.3 (#340)\n- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）\n- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）",
+    "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.12.143"
   },
   "history": [
+    {
+      "versionName": "0.12.142",
+      "versionCode": 311,
+      "tag": "v0.12.142",
+      "date": "2026-12-25",
+      "title": "v0.12.142 —— feat(disguise): 伪装策略 UI 接线与多路命令编排（N-DSG-002/003） (#337)",
+      "notes": [
+        "- feat(disguise): 伪装策略 UI 接线与多路命令编排（N-DSG-002/003） (#337)",
+        "- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）",
+        "- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）"
+      ],
+      "markdown": "- feat(disguise): 伪装策略 UI 接线与多路命令编排（N-DSG-002/003） (#337)\n- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）\n- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）",
+      "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.12.142"
+    },
     {
       "versionName": "0.12.141",
       "versionCode": 310,
@@ -296,20 +310,6 @@
       ],
       "markdown": "- docs(spec): N-IMG-001 图像实验室规格说明书 + 索引登记 + 地标（376 份）\n- feat(feature:imagelab): 功能页与双壳接线 + 工具目录登记（N-IMG-001）\n- feat(feature:imagelab): 纯 JVM 编排与 EXIF 内核 + 模块登记（N-IMG-001）\n- feat(feature:imagelab): 图像实验室（N-IMG-001：缩放 / 格式 / 裁剪 / EXIF / 导出分享）",
       "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.12.123"
-    },
-    {
-      "versionName": "0.12.122",
-      "versionCode": 291,
-      "tag": "v0.12.122",
-      "date": "2026-12-23",
-      "title": "v0.12.122 —— docs(spec): N-ANG-001 anur 触发器预设库规格说明书 + 索引登记 + 地标（379 份）",
-      "notes": [
-        "- docs(spec): N-ANG-001 anur 触发器预设库规格说明书 + 索引登记 + 地标（379 份）",
-        "- feat(core:anur): 触发器预设库 + 接线台速查区（N-ANG-001）",
-        "- feat(core:anur): anur 触发器预设库 + 接线台速查区（N-ANG-001：19 条系统广播预设）"
-      ],
-      "markdown": "- docs(spec): N-ANG-001 anur 触发器预设库规格说明书 + 索引登记 + 地标（379 份）\n- feat(core:anur): 触发器预设库 + 接线台速查区（N-ANG-001）\n- feat(core:anur): anur 触发器预设库 + 接线台速查区（N-ANG-001：19 条系统广播预设）",
-      "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.12.122"
     }
   ]
 }
