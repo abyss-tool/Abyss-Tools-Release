@@ -1,25 +1,21 @@
 {
   "schema": "abyss-channel-health-v1",
   "verdict": "DEGRADED",
-  "latestTag": "v0.12.139",
-  "versionCode": 308,
-  "publishedAt": "2026-12-25T06:33:21Z",
+  "latestTag": "v0.12.140",
+  "versionCode": 309,
+  "publishedAt": "2026-12-25T06:54:46Z",
   "fullSizeBytes": 26118390,
   "delivery": {
     "patch": true,
     "full": true,
-    "patchFromTag": "v0.12.138"
+    "patchFromTag": "v0.12.139"
   },
   "skipReason": null,
-  "legs": 29,
-  "aggregates": 1,
-  "ingressToLatest": 1,
+  "legs": 27,
+  "aggregates": 2,
+  "ingressToLatest": 2,
   "window": 8,
   "windowReachability": {
-    "v0.12.131": {
-      "hops": null,
-      "chainBytes": 0
-    },
     "v0.12.132": {
       "hops": null,
       "chainBytes": 0
@@ -46,12 +42,15 @@
     },
     "v0.12.138": {
       "hops": 1,
-      "chainBytes": 9088009
+      "chainBytes": 9082968
+    },
+    "v0.12.139": {
+      "hops": 1,
+      "chainBytes": 8856612
     }
   },
-  "reachableBases": 1,
+  "reachableBases": 2,
   "unreachableBases": [
-    "v0.12.131",
     "v0.12.132",
     "v0.12.133",
     "v0.12.134",
@@ -59,8 +58,12 @@
     "v0.12.136",
     "v0.12.137"
   ],
+  "aggregateSkips": {
+    "ratio-over-gate": 6
+  },
+  "unexplainedUnreachable": 0,
   "tagCount": 13,
-  "indexBytes": 13711,
+  "indexBytes": 13198,
   "indexLimitBytes": 32768,
   "patchRatio": {
     "min": 0.335,
@@ -70,6 +73,6 @@
   "assetsVerified": true,
   "failures": [],
   "warnings": [
-    "窗口内 7/8 个基座不可达：v0.12.131, v0.12.132, v0.12.133, v0.12.134, v0.12.135, v0.12.136, v0.12.137（无 skipReason —— 聚合腿生成失败？）"
+    "窗口内 6/8 个基座不可达：v0.12.132, v0.12.133, v0.12.134, v0.12.135, v0.12.136, v0.12.137 —— 已解释（聚合腿 ratio-over-gate ×6）"
   ]
 }
