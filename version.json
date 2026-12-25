@@ -1,15 +1,15 @@
 {
   "schema": "abyss-version-v1",
-  "versionName": "0.12.144",
-  "versionCode": 313,
-  "tag": "v0.12.144",
-  "publishedAt": "2026-12-25T12:49:36Z",
+  "versionName": "0.12.145",
+  "versionCode": 314,
+  "tag": "v0.12.145",
+  "publishedAt": "2026-12-25T12:56:54Z",
   "channel": "stable",
-  "notes": "- chore(deps): bump androidx.core:core-ktx from 1.15.0 to 1.20.0 (#343)\n- chore(deps): bump androidx.fragment:fragment-ktx from 1.9.1 to 1.9.2 (#342)\n- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）",
+  "notes": "- feat: M2 数据透视 —— SQLite 查看器 + ELF 检查器 + 进程监视器 + SetEdit（N-SQLV-001 · N-ELF-001 · N-PMON-001 · N-SETE-001）\n- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）\n- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）",
   "download": {
-    "url": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/download/v0.12.144/abyss-tools-v0.12.144.apk",
-    "sizeBytes": 26414069,
-    "sha256": "afe049b152446d292f1e753e20ae43c3ac3a3b1ce660840c207c48e6c3aa4aa1"
+    "url": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/download/v0.12.145/abyss-tools-v0.12.145.apk",
+    "sizeBytes": 26610677,
+    "sha256": "1a741a0d5c090ce0f7d621f295907acbccd06e2ca46e7cca369f15309fc9f3e0"
   },
   "patch": null,
   "delivery": {
@@ -18,7 +18,7 @@
     "patchFromTag": null
   },
   "channelHealth": {
-    "latestTag": "v0.12.144",
+    "latestTag": "v0.12.145",
     "ingress": 0,
     "aggregates": 0,
     "skipReason": "ratio-over-gate",
@@ -26,5 +26,5 @@
       "ratio-over-gate": 7
     }
   },
-  "commitSha": "5e499b0671a28f804fe9ab2977e2ddc54d115ae1"
+  "commitSha": "930b0ad0d15e3644fd2a7a863c3233f458dd1a42"
 }
