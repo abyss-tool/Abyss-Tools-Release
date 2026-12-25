@@ -1,21 +1,36 @@
 {
   "schema": "abyss-changelog-v1",
-  "generatedAt": "2026-12-25T04:36:08Z",
+  "generatedAt": "2026-12-25T06:33:36Z",
   "latest": {
-    "versionName": "0.12.138",
-    "versionCode": 307,
-    "tag": "v0.12.138",
+    "versionName": "0.12.139",
+    "versionCode": 308,
+    "tag": "v0.12.139",
     "date": "2026-12-25",
-    "title": "v0.12.138 —— docs(spec): 登记 N-NET-002 网络优化规格并同步目录、架构与地标",
+    "title": "v0.12.139 —— docs(spec): 登记 N-UPD-006 热补丁通道止血规格并同步通道规范、目录、README 与地标",
     "notes": [
-      "- docs(spec): 登记 N-NET-002 网络优化规格并同步目录、架构与地标",
-      "- feat(feature:netaudit): 流量审计合并升级为网络优化三页签（N-NET-002）",
-      "- feat(core:shell): 网络诊断命令面与策略写入动作工厂（N-NET-002）"
+      "- docs(spec): 登记 N-UPD-006 热补丁通道止血规格并同步通道规范、目录、README 与地标",
+      "- feat(core:update): 清单批量验签与协商缓存开关、窗口外归因及校验与合成耗时采集（N-UPD-006）",
+      "- feat(tools): 热补丁通道止血发布侧 —— 差分腿编排、体积门禁双判据、热索引滚动窗口与发布后可达性门禁（N-UPD-006）",
+      "- feat(update): 热补丁通道止血 —— 发布后可达性门禁、自动补发与热索引滚动窗口（N-UPD-006）"
     ],
-    "markdown": "- docs(spec): 登记 N-NET-002 网络优化规格并同步目录、架构与地标\n- feat(feature:netaudit): 流量审计合并升级为网络优化三页签（N-NET-002）\n- feat(core:shell): 网络诊断命令面与策略写入动作工厂（N-NET-002）",
-    "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.12.138"
+    "markdown": "- docs(spec): 登记 N-UPD-006 热补丁通道止血规格并同步通道规范、目录、README 与地标\n- feat(core:update): 清单批量验签与协商缓存开关、窗口外归因及校验与合成耗时采集（N-UPD-006）\n- feat(tools): 热补丁通道止血发布侧 —— 差分腿编排、体积门禁双判据、热索引滚动窗口与发布后可达性门禁（N-UPD-006）\n- feat(update): 热补丁通道止血 —— 发布后可达性门禁、自动补发与热索引滚动窗口（N-UPD-006）",
+    "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.12.139"
   },
   "history": [
+    {
+      "versionName": "0.12.138",
+      "versionCode": 307,
+      "tag": "v0.12.138",
+      "date": "2026-12-25",
+      "title": "v0.12.138 —— docs(spec): 登记 N-NET-002 网络优化规格并同步目录、架构与地标",
+      "notes": [
+        "- docs(spec): 登记 N-NET-002 网络优化规格并同步目录、架构与地标",
+        "- feat(feature:netaudit): 流量审计合并升级为网络优化三页签（N-NET-002）",
+        "- feat(core:shell): 网络诊断命令面与策略写入动作工厂（N-NET-002）"
+      ],
+      "markdown": "- docs(spec): 登记 N-NET-002 网络优化规格并同步目录、架构与地标\n- feat(feature:netaudit): 流量审计合并升级为网络优化三页签（N-NET-002）\n- feat(core:shell): 网络诊断命令面与策略写入动作工厂（N-NET-002）",
+      "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.12.138"
+    },
     {
       "versionName": "0.12.137",
       "versionCode": 306,
@@ -292,21 +307,6 @@
       ],
       "markdown": "- docs(spec): 战略级发现落地（N-NET-001 §9 VPN 槽位架构约束 + 低 targetSdk 安装口径）\n- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）\n- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）",
       "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.12.119"
-    },
-    {
-      "versionName": "0.12.118",
-      "versionCode": 287,
-      "tag": "v0.12.118",
-      "date": "2026-12-23",
-      "title": "v0.12.118 —— docs(spec): N-LOG-001 Logcat 查看器规格说明书 + 索引登记 + 地标（375 份）",
-      "notes": [
-        "- docs(spec): N-LOG-001 Logcat 查看器规格说明书 + 索引登记 + 地标（375 份）",
-        "- feat(feature:logcat): 功能页与双壳接线 + 工具目录登记（N-LOG-001）",
-        "- feat(feature:logcat): 纯 JVM 解析与查询内核 + 模块登记（N-LOG-001）",
-        "- feat(feature:logcat): Logcat 查看器（N-LOG-001：dump 窗口 + 级别过滤 + 自动跟随 + 导出分享）"
-      ],
-      "markdown": "- docs(spec): N-LOG-001 Logcat 查看器规格说明书 + 索引登记 + 地标（375 份）\n- feat(feature:logcat): 功能页与双壳接线 + 工具目录登记（N-LOG-001）\n- feat(feature:logcat): 纯 JVM 解析与查询内核 + 模块登记（N-LOG-001）\n- feat(feature:logcat): Logcat 查看器（N-LOG-001：dump 窗口 + 级别过滤 + 自动跟随 + 导出分享）",
-      "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.12.118"
     }
   ]
 }
