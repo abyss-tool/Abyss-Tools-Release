@@ -1,21 +1,35 @@
 {
   "schema": "abyss-changelog-v1",
-  "generatedAt": "2026-12-26T09:00:42Z",
+  "generatedAt": "2026-12-26T15:36:46Z",
   "latest": {
-    "versionName": "0.12.152",
-    "versionCode": 321,
-    "tag": "v0.12.152",
+    "versionName": "0.12.153",
+    "versionCode": 322,
+    "tag": "v0.12.153",
     "date": "2026-12-26",
-    "title": "v0.12.152 —— refactor(ui): 多页面扩展 M3 组件并清理 emoji (#386)",
+    "title": "v0.12.153 —— refactor(ui): 分级色板状态胶囊与功能页 M3 组件续推 (#392)",
     "notes": [
-      "- refactor(ui): 多页面扩展 M3 组件并清理 emoji (#386)",
-      "- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）",
-      "- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）"
+      "- refactor(ui): 分级色板状态胶囊与功能页 M3 组件续推 (#392)",
+      "- chore(readme): 刷新仓库指标卡 [skip ci]",
+      "- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）"
     ],
-    "markdown": "- refactor(ui): 多页面扩展 M3 组件并清理 emoji (#386)\n- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）\n- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）",
-    "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.12.152"
+    "markdown": "- refactor(ui): 分级色板状态胶囊与功能页 M3 组件续推 (#392)\n- chore(readme): 刷新仓库指标卡 [skip ci]\n- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）",
+    "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.12.153"
   },
   "history": [
+    {
+      "versionName": "0.12.152",
+      "versionCode": 321,
+      "tag": "v0.12.152",
+      "date": "2026-12-26",
+      "title": "v0.12.152 —— refactor(ui): 多页面扩展 M3 组件并清理 emoji (#386)",
+      "notes": [
+        "- refactor(ui): 多页面扩展 M3 组件并清理 emoji (#386)",
+        "- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）",
+        "- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）"
+      ],
+      "markdown": "- refactor(ui): 多页面扩展 M3 组件并清理 emoji (#386)\n- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）\n- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）",
+      "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.12.152"
+    },
     {
       "versionName": "0.12.151",
       "versionCode": 320,
@@ -306,20 +320,6 @@
       ],
       "markdown": "- feat(ui): 底栏拖动换页连续画布（N-UI-016）\n- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）\n- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）",
       "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.12.133"
-    },
-    {
-      "versionName": "0.12.132",
-      "versionCode": 301,
-      "tag": "v0.12.132",
-      "date": "2026-12-24",
-      "title": "v0.12.132 —— feat(ui): 底栏拖动换页无缝过渡（N-UI-015）",
-      "notes": [
-        "- feat(ui): 底栏拖动换页无缝过渡（N-UI-015）",
-        "- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）",
-        "- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）"
-      ],
-      "markdown": "- feat(ui): 底栏拖动换页无缝过渡（N-UI-015）\n- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）\n- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）",
-      "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.12.132"
     }
   ]
 }
