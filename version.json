@@ -1,39 +1,30 @@
 {
   "schema": "abyss-version-v1",
-  "versionName": "0.12.153",
-  "versionCode": 322,
-  "tag": "v0.12.153",
-  "publishedAt": "2026-12-26T15:35:45Z",
+  "versionName": "0.12.154",
+  "versionCode": 323,
+  "tag": "v0.12.154",
+  "publishedAt": "2026-12-27T19:54:05Z",
   "channel": "stable",
-  "notes": "- refactor(ui): 分级色板状态胶囊与功能页 M3 组件续推 (#392)\n- chore(readme): 刷新仓库指标卡 [skip ci]\n- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）",
+  "notes": "- refactor(core:common): 移除 virus 判定管线（已迁入统一病毒拦截插件）\n- refactor(app): 退役内置深渊护盾 —— 入口统一指向 abyss-plugin-virus-guard\n- chore(readme): 刷新贡献热力蛇 [skip ci]\n- chore(readme): 刷新仓库指标卡 [skip ci]\n- refactor(app): 退役内置深渊护盾 —— 病毒拦截统一由 abyss-plugin-virus-guard 承载",
   "download": {
-    "url": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/download/v0.12.153/abyss-tools-v0.12.153.apk",
-    "sizeBytes": 27003893,
-    "sha256": "78b30ae774739bedccdf094e6134c63036d00625867a9ea894706f657d7ab918"
+    "url": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/download/v0.12.154/abyss-tools-v0.12.154.apk",
+    "sizeBytes": 26921685,
+    "sha256": "199da99b57f9f01d6aaf967d152b837126d3e0ef0f2374a9fd570d142cf48a5a"
   },
-  "patch": {
-    "fromTag": "v0.12.152",
-    "toTag": "v0.12.153",
-    "url": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/download/v0.12.153/abyss-v0.12.152-to-v0.12.153.vcdiff",
-    "sizeBytes": 9131625,
-    "sha256": "5afa1bd10d96111b37869c9618b28899e771ceab81d767bc04d5cda9b613edd8",
-    "baseSha256": "7a66d37b40806fe8cc1f848e00574a4de591d3084ecd39995808114763afd1c6",
-    "targetSha256": "78b30ae774739bedccdf094e6134c63036d00625867a9ea894706f657d7ab918",
-    "compression": "xdelta3-lzma"
-  },
+  "patch": null,
   "delivery": {
-    "patch": true,
+    "patch": false,
     "full": true,
-    "patchFromTag": "v0.12.152"
+    "patchFromTag": null
   },
   "channelHealth": {
-    "latestTag": "v0.12.153",
-    "ingress": 6,
-    "aggregates": 6,
-    "skipReason": null,
+    "latestTag": "v0.12.154",
+    "ingress": 0,
+    "aggregates": 0,
+    "skipReason": "ratio-over-gate",
     "aggregateSkips": {
-      "ratio-over-gate": 2
+      "ratio-over-gate": 7
     }
   },
-  "commitSha": "add3d2dd206cb3d82c88d966cb397ff1ec0a626e"
+  "commitSha": "999e4d6403ba13d834b94f0b4b3ebe72f368e83b"
 }
