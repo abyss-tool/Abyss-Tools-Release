@@ -1,21 +1,37 @@
 {
   "schema": "abyss-changelog-v1",
-  "generatedAt": "2026-12-26T15:36:46Z",
+  "generatedAt": "2026-12-27T19:54:27Z",
   "latest": {
-    "versionName": "0.12.153",
-    "versionCode": 322,
-    "tag": "v0.12.153",
-    "date": "2026-12-26",
-    "title": "v0.12.153 —— refactor(ui): 分级色板状态胶囊与功能页 M3 组件续推 (#392)",
+    "versionName": "0.12.154",
+    "versionCode": 323,
+    "tag": "v0.12.154",
+    "date": "2026-12-27",
+    "title": "v0.12.154 —— refactor(core:common): 移除 virus 判定管线（已迁入统一病毒拦截插件）",
     "notes": [
-      "- refactor(ui): 分级色板状态胶囊与功能页 M3 组件续推 (#392)",
+      "- refactor(core:common): 移除 virus 判定管线（已迁入统一病毒拦截插件）",
+      "- refactor(app): 退役内置深渊护盾 —— 入口统一指向 abyss-plugin-virus-guard",
+      "- chore(readme): 刷新贡献热力蛇 [skip ci]",
       "- chore(readme): 刷新仓库指标卡 [skip ci]",
-      "- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）"
+      "- refactor(app): 退役内置深渊护盾 —— 病毒拦截统一由 abyss-plugin-virus-guard 承载"
     ],
-    "markdown": "- refactor(ui): 分级色板状态胶囊与功能页 M3 组件续推 (#392)\n- chore(readme): 刷新仓库指标卡 [skip ci]\n- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）",
-    "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.12.153"
+    "markdown": "- refactor(core:common): 移除 virus 判定管线（已迁入统一病毒拦截插件）\n- refactor(app): 退役内置深渊护盾 —— 入口统一指向 abyss-plugin-virus-guard\n- chore(readme): 刷新贡献热力蛇 [skip ci]\n- chore(readme): 刷新仓库指标卡 [skip ci]\n- refactor(app): 退役内置深渊护盾 —— 病毒拦截统一由 abyss-plugin-virus-guard 承载",
+    "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.12.154"
   },
   "history": [
+    {
+      "versionName": "0.12.153",
+      "versionCode": 322,
+      "tag": "v0.12.153",
+      "date": "2026-12-26",
+      "title": "v0.12.153 —— refactor(ui): 分级色板状态胶囊与功能页 M3 组件续推 (#392)",
+      "notes": [
+        "- refactor(ui): 分级色板状态胶囊与功能页 M3 组件续推 (#392)",
+        "- chore(readme): 刷新仓库指标卡 [skip ci]",
+        "- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）"
+      ],
+      "markdown": "- refactor(ui): 分级色板状态胶囊与功能页 M3 组件续推 (#392)\n- chore(readme): 刷新仓库指标卡 [skip ci]\n- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）",
+      "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.12.153"
+    },
     {
       "versionName": "0.12.152",
       "versionCode": 321,
@@ -306,20 +322,6 @@
       ],
       "markdown": "- fix(ui): 底栏拖动手势锁死三层根治（N-UI-016 v2）\n- chore(readme): 刷新仓库指标卡 [skip ci]\n- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）",
       "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.12.134"
-    },
-    {
-      "versionName": "0.12.133",
-      "versionCode": 302,
-      "tag": "v0.12.133",
-      "date": "2026-12-24",
-      "title": "v0.12.133 —— feat(ui): 底栏拖动换页连续画布（N-UI-016）",
-      "notes": [
-        "- feat(ui): 底栏拖动换页连续画布（N-UI-016）",
-        "- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）",
-        "- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）"
-      ],
-      "markdown": "- feat(ui): 底栏拖动换页连续画布（N-UI-016）\n- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）\n- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）",
-      "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.12.133"
     }
   ]
 }
