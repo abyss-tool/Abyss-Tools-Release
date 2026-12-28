@@ -1,39 +1,30 @@
 {
   "schema": "abyss-version-v1",
-  "versionName": "0.12.156",
-  "versionCode": 325,
-  "tag": "v0.12.156",
-  "publishedAt": "2026-12-28T04:08:24Z",
+  "versionName": "0.12.157",
+  "versionCode": 326,
+  "tag": "v0.12.157",
+  "publishedAt": "2026-12-28T06:01:19Z",
   "channel": "stable",
-  "notes": "- docs(specs): N-ENG-012 收尾修正登记（AC-001 计数 / 变更记录 0.2 / QA-008 0.33）\n- docs(tools): verify_selfcheck.sh 主仓门禁步数 28 → 36（历史漂移修正）\n- docs(readme): 门禁清单三十一 → 三十六步，补第 32–36 行\n- fix(tools): test_presence_gate T4 销记义务不被过期状态豁免\n- fix(tools): sync_copy_gate 远程审计取数通道改走 GitHub contents API\n- fix(tools): N-ENG-012 收尾修正 —— 审计通道 API 化 / T4 销记补洞 / 门禁步数口径漂移",
+  "notes": "- test(appearance): rejectsWrongSchema 断言修正（schema 语义校验先于 revision 重算）\n- fix(appearance): 补 AbyssAppearanceResolverTest 缺失的 assertNotSame import\n- feat(appearance): N-APR-001 界面设置跨插件生效与原始主题回归（宿主侧 + 第 37 步门禁）",
   "download": {
-    "url": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/download/v0.12.156/abyss-tools-v0.12.156.apk",
-    "sizeBytes": 26921689,
-    "sha256": "4b4950147b5adb4a6a36b9a77be363fd45d8f3b182ee9132c2ab87ddea5d15ff"
+    "url": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/download/v0.12.157/abyss-tools-v0.12.157.apk",
+    "sizeBytes": 26954517,
+    "sha256": "686f7d6e88104611e6d1b981409d43c358ab04212839881b156272508eb8611e"
   },
-  "patch": {
-    "fromTag": "v0.12.155",
-    "toTag": "v0.12.156",
-    "url": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/download/v0.12.156/abyss-v0.12.155-to-v0.12.156.vcdiff",
-    "sizeBytes": 5508738,
-    "sha256": "7730315ccf3984a8ffc0e5929533cdeaeadf296c82ce7e6da2902aa596f31566",
-    "baseSha256": "bd49d093cd718902fecabeb446ca03b1645662f686083a8680b3152c85a3b6b8",
-    "targetSha256": "4b4950147b5adb4a6a36b9a77be363fd45d8f3b182ee9132c2ab87ddea5d15ff",
-    "compression": "xdelta3-lzma"
-  },
+  "patch": null,
   "delivery": {
-    "patch": true,
+    "patch": false,
     "full": true,
-    "patchFromTag": "v0.12.155"
+    "patchFromTag": null
   },
   "channelHealth": {
-    "latestTag": "v0.12.156",
-    "ingress": 2,
-    "aggregates": 2,
-    "skipReason": null,
+    "latestTag": "v0.12.157",
+    "ingress": 5,
+    "aggregates": 5,
+    "skipReason": "ratio-over-gate",
     "aggregateSkips": {
-      "ratio-over-gate": 6
+      "ratio-over-gate": 2
     }
   },
-  "commitSha": "39f629e126d09b0765d9112b8501fa238d8b5313"
+  "commitSha": "1e181ce7bd7d165191c36d3f81de8e310f6909d8"
 }
