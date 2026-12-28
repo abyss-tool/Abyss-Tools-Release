@@ -1,24 +1,38 @@
 {
   "schema": "abyss-changelog-v1",
-  "generatedAt": "2026-12-28T23:24:19Z",
+  "generatedAt": "2026-12-28T23:35:23Z",
   "latest": {
-    "versionName": "0.12.163",
-    "versionCode": 332,
-    "tag": "v0.12.163",
+    "versionName": "0.12.164",
+    "versionCode": 333,
+    "tag": "v0.12.164",
     "date": "2026-12-28",
-    "title": "v0.12.163 —— refactor(core:device): 裁决聚合取序改索引访问（FR-010 禁 first 字面合规）",
+    "title": "v0.12.164 —— docs(project): P2-A 完成收尾——验收报告归档与档案全量更新",
     "notes": [
-      "- refactor(core:device): 裁决聚合取序改索引访问（FR-010 禁 first 字面合规）",
-      "- test(core:device): 三处测试构造修正（Actions 实测断言失败）",
-      "- fix(core:device): unknownVerdict 调用点同步删参（编译修复第二批）",
-      "- fix(core:device): CI 修复——敏感 API 理由注释与测试编译错误",
-      "- docs(implementation): P2-A 编码实施记录与用例↔FR↔规格映射表",
-      "- feat(core:device): P2-A 纯 JVM 内核——设备识别、契约校验与兼容性裁决"
+      "- docs(project): P2-A 完成收尾——验收报告归档与档案全量更新",
+      "- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）",
+      "- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）"
     ],
-    "markdown": "- refactor(core:device): 裁决聚合取序改索引访问（FR-010 禁 first 字面合规）\n- test(core:device): 三处测试构造修正（Actions 实测断言失败）\n- fix(core:device): unknownVerdict 调用点同步删参（编译修复第二批）\n- fix(core:device): CI 修复——敏感 API 理由注释与测试编译错误\n- docs(implementation): P2-A 编码实施记录与用例↔FR↔规格映射表\n- feat(core:device): P2-A 纯 JVM 内核——设备识别、契约校验与兼容性裁决",
-    "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.12.163"
+    "markdown": "- docs(project): P2-A 完成收尾——验收报告归档与档案全量更新\n- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）\n- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）",
+    "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.12.164"
   },
   "history": [
+    {
+      "versionName": "0.12.163",
+      "versionCode": 332,
+      "tag": "v0.12.163",
+      "date": "2026-12-28",
+      "title": "v0.12.163 —— refactor(core:device): 裁决聚合取序改索引访问（FR-010 禁 first 字面合规）",
+      "notes": [
+        "- refactor(core:device): 裁决聚合取序改索引访问（FR-010 禁 first 字面合规）",
+        "- test(core:device): 三处测试构造修正（Actions 实测断言失败）",
+        "- fix(core:device): unknownVerdict 调用点同步删参（编译修复第二批）",
+        "- fix(core:device): CI 修复——敏感 API 理由注释与测试编译错误",
+        "- docs(implementation): P2-A 编码实施记录与用例↔FR↔规格映射表",
+        "- feat(core:device): P2-A 纯 JVM 内核——设备识别、契约校验与兼容性裁决"
+      ],
+      "markdown": "- refactor(core:device): 裁决聚合取序改索引访问（FR-010 禁 first 字面合规）\n- test(core:device): 三处测试构造修正（Actions 实测断言失败）\n- fix(core:device): unknownVerdict 调用点同步删参（编译修复第二批）\n- fix(core:device): CI 修复——敏感 API 理由注释与测试编译错误\n- docs(implementation): P2-A 编码实施记录与用例↔FR↔规格映射表\n- feat(core:device): P2-A 纯 JVM 内核——设备识别、契约校验与兼容性裁决",
+      "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.12.163"
+    },
     {
       "versionName": "0.12.162",
       "versionCode": 331,
@@ -316,20 +330,6 @@
       ],
       "markdown": "- chore(deps): bump androidx.core:core-ktx from 1.15.0 to 1.20.0 (#343)\n- chore(deps): bump androidx.fragment:fragment-ktx from 1.9.1 to 1.9.2 (#342)\n- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）",
       "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.12.144"
-    },
-    {
-      "versionName": "0.12.143",
-      "versionCode": 312,
-      "tag": "v0.12.143",
-      "date": "2026-12-25",
-      "title": "v0.12.143 —— chore(deps): bump org.mozilla:rhino from 1.8.1 to 1.9.3 (#340)",
-      "notes": [
-        "- chore(deps): bump org.mozilla:rhino from 1.8.1 to 1.9.3 (#340)",
-        "- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）",
-        "- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）"
-      ],
-      "markdown": "- chore(deps): bump org.mozilla:rhino from 1.8.1 to 1.9.3 (#340)\n- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）\n- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）",
-      "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.12.143"
     }
   ]
 }
