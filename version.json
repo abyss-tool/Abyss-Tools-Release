@@ -1,30 +1,39 @@
 {
   "schema": "abyss-version-v1",
-  "versionName": "0.12.154",
-  "versionCode": 323,
-  "tag": "v0.12.154",
-  "publishedAt": "2026-12-27T19:54:05Z",
+  "versionName": "0.12.155",
+  "versionCode": 324,
+  "tag": "v0.12.155",
+  "publishedAt": "2026-12-28T00:32:49Z",
   "channel": "stable",
-  "notes": "- refactor(core:common): 移除 virus 判定管线（已迁入统一病毒拦截插件）\n- refactor(app): 退役内置深渊护盾 —— 入口统一指向 abyss-plugin-virus-guard\n- chore(readme): 刷新贡献热力蛇 [skip ci]\n- chore(readme): 刷新仓库指标卡 [skip ci]\n- refactor(app): 退役内置深渊护盾 —— 病毒拦截统一由 abyss-plugin-virus-guard 承载",
+  "notes": "- ci(gates): local_gate 32 → 36 步接线、pr-guard 接入与地标登记\n- docs(specs): N-ENG-012 规格登记与代码审查方案落档\n- feat(tools): N-ENG-012 · PR 新增行敏感 API 理由门禁\n- feat(tools): N-ENG-012 · 第 36 步跨仓同构同步台账门禁\n- feat(tools): N-ENG-012 · 第 35 步无测试模块登记制门禁\n- feat(tools): N-ENG-012 · 第 34 步超长文件拆分计划门禁\n- feat(tools): N-ENG-012 · 第 33 步模块登记三方一致门禁\n- feat(tools): N-ENG-012 代码审查防回潮门禁五件套（local_gate 32→36 步）",
   "download": {
-    "url": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/download/v0.12.154/abyss-tools-v0.12.154.apk",
-    "sizeBytes": 26921685,
-    "sha256": "199da99b57f9f01d6aaf967d152b837126d3e0ef0f2374a9fd570d142cf48a5a"
+    "url": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/download/v0.12.155/abyss-tools-v0.12.155.apk",
+    "sizeBytes": 26921689,
+    "sha256": "bd49d093cd718902fecabeb446ca03b1645662f686083a8680b3152c85a3b6b8"
   },
-  "patch": null,
+  "patch": {
+    "fromTag": "v0.12.154",
+    "toTag": "v0.12.155",
+    "url": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/download/v0.12.155/abyss-v0.12.154-to-v0.12.155.vcdiff",
+    "sizeBytes": 9216593,
+    "sha256": "24c9eabb95994f6dbc46ad25593a7a2e196a18d19be533f8611f2549618d582f",
+    "baseSha256": "199da99b57f9f01d6aaf967d152b837126d3e0ef0f2374a9fd570d142cf48a5a",
+    "targetSha256": "bd49d093cd718902fecabeb446ca03b1645662f686083a8680b3152c85a3b6b8",
+    "compression": "xdelta3-lzma"
+  },
   "delivery": {
-    "patch": false,
+    "patch": true,
     "full": true,
-    "patchFromTag": null
+    "patchFromTag": "v0.12.154"
   },
   "channelHealth": {
-    "latestTag": "v0.12.154",
-    "ingress": 0,
-    "aggregates": 0,
-    "skipReason": "ratio-over-gate",
+    "latestTag": "v0.12.155",
+    "ingress": 1,
+    "aggregates": 1,
+    "skipReason": null,
     "aggregateSkips": {
       "ratio-over-gate": 7
     }
   },
-  "commitSha": "999e4d6403ba13d834b94f0b4b3ebe72f368e83b"
+  "commitSha": "e0a7235ec82a2d9baa29c48ca86204d21fff03b8"
 }
