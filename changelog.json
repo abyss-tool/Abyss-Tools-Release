@@ -1,21 +1,35 @@
 {
   "schema": "abyss-changelog-v1",
-  "generatedAt": "2026-12-28T21:30:08Z",
+  "generatedAt": "2026-12-28T21:47:55Z",
   "latest": {
-    "versionName": "0.12.160",
-    "versionCode": 329,
-    "tag": "v0.12.160",
+    "versionName": "0.12.161",
+    "versionCode": 330,
+    "tag": "v0.12.161",
     "date": "2026-12-28",
-    "title": "v0.12.160 —— docs(spec): DC-027 §4 矩阵闭合原则补适用范围句（独立审查补充，语义零变更）",
+    "title": "v0.12.161 —— docs(project): P2-A 签批包、编码准入核验与编码启动准备（状态 A：编码授权前）",
     "notes": [
-      "- docs(spec): DC-027 §4 矩阵闭合原则补适用范围句（独立审查补充，语义零变更）",
-      "- docs(spec): P2-A 规格修订与 QA 落地（N1–N9 / P1–P2 / C1–C7 / E2 / M1 / Q1）",
-      "- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）"
+      "- docs(project): P2-A 签批包、编码准入核验与编码启动准备（状态 A：编码授权前）",
+      "- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）",
+      "- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）"
     ],
-    "markdown": "- docs(spec): DC-027 §4 矩阵闭合原则补适用范围句（独立审查补充，语义零变更）\n- docs(spec): P2-A 规格修订与 QA 落地（N1–N9 / P1–P2 / C1–C7 / E2 / M1 / Q1）\n- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）",
-    "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.12.160"
+    "markdown": "- docs(project): P2-A 签批包、编码准入核验与编码启动准备（状态 A：编码授权前）\n- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）\n- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）",
+    "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.12.161"
   },
   "history": [
+    {
+      "versionName": "0.12.160",
+      "versionCode": 329,
+      "tag": "v0.12.160",
+      "date": "2026-12-28",
+      "title": "v0.12.160 —— docs(spec): DC-027 §4 矩阵闭合原则补适用范围句（独立审查补充，语义零变更）",
+      "notes": [
+        "- docs(spec): DC-027 §4 矩阵闭合原则补适用范围句（独立审查补充，语义零变更）",
+        "- docs(spec): P2-A 规格修订与 QA 落地（N1–N9 / P1–P2 / C1–C7 / E2 / M1 / Q1）",
+        "- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）"
+      ],
+      "markdown": "- docs(spec): DC-027 §4 矩阵闭合原则补适用范围句（独立审查补充，语义零变更）\n- docs(spec): P2-A 规格修订与 QA 落地（N1–N9 / P1–P2 / C1–C7 / E2 / M1 / Q1）\n- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）",
+      "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.12.160"
+    },
     {
       "versionName": "0.12.159",
       "versionCode": 328,
@@ -317,20 +331,6 @@
       ],
       "markdown": "- chore(readme): 刷新仓库指标卡 [skip ci]\n- fix(feature:filemgr): 操作结果横幅上提根列 —— 三子页通知同屏可见（N-FM-001 自查修正）\n- fix(feature:filemgr): 回收站目录载荷三处收口（N-FM-001 自查修正）\n- docs(spec): 登记 M1「文件中枢」三规格（N-FM-001 / N-QENV-001 / N-RECV-001）并同步索引、README、自检方案与 QA-008 追溯，对标方案文档落仓\n- feat(feature:dashboard): 存储用量卡 —— 共享卷 StatFs 读数 + 全域视图直达文件管理器（N-FM-001 M1 · §6.5）\n- feat(feature:filemgr): 双通道文件管理器 —— 三通道值模型 / 双栏自适应 / ls·stat·df·find 多 ROM 解析器 / WriteGuard 红名单与 VerifiedAction 五类写动作 / 回收站与快速环境子功能（N-FM-001 · N-QENV-001 · N-RECV-001）\n- feat: M1 文件中枢 —— 双通道文件管理器 + 快速环境 + 回收站 + 仪表盘存储卡（N-FM-001 · N-QENV-001 · N-RECV-001）",
       "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.12.141"
-    },
-    {
-      "versionName": "0.12.140",
-      "versionCode": 309,
-      "tag": "v0.12.140",
-      "date": "2026-12-25",
-      "title": "v0.12.140 —— fix(tools): 通道健康登记聚合腿诚实跳过并在门禁对账，DEGRADED 不再显示为步骤失败（N-UPD-006）",
-      "notes": [
-        "- fix(tools): 通道健康登记聚合腿诚实跳过并在门禁对账，DEGRADED 不再显示为步骤失败（N-UPD-006）",
-        "- fix(update): 通道健康登记聚合腿诚实跳过并在门禁对账，DEGRADED 不再显示为步骤失败（N-UPD-006）",
-        "- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）"
-      ],
-      "markdown": "- fix(tools): 通道健康登记聚合腿诚实跳过并在门禁对账，DEGRADED 不再显示为步骤失败（N-UPD-006）\n- fix(update): 通道健康登记聚合腿诚实跳过并在门禁对账，DEGRADED 不再显示为步骤失败（N-UPD-006）\n- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）",
-      "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.12.140"
     }
   ]
 }
