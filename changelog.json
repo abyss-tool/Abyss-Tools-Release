@@ -1,21 +1,38 @@
 {
   "schema": "abyss-changelog-v1",
-  "generatedAt": "2026-12-28T22:26:37Z",
+  "generatedAt": "2026-12-28T23:24:19Z",
   "latest": {
-    "versionName": "0.12.162",
-    "versionCode": 331,
-    "tag": "v0.12.162",
+    "versionName": "0.12.163",
+    "versionCode": 332,
+    "tag": "v0.12.163",
     "date": "2026-12-28",
-    "title": "v0.12.162 —— docs(project): P2-A 代行裁决、签批归档与编码授权生效（DL-010/011）",
+    "title": "v0.12.163 —— refactor(core:device): 裁决聚合取序改索引访问（FR-010 禁 first 字面合规）",
     "notes": [
-      "- docs(project): P2-A 代行裁决、签批归档与编码授权生效（DL-010/011）",
-      "- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）",
-      "- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）"
+      "- refactor(core:device): 裁决聚合取序改索引访问（FR-010 禁 first 字面合规）",
+      "- test(core:device): 三处测试构造修正（Actions 实测断言失败）",
+      "- fix(core:device): unknownVerdict 调用点同步删参（编译修复第二批）",
+      "- fix(core:device): CI 修复——敏感 API 理由注释与测试编译错误",
+      "- docs(implementation): P2-A 编码实施记录与用例↔FR↔规格映射表",
+      "- feat(core:device): P2-A 纯 JVM 内核——设备识别、契约校验与兼容性裁决"
     ],
-    "markdown": "- docs(project): P2-A 代行裁决、签批归档与编码授权生效（DL-010/011）\n- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）\n- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）",
-    "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.12.162"
+    "markdown": "- refactor(core:device): 裁决聚合取序改索引访问（FR-010 禁 first 字面合规）\n- test(core:device): 三处测试构造修正（Actions 实测断言失败）\n- fix(core:device): unknownVerdict 调用点同步删参（编译修复第二批）\n- fix(core:device): CI 修复——敏感 API 理由注释与测试编译错误\n- docs(implementation): P2-A 编码实施记录与用例↔FR↔规格映射表\n- feat(core:device): P2-A 纯 JVM 内核——设备识别、契约校验与兼容性裁决",
+    "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.12.163"
   },
   "history": [
+    {
+      "versionName": "0.12.162",
+      "versionCode": 331,
+      "tag": "v0.12.162",
+      "date": "2026-12-28",
+      "title": "v0.12.162 —— docs(project): P2-A 代行裁决、签批归档与编码授权生效（DL-010/011）",
+      "notes": [
+        "- docs(project): P2-A 代行裁决、签批归档与编码授权生效（DL-010/011）",
+        "- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）",
+        "- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）"
+      ],
+      "markdown": "- docs(project): P2-A 代行裁决、签批归档与编码授权生效（DL-010/011）\n- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）\n- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）",
+      "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.12.162"
+    },
     {
       "versionName": "0.12.161",
       "versionCode": 330,
@@ -313,20 +330,6 @@
       ],
       "markdown": "- chore(deps): bump org.mozilla:rhino from 1.8.1 to 1.9.3 (#340)\n- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）\n- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）",
       "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.12.143"
-    },
-    {
-      "versionName": "0.12.142",
-      "versionCode": 311,
-      "tag": "v0.12.142",
-      "date": "2026-12-25",
-      "title": "v0.12.142 —— feat(disguise): 伪装策略 UI 接线与多路命令编排（N-DSG-002/003） (#337)",
-      "notes": [
-        "- feat(disguise): 伪装策略 UI 接线与多路命令编排（N-DSG-002/003） (#337)",
-        "- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）",
-        "- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）"
-      ],
-      "markdown": "- feat(disguise): 伪装策略 UI 接线与多路命令编排（N-DSG-002/003） (#337)\n- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）\n- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）",
-      "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.12.142"
     }
   ]
 }
