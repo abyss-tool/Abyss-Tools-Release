@@ -1,33 +1,33 @@
 {
   "schema": "abyss-version-v1",
-  "versionName": "0.12.158",
-  "versionCode": 327,
-  "tag": "v0.12.158",
-  "publishedAt": "2026-12-28T13:21:57Z",
+  "versionName": "0.12.159",
+  "versionCode": 328,
+  "tag": "v0.12.159",
+  "publishedAt": "2026-12-28T21:20:01Z",
   "channel": "stable",
-  "notes": "- docs(spec): P1.2 Root 权限等级表述统一（ARC-011/ADR-023 两文件最小修订）\n- docs(spec): P1.1 规格一致性审计修订（六项重点问题 × 八文件最小修订）\n- chore(readme): 刷新仓库指标卡 [skip ci]\n- docs(spec): 权限引擎 P1 规格套件（ADR-023 双轨道准入 + 能力/契约/验收/研究登记七份）\n- docs(spec): 权限引擎 P1 规格套件（ADR-023 双轨道准入 / N-DPR-001 / N-DCP-001 / N-RTB-001 / DC-027 / QA-015 / RM-007）",
+  "notes": "- docs(project): 工程档案独立审查修正（PR #404 审查修复）\n- docs(handover): 完成报告补记 CI 终态 + 会话交接记录（档案批次 3/3 收尾）\n- docs(handover): 归档完成报告回填 PR 编号（档案批次 2/2）\n- docs(project): 建立全项目工程档案体系与 P2-A 材料恢复（档案批次 1/2）\n- docs(project): 全项目工程档案体系与 P2-A 材料恢复（恢复候选版 + U1-U7 重建蓝图 + 交接体系）",
   "download": {
-    "url": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/download/v0.12.158/abyss-tools-v0.12.158.apk",
+    "url": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/download/v0.12.159/abyss-tools-v0.12.159.apk",
     "sizeBytes": 26954517,
-    "sha256": "2107b34f86a75c69efc60ec4ed6c3ebdcaa057924c9bf2eb7582ee9ad65ae8ac"
+    "sha256": "11e66299aafbaec71f37e3b5a51ec2bcb4a3077e9767f2e29cc271ce60b4fe7c"
   },
   "patch": {
-    "fromTag": "v0.12.157",
-    "toTag": "v0.12.158",
-    "url": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/download/v0.12.158/abyss-v0.12.157-to-v0.12.158.vcdiff",
-    "sizeBytes": 8967612,
-    "sha256": "d406b689754940814937f4e11912262cec61774b60a2c7e83cdb5d9aaa268b12",
-    "baseSha256": "686f7d6e88104611e6d1b981409d43c358ab04212839881b156272508eb8611e",
-    "targetSha256": "2107b34f86a75c69efc60ec4ed6c3ebdcaa057924c9bf2eb7582ee9ad65ae8ac",
+    "fromTag": "v0.12.158",
+    "toTag": "v0.12.159",
+    "url": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/download/v0.12.159/abyss-v0.12.158-to-v0.12.159.vcdiff",
+    "sizeBytes": 7683363,
+    "sha256": "4dd9d48393f867481667b1c286422dbd6f609c8289c81cac3629581e30d9bac6",
+    "baseSha256": "2107b34f86a75c69efc60ec4ed6c3ebdcaa057924c9bf2eb7582ee9ad65ae8ac",
+    "targetSha256": "11e66299aafbaec71f37e3b5a51ec2bcb4a3077e9767f2e29cc271ce60b4fe7c",
     "compression": "xdelta3-lzma"
   },
   "delivery": {
     "patch": true,
     "full": true,
-    "patchFromTag": "v0.12.157"
+    "patchFromTag": "v0.12.158"
   },
   "channelHealth": {
-    "latestTag": "v0.12.158",
+    "latestTag": "v0.12.159",
     "ingress": 5,
     "aggregates": 5,
     "skipReason": null,
@@ -35,5 +35,5 @@
       "ratio-over-gate": 3
     }
   },
-  "commitSha": "bf221fe0cec58705b45a32738e38e70d6805c556"
+  "commitSha": "80ae2e1fe295bb7c66d93af32b9c080e9aade42d"
 }
