@@ -1,21 +1,35 @@
 {
   "schema": "abyss-changelog-v1",
-  "generatedAt": "2026-12-28T21:47:55Z",
+  "generatedAt": "2026-12-28T22:26:37Z",
   "latest": {
-    "versionName": "0.12.161",
-    "versionCode": 330,
-    "tag": "v0.12.161",
+    "versionName": "0.12.162",
+    "versionCode": 331,
+    "tag": "v0.12.162",
     "date": "2026-12-28",
-    "title": "v0.12.161 —— docs(project): P2-A 签批包、编码准入核验与编码启动准备（状态 A：编码授权前）",
+    "title": "v0.12.162 —— docs(project): P2-A 代行裁决、签批归档与编码授权生效（DL-010/011）",
     "notes": [
-      "- docs(project): P2-A 签批包、编码准入核验与编码启动准备（状态 A：编码授权前）",
+      "- docs(project): P2-A 代行裁决、签批归档与编码授权生效（DL-010/011）",
       "- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）",
       "- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）"
     ],
-    "markdown": "- docs(project): P2-A 签批包、编码准入核验与编码启动准备（状态 A：编码授权前）\n- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）\n- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）",
-    "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.12.161"
+    "markdown": "- docs(project): P2-A 代行裁决、签批归档与编码授权生效（DL-010/011）\n- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）\n- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）",
+    "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.12.162"
   },
   "history": [
+    {
+      "versionName": "0.12.161",
+      "versionCode": 330,
+      "tag": "v0.12.161",
+      "date": "2026-12-28",
+      "title": "v0.12.161 —— docs(project): P2-A 签批包、编码准入核验与编码启动准备（状态 A：编码授权前）",
+      "notes": [
+        "- docs(project): P2-A 签批包、编码准入核验与编码启动准备（状态 A：编码授权前）",
+        "- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）",
+        "- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）"
+      ],
+      "markdown": "- docs(project): P2-A 签批包、编码准入核验与编码启动准备（状态 A：编码授权前）\n- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）\n- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）",
+      "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.12.161"
+    },
     {
       "versionName": "0.12.160",
       "versionCode": 329,
@@ -313,24 +327,6 @@
       ],
       "markdown": "- feat(disguise): 伪装策略 UI 接线与多路命令编排（N-DSG-002/003） (#337)\n- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）\n- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）",
       "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.12.142"
-    },
-    {
-      "versionName": "0.12.141",
-      "versionCode": 310,
-      "tag": "v0.12.141",
-      "date": "2026-12-25",
-      "title": "v0.12.141 —— chore(readme): 刷新仓库指标卡 [skip ci]",
-      "notes": [
-        "- chore(readme): 刷新仓库指标卡 [skip ci]",
-        "- fix(feature:filemgr): 操作结果横幅上提根列 —— 三子页通知同屏可见（N-FM-001 自查修正）",
-        "- fix(feature:filemgr): 回收站目录载荷三处收口（N-FM-001 自查修正）",
-        "- docs(spec): 登记 M1「文件中枢」三规格（N-FM-001 / N-QENV-001 / N-RECV-001）并同步索引、README、自检方案与 QA-008 追溯，对标方案文档落仓",
-        "- feat(feature:dashboard): 存储用量卡 —— 共享卷 StatFs 读数 + 全域视图直达文件管理器（N-FM-001 M1 · §6.5）",
-        "- feat(feature:filemgr): 双通道文件管理器 —— 三通道值模型 / 双栏自适应 / ls·stat·df·find 多 ROM 解析器 / WriteGuard 红名单与 VerifiedAction 五类写动作 / 回收站与快速环境子功能（N-FM-001 · N-QENV-001 · N-RECV-001）",
-        "- feat: M1 文件中枢 —— 双通道文件管理器 + 快速环境 + 回收站 + 仪表盘存储卡（N-FM-001 · N-QENV-001 · N-RECV-001）"
-      ],
-      "markdown": "- chore(readme): 刷新仓库指标卡 [skip ci]\n- fix(feature:filemgr): 操作结果横幅上提根列 —— 三子页通知同屏可见（N-FM-001 自查修正）\n- fix(feature:filemgr): 回收站目录载荷三处收口（N-FM-001 自查修正）\n- docs(spec): 登记 M1「文件中枢」三规格（N-FM-001 / N-QENV-001 / N-RECV-001）并同步索引、README、自检方案与 QA-008 追溯，对标方案文档落仓\n- feat(feature:dashboard): 存储用量卡 —— 共享卷 StatFs 读数 + 全域视图直达文件管理器（N-FM-001 M1 · §6.5）\n- feat(feature:filemgr): 双通道文件管理器 —— 三通道值模型 / 双栏自适应 / ls·stat·df·find 多 ROM 解析器 / WriteGuard 红名单与 VerifiedAction 五类写动作 / 回收站与快速环境子功能（N-FM-001 · N-QENV-001 · N-RECV-001）\n- feat: M1 文件中枢 —— 双通道文件管理器 + 快速环境 + 回收站 + 仪表盘存储卡（N-FM-001 · N-QENV-001 · N-RECV-001）",
-      "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.12.141"
     }
   ]
 }
