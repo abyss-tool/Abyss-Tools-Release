@@ -1,21 +1,37 @@
 {
   "schema": "abyss-changelog-v1",
-  "generatedAt": "2026-12-28T06:01:42Z",
+  "generatedAt": "2026-12-28T13:22:54Z",
   "latest": {
-    "versionName": "0.12.157",
-    "versionCode": 326,
-    "tag": "v0.12.157",
+    "versionName": "0.12.158",
+    "versionCode": 327,
+    "tag": "v0.12.158",
     "date": "2026-12-28",
-    "title": "v0.12.157 —— test(appearance): rejectsWrongSchema 断言修正（schema 语义校验先于 revision 重算）",
+    "title": "v0.12.158 —— docs(spec): P1.2 Root 权限等级表述统一（ARC-011/ADR-023 两文件最小修订）",
     "notes": [
-      "- test(appearance): rejectsWrongSchema 断言修正（schema 语义校验先于 revision 重算）",
-      "- fix(appearance): 补 AbyssAppearanceResolverTest 缺失的 assertNotSame import",
-      "- feat(appearance): N-APR-001 界面设置跨插件生效与原始主题回归（宿主侧 + 第 37 步门禁）"
+      "- docs(spec): P1.2 Root 权限等级表述统一（ARC-011/ADR-023 两文件最小修订）",
+      "- docs(spec): P1.1 规格一致性审计修订（六项重点问题 × 八文件最小修订）",
+      "- chore(readme): 刷新仓库指标卡 [skip ci]",
+      "- docs(spec): 权限引擎 P1 规格套件（ADR-023 双轨道准入 + 能力/契约/验收/研究登记七份）",
+      "- docs(spec): 权限引擎 P1 规格套件（ADR-023 双轨道准入 / N-DPR-001 / N-DCP-001 / N-RTB-001 / DC-027 / QA-015 / RM-007）"
     ],
-    "markdown": "- test(appearance): rejectsWrongSchema 断言修正（schema 语义校验先于 revision 重算）\n- fix(appearance): 补 AbyssAppearanceResolverTest 缺失的 assertNotSame import\n- feat(appearance): N-APR-001 界面设置跨插件生效与原始主题回归（宿主侧 + 第 37 步门禁）",
-    "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.12.157"
+    "markdown": "- docs(spec): P1.2 Root 权限等级表述统一（ARC-011/ADR-023 两文件最小修订）\n- docs(spec): P1.1 规格一致性审计修订（六项重点问题 × 八文件最小修订）\n- chore(readme): 刷新仓库指标卡 [skip ci]\n- docs(spec): 权限引擎 P1 规格套件（ADR-023 双轨道准入 + 能力/契约/验收/研究登记七份）\n- docs(spec): 权限引擎 P1 规格套件（ADR-023 双轨道准入 / N-DPR-001 / N-DCP-001 / N-RTB-001 / DC-027 / QA-015 / RM-007）",
+    "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.12.158"
   },
   "history": [
+    {
+      "versionName": "0.12.157",
+      "versionCode": 326,
+      "tag": "v0.12.157",
+      "date": "2026-12-28",
+      "title": "v0.12.157 —— test(appearance): rejectsWrongSchema 断言修正（schema 语义校验先于 revision 重算）",
+      "notes": [
+        "- test(appearance): rejectsWrongSchema 断言修正（schema 语义校验先于 revision 重算）",
+        "- fix(appearance): 补 AbyssAppearanceResolverTest 缺失的 assertNotSame import",
+        "- feat(appearance): N-APR-001 界面设置跨插件生效与原始主题回归（宿主侧 + 第 37 步门禁）"
+      ],
+      "markdown": "- test(appearance): rejectsWrongSchema 断言修正（schema 语义校验先于 revision 重算）\n- fix(appearance): 补 AbyssAppearanceResolverTest 缺失的 assertNotSame import\n- feat(appearance): N-APR-001 界面设置跨插件生效与原始主题回归（宿主侧 + 第 37 步门禁）",
+      "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.12.157"
+    },
     {
       "versionName": "0.12.156",
       "versionCode": 325,
@@ -314,22 +330,6 @@
       ],
       "markdown": "- docs(spec): 登记 N-NET-002 网络优化规格并同步目录、架构与地标\n- feat(feature:netaudit): 流量审计合并升级为网络优化三页签（N-NET-002）\n- feat(core:shell): 网络诊断命令面与策略写入动作工厂（N-NET-002）",
       "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.12.138"
-    },
-    {
-      "versionName": "0.12.137",
-      "versionCode": 306,
-      "tag": "v0.12.137",
-      "date": "2026-12-25",
-      "title": "v0.12.137 —— docs(selfcheck): 全仓自检方案 v4 与 L6 真机验收清单入库",
-      "notes": [
-        "- docs(selfcheck): 全仓自检方案 v4 与 L6 真机验收清单入库",
-        "- docs(readme): 本地门禁步骤表补齐 27–28，模块数与 compileSdk 刷新",
-        "- chore(tools): 全仓自检一键编排 verify_selfcheck.sh",
-        "- chore(tools): 主壳 APK 体积门禁移植（apk_size_gate · SRS-104 FR-003）",
-        "- chore(tools): 全仓自检编排脚本与 L6 真机验收清单入库"
-      ],
-      "markdown": "- docs(selfcheck): 全仓自检方案 v4 与 L6 真机验收清单入库\n- docs(readme): 本地门禁步骤表补齐 27–28，模块数与 compileSdk 刷新\n- chore(tools): 全仓自检一键编排 verify_selfcheck.sh\n- chore(tools): 主壳 APK 体积门禁移植（apk_size_gate · SRS-104 FR-003）\n- chore(tools): 全仓自检编排脚本与 L6 真机验收清单入库",
-      "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.12.137"
     }
   ]
 }
