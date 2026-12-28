@@ -1,24 +1,38 @@
 {
   "schema": "abyss-changelog-v1",
-  "generatedAt": "2026-12-28T04:08:39Z",
+  "generatedAt": "2026-12-28T06:01:42Z",
   "latest": {
-    "versionName": "0.12.156",
-    "versionCode": 325,
-    "tag": "v0.12.156",
+    "versionName": "0.12.157",
+    "versionCode": 326,
+    "tag": "v0.12.157",
     "date": "2026-12-28",
-    "title": "v0.12.156 —— docs(specs): N-ENG-012 收尾修正登记（AC-001 计数 / 变更记录 0.2 / QA-008 0.33）",
+    "title": "v0.12.157 —— test(appearance): rejectsWrongSchema 断言修正（schema 语义校验先于 revision 重算）",
     "notes": [
-      "- docs(specs): N-ENG-012 收尾修正登记（AC-001 计数 / 变更记录 0.2 / QA-008 0.33）",
-      "- docs(tools): verify_selfcheck.sh 主仓门禁步数 28 → 36（历史漂移修正）",
-      "- docs(readme): 门禁清单三十一 → 三十六步，补第 32–36 行",
-      "- fix(tools): test_presence_gate T4 销记义务不被过期状态豁免",
-      "- fix(tools): sync_copy_gate 远程审计取数通道改走 GitHub contents API",
-      "- fix(tools): N-ENG-012 收尾修正 —— 审计通道 API 化 / T4 销记补洞 / 门禁步数口径漂移"
+      "- test(appearance): rejectsWrongSchema 断言修正（schema 语义校验先于 revision 重算）",
+      "- fix(appearance): 补 AbyssAppearanceResolverTest 缺失的 assertNotSame import",
+      "- feat(appearance): N-APR-001 界面设置跨插件生效与原始主题回归（宿主侧 + 第 37 步门禁）"
     ],
-    "markdown": "- docs(specs): N-ENG-012 收尾修正登记（AC-001 计数 / 变更记录 0.2 / QA-008 0.33）\n- docs(tools): verify_selfcheck.sh 主仓门禁步数 28 → 36（历史漂移修正）\n- docs(readme): 门禁清单三十一 → 三十六步，补第 32–36 行\n- fix(tools): test_presence_gate T4 销记义务不被过期状态豁免\n- fix(tools): sync_copy_gate 远程审计取数通道改走 GitHub contents API\n- fix(tools): N-ENG-012 收尾修正 —— 审计通道 API 化 / T4 销记补洞 / 门禁步数口径漂移",
-    "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.12.156"
+    "markdown": "- test(appearance): rejectsWrongSchema 断言修正（schema 语义校验先于 revision 重算）\n- fix(appearance): 补 AbyssAppearanceResolverTest 缺失的 assertNotSame import\n- feat(appearance): N-APR-001 界面设置跨插件生效与原始主题回归（宿主侧 + 第 37 步门禁）",
+    "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.12.157"
   },
   "history": [
+    {
+      "versionName": "0.12.156",
+      "versionCode": 325,
+      "tag": "v0.12.156",
+      "date": "2026-12-28",
+      "title": "v0.12.156 —— docs(specs): N-ENG-012 收尾修正登记（AC-001 计数 / 变更记录 0.2 / QA-008 0.33）",
+      "notes": [
+        "- docs(specs): N-ENG-012 收尾修正登记（AC-001 计数 / 变更记录 0.2 / QA-008 0.33）",
+        "- docs(tools): verify_selfcheck.sh 主仓门禁步数 28 → 36（历史漂移修正）",
+        "- docs(readme): 门禁清单三十一 → 三十六步，补第 32–36 行",
+        "- fix(tools): test_presence_gate T4 销记义务不被过期状态豁免",
+        "- fix(tools): sync_copy_gate 远程审计取数通道改走 GitHub contents API",
+        "- fix(tools): N-ENG-012 收尾修正 —— 审计通道 API 化 / T4 销记补洞 / 门禁步数口径漂移"
+      ],
+      "markdown": "- docs(specs): N-ENG-012 收尾修正登记（AC-001 计数 / 变更记录 0.2 / QA-008 0.33）\n- docs(tools): verify_selfcheck.sh 主仓门禁步数 28 → 36（历史漂移修正）\n- docs(readme): 门禁清单三十一 → 三十六步，补第 32–36 行\n- fix(tools): test_presence_gate T4 销记义务不被过期状态豁免\n- fix(tools): sync_copy_gate 远程审计取数通道改走 GitHub contents API\n- fix(tools): N-ENG-012 收尾修正 —— 审计通道 API 化 / T4 销记补洞 / 门禁步数口径漂移",
+      "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.12.156"
+    },
     {
       "versionName": "0.12.155",
       "versionCode": 324,
@@ -316,20 +330,6 @@
       ],
       "markdown": "- docs(selfcheck): 全仓自检方案 v4 与 L6 真机验收清单入库\n- docs(readme): 本地门禁步骤表补齐 27–28，模块数与 compileSdk 刷新\n- chore(tools): 全仓自检一键编排 verify_selfcheck.sh\n- chore(tools): 主壳 APK 体积门禁移植（apk_size_gate · SRS-104 FR-003）\n- chore(tools): 全仓自检编排脚本与 L6 真机验收清单入库",
       "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.12.137"
-    },
-    {
-      "versionName": "0.12.136",
-      "versionCode": 305,
-      "tag": "v0.12.136",
-      "date": "2026-12-24",
-      "title": "v0.12.136 —— fix(ui): 连续画布壳键强转崩溃根治（N-UI-016 v3 · issue #374）",
-      "notes": [
-        "- fix(ui): 连续画布壳键强转崩溃根治（N-UI-016 v3 · issue #374）",
-        "- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）",
-        "- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）"
-      ],
-      "markdown": "- fix(ui): 连续画布壳键强转崩溃根治（N-UI-016 v3 · issue #374）\n- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）\n- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）",
-      "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.12.136"
     }
   ]
 }
