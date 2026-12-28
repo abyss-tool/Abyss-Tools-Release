@@ -1,26 +1,43 @@
 {
   "schema": "abyss-changelog-v1",
-  "generatedAt": "2026-12-28T00:33:13Z",
+  "generatedAt": "2026-12-28T04:08:39Z",
   "latest": {
-    "versionName": "0.12.155",
-    "versionCode": 324,
-    "tag": "v0.12.155",
+    "versionName": "0.12.156",
+    "versionCode": 325,
+    "tag": "v0.12.156",
     "date": "2026-12-28",
-    "title": "v0.12.155 —— ci(gates): local_gate 32 → 36 步接线、pr-guard 接入与地标登记",
+    "title": "v0.12.156 —— docs(specs): N-ENG-012 收尾修正登记（AC-001 计数 / 变更记录 0.2 / QA-008 0.33）",
     "notes": [
-      "- ci(gates): local_gate 32 → 36 步接线、pr-guard 接入与地标登记",
-      "- docs(specs): N-ENG-012 规格登记与代码审查方案落档",
-      "- feat(tools): N-ENG-012 · PR 新增行敏感 API 理由门禁",
-      "- feat(tools): N-ENG-012 · 第 36 步跨仓同构同步台账门禁",
-      "- feat(tools): N-ENG-012 · 第 35 步无测试模块登记制门禁",
-      "- feat(tools): N-ENG-012 · 第 34 步超长文件拆分计划门禁",
-      "- feat(tools): N-ENG-012 · 第 33 步模块登记三方一致门禁",
-      "- feat(tools): N-ENG-012 代码审查防回潮门禁五件套（local_gate 32→36 步）"
+      "- docs(specs): N-ENG-012 收尾修正登记（AC-001 计数 / 变更记录 0.2 / QA-008 0.33）",
+      "- docs(tools): verify_selfcheck.sh 主仓门禁步数 28 → 36（历史漂移修正）",
+      "- docs(readme): 门禁清单三十一 → 三十六步，补第 32–36 行",
+      "- fix(tools): test_presence_gate T4 销记义务不被过期状态豁免",
+      "- fix(tools): sync_copy_gate 远程审计取数通道改走 GitHub contents API",
+      "- fix(tools): N-ENG-012 收尾修正 —— 审计通道 API 化 / T4 销记补洞 / 门禁步数口径漂移"
     ],
-    "markdown": "- ci(gates): local_gate 32 → 36 步接线、pr-guard 接入与地标登记\n- docs(specs): N-ENG-012 规格登记与代码审查方案落档\n- feat(tools): N-ENG-012 · PR 新增行敏感 API 理由门禁\n- feat(tools): N-ENG-012 · 第 36 步跨仓同构同步台账门禁\n- feat(tools): N-ENG-012 · 第 35 步无测试模块登记制门禁\n- feat(tools): N-ENG-012 · 第 34 步超长文件拆分计划门禁\n- feat(tools): N-ENG-012 · 第 33 步模块登记三方一致门禁\n- feat(tools): N-ENG-012 代码审查防回潮门禁五件套（local_gate 32→36 步）",
-    "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.12.155"
+    "markdown": "- docs(specs): N-ENG-012 收尾修正登记（AC-001 计数 / 变更记录 0.2 / QA-008 0.33）\n- docs(tools): verify_selfcheck.sh 主仓门禁步数 28 → 36（历史漂移修正）\n- docs(readme): 门禁清单三十一 → 三十六步，补第 32–36 行\n- fix(tools): test_presence_gate T4 销记义务不被过期状态豁免\n- fix(tools): sync_copy_gate 远程审计取数通道改走 GitHub contents API\n- fix(tools): N-ENG-012 收尾修正 —— 审计通道 API 化 / T4 销记补洞 / 门禁步数口径漂移",
+    "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.12.156"
   },
   "history": [
+    {
+      "versionName": "0.12.155",
+      "versionCode": 324,
+      "tag": "v0.12.155",
+      "date": "2026-12-28",
+      "title": "v0.12.155 —— ci(gates): local_gate 32 → 36 步接线、pr-guard 接入与地标登记",
+      "notes": [
+        "- ci(gates): local_gate 32 → 36 步接线、pr-guard 接入与地标登记",
+        "- docs(specs): N-ENG-012 规格登记与代码审查方案落档",
+        "- feat(tools): N-ENG-012 · PR 新增行敏感 API 理由门禁",
+        "- feat(tools): N-ENG-012 · 第 36 步跨仓同构同步台账门禁",
+        "- feat(tools): N-ENG-012 · 第 35 步无测试模块登记制门禁",
+        "- feat(tools): N-ENG-012 · 第 34 步超长文件拆分计划门禁",
+        "- feat(tools): N-ENG-012 · 第 33 步模块登记三方一致门禁",
+        "- feat(tools): N-ENG-012 代码审查防回潮门禁五件套（local_gate 32→36 步）"
+      ],
+      "markdown": "- ci(gates): local_gate 32 → 36 步接线、pr-guard 接入与地标登记\n- docs(specs): N-ENG-012 规格登记与代码审查方案落档\n- feat(tools): N-ENG-012 · PR 新增行敏感 API 理由门禁\n- feat(tools): N-ENG-012 · 第 36 步跨仓同构同步台账门禁\n- feat(tools): N-ENG-012 · 第 35 步无测试模块登记制门禁\n- feat(tools): N-ENG-012 · 第 34 步超长文件拆分计划门禁\n- feat(tools): N-ENG-012 · 第 33 步模块登记三方一致门禁\n- feat(tools): N-ENG-012 代码审查防回潮门禁五件套（local_gate 32→36 步）",
+      "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.12.155"
+    },
     {
       "versionName": "0.12.154",
       "versionCode": 323,
@@ -313,20 +330,6 @@
       ],
       "markdown": "- fix(ui): 连续画布壳键强转崩溃根治（N-UI-016 v3 · issue #374）\n- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）\n- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）",
       "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.12.136"
-    },
-    {
-      "versionName": "0.12.135",
-      "versionCode": 304,
-      "tag": "v0.12.135",
-      "date": "2026-12-24",
-      "title": "v0.12.135 —— docs(spec): N-DO-002 规格登记与索引联动（#301 根治批次）",
-      "notes": [
-        "- docs(spec): N-DO-002 规格登记与索引联动（#301 根治批次）",
-        "- test(syspower): 停用读回契约单测 +9 例（N-DO-002）",
-        "- fix(syspower): 设备管理员停用读回断言与所有者分流（N-DO-002 · issue #301）"
-      ],
-      "markdown": "- docs(spec): N-DO-002 规格登记与索引联动（#301 根治批次）\n- test(syspower): 停用读回契约单测 +9 例（N-DO-002）\n- fix(syspower): 设备管理员停用读回断言与所有者分流（N-DO-002 · issue #301）",
-      "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.12.135"
     }
   ]
 }
