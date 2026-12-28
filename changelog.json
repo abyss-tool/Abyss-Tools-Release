@@ -1,23 +1,39 @@
 {
   "schema": "abyss-changelog-v1",
-  "generatedAt": "2026-12-28T13:22:54Z",
+  "generatedAt": "2026-12-28T21:21:04Z",
   "latest": {
-    "versionName": "0.12.158",
-    "versionCode": 327,
-    "tag": "v0.12.158",
+    "versionName": "0.12.159",
+    "versionCode": 328,
+    "tag": "v0.12.159",
     "date": "2026-12-28",
-    "title": "v0.12.158 —— docs(spec): P1.2 Root 权限等级表述统一（ARC-011/ADR-023 两文件最小修订）",
+    "title": "v0.12.159 —— docs(project): 工程档案独立审查修正（PR #404 审查修复）",
     "notes": [
-      "- docs(spec): P1.2 Root 权限等级表述统一（ARC-011/ADR-023 两文件最小修订）",
-      "- docs(spec): P1.1 规格一致性审计修订（六项重点问题 × 八文件最小修订）",
-      "- chore(readme): 刷新仓库指标卡 [skip ci]",
-      "- docs(spec): 权限引擎 P1 规格套件（ADR-023 双轨道准入 + 能力/契约/验收/研究登记七份）",
-      "- docs(spec): 权限引擎 P1 规格套件（ADR-023 双轨道准入 / N-DPR-001 / N-DCP-001 / N-RTB-001 / DC-027 / QA-015 / RM-007）"
+      "- docs(project): 工程档案独立审查修正（PR #404 审查修复）",
+      "- docs(handover): 完成报告补记 CI 终态 + 会话交接记录（档案批次 3/3 收尾）",
+      "- docs(handover): 归档完成报告回填 PR 编号（档案批次 2/2）",
+      "- docs(project): 建立全项目工程档案体系与 P2-A 材料恢复（档案批次 1/2）",
+      "- docs(project): 全项目工程档案体系与 P2-A 材料恢复（恢复候选版 + U1-U7 重建蓝图 + 交接体系）"
     ],
-    "markdown": "- docs(spec): P1.2 Root 权限等级表述统一（ARC-011/ADR-023 两文件最小修订）\n- docs(spec): P1.1 规格一致性审计修订（六项重点问题 × 八文件最小修订）\n- chore(readme): 刷新仓库指标卡 [skip ci]\n- docs(spec): 权限引擎 P1 规格套件（ADR-023 双轨道准入 + 能力/契约/验收/研究登记七份）\n- docs(spec): 权限引擎 P1 规格套件（ADR-023 双轨道准入 / N-DPR-001 / N-DCP-001 / N-RTB-001 / DC-027 / QA-015 / RM-007）",
-    "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.12.158"
+    "markdown": "- docs(project): 工程档案独立审查修正（PR #404 审查修复）\n- docs(handover): 完成报告补记 CI 终态 + 会话交接记录（档案批次 3/3 收尾）\n- docs(handover): 归档完成报告回填 PR 编号（档案批次 2/2）\n- docs(project): 建立全项目工程档案体系与 P2-A 材料恢复（档案批次 1/2）\n- docs(project): 全项目工程档案体系与 P2-A 材料恢复（恢复候选版 + U1-U7 重建蓝图 + 交接体系）",
+    "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.12.159"
   },
   "history": [
+    {
+      "versionName": "0.12.158",
+      "versionCode": 327,
+      "tag": "v0.12.158",
+      "date": "2026-12-28",
+      "title": "v0.12.158 —— docs(spec): P1.2 Root 权限等级表述统一（ARC-011/ADR-023 两文件最小修订）",
+      "notes": [
+        "- docs(spec): P1.2 Root 权限等级表述统一（ARC-011/ADR-023 两文件最小修订）",
+        "- docs(spec): P1.1 规格一致性审计修订（六项重点问题 × 八文件最小修订）",
+        "- chore(readme): 刷新仓库指标卡 [skip ci]",
+        "- docs(spec): 权限引擎 P1 规格套件（ADR-023 双轨道准入 + 能力/契约/验收/研究登记七份）",
+        "- docs(spec): 权限引擎 P1 规格套件（ADR-023 双轨道准入 / N-DPR-001 / N-DCP-001 / N-RTB-001 / DC-027 / QA-015 / RM-007）"
+      ],
+      "markdown": "- docs(spec): P1.2 Root 权限等级表述统一（ARC-011/ADR-023 两文件最小修订）\n- docs(spec): P1.1 规格一致性审计修订（六项重点问题 × 八文件最小修订）\n- chore(readme): 刷新仓库指标卡 [skip ci]\n- docs(spec): 权限引擎 P1 规格套件（ADR-023 双轨道准入 + 能力/契约/验收/研究登记七份）\n- docs(spec): 权限引擎 P1 规格套件（ADR-023 双轨道准入 / N-DPR-001 / N-DCP-001 / N-RTB-001 / DC-027 / QA-015 / RM-007）",
+      "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.12.158"
+    },
     {
       "versionName": "0.12.157",
       "versionCode": 326,
@@ -316,20 +332,6 @@
       ],
       "markdown": "- docs(spec): 登记 N-UPD-006 热补丁通道止血规格并同步通道规范、目录、README 与地标\n- feat(core:update): 清单批量验签与协商缓存开关、窗口外归因及校验与合成耗时采集（N-UPD-006）\n- feat(tools): 热补丁通道止血发布侧 —— 差分腿编排、体积门禁双判据、热索引滚动窗口与发布后可达性门禁（N-UPD-006）\n- feat(update): 热补丁通道止血 —— 发布后可达性门禁、自动补发与热索引滚动窗口（N-UPD-006）",
       "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.12.139"
-    },
-    {
-      "versionName": "0.12.138",
-      "versionCode": 307,
-      "tag": "v0.12.138",
-      "date": "2026-12-25",
-      "title": "v0.12.138 —— docs(spec): 登记 N-NET-002 网络优化规格并同步目录、架构与地标",
-      "notes": [
-        "- docs(spec): 登记 N-NET-002 网络优化规格并同步目录、架构与地标",
-        "- feat(feature:netaudit): 流量审计合并升级为网络优化三页签（N-NET-002）",
-        "- feat(core:shell): 网络诊断命令面与策略写入动作工厂（N-NET-002）"
-      ],
-      "markdown": "- docs(spec): 登记 N-NET-002 网络优化规格并同步目录、架构与地标\n- feat(feature:netaudit): 流量审计合并升级为网络优化三页签（N-NET-002）\n- feat(core:shell): 网络诊断命令面与策略写入动作工厂（N-NET-002）",
-      "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.12.138"
     }
   ]
 }
