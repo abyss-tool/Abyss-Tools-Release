@@ -1,74 +1,73 @@
 {
   "schema": "abyss-channel-health-v1",
   "verdict": "DEGRADED",
-  "latestTag": "v0.12.163",
-  "versionCode": 332,
-  "publishedAt": "2026-12-28T23:23:22Z",
+  "latestTag": "v0.12.164",
+  "versionCode": 333,
+  "publishedAt": "2026-12-28T23:34:42Z",
   "fullSizeBytes": 26954517,
   "delivery": {
     "patch": true,
     "full": true,
-    "patchFromTag": "v0.12.162"
+    "patchFromTag": "v0.12.163"
   },
   "skipReason": null,
-  "legs": 38,
-  "aggregates": 6,
-  "ingressToLatest": 6,
+  "legs": 43,
+  "aggregates": 7,
+  "ingressToLatest": 7,
   "window": 8,
   "windowReachability": {
-    "v0.12.155": {
-      "hops": null,
-      "chainBytes": 0
-    },
     "v0.12.156": {
       "hops": null,
       "chainBytes": 0
     },
     "v0.12.157": {
       "hops": 1,
-      "chainBytes": 8847603
+      "chainBytes": 8807311
     },
     "v0.12.158": {
       "hops": 1,
-      "chainBytes": 6689016
+      "chainBytes": 5364270
     },
     "v0.12.159": {
       "hops": 1,
-      "chainBytes": 8841488
+      "chainBytes": 7556327
     },
     "v0.12.160": {
       "hops": 1,
-      "chainBytes": 8909387
+      "chainBytes": 8899288
     },
     "v0.12.161": {
       "hops": 1,
-      "chainBytes": 5175219
+      "chainBytes": 4535237
     },
     "v0.12.162": {
       "hops": 1,
-      "chainBytes": 5879393
+      "chainBytes": 5806107
+    },
+    "v0.12.163": {
+      "hops": 1,
+      "chainBytes": 3584020
     }
   },
-  "reachableBases": 6,
+  "reachableBases": 7,
   "unreachableBases": [
-    "v0.12.155",
     "v0.12.156"
   ],
   "aggregateSkips": {
-    "ratio-over-gate": 2
+    "ratio-over-gate": 1
   },
   "unexplainedUnreachable": 0,
   "tagCount": 15,
-  "indexBytes": 19009,
+  "indexBytes": 21553,
   "indexLimitBytes": 32768,
   "patchRatio": {
-    "min": 0.192,
-    "median": 0.332,
+    "min": 0.133,
+    "median": 0.329,
     "max": 0.431
   },
   "assetsVerified": true,
   "failures": [],
   "warnings": [
-    "窗口内 2/8 个基座不可达：v0.12.155, v0.12.156 —— 已解释（聚合腿 ratio-over-gate ×2）"
+    "窗口内 1/8 个基座不可达：v0.12.156 —— 已解释（聚合腿 ratio-over-gate ×1）"
   ]
 }
