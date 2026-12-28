@@ -1,25 +1,21 @@
 {
   "schema": "abyss-channel-health-v1",
   "verdict": "DEGRADED",
-  "latestTag": "v0.12.162",
-  "versionCode": 331,
-  "publishedAt": "2026-12-28T22:26:05Z",
+  "latestTag": "v0.12.163",
+  "versionCode": 332,
+  "publishedAt": "2026-12-28T23:23:22Z",
   "fullSizeBytes": 26954517,
   "delivery": {
     "patch": true,
     "full": true,
-    "patchFromTag": "v0.12.161"
+    "patchFromTag": "v0.12.162"
   },
   "skipReason": null,
-  "legs": 33,
-  "aggregates": 5,
-  "ingressToLatest": 5,
+  "legs": 38,
+  "aggregates": 6,
+  "ingressToLatest": 6,
   "window": 8,
   "windowReachability": {
-    "v0.12.154": {
-      "hops": null,
-      "chainBytes": 0
-    },
     "v0.12.155": {
       "hops": null,
       "chainBytes": 0
@@ -30,46 +26,49 @@
     },
     "v0.12.157": {
       "hops": 1,
-      "chainBytes": 5689180
+      "chainBytes": 8847603
     },
     "v0.12.158": {
       "hops": 1,
-      "chainBytes": 8843763
+      "chainBytes": 6689016
     },
     "v0.12.159": {
       "hops": 1,
-      "chainBytes": 8792794
+      "chainBytes": 8841488
     },
     "v0.12.160": {
       "hops": 1,
-      "chainBytes": 8857284
+      "chainBytes": 8909387
     },
     "v0.12.161": {
       "hops": 1,
-      "chainBytes": 5927063
+      "chainBytes": 5175219
+    },
+    "v0.12.162": {
+      "hops": 1,
+      "chainBytes": 5879393
     }
   },
-  "reachableBases": 5,
+  "reachableBases": 6,
   "unreachableBases": [
-    "v0.12.154",
     "v0.12.155",
     "v0.12.156"
   ],
   "aggregateSkips": {
-    "ratio-over-gate": 3
+    "ratio-over-gate": 2
   },
   "unexplainedUnreachable": 0,
-  "tagCount": 14,
-  "indexBytes": 16465,
+  "tagCount": 15,
+  "indexBytes": 19009,
   "indexLimitBytes": 32768,
   "patchRatio": {
-    "min": 0.204,
-    "median": 0.337,
+    "min": 0.192,
+    "median": 0.332,
     "max": 0.431
   },
   "assetsVerified": true,
   "failures": [],
   "warnings": [
-    "窗口内 3/8 个基座不可达：v0.12.154, v0.12.155, v0.12.156 —— 已解释（聚合腿 ratio-over-gate ×3）"
+    "窗口内 2/8 个基座不可达：v0.12.155, v0.12.156 —— 已解释（聚合腿 ratio-over-gate ×2）"
   ]
 }
