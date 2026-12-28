@@ -1,23 +1,37 @@
 {
   "schema": "abyss-changelog-v1",
-  "generatedAt": "2026-12-28T21:21:04Z",
+  "generatedAt": "2026-12-28T21:30:08Z",
   "latest": {
-    "versionName": "0.12.159",
-    "versionCode": 328,
-    "tag": "v0.12.159",
+    "versionName": "0.12.160",
+    "versionCode": 329,
+    "tag": "v0.12.160",
     "date": "2026-12-28",
-    "title": "v0.12.159 —— docs(project): 工程档案独立审查修正（PR #404 审查修复）",
+    "title": "v0.12.160 —— docs(spec): DC-027 §4 矩阵闭合原则补适用范围句（独立审查补充，语义零变更）",
     "notes": [
-      "- docs(project): 工程档案独立审查修正（PR #404 审查修复）",
-      "- docs(handover): 完成报告补记 CI 终态 + 会话交接记录（档案批次 3/3 收尾）",
-      "- docs(handover): 归档完成报告回填 PR 编号（档案批次 2/2）",
-      "- docs(project): 建立全项目工程档案体系与 P2-A 材料恢复（档案批次 1/2）",
-      "- docs(project): 全项目工程档案体系与 P2-A 材料恢复（恢复候选版 + U1-U7 重建蓝图 + 交接体系）"
+      "- docs(spec): DC-027 §4 矩阵闭合原则补适用范围句（独立审查补充，语义零变更）",
+      "- docs(spec): P2-A 规格修订与 QA 落地（N1–N9 / P1–P2 / C1–C7 / E2 / M1 / Q1）",
+      "- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）"
     ],
-    "markdown": "- docs(project): 工程档案独立审查修正（PR #404 审查修复）\n- docs(handover): 完成报告补记 CI 终态 + 会话交接记录（档案批次 3/3 收尾）\n- docs(handover): 归档完成报告回填 PR 编号（档案批次 2/2）\n- docs(project): 建立全项目工程档案体系与 P2-A 材料恢复（档案批次 1/2）\n- docs(project): 全项目工程档案体系与 P2-A 材料恢复（恢复候选版 + U1-U7 重建蓝图 + 交接体系）",
-    "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.12.159"
+    "markdown": "- docs(spec): DC-027 §4 矩阵闭合原则补适用范围句（独立审查补充，语义零变更）\n- docs(spec): P2-A 规格修订与 QA 落地（N1–N9 / P1–P2 / C1–C7 / E2 / M1 / Q1）\n- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）",
+    "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.12.160"
   },
   "history": [
+    {
+      "versionName": "0.12.159",
+      "versionCode": 328,
+      "tag": "v0.12.159",
+      "date": "2026-12-28",
+      "title": "v0.12.159 —— docs(project): 工程档案独立审查修正（PR #404 审查修复）",
+      "notes": [
+        "- docs(project): 工程档案独立审查修正（PR #404 审查修复）",
+        "- docs(handover): 完成报告补记 CI 终态 + 会话交接记录（档案批次 3/3 收尾）",
+        "- docs(handover): 归档完成报告回填 PR 编号（档案批次 2/2）",
+        "- docs(project): 建立全项目工程档案体系与 P2-A 材料恢复（档案批次 1/2）",
+        "- docs(project): 全项目工程档案体系与 P2-A 材料恢复（恢复候选版 + U1-U7 重建蓝图 + 交接体系）"
+      ],
+      "markdown": "- docs(project): 工程档案独立审查修正（PR #404 审查修复）\n- docs(handover): 完成报告补记 CI 终态 + 会话交接记录（档案批次 3/3 收尾）\n- docs(handover): 归档完成报告回填 PR 编号（档案批次 2/2）\n- docs(project): 建立全项目工程档案体系与 P2-A 材料恢复（档案批次 1/2）\n- docs(project): 全项目工程档案体系与 P2-A 材料恢复（恢复候选版 + U1-U7 重建蓝图 + 交接体系）",
+      "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.12.159"
+    },
     {
       "versionName": "0.12.158",
       "versionCode": 327,
@@ -317,21 +331,6 @@
       ],
       "markdown": "- fix(tools): 通道健康登记聚合腿诚实跳过并在门禁对账，DEGRADED 不再显示为步骤失败（N-UPD-006）\n- fix(update): 通道健康登记聚合腿诚实跳过并在门禁对账，DEGRADED 不再显示为步骤失败（N-UPD-006）\n- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）",
       "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.12.140"
-    },
-    {
-      "versionName": "0.12.139",
-      "versionCode": 308,
-      "tag": "v0.12.139",
-      "date": "2026-12-25",
-      "title": "v0.12.139 —— docs(spec): 登记 N-UPD-006 热补丁通道止血规格并同步通道规范、目录、README 与地标",
-      "notes": [
-        "- docs(spec): 登记 N-UPD-006 热补丁通道止血规格并同步通道规范、目录、README 与地标",
-        "- feat(core:update): 清单批量验签与协商缓存开关、窗口外归因及校验与合成耗时采集（N-UPD-006）",
-        "- feat(tools): 热补丁通道止血发布侧 —— 差分腿编排、体积门禁双判据、热索引滚动窗口与发布后可达性门禁（N-UPD-006）",
-        "- feat(update): 热补丁通道止血 —— 发布后可达性门禁、自动补发与热索引滚动窗口（N-UPD-006）"
-      ],
-      "markdown": "- docs(spec): 登记 N-UPD-006 热补丁通道止血规格并同步通道规范、目录、README 与地标\n- feat(core:update): 清单批量验签与协商缓存开关、窗口外归因及校验与合成耗时采集（N-UPD-006）\n- feat(tools): 热补丁通道止血发布侧 —— 差分腿编排、体积门禁双判据、热索引滚动窗口与发布后可达性门禁（N-UPD-006）\n- feat(update): 热补丁通道止血 —— 发布后可达性门禁、自动补发与热索引滚动窗口（N-UPD-006）",
-      "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.12.139"
     }
   ]
 }
