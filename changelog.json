@@ -1,21 +1,35 @@
 {
   "schema": "abyss-changelog-v1",
-  "generatedAt": "2026-12-28T23:35:23Z",
+  "generatedAt": "2026-12-29T00:27:08Z",
   "latest": {
-    "versionName": "0.12.164",
-    "versionCode": 333,
-    "tag": "v0.12.164",
-    "date": "2026-12-28",
-    "title": "v0.12.164 —— docs(project): P2-A 完成收尾——验收报告归档与档案全量更新",
+    "versionName": "0.12.165",
+    "versionCode": 334,
+    "tag": "v0.12.165",
+    "date": "2026-12-29",
+    "title": "v0.12.165 —— docs(project): P2-A 独立验收——复验通过与收尾档案漂移修正（6 项）",
     "notes": [
-      "- docs(project): P2-A 完成收尾——验收报告归档与档案全量更新",
+      "- docs(project): P2-A 独立验收——复验通过与收尾档案漂移修正（6 项）",
       "- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）",
       "- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）"
     ],
-    "markdown": "- docs(project): P2-A 完成收尾——验收报告归档与档案全量更新\n- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）\n- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）",
-    "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.12.164"
+    "markdown": "- docs(project): P2-A 独立验收——复验通过与收尾档案漂移修正（6 项）\n- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）\n- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）",
+    "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.12.165"
   },
   "history": [
+    {
+      "versionName": "0.12.164",
+      "versionCode": 333,
+      "tag": "v0.12.164",
+      "date": "2026-12-28",
+      "title": "v0.12.164 —— docs(project): P2-A 完成收尾——验收报告归档与档案全量更新",
+      "notes": [
+        "- docs(project): P2-A 完成收尾——验收报告归档与档案全量更新",
+        "- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）",
+        "- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）"
+      ],
+      "markdown": "- docs(project): P2-A 完成收尾——验收报告归档与档案全量更新\n- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）\n- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）",
+      "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.12.164"
+    },
     {
       "versionName": "0.12.163",
       "versionCode": 332,
@@ -316,20 +330,6 @@
       ],
       "markdown": "- feat: M2 数据透视 —— SQLite 查看器 + ELF 检查器 + 进程监视器 + SetEdit（N-SQLV-001 · N-ELF-001 · N-PMON-001 · N-SETE-001）\n- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）\n- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）",
       "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.12.145"
-    },
-    {
-      "versionName": "0.12.144",
-      "versionCode": 313,
-      "tag": "v0.12.144",
-      "date": "2026-12-25",
-      "title": "v0.12.144 —— chore(deps): bump androidx.core:core-ktx from 1.15.0 to 1.20.0 (#343)",
-      "notes": [
-        "- chore(deps): bump androidx.core:core-ktx from 1.15.0 to 1.20.0 (#343)",
-        "- chore(deps): bump androidx.fragment:fragment-ktx from 1.9.1 to 1.9.2 (#342)",
-        "- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）"
-      ],
-      "markdown": "- chore(deps): bump androidx.core:core-ktx from 1.15.0 to 1.20.0 (#343)\n- chore(deps): bump androidx.fragment:fragment-ktx from 1.9.1 to 1.9.2 (#342)\n- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）",
-      "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.12.144"
     }
   ]
 }
