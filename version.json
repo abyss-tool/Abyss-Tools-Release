@@ -1,36 +1,36 @@
 {
   "schema": "abyss-version-v1",
-  "versionName": "0.12.170",
-  "versionCode": 339,
-  "tag": "v0.12.170",
-  "publishedAt": "2026-12-29T04:48:39Z",
+  "versionName": "0.12.171",
+  "versionCode": 340,
+  "tag": "v0.12.171",
+  "publishedAt": "2026-12-29T09:02:56Z",
   "channel": "stable",
-  "notes": "- docs(project): P2-B 完成收尾——验收/测试/安全报告归档与交接档案终态\n- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）\n- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）",
+  "notes": "- docs(project): P5 终态归档——PR #416 CI 4/4 绿 + 三处审查修复闭环记录\n- fix(app): 档案装配吞没族行尾理由补齐（CI 复现 sensitive_api_gate 5 处）\n- ci: stacked PR 触发面放开到 feat/**（P5 批次——检查集零变化）\n- docs(project): P5 验收归档 + 整体集成验收 + DL-015 与规格修订\n- fix(common): A1 冻结合规——档案渠道常量迁出 AbyssChannels（冻结期挂载点）\n- feat(device): P5 远程签名设备档案链——信任核/链状态机/Android 装配/组合层集成\n- docs(reviews): P4 独立审查报告补终态 SHA\n- fix(privilege): P4 独立最终审查修复——F1 会话恢复语义 + F2 授权事实口径\n- docs(project): NEXT_STEPS 补 P4 PR #415 编号\n- docs(project): P4 报告补 PR #415 编号\n- docs(project): P4 实施定稿与验收归档——N-RTB-001 0.5 + DL-014 + 四报告 + 交接更新\n- test(core:privilege): P4 全 Mock 测试矩阵 + 地标登记",
   "download": {
-    "url": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/download/v0.12.170/abyss-tools-v0.12.170.apk",
-    "sizeBytes": 27020049,
-    "sha256": "56587d9db68f5e71678f4339a86e5a9c2fc435b5b29b952841c1cb9bbed9feec"
+    "url": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/download/v0.12.171/abyss-tools-v0.12.171.apk",
+    "sizeBytes": 27085825,
+    "sha256": "25f864ba53a72cc0dcf25b62b306a87bbe7d91aeade66ffc04c7c1d54934c4e5"
   },
   "patch": {
-    "fromTag": "v0.12.169",
-    "toTag": "v0.12.170",
-    "url": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/download/v0.12.170/abyss-v0.12.169-to-v0.12.170.vcdiff",
-    "sizeBytes": 8749782,
-    "sha256": "402c19a6d5dd9f00e20ca5d0caef8884400e37e57ef2b091ecc76a435938ebc1",
-    "baseSha256": "d8e3c8716c622ae480edd8a790b5a9474fc97593e67a979261573155b3cbb8ff",
-    "targetSha256": "56587d9db68f5e71678f4339a86e5a9c2fc435b5b29b952841c1cb9bbed9feec",
+    "fromTag": "v0.12.170",
+    "toTag": "v0.12.171",
+    "url": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/download/v0.12.171/abyss-v0.12.170-to-v0.12.171.vcdiff",
+    "sizeBytes": 11734450,
+    "sha256": "f933a5f5af0361b9b8f745fc043a38f4d9f3e08ac3b660957a63e462f0cfce29",
+    "baseSha256": "56587d9db68f5e71678f4339a86e5a9c2fc435b5b29b952841c1cb9bbed9feec",
+    "targetSha256": "25f864ba53a72cc0dcf25b62b306a87bbe7d91aeade66ffc04c7c1d54934c4e5",
     "compression": "xdelta3-lzma"
   },
   "delivery": {
     "patch": true,
     "full": true,
-    "patchFromTag": "v0.12.169"
+    "patchFromTag": "v0.12.170"
   },
   "channelHealth": {
-    "latestTag": "v0.12.170",
+    "latestTag": "v0.12.171",
     "ingress": 8,
     "aggregates": 8,
     "skipReason": null
   },
-  "commitSha": "49fb2fe7bbbb32ed233dc9ec3764f7498a753df4"
+  "commitSha": "80c4f56599d6f76c8c74a759ecfbe78ab004e19f"
 }
