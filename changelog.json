@@ -1,21 +1,35 @@
 {
   "schema": "abyss-changelog-v1",
-  "generatedAt": "2026-12-29T04:25:31Z",
+  "generatedAt": "2026-12-29T04:49:47Z",
   "latest": {
-    "versionName": "0.12.169",
-    "versionCode": 338,
-    "tag": "v0.12.169",
+    "versionName": "0.12.170",
+    "versionCode": 339,
+    "tag": "v0.12.170",
     "date": "2026-12-29",
-    "title": "v0.12.169 —— feat(privilege): P2-B 后端 SPI + 注册表 + 六级模型 + 状态机前置段（纯 JVM）",
+    "title": "v0.12.170 —— docs(project): P2-B 完成收尾——验收/测试/安全报告归档与交接档案终态",
     "notes": [
-      "- feat(privilege): P2-B 后端 SPI + 注册表 + 六级模型 + 状态机前置段（纯 JVM）",
+      "- docs(project): P2-B 完成收尾——验收/测试/安全报告归档与交接档案终态",
       "- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）",
       "- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）"
     ],
-    "markdown": "- feat(privilege): P2-B 后端 SPI + 注册表 + 六级模型 + 状态机前置段（纯 JVM）\n- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）\n- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）",
-    "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.12.169"
+    "markdown": "- docs(project): P2-B 完成收尾——验收/测试/安全报告归档与交接档案终态\n- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）\n- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）",
+    "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.12.170"
   },
   "history": [
+    {
+      "versionName": "0.12.169",
+      "versionCode": 338,
+      "tag": "v0.12.169",
+      "date": "2026-12-29",
+      "title": "v0.12.169 —— feat(privilege): P2-B 后端 SPI + 注册表 + 六级模型 + 状态机前置段（纯 JVM）",
+      "notes": [
+        "- feat(privilege): P2-B 后端 SPI + 注册表 + 六级模型 + 状态机前置段（纯 JVM）",
+        "- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）",
+        "- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）"
+      ],
+      "markdown": "- feat(privilege): P2-B 后端 SPI + 注册表 + 六级模型 + 状态机前置段（纯 JVM）\n- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）\n- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）",
+      "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.12.169"
+    },
     {
       "versionName": "0.12.168",
       "versionCode": 337,
@@ -305,25 +319,6 @@
       ],
       "markdown": "- fix(app): 补 NexusGrantPolicy 导入（归墟门面指纹装配）\n- docs(nexus): 实施进度登记 M4 PR 编号（#388）\n- docs(spec): 登记 N-NXS-001 M4 仪表盘接入、功能页接线迁移与 grant 复用\n- fix(ui): 授权引导文案指向仪表盘归墟引擎卡并细化引擎读数（N-NXS-001 M4）\n- feat(ui): 归墟功能前置到仪表盘并升为独立路由页（N-NXS-001 M4）\n- feat(nexus): 功能页全量接线归墟门面与 grant 复用（N-NXS-002 / I-10）\n- feat(ui): 归墟功能前置仪表盘并全量接线归墟门面（N-NXS-001 M4 / I-10）",
       "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.12.150"
-    },
-    {
-      "versionName": "0.12.149",
-      "versionCode": 318,
-      "tag": "v0.12.149",
-      "date": "2026-12-25",
-      "title": "v0.12.149 —— docs(spec): 登记 N-PRW-001 提权工作台并同步索引、QA-008、ARC-011 与地标",
-      "notes": [
-        "- docs(spec): 登记 N-PRW-001 提权工作台并同步索引、QA-008、ARC-011 与地标",
-        "- feat(app): 双壳接线提权工作台（N-PRW-001）",
-        "- feat(app): SHIZUKU_ACTIVATION 引导分支与 ULTRA 文案同步（N-PRW-001）",
-        "- feat(feature:settings): 权限分区挂提权工作台卡（N-PRW-001）",
-        "- feat(core:designsystem): 提权工作台卡与 Shizuku 四态行（N-PRW-001）",
-        "- feat(core:common): 提权工作台派生态 WorkbenchState（N-PRW-001）",
-        "- fix(core:common): ULTRA 伪装生效判定修正为 EFFECTIVE（N-DO-001 已落地）",
-        "- feat: 提权工作台 —— 五档阶梯 / Shizuku 四态 / 解锁计数 / ULTRA 生效修正（N-PRW-001）"
-      ],
-      "markdown": "- docs(spec): 登记 N-PRW-001 提权工作台并同步索引、QA-008、ARC-011 与地标\n- feat(app): 双壳接线提权工作台（N-PRW-001）\n- feat(app): SHIZUKU_ACTIVATION 引导分支与 ULTRA 文案同步（N-PRW-001）\n- feat(feature:settings): 权限分区挂提权工作台卡（N-PRW-001）\n- feat(core:designsystem): 提权工作台卡与 Shizuku 四态行（N-PRW-001）\n- feat(core:common): 提权工作台派生态 WorkbenchState（N-PRW-001）\n- fix(core:common): ULTRA 伪装生效判定修正为 EFFECTIVE（N-DO-001 已落地）\n- feat: 提权工作台 —— 五档阶梯 / Shizuku 四态 / 解锁计数 / ULTRA 生效修正（N-PRW-001）",
-      "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.12.149"
     }
   ]
 }
