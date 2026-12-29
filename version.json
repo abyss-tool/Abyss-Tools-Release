@@ -1,36 +1,36 @@
 {
   "schema": "abyss-version-v1",
-  "versionName": "0.12.168",
-  "versionCode": 337,
-  "tag": "v0.12.168",
-  "publishedAt": "2026-12-29T01:23:49Z",
+  "versionName": "0.12.169",
+  "versionCode": 338,
+  "tag": "v0.12.169",
+  "publishedAt": "2026-12-29T04:24:33Z",
   "channel": "stable",
-  "notes": "- docs(project): P3 完成收尾——验收/测试/安全报告归档与交接档案终态\n- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）\n- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）",
+  "notes": "- feat(privilege): P2-B 后端 SPI + 注册表 + 六级模型 + 状态机前置段（纯 JVM）\n- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）\n- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）",
   "download": {
-    "url": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/download/v0.12.168/abyss-tools-v0.12.168.apk",
-    "sizeBytes": 27003669,
-    "sha256": "15e68eb3b995a67b076feafaa597ecd7b1674b0b52e3f72e7d9082a72750aca9"
+    "url": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/download/v0.12.169/abyss-tools-v0.12.169.apk",
+    "sizeBytes": 27020053,
+    "sha256": "d8e3c8716c622ae480edd8a790b5a9474fc97593e67a979261573155b3cbb8ff"
   },
   "patch": {
-    "fromTag": "v0.12.167",
-    "toTag": "v0.12.168",
-    "url": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/download/v0.12.168/abyss-v0.12.167-to-v0.12.168.vcdiff",
-    "sizeBytes": 9082712,
-    "sha256": "628d7f8b90d07da42b0b50e4d3ddb7a19036bd828130c9223a3069afb2574668",
-    "baseSha256": "efceee31c38a4c440684db2cc36d86751e110cd641d34576ca15a0d01b16b9d5",
-    "targetSha256": "15e68eb3b995a67b076feafaa597ecd7b1674b0b52e3f72e7d9082a72750aca9",
+    "fromTag": "v0.12.168",
+    "toTag": "v0.12.169",
+    "url": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/download/v0.12.169/abyss-v0.12.168-to-v0.12.169.vcdiff",
+    "sizeBytes": 9176980,
+    "sha256": "318f69a85832f65ff7c3b43e3f918729fb5c5bf7f282989dedf78b10b66a2a9d",
+    "baseSha256": "15e68eb3b995a67b076feafaa597ecd7b1674b0b52e3f72e7d9082a72750aca9",
+    "targetSha256": "d8e3c8716c622ae480edd8a790b5a9474fc97593e67a979261573155b3cbb8ff",
     "compression": "xdelta3-lzma"
   },
   "delivery": {
     "patch": true,
     "full": true,
-    "patchFromTag": "v0.12.167"
+    "patchFromTag": "v0.12.168"
   },
   "channelHealth": {
-    "latestTag": "v0.12.168",
+    "latestTag": "v0.12.169",
     "ingress": 8,
     "aggregates": 8,
     "skipReason": null
   },
-  "commitSha": "349c74193dd8c24a2733bbd440a40bb41ff2db9b"
+  "commitSha": "98425bb7c9d18a7070e4b0355a984b83e6ed05d4"
 }
