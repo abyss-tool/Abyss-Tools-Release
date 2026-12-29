@@ -1,21 +1,35 @@
 {
   "schema": "abyss-changelog-v1",
-  "generatedAt": "2026-12-29T01:24:40Z",
+  "generatedAt": "2026-12-29T04:25:31Z",
   "latest": {
-    "versionName": "0.12.168",
-    "versionCode": 337,
-    "tag": "v0.12.168",
+    "versionName": "0.12.169",
+    "versionCode": 338,
+    "tag": "v0.12.169",
     "date": "2026-12-29",
-    "title": "v0.12.168 —— docs(project): P3 完成收尾——验收/测试/安全报告归档与交接档案终态",
+    "title": "v0.12.169 —— feat(privilege): P2-B 后端 SPI + 注册表 + 六级模型 + 状态机前置段（纯 JVM）",
     "notes": [
-      "- docs(project): P3 完成收尾——验收/测试/安全报告归档与交接档案终态",
+      "- feat(privilege): P2-B 后端 SPI + 注册表 + 六级模型 + 状态机前置段（纯 JVM）",
       "- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）",
       "- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）"
     ],
-    "markdown": "- docs(project): P3 完成收尾——验收/测试/安全报告归档与交接档案终态\n- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）\n- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）",
-    "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.12.168"
+    "markdown": "- feat(privilege): P2-B 后端 SPI + 注册表 + 六级模型 + 状态机前置段（纯 JVM）\n- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）\n- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）",
+    "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.12.169"
   },
   "history": [
+    {
+      "versionName": "0.12.168",
+      "versionCode": 337,
+      "tag": "v0.12.168",
+      "date": "2026-12-29",
+      "title": "v0.12.168 —— docs(project): P3 完成收尾——验收/测试/安全报告归档与交接档案终态",
+      "notes": [
+        "- docs(project): P3 完成收尾——验收/测试/安全报告归档与交接档案终态",
+        "- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）",
+        "- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）"
+      ],
+      "markdown": "- docs(project): P3 完成收尾——验收/测试/安全报告归档与交接档案终态\n- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）\n- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）",
+      "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.12.168"
+    },
     {
       "versionName": "0.12.167",
       "versionCode": 336,
@@ -310,20 +324,6 @@
       ],
       "markdown": "- docs(spec): 登记 N-PRW-001 提权工作台并同步索引、QA-008、ARC-011 与地标\n- feat(app): 双壳接线提权工作台（N-PRW-001）\n- feat(app): SHIZUKU_ACTIVATION 引导分支与 ULTRA 文案同步（N-PRW-001）\n- feat(feature:settings): 权限分区挂提权工作台卡（N-PRW-001）\n- feat(core:designsystem): 提权工作台卡与 Shizuku 四态行（N-PRW-001）\n- feat(core:common): 提权工作台派生态 WorkbenchState（N-PRW-001）\n- fix(core:common): ULTRA 伪装生效判定修正为 EFFECTIVE（N-DO-001 已落地）\n- feat: 提权工作台 —— 五档阶梯 / Shizuku 四态 / 解锁计数 / ULTRA 生效修正（N-PRW-001）",
       "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.12.149"
-    },
-    {
-      "versionName": "0.12.148",
-      "versionCode": 317,
-      "tag": "v0.12.148",
-      "date": "2026-12-25",
-      "title": "v0.12.148 —— refactor(feature:onboarding): M3 Expressive 重做新手引导并移除 emoji (#384)",
-      "notes": [
-        "- refactor(feature:onboarding): M3 Expressive 重做新手引导并移除 emoji (#384)",
-        "- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）",
-        "- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）"
-      ],
-      "markdown": "- refactor(feature:onboarding): M3 Expressive 重做新手引导并移除 emoji (#384)\n- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）\n- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）",
-      "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.12.148"
     }
   ]
 }
