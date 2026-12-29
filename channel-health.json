@@ -1,73 +1,67 @@
 {
   "schema": "abyss-channel-health-v1",
-  "verdict": "DEGRADED",
-  "latestTag": "v0.12.164",
-  "versionCode": 333,
-  "publishedAt": "2026-12-28T23:34:42Z",
+  "verdict": "HEALTHY",
+  "latestTag": "v0.12.165",
+  "versionCode": 334,
+  "publishedAt": "2026-12-29T00:25:29Z",
   "fullSizeBytes": 26954517,
   "delivery": {
     "patch": true,
     "full": true,
-    "patchFromTag": "v0.12.163"
+    "patchFromTag": "v0.12.164"
   },
   "skipReason": null,
-  "legs": 43,
-  "aggregates": 7,
-  "ingressToLatest": 7,
+  "legs": 46,
+  "aggregates": 8,
+  "ingressToLatest": 8,
   "window": 8,
   "windowReachability": {
-    "v0.12.156": {
-      "hops": null,
-      "chainBytes": 0
-    },
     "v0.12.157": {
       "hops": 1,
-      "chainBytes": 8807311
+      "chainBytes": 8693824
     },
     "v0.12.158": {
       "hops": 1,
-      "chainBytes": 5364270
+      "chainBytes": 8810546
     },
     "v0.12.159": {
       "hops": 1,
-      "chainBytes": 7556327
+      "chainBytes": 8871054
     },
     "v0.12.160": {
       "hops": 1,
-      "chainBytes": 8899288
+      "chainBytes": 7246271
     },
     "v0.12.161": {
       "hops": 1,
-      "chainBytes": 4535237
+      "chainBytes": 8772666
     },
     "v0.12.162": {
       "hops": 1,
-      "chainBytes": 5806107
+      "chainBytes": 8892499
     },
     "v0.12.163": {
       "hops": 1,
-      "chainBytes": 3584020
+      "chainBytes": 8773259
+    },
+    "v0.12.164": {
+      "hops": 1,
+      "chainBytes": 8632907
     }
   },
-  "reachableBases": 7,
-  "unreachableBases": [
-    "v0.12.156"
-  ],
-  "aggregateSkips": {
-    "ratio-over-gate": 1
-  },
+  "reachableBases": 8,
+  "unreachableBases": [],
+  "aggregateSkips": null,
   "unexplainedUnreachable": 0,
-  "tagCount": 15,
-  "indexBytes": 21553,
+  "tagCount": 14,
+  "indexBytes": 23276,
   "indexLimitBytes": 32768,
   "patchRatio": {
     "min": 0.133,
-    "median": 0.329,
-    "max": 0.431
+    "median": 0.327,
+    "max": 0.43
   },
   "assetsVerified": true,
   "failures": [],
-  "warnings": [
-    "窗口内 1/8 个基座不可达：v0.12.156 —— 已解释（聚合腿 ratio-over-gate ×1）"
-  ]
+  "warnings": []
 }
