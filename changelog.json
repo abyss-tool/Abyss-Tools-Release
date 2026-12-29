@@ -1,21 +1,35 @@
 {
   "schema": "abyss-changelog-v1",
-  "generatedAt": "2026-12-29T00:46:57Z",
+  "generatedAt": "2026-12-29T01:08:22Z",
   "latest": {
-    "versionName": "0.12.166",
-    "versionCode": 335,
-    "tag": "v0.12.166",
+    "versionName": "0.12.167",
+    "versionCode": 336,
+    "tag": "v0.12.167",
     "date": "2026-12-29",
-    "title": "v0.12.166 —— docs(p3): P3 编码启动准备 + 准入核验 + N-DCP-001 0.4 + DL-012 授权登记",
+    "title": "v0.12.167 —— feat(device): P3 设备装配 + UNTESTED 组合层 + 权限中心设备分区",
     "notes": [
-      "- docs(p3): P3 编码启动准备 + 准入核验 + N-DCP-001 0.4 + DL-012 授权登记",
-      "- docs(p3): P3 编码启动准备 + 准入核验 11/11 PASS + N-DCP-001 0.4 + DL-012",
-      "- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）"
+      "- feat(device): P3 设备装配 + UNTESTED 组合层 + 权限中心设备分区",
+      "- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）",
+      "- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）"
     ],
-    "markdown": "- docs(p3): P3 编码启动准备 + 准入核验 + N-DCP-001 0.4 + DL-012 授权登记\n- docs(p3): P3 编码启动准备 + 准入核验 11/11 PASS + N-DCP-001 0.4 + DL-012\n- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）",
-    "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.12.166"
+    "markdown": "- feat(device): P3 设备装配 + UNTESTED 组合层 + 权限中心设备分区\n- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）\n- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）",
+    "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.12.167"
   },
   "history": [
+    {
+      "versionName": "0.12.166",
+      "versionCode": 335,
+      "tag": "v0.12.166",
+      "date": "2026-12-29",
+      "title": "v0.12.166 —— docs(p3): P3 编码启动准备 + 准入核验 + N-DCP-001 0.4 + DL-012 授权登记",
+      "notes": [
+        "- docs(p3): P3 编码启动准备 + 准入核验 + N-DCP-001 0.4 + DL-012 授权登记",
+        "- docs(p3): P3 编码启动准备 + 准入核验 11/11 PASS + N-DCP-001 0.4 + DL-012",
+        "- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）"
+      ],
+      "markdown": "- docs(p3): P3 编码启动准备 + 准入核验 + N-DCP-001 0.4 + DL-012 授权登记\n- docs(p3): P3 编码启动准备 + 准入核验 11/11 PASS + N-DCP-001 0.4 + DL-012\n- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）",
+      "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.12.166"
+    },
     {
       "versionName": "0.12.165",
       "versionCode": 334,
@@ -313,23 +327,6 @@
       ],
       "markdown": "- docs(spec): 登记 M4「智能外联」三规格并同步索引、QA-008、README 与自检方案\n- feat(core:common): M4「智能外联」三工具登记与双壳接线（N-UIA-001 · N-COLP-001 · N-MCP-001）\n- feat(feature:mcplab): MCP 设备能力服务 —— 只读外联三重闸门（N-MCP-001）\n- feat(feature:picklab): 取色器 —— 图片拖动准星取色与保序历史（N-COLP-001）\n- feat(feature:uianalyzer): UI 层级分析 —— uiautomator dump 快照与纯 JVM XML 树解析（N-UIA-001）\n- feat: M4 智能外联 —— UI 层级分析 + 取色器 + MCP 能力服务（N-UIA-001 · N-COLP-001 · N-MCP-001）",
       "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.12.147"
-    },
-    {
-      "versionName": "0.12.146",
-      "versionCode": 315,
-      "tag": "v0.12.146",
-      "date": "2026-12-25",
-      "title": "v0.12.146 —— docs(spec): 登记 M3「开发者工作台」四规格并同步索引、QA-008、README 与自检方案",
-      "notes": [
-        "- docs(spec): 登记 M3「开发者工作台」四规格并同步索引、QA-008、README 与自检方案",
-        "- feat(core:common): M3「开发者工作台」三工具登记与双壳接线（N-WPV-001 · N-HFS-001 · N-ENCR-001）",
-        "- feat(feature:archivelab): 压缩包密码库与解压自动填充联动（N-PWV-001 · §6.4）",
-        "- feat(feature:filecrypt): 文件加密与解密 —— abyssenc-v1 容器与探针快拒（N-ENCR-001）",
-        "- feat(feature:weblab): 网页预览工作室 + HTTP 文件服务器双工具（N-WPV-001 · N-HFS-001）",
-        "- feat: M3 开发者工作台 —— 网页预览工作室 + HTTP 文件服务器 + 文件加密 + 压缩包密码库（N-WPV-001 · N-HFS-001 · N-ENCR-001 · N-PWV-001）"
-      ],
-      "markdown": "- docs(spec): 登记 M3「开发者工作台」四规格并同步索引、QA-008、README 与自检方案\n- feat(core:common): M3「开发者工作台」三工具登记与双壳接线（N-WPV-001 · N-HFS-001 · N-ENCR-001）\n- feat(feature:archivelab): 压缩包密码库与解压自动填充联动（N-PWV-001 · §6.4）\n- feat(feature:filecrypt): 文件加密与解密 —— abyssenc-v1 容器与探针快拒（N-ENCR-001）\n- feat(feature:weblab): 网页预览工作室 + HTTP 文件服务器双工具（N-WPV-001 · N-HFS-001）\n- feat: M3 开发者工作台 —— 网页预览工作室 + HTTP 文件服务器 + 文件加密 + 压缩包密码库（N-WPV-001 · N-HFS-001 · N-ENCR-001 · N-PWV-001）",
-      "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.12.146"
     }
   ]
 }
