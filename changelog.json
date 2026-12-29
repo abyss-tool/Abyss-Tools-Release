@@ -1,21 +1,44 @@
 {
   "schema": "abyss-changelog-v1",
-  "generatedAt": "2026-12-29T04:49:47Z",
+  "generatedAt": "2026-12-29T09:03:45Z",
   "latest": {
-    "versionName": "0.12.170",
-    "versionCode": 339,
-    "tag": "v0.12.170",
+    "versionName": "0.12.171",
+    "versionCode": 340,
+    "tag": "v0.12.171",
     "date": "2026-12-29",
-    "title": "v0.12.170 —— docs(project): P2-B 完成收尾——验收/测试/安全报告归档与交接档案终态",
+    "title": "v0.12.171 —— docs(project): P5 终态归档——PR #416 CI 4/4 绿 + 三处审查修复闭环记录",
     "notes": [
-      "- docs(project): P2-B 完成收尾——验收/测试/安全报告归档与交接档案终态",
-      "- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）",
-      "- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）"
+      "- docs(project): P5 终态归档——PR #416 CI 4/4 绿 + 三处审查修复闭环记录",
+      "- fix(app): 档案装配吞没族行尾理由补齐（CI 复现 sensitive_api_gate 5 处）",
+      "- ci: stacked PR 触发面放开到 feat/**（P5 批次——检查集零变化）",
+      "- docs(project): P5 验收归档 + 整体集成验收 + DL-015 与规格修订",
+      "- fix(common): A1 冻结合规——档案渠道常量迁出 AbyssChannels（冻结期挂载点）",
+      "- feat(device): P5 远程签名设备档案链——信任核/链状态机/Android 装配/组合层集成",
+      "- docs(reviews): P4 独立审查报告补终态 SHA",
+      "- fix(privilege): P4 独立最终审查修复——F1 会话恢复语义 + F2 授权事实口径",
+      "- docs(project): NEXT_STEPS 补 P4 PR #415 编号",
+      "- docs(project): P4 报告补 PR #415 编号",
+      "- docs(project): P4 实施定稿与验收归档——N-RTB-001 0.5 + DL-014 + 四报告 + 交接更新",
+      "- test(core:privilege): P4 全 Mock 测试矩阵 + 地标登记"
     ],
-    "markdown": "- docs(project): P2-B 完成收尾——验收/测试/安全报告归档与交接档案终态\n- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）\n- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）",
-    "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.12.170"
+    "markdown": "- docs(project): P5 终态归档——PR #416 CI 4/4 绿 + 三处审查修复闭环记录\n- fix(app): 档案装配吞没族行尾理由补齐（CI 复现 sensitive_api_gate 5 处）\n- ci: stacked PR 触发面放开到 feat/**（P5 批次——检查集零变化）\n- docs(project): P5 验收归档 + 整体集成验收 + DL-015 与规格修订\n- fix(common): A1 冻结合规——档案渠道常量迁出 AbyssChannels（冻结期挂载点）\n- feat(device): P5 远程签名设备档案链——信任核/链状态机/Android 装配/组合层集成\n- docs(reviews): P4 独立审查报告补终态 SHA\n- fix(privilege): P4 独立最终审查修复——F1 会话恢复语义 + F2 授权事实口径\n- docs(project): NEXT_STEPS 补 P4 PR #415 编号\n- docs(project): P4 报告补 PR #415 编号\n- docs(project): P4 实施定稿与验收归档——N-RTB-001 0.5 + DL-014 + 四报告 + 交接更新\n- test(core:privilege): P4 全 Mock 测试矩阵 + 地标登记",
+    "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.12.171"
   },
   "history": [
+    {
+      "versionName": "0.12.170",
+      "versionCode": 339,
+      "tag": "v0.12.170",
+      "date": "2026-12-29",
+      "title": "v0.12.170 —— docs(project): P2-B 完成收尾——验收/测试/安全报告归档与交接档案终态",
+      "notes": [
+        "- docs(project): P2-B 完成收尾——验收/测试/安全报告归档与交接档案终态",
+        "- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）",
+        "- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）"
+      ],
+      "markdown": "- docs(project): P2-B 完成收尾——验收/测试/安全报告归档与交接档案终态\n- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）\n- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）",
+      "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.12.170"
+    },
     {
       "versionName": "0.12.169",
       "versionCode": 338,
@@ -301,24 +324,6 @@
       ],
       "markdown": "- docs(spec): 登记 N-SCN-002 / DC-025 / QA-013 并同步索引、追溯矩阵与 README\n- feat(tools): N-SCN-002 · 第 32 步 scenario_v2_gate 门禁与地标登记\n- feat(app): N-SCN-002 M4 · 场景引擎 v2 页面、灰度开关与双壳接线\n- feat(feature:syspower): N-SCN-002 M1-M3 · 六轴引擎、单应用覆写、会话还原与自动套用\n- feat(feature:syspower): N-SCN-002 M0 · DC-025 契约、校验矩阵、迁移桥与 v2 夹具镜像\n- feat(feature:syspower): 场景性能引擎增强与单应用覆写（N-SCN-002 · DC-025）",
       "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.12.151"
-    },
-    {
-      "versionName": "0.12.150",
-      "versionCode": 319,
-      "tag": "v0.12.150",
-      "date": "2026-12-25",
-      "title": "v0.12.150 —— fix(app): 补 NexusGrantPolicy 导入（归墟门面指纹装配）",
-      "notes": [
-        "- fix(app): 补 NexusGrantPolicy 导入（归墟门面指纹装配）",
-        "- docs(nexus): 实施进度登记 M4 PR 编号（#388）",
-        "- docs(spec): 登记 N-NXS-001 M4 仪表盘接入、功能页接线迁移与 grant 复用",
-        "- fix(ui): 授权引导文案指向仪表盘归墟引擎卡并细化引擎读数（N-NXS-001 M4）",
-        "- feat(ui): 归墟功能前置到仪表盘并升为独立路由页（N-NXS-001 M4）",
-        "- feat(nexus): 功能页全量接线归墟门面与 grant 复用（N-NXS-002 / I-10）",
-        "- feat(ui): 归墟功能前置仪表盘并全量接线归墟门面（N-NXS-001 M4 / I-10）"
-      ],
-      "markdown": "- fix(app): 补 NexusGrantPolicy 导入（归墟门面指纹装配）\n- docs(nexus): 实施进度登记 M4 PR 编号（#388）\n- docs(spec): 登记 N-NXS-001 M4 仪表盘接入、功能页接线迁移与 grant 复用\n- fix(ui): 授权引导文案指向仪表盘归墟引擎卡并细化引擎读数（N-NXS-001 M4）\n- feat(ui): 归墟功能前置到仪表盘并升为独立路由页（N-NXS-001 M4）\n- feat(nexus): 功能页全量接线归墟门面与 grant 复用（N-NXS-002 / I-10）\n- feat(ui): 归墟功能前置仪表盘并全量接线归墟门面（N-NXS-001 M4 / I-10）",
-      "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.12.150"
     }
   ]
 }
