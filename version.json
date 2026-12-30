@@ -1,36 +1,36 @@
 {
   "schema": "abyss-version-v1",
-  "versionName": "0.12.178",
-  "versionCode": 347,
-  "tag": "v0.12.178",
-  "publishedAt": "2026-12-30T09:14:13Z",
+  "versionName": "0.12.179",
+  "versionCode": 348,
+  "tag": "v0.12.179",
+  "publishedAt": "2026-12-30T19:54:54Z",
   "channel": "stable",
-  "notes": "- refactor(ui): 三件超长 UI 文件预防性拆分（P8-E，零行为 + 18 例钉子测试）\n- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）\n- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）",
+  "notes": "- fix(ci): 复审修正——adb 全部带超时 + 0 用例 fail-closed + 文档口径\n- docs(p8f): 实施记录 + 模拟器测试报告 + 文档实证回填\n- fix(ci): ANDROID_AVD_HOME 改步骤级 env（runner 上下文不允许在作业级使用）\n- fix(ci): 模拟器 AVD 搜索路径对齐 + 审查修正\n- docs(p8f): 仪器化测试指南 + N-ENG-002 修订 + 交接文档更新\n- ci: Instrumented (emulator) 模拟器仪器化测试作业（N-ENG-002 FR-003）\n- test(app): P8-F 仪器化测试基线——androidTest 源集 + AppLaunchSmokeTest 5 例\n- chore(readme): 刷新仓库指标卡 [skip ci]\n- test(app): P8-F 模拟器仪器化测试基线——androidTest 源集 + 启动冒烟 5 例 + CI 模拟器作业",
   "download": {
-    "url": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/download/v0.12.178/abyss-tools-v0.12.178.apk",
+    "url": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/download/v0.12.179/abyss-tools-v0.12.179.apk",
     "sizeBytes": 27102213,
-    "sha256": "9049c021a06dc8574119d9ab09378c0d9928a048e602bfa0a8f3518afd209a41"
+    "sha256": "f69293bf935a037312c3edb3919c5b8f4d052e3b32d20d71c2224a0e53b9a809"
   },
   "patch": {
-    "fromTag": "v0.12.177",
-    "toTag": "v0.12.178",
-    "url": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/download/v0.12.178/abyss-v0.12.177-to-v0.12.178.vcdiff",
-    "sizeBytes": 9129503,
-    "sha256": "f31d4230e039a80b7a2956edb1ced35e335889cc25a3b86b87d169826e6348d4",
-    "baseSha256": "cdb59fc4fe2b2e6de8aac1d820ae9e08e78dd85beafb5cb58d2be4ec46e9b970",
-    "targetSha256": "9049c021a06dc8574119d9ab09378c0d9928a048e602bfa0a8f3518afd209a41",
+    "fromTag": "v0.12.178",
+    "toTag": "v0.12.179",
+    "url": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/download/v0.12.179/abyss-v0.12.178-to-v0.12.179.vcdiff",
+    "sizeBytes": 5508649,
+    "sha256": "32d9ff955e9162cc23abcb0cfd5ebbb572d1d755e650a717687044b725be3a88",
+    "baseSha256": "9049c021a06dc8574119d9ab09378c0d9928a048e602bfa0a8f3518afd209a41",
+    "targetSha256": "f69293bf935a037312c3edb3919c5b8f4d052e3b32d20d71c2224a0e53b9a809",
     "compression": "xdelta3-lzma"
   },
   "delivery": {
     "patch": true,
     "full": true,
-    "patchFromTag": "v0.12.177"
+    "patchFromTag": "v0.12.178"
   },
   "channelHealth": {
-    "latestTag": "v0.12.178",
+    "latestTag": "v0.12.179",
     "ingress": 8,
     "aggregates": 8,
     "skipReason": null
   },
-  "commitSha": "7dbbe073f5088aa2aaf259447e8582d6884044ee"
+  "commitSha": "9fca1a877e34e2282972485762f26c77db6f4d26"
 }
