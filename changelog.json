@@ -1,21 +1,37 @@
 {
   "schema": "abyss-changelog-v1",
-  "generatedAt": "2026-12-30T21:25:36Z",
+  "generatedAt": "2026-12-30T22:24:19Z",
   "latest": {
-    "versionName": "0.12.182",
-    "versionCode": 351,
-    "tag": "v0.12.182",
+    "versionName": "0.12.183",
+    "versionCode": 352,
+    "tag": "v0.12.183",
     "date": "2026-12-30",
-    "title": "v0.12.182 —— feat(device): P9-1 设备识别内核——证据来源 / 可信度模型 + SoC / CPU / GPU / 构建 / 启动 / 权限环境识别（纯 JVM）",
+    "title": "v0.12.183 —— test(app): P9-2 夹具硬件线索与厂商声明对齐（Qualcomm + qcom），消除自造的线索冲突",
     "notes": [
-      "- feat(device): P9-1 设备识别内核——证据来源 / 可信度模型 + SoC / CPU / GPU / 构建 / 启动 / 权限环境识别（纯 JVM）",
-      "- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）",
-      "- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）"
+      "- test(app): P9-2 夹具硬件线索与厂商声明对齐（Qualcomm + qcom），消除自造的线索冲突",
+      "- fix(device): P9-2 独立审查处置——来源标注 / 线索去重 / 取消传播 / 惰性 cpuinfo 等 14 项",
+      "- fix(device): P9-2 测试期望修正 + SoC 型号规则大小写不敏感",
+      "- fix(device): P9-2 复审修正——跨模块可空属性不可智能转换（kernelReading.note）",
+      "- feat(device): P9-2 Android 采集扩展——本地读取缝 + GL 字符串 + 六条固定命令 + 识别结果随 DeviceProfile 产出"
     ],
-    "markdown": "- feat(device): P9-1 设备识别内核——证据来源 / 可信度模型 + SoC / CPU / GPU / 构建 / 启动 / 权限环境识别（纯 JVM）\n- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）\n- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）",
-    "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.12.182"
+    "markdown": "- test(app): P9-2 夹具硬件线索与厂商声明对齐（Qualcomm + qcom），消除自造的线索冲突\n- fix(device): P9-2 独立审查处置——来源标注 / 线索去重 / 取消传播 / 惰性 cpuinfo 等 14 项\n- fix(device): P9-2 测试期望修正 + SoC 型号规则大小写不敏感\n- fix(device): P9-2 复审修正——跨模块可空属性不可智能转换（kernelReading.note）\n- feat(device): P9-2 Android 采集扩展——本地读取缝 + GL 字符串 + 六条固定命令 + 识别结果随 DeviceProfile 产出",
+    "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.12.183"
   },
   "history": [
+    {
+      "versionName": "0.12.182",
+      "versionCode": 351,
+      "tag": "v0.12.182",
+      "date": "2026-12-30",
+      "title": "v0.12.182 —— feat(device): P9-1 设备识别内核——证据来源 / 可信度模型 + SoC / CPU / GPU / 构建 / 启动 / 权限环境识别（纯 JVM）",
+      "notes": [
+        "- feat(device): P9-1 设备识别内核——证据来源 / 可信度模型 + SoC / CPU / GPU / 构建 / 启动 / 权限环境识别（纯 JVM）",
+        "- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）",
+        "- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）"
+      ],
+      "markdown": "- feat(device): P9-1 设备识别内核——证据来源 / 可信度模型 + SoC / CPU / GPU / 构建 / 启动 / 权限环境识别（纯 JVM）\n- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）\n- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）",
+      "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.12.182"
+    },
     {
       "versionName": "0.12.181",
       "versionCode": 350,
@@ -309,20 +325,6 @@
       ],
       "markdown": "- refactor(core:device): 裁决聚合取序改索引访问（FR-010 禁 first 字面合规）\n- test(core:device): 三处测试构造修正（Actions 实测断言失败）\n- fix(core:device): unknownVerdict 调用点同步删参（编译修复第二批）\n- fix(core:device): CI 修复——敏感 API 理由注释与测试编译错误\n- docs(implementation): P2-A 编码实施记录与用例↔FR↔规格映射表\n- feat(core:device): P2-A 纯 JVM 内核——设备识别、契约校验与兼容性裁决",
       "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.12.163"
-    },
-    {
-      "versionName": "0.12.162",
-      "versionCode": 331,
-      "tag": "v0.12.162",
-      "date": "2026-12-28",
-      "title": "v0.12.162 —— docs(project): P2-A 代行裁决、签批归档与编码授权生效（DL-010/011）",
-      "notes": [
-        "- docs(project): P2-A 代行裁决、签批归档与编码授权生效（DL-010/011）",
-        "- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）",
-        "- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）"
-      ],
-      "markdown": "- docs(project): P2-A 代行裁决、签批归档与编码授权生效（DL-010/011）\n- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）\n- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）",
-      "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.12.162"
     }
   ]
 }
