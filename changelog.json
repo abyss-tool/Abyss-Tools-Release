@@ -1,21 +1,35 @@
 {
   "schema": "abyss-changelog-v1",
-  "generatedAt": "2026-12-30T08:35:02Z",
+  "generatedAt": "2026-12-30T09:15:06Z",
   "latest": {
-    "versionName": "0.12.177",
-    "versionCode": 346,
-    "tag": "v0.12.177",
+    "versionName": "0.12.178",
+    "versionCode": 347,
+    "tag": "v0.12.178",
     "date": "2026-12-30",
-    "title": "v0.12.177 —— refactor(tools): publish_release.py 拆分为 publish/ 六模块 + 门面（P8-B，N-ENG-012 销记）",
+    "title": "v0.12.178 —— refactor(ui): 三件超长 UI 文件预防性拆分（P8-E，零行为 + 18 例钉子测试）",
     "notes": [
-      "- refactor(tools): publish_release.py 拆分为 publish/ 六模块 + 门面（P8-B，N-ENG-012 销记）",
+      "- refactor(ui): 三件超长 UI 文件预防性拆分（P8-E，零行为 + 18 例钉子测试）",
       "- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）",
       "- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）"
     ],
-    "markdown": "- refactor(tools): publish_release.py 拆分为 publish/ 六模块 + 门面（P8-B，N-ENG-012 销记）\n- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）\n- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）",
-    "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.12.177"
+    "markdown": "- refactor(ui): 三件超长 UI 文件预防性拆分（P8-E，零行为 + 18 例钉子测试）\n- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）\n- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）",
+    "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.12.178"
   },
   "history": [
+    {
+      "versionName": "0.12.177",
+      "versionCode": 346,
+      "tag": "v0.12.177",
+      "date": "2026-12-30",
+      "title": "v0.12.177 —— refactor(tools): publish_release.py 拆分为 publish/ 六模块 + 门面（P8-B，N-ENG-012 销记）",
+      "notes": [
+        "- refactor(tools): publish_release.py 拆分为 publish/ 六模块 + 门面（P8-B，N-ENG-012 销记）",
+        "- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）",
+        "- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）"
+      ],
+      "markdown": "- refactor(tools): publish_release.py 拆分为 publish/ 六模块 + 门面（P8-B，N-ENG-012 销记）\n- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）\n- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）",
+      "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.12.177"
+    },
     {
       "versionName": "0.12.176",
       "versionCode": 345,
@@ -307,20 +321,6 @@
       ],
       "markdown": "- docs(spec): P1.2 Root 权限等级表述统一（ARC-011/ADR-023 两文件最小修订）\n- docs(spec): P1.1 规格一致性审计修订（六项重点问题 × 八文件最小修订）\n- chore(readme): 刷新仓库指标卡 [skip ci]\n- docs(spec): 权限引擎 P1 规格套件（ADR-023 双轨道准入 + 能力/契约/验收/研究登记七份）\n- docs(spec): 权限引擎 P1 规格套件（ADR-023 双轨道准入 / N-DPR-001 / N-DCP-001 / N-RTB-001 / DC-027 / QA-015 / RM-007）",
       "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.12.158"
-    },
-    {
-      "versionName": "0.12.157",
-      "versionCode": 326,
-      "tag": "v0.12.157",
-      "date": "2026-12-28",
-      "title": "v0.12.157 —— test(appearance): rejectsWrongSchema 断言修正（schema 语义校验先于 revision 重算）",
-      "notes": [
-        "- test(appearance): rejectsWrongSchema 断言修正（schema 语义校验先于 revision 重算）",
-        "- fix(appearance): 补 AbyssAppearanceResolverTest 缺失的 assertNotSame import",
-        "- feat(appearance): N-APR-001 界面设置跨插件生效与原始主题回归（宿主侧 + 第 37 步门禁）"
-      ],
-      "markdown": "- test(appearance): rejectsWrongSchema 断言修正（schema 语义校验先于 revision 重算）\n- fix(appearance): 补 AbyssAppearanceResolverTest 缺失的 assertNotSame import\n- feat(appearance): N-APR-001 界面设置跨插件生效与原始主题回归（宿主侧 + 第 37 步门禁）",
-      "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.12.157"
     }
   ]
 }
