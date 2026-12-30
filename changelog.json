@@ -1,21 +1,35 @@
 {
   "schema": "abyss-changelog-v1",
-  "generatedAt": "2026-12-30T21:07:04Z",
+  "generatedAt": "2026-12-30T21:25:36Z",
   "latest": {
-    "versionName": "0.12.181",
-    "versionCode": 350,
-    "tag": "v0.12.181",
+    "versionName": "0.12.182",
+    "versionCode": 351,
+    "tag": "v0.12.182",
     "date": "2026-12-30",
-    "title": "v0.12.181 —— docs(p8-p9): P8 阶段正式收尾 + P8–P15 完整研发路线 + P9 基线审计与技术设计 + N-DPR-001 0.5",
+    "title": "v0.12.182 —— feat(device): P9-1 设备识别内核——证据来源 / 可信度模型 + SoC / CPU / GPU / 构建 / 启动 / 权限环境识别（纯 JVM）",
     "notes": [
-      "- docs(p8-p9): P8 阶段正式收尾 + P8–P15 完整研发路线 + P9 基线审计与技术设计 + N-DPR-001 0.5",
-      "- docs(p8-p9): P8 阶段正式收尾 + P8–P15 完整研发路线 + P9 基线审计与技术设计 + N-DPR-001 0.5 (PR #426)",
-      "- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）"
+      "- feat(device): P9-1 设备识别内核——证据来源 / 可信度模型 + SoC / CPU / GPU / 构建 / 启动 / 权限环境识别（纯 JVM）",
+      "- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）",
+      "- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）"
     ],
-    "markdown": "- docs(p8-p9): P8 阶段正式收尾 + P8–P15 完整研发路线 + P9 基线审计与技术设计 + N-DPR-001 0.5\n- docs(p8-p9): P8 阶段正式收尾 + P8–P15 完整研发路线 + P9 基线审计与技术设计 + N-DPR-001 0.5 (PR #426)\n- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）",
-    "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.12.181"
+    "markdown": "- feat(device): P9-1 设备识别内核——证据来源 / 可信度模型 + SoC / CPU / GPU / 构建 / 启动 / 权限环境识别（纯 JVM）\n- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）\n- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）",
+    "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.12.182"
   },
   "history": [
+    {
+      "versionName": "0.12.181",
+      "versionCode": 350,
+      "tag": "v0.12.181",
+      "date": "2026-12-30",
+      "title": "v0.12.181 —— docs(p8-p9): P8 阶段正式收尾 + P8–P15 完整研发路线 + P9 基线审计与技术设计 + N-DPR-001 0.5",
+      "notes": [
+        "- docs(p8-p9): P8 阶段正式收尾 + P8–P15 完整研发路线 + P9 基线审计与技术设计 + N-DPR-001 0.5",
+        "- docs(p8-p9): P8 阶段正式收尾 + P8–P15 完整研发路线 + P9 基线审计与技术设计 + N-DPR-001 0.5 (PR #426)",
+        "- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）"
+      ],
+      "markdown": "- docs(p8-p9): P8 阶段正式收尾 + P8–P15 完整研发路线 + P9 基线审计与技术设计 + N-DPR-001 0.5\n- docs(p8-p9): P8 阶段正式收尾 + P8–P15 完整研发路线 + P9 基线审计与技术设计 + N-DPR-001 0.5 (PR #426)\n- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）",
+      "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.12.181"
+    },
     {
       "versionName": "0.12.180",
       "versionCode": 349,
@@ -309,20 +323,6 @@
       ],
       "markdown": "- docs(project): P2-A 代行裁决、签批归档与编码授权生效（DL-010/011）\n- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）\n- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）",
       "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.12.162"
-    },
-    {
-      "versionName": "0.12.161",
-      "versionCode": 330,
-      "tag": "v0.12.161",
-      "date": "2026-12-28",
-      "title": "v0.12.161 —— docs(project): P2-A 签批包、编码准入核验与编码启动准备（状态 A：编码授权前）",
-      "notes": [
-        "- docs(project): P2-A 签批包、编码准入核验与编码启动准备（状态 A：编码授权前）",
-        "- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）",
-        "- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）"
-      ],
-      "markdown": "- docs(project): P2-A 签批包、编码准入核验与编码启动准备（状态 A：编码授权前）\n- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）\n- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）",
-      "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.12.161"
     }
   ]
 }
