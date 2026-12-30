@@ -1,30 +1,49 @@
 {
   "schema": "abyss-changelog-v1",
-  "generatedAt": "2026-12-29T09:03:45Z",
+  "generatedAt": "2026-12-30T03:44:20Z",
   "latest": {
-    "versionName": "0.12.171",
-    "versionCode": 340,
-    "tag": "v0.12.171",
-    "date": "2026-12-29",
-    "title": "v0.12.171 —— docs(project): P5 终态归档——PR #416 CI 4/4 绿 + 三处审查修复闭环记录",
+    "versionName": "0.12.172",
+    "versionCode": 341,
+    "tag": "v0.12.172",
+    "date": "2026-12-30",
+    "title": "v0.12.172 —— docs(p6): 最终独立复审轮——测试文件数实证修正 10→14 与基线漂移补记",
     "notes": [
-      "- docs(project): P5 终态归档——PR #416 CI 4/4 绿 + 三处审查修复闭环记录",
-      "- fix(app): 档案装配吞没族行尾理由补齐（CI 复现 sensitive_api_gate 5 处）",
-      "- ci: stacked PR 触发面放开到 feat/**（P5 批次——检查集零变化）",
-      "- docs(project): P5 验收归档 + 整体集成验收 + DL-015 与规格修订",
-      "- fix(common): A1 冻结合规——档案渠道常量迁出 AbyssChannels（冻结期挂载点）",
-      "- feat(device): P5 远程签名设备档案链——信任核/链状态机/Android 装配/组合层集成",
-      "- docs(reviews): P4 独立审查报告补终态 SHA",
-      "- fix(privilege): P4 独立最终审查修复——F1 会话恢复语义 + F2 授权事实口径",
-      "- docs(project): NEXT_STEPS 补 P4 PR #415 编号",
-      "- docs(project): P4 报告补 PR #415 编号",
-      "- docs(project): P4 实施定稿与验收归档——N-RTB-001 0.5 + DL-014 + 四报告 + 交接更新",
-      "- test(core:privilege): P4 全 Mock 测试矩阵 + 地标登记"
+      "- docs(p6): 最终独立复审轮——测试文件数实证修正 10→14 与基线漂移补记",
+      "- chore(readme): 刷新仓库指标卡 [skip ci]",
+      "- docs(p6): 实施记录补录 PR #417 CI 4/4 证据",
+      "- docs: v0.12.171 发布报告与 P6 批次档案",
+      "- chore(tools): N-ENG-012 无测试台账八模块销记",
+      "- feat(feature): 七模块测试补齐与可测性提取",
+      "- feat(linux-runtime): P0 契约面测试与信任源动态优先序修复",
+      "- feat(p6): N-ENG-012 台账测试债务清偿（8 模块 93 例 + 动态优先序修复）"
     ],
-    "markdown": "- docs(project): P5 终态归档——PR #416 CI 4/4 绿 + 三处审查修复闭环记录\n- fix(app): 档案装配吞没族行尾理由补齐（CI 复现 sensitive_api_gate 5 处）\n- ci: stacked PR 触发面放开到 feat/**（P5 批次——检查集零变化）\n- docs(project): P5 验收归档 + 整体集成验收 + DL-015 与规格修订\n- fix(common): A1 冻结合规——档案渠道常量迁出 AbyssChannels（冻结期挂载点）\n- feat(device): P5 远程签名设备档案链——信任核/链状态机/Android 装配/组合层集成\n- docs(reviews): P4 独立审查报告补终态 SHA\n- fix(privilege): P4 独立最终审查修复——F1 会话恢复语义 + F2 授权事实口径\n- docs(project): NEXT_STEPS 补 P4 PR #415 编号\n- docs(project): P4 报告补 PR #415 编号\n- docs(project): P4 实施定稿与验收归档——N-RTB-001 0.5 + DL-014 + 四报告 + 交接更新\n- test(core:privilege): P4 全 Mock 测试矩阵 + 地标登记",
-    "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.12.171"
+    "markdown": "- docs(p6): 最终独立复审轮——测试文件数实证修正 10→14 与基线漂移补记\n- chore(readme): 刷新仓库指标卡 [skip ci]\n- docs(p6): 实施记录补录 PR #417 CI 4/4 证据\n- docs: v0.12.171 发布报告与 P6 批次档案\n- chore(tools): N-ENG-012 无测试台账八模块销记\n- feat(feature): 七模块测试补齐与可测性提取\n- feat(linux-runtime): P0 契约面测试与信任源动态优先序修复\n- feat(p6): N-ENG-012 台账测试债务清偿（8 模块 93 例 + 动态优先序修复）",
+    "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.12.172"
   },
   "history": [
+    {
+      "versionName": "0.12.171",
+      "versionCode": 340,
+      "tag": "v0.12.171",
+      "date": "2026-12-29",
+      "title": "v0.12.171 —— docs(project): P5 终态归档——PR #416 CI 4/4 绿 + 三处审查修复闭环记录",
+      "notes": [
+        "- docs(project): P5 终态归档——PR #416 CI 4/4 绿 + 三处审查修复闭环记录",
+        "- fix(app): 档案装配吞没族行尾理由补齐（CI 复现 sensitive_api_gate 5 处）",
+        "- ci: stacked PR 触发面放开到 feat/**（P5 批次——检查集零变化）",
+        "- docs(project): P5 验收归档 + 整体集成验收 + DL-015 与规格修订",
+        "- fix(common): A1 冻结合规——档案渠道常量迁出 AbyssChannels（冻结期挂载点）",
+        "- feat(device): P5 远程签名设备档案链——信任核/链状态机/Android 装配/组合层集成",
+        "- docs(reviews): P4 独立审查报告补终态 SHA",
+        "- fix(privilege): P4 独立最终审查修复——F1 会话恢复语义 + F2 授权事实口径",
+        "- docs(project): NEXT_STEPS 补 P4 PR #415 编号",
+        "- docs(project): P4 报告补 PR #415 编号",
+        "- docs(project): P4 实施定稿与验收归档——N-RTB-001 0.5 + DL-014 + 四报告 + 交接更新",
+        "- test(core:privilege): P4 全 Mock 测试矩阵 + 地标登记"
+      ],
+      "markdown": "- docs(project): P5 终态归档——PR #416 CI 4/4 绿 + 三处审查修复闭环记录\n- fix(app): 档案装配吞没族行尾理由补齐（CI 复现 sensitive_api_gate 5 处）\n- ci: stacked PR 触发面放开到 feat/**（P5 批次——检查集零变化）\n- docs(project): P5 验收归档 + 整体集成验收 + DL-015 与规格修订\n- fix(common): A1 冻结合规——档案渠道常量迁出 AbyssChannels（冻结期挂载点）\n- feat(device): P5 远程签名设备档案链——信任核/链状态机/Android 装配/组合层集成\n- docs(reviews): P4 独立审查报告补终态 SHA\n- fix(privilege): P4 独立最终审查修复——F1 会话恢复语义 + F2 授权事实口径\n- docs(project): NEXT_STEPS 补 P4 PR #415 编号\n- docs(project): P4 报告补 PR #415 编号\n- docs(project): P4 实施定稿与验收归档——N-RTB-001 0.5 + DL-014 + 四报告 + 交接更新\n- test(core:privilege): P4 全 Mock 测试矩阵 + 地标登记",
+      "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.12.171"
+    },
     {
       "versionName": "0.12.170",
       "versionCode": 339,
@@ -307,23 +326,6 @@
       ],
       "markdown": "- refactor(ui): 多页面扩展 M3 组件并清理 emoji (#386)\n- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）\n- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）",
       "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.12.152"
-    },
-    {
-      "versionName": "0.12.151",
-      "versionCode": 320,
-      "tag": "v0.12.151",
-      "date": "2026-12-25",
-      "title": "v0.12.151 —— docs(spec): 登记 N-SCN-002 / DC-025 / QA-013 并同步索引、追溯矩阵与 README",
-      "notes": [
-        "- docs(spec): 登记 N-SCN-002 / DC-025 / QA-013 并同步索引、追溯矩阵与 README",
-        "- feat(tools): N-SCN-002 · 第 32 步 scenario_v2_gate 门禁与地标登记",
-        "- feat(app): N-SCN-002 M4 · 场景引擎 v2 页面、灰度开关与双壳接线",
-        "- feat(feature:syspower): N-SCN-002 M1-M3 · 六轴引擎、单应用覆写、会话还原与自动套用",
-        "- feat(feature:syspower): N-SCN-002 M0 · DC-025 契约、校验矩阵、迁移桥与 v2 夹具镜像",
-        "- feat(feature:syspower): 场景性能引擎增强与单应用覆写（N-SCN-002 · DC-025）"
-      ],
-      "markdown": "- docs(spec): 登记 N-SCN-002 / DC-025 / QA-013 并同步索引、追溯矩阵与 README\n- feat(tools): N-SCN-002 · 第 32 步 scenario_v2_gate 门禁与地标登记\n- feat(app): N-SCN-002 M4 · 场景引擎 v2 页面、灰度开关与双壳接线\n- feat(feature:syspower): N-SCN-002 M1-M3 · 六轴引擎、单应用覆写、会话还原与自动套用\n- feat(feature:syspower): N-SCN-002 M0 · DC-025 契约、校验矩阵、迁移桥与 v2 夹具镜像\n- feat(feature:syspower): 场景性能引擎增强与单应用覆写（N-SCN-002 · DC-025）",
-      "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.12.151"
     }
   ]
 }
