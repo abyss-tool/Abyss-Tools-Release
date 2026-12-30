@@ -1,21 +1,39 @@
 {
   "schema": "abyss-changelog-v1",
-  "generatedAt": "2026-12-30T05:34:42Z",
+  "generatedAt": "2026-12-30T06:58:26Z",
   "latest": {
-    "versionName": "0.12.174",
-    "versionCode": 343,
-    "tag": "v0.12.174",
+    "versionName": "0.12.175",
+    "versionCode": 344,
+    "tag": "v0.12.175",
     "date": "2026-12-30",
-    "title": "v0.12.174 —— docs(release): P6/P7 正式合并与双版本发布验收报告",
+    "title": "v0.12.175 —— chore(ci): PR 正文已补 R6 tools-rewrite 豁免说明，空提交触发复验",
     "notes": [
-      "- docs(release): P6/P7 正式合并与双版本发布验收报告",
-      "- docs(handover): P6/P7 双版本发布完成态交接与 P8 只读准备材料",
-      "- docs(release): P6/P7 正式合并与双版本发布验收报告及 P8 准备材料"
+      "- chore(ci): PR 正文已补 R6 tools-rewrite 豁免说明，空提交触发复验",
+      "- docs(handover): 交接文档并入 P8-A 完成态",
+      "- docs(p8a): AbyssRoot 拆分批实施记录、测试报告与交接文档更新",
+      "- chore(tools): 三个门禁的事实源随 P8-A 拆分同批迁移",
+      "- refactor(ui): AbyssRoot.kt 提取式拆分——2,308 行 → 6 文件（最大 1,269），N-ENG-012 台账销记",
+      "- test(app): AbyssBackStack 操作语义基线——push/pop/replace/selectTab、门禁标记生命周期、tabIndex/tabDirection（P8-A 拆分前钉行为）",
+      "- refactor(ui): P8-A AbyssRoot 拆分——2,308 行 → 6 文件（零行为 + 16 例新测试）"
     ],
-    "markdown": "- docs(release): P6/P7 正式合并与双版本发布验收报告\n- docs(handover): P6/P7 双版本发布完成态交接与 P8 只读准备材料\n- docs(release): P6/P7 正式合并与双版本发布验收报告及 P8 准备材料",
-    "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.12.174"
+    "markdown": "- chore(ci): PR 正文已补 R6 tools-rewrite 豁免说明，空提交触发复验\n- docs(handover): 交接文档并入 P8-A 完成态\n- docs(p8a): AbyssRoot 拆分批实施记录、测试报告与交接文档更新\n- chore(tools): 三个门禁的事实源随 P8-A 拆分同批迁移\n- refactor(ui): AbyssRoot.kt 提取式拆分——2,308 行 → 6 文件（最大 1,269），N-ENG-012 台账销记\n- test(app): AbyssBackStack 操作语义基线——push/pop/replace/selectTab、门禁标记生命周期、tabIndex/tabDirection（P8-A 拆分前钉行为）\n- refactor(ui): P8-A AbyssRoot 拆分——2,308 行 → 6 文件（零行为 + 16 例新测试）",
+    "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.12.175"
   },
   "history": [
+    {
+      "versionName": "0.12.174",
+      "versionCode": 343,
+      "tag": "v0.12.174",
+      "date": "2026-12-30",
+      "title": "v0.12.174 —— docs(release): P6/P7 正式合并与双版本发布验收报告",
+      "notes": [
+        "- docs(release): P6/P7 正式合并与双版本发布验收报告",
+        "- docs(handover): P6/P7 双版本发布完成态交接与 P8 只读准备材料",
+        "- docs(release): P6/P7 正式合并与双版本发布验收报告及 P8 准备材料"
+      ],
+      "markdown": "- docs(release): P6/P7 正式合并与双版本发布验收报告\n- docs(handover): P6/P7 双版本发布完成态交接与 P8 只读准备材料\n- docs(release): P6/P7 正式合并与双版本发布验收报告及 P8 准备材料",
+      "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.12.174"
+    },
     {
       "versionName": "0.12.173",
       "versionCode": 342,
@@ -311,22 +329,6 @@
       ],
       "markdown": "- ci(gates): local_gate 32 → 36 步接线、pr-guard 接入与地标登记\n- docs(specs): N-ENG-012 规格登记与代码审查方案落档\n- feat(tools): N-ENG-012 · PR 新增行敏感 API 理由门禁\n- feat(tools): N-ENG-012 · 第 36 步跨仓同构同步台账门禁\n- feat(tools): N-ENG-012 · 第 35 步无测试模块登记制门禁\n- feat(tools): N-ENG-012 · 第 34 步超长文件拆分计划门禁\n- feat(tools): N-ENG-012 · 第 33 步模块登记三方一致门禁\n- feat(tools): N-ENG-012 代码审查防回潮门禁五件套（local_gate 32→36 步）",
       "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.12.155"
-    },
-    {
-      "versionName": "0.12.154",
-      "versionCode": 323,
-      "tag": "v0.12.154",
-      "date": "2026-12-27",
-      "title": "v0.12.154 —— refactor(core:common): 移除 virus 判定管线（已迁入统一病毒拦截插件）",
-      "notes": [
-        "- refactor(core:common): 移除 virus 判定管线（已迁入统一病毒拦截插件）",
-        "- refactor(app): 退役内置深渊护盾 —— 入口统一指向 abyss-plugin-virus-guard",
-        "- chore(readme): 刷新贡献热力蛇 [skip ci]",
-        "- chore(readme): 刷新仓库指标卡 [skip ci]",
-        "- refactor(app): 退役内置深渊护盾 —— 病毒拦截统一由 abyss-plugin-virus-guard 承载"
-      ],
-      "markdown": "- refactor(core:common): 移除 virus 判定管线（已迁入统一病毒拦截插件）\n- refactor(app): 退役内置深渊护盾 —— 入口统一指向 abyss-plugin-virus-guard\n- chore(readme): 刷新贡献热力蛇 [skip ci]\n- chore(readme): 刷新仓库指标卡 [skip ci]\n- refactor(app): 退役内置深渊护盾 —— 病毒拦截统一由 abyss-plugin-virus-guard 承载",
-      "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.12.154"
     }
   ]
 }
