@@ -1,36 +1,36 @@
 {
   "schema": "abyss-version-v1",
-  "versionName": "0.12.183",
-  "versionCode": 352,
-  "tag": "v0.12.183",
-  "publishedAt": "2026-12-30T22:23:33Z",
+  "versionName": "0.12.184",
+  "versionCode": 353,
+  "tag": "v0.12.184",
+  "publishedAt": "2026-12-30T23:01:42Z",
   "channel": "stable",
-  "notes": "- test(app): P9-2 夹具硬件线索与厂商声明对齐（Qualcomm + qcom），消除自造的线索冲突\n- fix(device): P9-2 独立审查处置——来源标注 / 线索去重 / 取消传播 / 惰性 cpuinfo 等 14 项\n- fix(device): P9-2 测试期望修正 + SoC 型号规则大小写不敏感\n- fix(device): P9-2 复审修正——跨模块可空属性不可智能转换（kernelReading.note）\n- feat(device): P9-2 Android 采集扩展——本地读取缝 + GL 字符串 + 六条固定命令 + 识别结果随 DeviceProfile 产出",
+  "notes": "- fix(shizukukit): P9-3 识别文案单测编译修正 + root 管理器集合展示修正（CI Build & Test 失败）\n- test(app): P9-3 修复 describe() 作用域错误——profile 改为显式入参（CI androidTest 编译失败）\n- test(app): P9-3 模拟器矩阵行——厂商断言改为声明值非空（AOSP default 镜像实测 MANUFACTURER=unknown）\n- feat(shizukukit): P9-3 权限中心设备识别分区 + CI 模拟器识别矩阵行 + 识别矩阵文档",
   "download": {
-    "url": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/download/v0.12.183/abyss-tools-v0.12.183.apk",
-    "sizeBytes": 27151501,
-    "sha256": "73df9120b32e919237c4b13ceeb44e72154018bc26ce81163a339b77824bfd71"
+    "url": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/download/v0.12.184/abyss-tools-v0.12.184.apk",
+    "sizeBytes": 27167885,
+    "sha256": "f6b365da22d024bfd9371dc1812ab9abef3533fab6bcd133d02ca42336de4cc1"
   },
   "patch": {
-    "fromTag": "v0.12.182",
-    "toTag": "v0.12.183",
-    "url": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/download/v0.12.183/abyss-v0.12.182-to-v0.12.183.vcdiff",
-    "sizeBytes": 9160125,
-    "sha256": "fd425e64fa766cfde140503b7019e34063d717ce8c66d76a5204e58af380a50a",
-    "baseSha256": "aa38b0c192f739f8f312e2b9a84e10e9ae1afa004214c0fd3124674a10269bf6",
-    "targetSha256": "73df9120b32e919237c4b13ceeb44e72154018bc26ce81163a339b77824bfd71",
+    "fromTag": "v0.12.183",
+    "toTag": "v0.12.184",
+    "url": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/download/v0.12.184/abyss-v0.12.183-to-v0.12.184.vcdiff",
+    "sizeBytes": 9088914,
+    "sha256": "e38affdb61ebc54a3982ebf52a05ff14bb2fac2f79461e455376ae6d9982225a",
+    "baseSha256": "73df9120b32e919237c4b13ceeb44e72154018bc26ce81163a339b77824bfd71",
+    "targetSha256": "f6b365da22d024bfd9371dc1812ab9abef3533fab6bcd133d02ca42336de4cc1",
     "compression": "xdelta3-lzma"
   },
   "delivery": {
     "patch": true,
     "full": true,
-    "patchFromTag": "v0.12.182"
+    "patchFromTag": "v0.12.183"
   },
   "channelHealth": {
-    "latestTag": "v0.12.183",
+    "latestTag": "v0.12.184",
     "ingress": 8,
     "aggregates": 8,
     "skipReason": null
   },
-  "commitSha": "fbd2f77f0c4bee7fce5ded46c397bc7ff5de6196"
+  "commitSha": "a5ba8e8525985dfc6f7877456fb54519752b256d"
 }
