@@ -1,36 +1,36 @@
 {
   "schema": "abyss-version-v1",
-  "versionName": "0.12.175",
-  "versionCode": 344,
-  "tag": "v0.12.175",
-  "publishedAt": "2026-12-30T06:57:02Z",
+  "versionName": "0.12.176",
+  "versionCode": 345,
+  "tag": "v0.12.176",
+  "publishedAt": "2026-12-30T07:20:27Z",
   "channel": "stable",
-  "notes": "- chore(ci): PR 正文已补 R6 tools-rewrite 豁免说明，空提交触发复验\n- docs(handover): 交接文档并入 P8-A 完成态\n- docs(p8a): AbyssRoot 拆分批实施记录、测试报告与交接文档更新\n- chore(tools): 三个门禁的事实源随 P8-A 拆分同批迁移\n- refactor(ui): AbyssRoot.kt 提取式拆分——2,308 行 → 6 文件（最大 1,269），N-ENG-012 台账销记\n- test(app): AbyssBackStack 操作语义基线——push/pop/replace/selectTab、门禁标记生命周期、tabIndex/tabDirection（P8-A 拆分前钉行为）\n- refactor(ui): P8-A AbyssRoot 拆分——2,308 行 → 6 文件（零行为 + 16 例新测试）",
+  "notes": "- docs(p8d): R4 收紧与跨仓重放同步的实施记录与交接更新\n- fix(tools): pr_guard R4 精度收紧——允许范围精确到 glass 包并补扫 FQ 直引\n- fix(tools): P8-D pr_guard R4 精度收紧——glass 包精确归口 + FQ 直引补扫 + 5 仓重放同步",
   "download": {
-    "url": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/download/v0.12.175/abyss-tools-v0.12.175.apk",
+    "url": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/download/v0.12.176/abyss-tools-v0.12.176.apk",
     "sizeBytes": 27085829,
-    "sha256": "fdc6f4111f3a12c353e6050216eb9a187736fbbbfe02f82ee0f4e2e4635cdd82"
+    "sha256": "1523a1fe78e39d692684f0ea0de1d8e98669651094735ee52425e0b3366981d0"
   },
   "patch": {
-    "fromTag": "v0.12.174",
-    "toTag": "v0.12.175",
-    "url": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/download/v0.12.175/abyss-v0.12.174-to-v0.12.175.vcdiff",
-    "sizeBytes": 8996106,
-    "sha256": "011d0ae74840c1715958ab47774dc4cf53b169406a258f1032a732286d651827",
-    "baseSha256": "9d46d9aace947b07264cb95fa5cfda5afdedfc54c29aa7df7d59f0cb24b7e1af",
-    "targetSha256": "fdc6f4111f3a12c353e6050216eb9a187736fbbbfe02f82ee0f4e2e4635cdd82",
+    "fromTag": "v0.12.175",
+    "toTag": "v0.12.176",
+    "url": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/download/v0.12.176/abyss-v0.12.175-to-v0.12.176.vcdiff",
+    "sizeBytes": 5806987,
+    "sha256": "5a976e3ae60e7d73587c97a05c53cbfc58cd13138ea6a9b313ada3d6f564a120",
+    "baseSha256": "fdc6f4111f3a12c353e6050216eb9a187736fbbbfe02f82ee0f4e2e4635cdd82",
+    "targetSha256": "1523a1fe78e39d692684f0ea0de1d8e98669651094735ee52425e0b3366981d0",
     "compression": "xdelta3-lzma"
   },
   "delivery": {
     "patch": true,
     "full": true,
-    "patchFromTag": "v0.12.174"
+    "patchFromTag": "v0.12.175"
   },
   "channelHealth": {
-    "latestTag": "v0.12.175",
+    "latestTag": "v0.12.176",
     "ingress": 8,
     "aggregates": 8,
     "skipReason": null
   },
-  "commitSha": "9af15ba23295b0e578383ed31fdcb0818630ff59"
+  "commitSha": "329ef674aa36acc3c8f6991618ee82322fd54e64"
 }
