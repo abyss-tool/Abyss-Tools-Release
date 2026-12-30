@@ -1,21 +1,35 @@
 {
   "schema": "abyss-changelog-v1",
-  "generatedAt": "2026-12-30T20:27:00Z",
+  "generatedAt": "2026-12-30T21:07:04Z",
   "latest": {
-    "versionName": "0.12.180",
-    "versionCode": 349,
-    "tag": "v0.12.180",
+    "versionName": "0.12.181",
+    "versionCode": 350,
+    "tag": "v0.12.181",
     "date": "2026-12-30",
-    "title": "v0.12.180 —— docs(p8f): P8-F 完整研发与验收报告 + 交接终态",
+    "title": "v0.12.181 —— docs(p8-p9): P8 阶段正式收尾 + P8–P15 完整研发路线 + P9 基线审计与技术设计 + N-DPR-001 0.5",
     "notes": [
-      "- docs(p8f): P8-F 完整研发与验收报告 + 交接终态",
-      "- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）",
-      "- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）"
+      "- docs(p8-p9): P8 阶段正式收尾 + P8–P15 完整研发路线 + P9 基线审计与技术设计 + N-DPR-001 0.5",
+      "- docs(p8-p9): P8 阶段正式收尾 + P8–P15 完整研发路线 + P9 基线审计与技术设计 + N-DPR-001 0.5 (PR #426)",
+      "- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）"
     ],
-    "markdown": "- docs(p8f): P8-F 完整研发与验收报告 + 交接终态\n- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）\n- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）",
-    "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.12.180"
+    "markdown": "- docs(p8-p9): P8 阶段正式收尾 + P8–P15 完整研发路线 + P9 基线审计与技术设计 + N-DPR-001 0.5\n- docs(p8-p9): P8 阶段正式收尾 + P8–P15 完整研发路线 + P9 基线审计与技术设计 + N-DPR-001 0.5 (PR #426)\n- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）",
+    "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.12.181"
   },
   "history": [
+    {
+      "versionName": "0.12.180",
+      "versionCode": 349,
+      "tag": "v0.12.180",
+      "date": "2026-12-30",
+      "title": "v0.12.180 —— docs(p8f): P8-F 完整研发与验收报告 + 交接终态",
+      "notes": [
+        "- docs(p8f): P8-F 完整研发与验收报告 + 交接终态",
+        "- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）",
+        "- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）"
+      ],
+      "markdown": "- docs(p8f): P8-F 完整研发与验收报告 + 交接终态\n- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）\n- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）",
+      "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.12.180"
+    },
     {
       "versionName": "0.12.179",
       "versionCode": 348,
@@ -309,20 +323,6 @@
       ],
       "markdown": "- docs(project): P2-A 签批包、编码准入核验与编码启动准备（状态 A：编码授权前）\n- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）\n- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）",
       "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.12.161"
-    },
-    {
-      "versionName": "0.12.160",
-      "versionCode": 329,
-      "tag": "v0.12.160",
-      "date": "2026-12-28",
-      "title": "v0.12.160 —— docs(spec): DC-027 §4 矩阵闭合原则补适用范围句（独立审查补充，语义零变更）",
-      "notes": [
-        "- docs(spec): DC-027 §4 矩阵闭合原则补适用范围句（独立审查补充，语义零变更）",
-        "- docs(spec): P2-A 规格修订与 QA 落地（N1–N9 / P1–P2 / C1–C7 / E2 / M1 / Q1）",
-        "- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）"
-      ],
-      "markdown": "- docs(spec): DC-027 §4 矩阵闭合原则补适用范围句（独立审查补充，语义零变更）\n- docs(spec): P2-A 规格修订与 QA 落地（N1–N9 / P1–P2 / C1–C7 / E2 / M1 / Q1）\n- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）",
-      "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.12.160"
     }
   ]
 }
