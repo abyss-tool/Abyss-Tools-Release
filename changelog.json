@@ -1,21 +1,35 @@
 {
   "schema": "abyss-changelog-v1",
-  "generatedAt": "2026-12-30T07:21:11Z",
+  "generatedAt": "2026-12-30T08:35:02Z",
   "latest": {
-    "versionName": "0.12.176",
-    "versionCode": 345,
-    "tag": "v0.12.176",
+    "versionName": "0.12.177",
+    "versionCode": 346,
+    "tag": "v0.12.177",
     "date": "2026-12-30",
-    "title": "v0.12.176 —— docs(p8d): R4 收紧与跨仓重放同步的实施记录与交接更新",
+    "title": "v0.12.177 —— refactor(tools): publish_release.py 拆分为 publish/ 六模块 + 门面（P8-B，N-ENG-012 销记）",
     "notes": [
-      "- docs(p8d): R4 收紧与跨仓重放同步的实施记录与交接更新",
-      "- fix(tools): pr_guard R4 精度收紧——允许范围精确到 glass 包并补扫 FQ 直引",
-      "- fix(tools): P8-D pr_guard R4 精度收紧——glass 包精确归口 + FQ 直引补扫 + 5 仓重放同步"
+      "- refactor(tools): publish_release.py 拆分为 publish/ 六模块 + 门面（P8-B，N-ENG-012 销记）",
+      "- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）",
+      "- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）"
     ],
-    "markdown": "- docs(p8d): R4 收紧与跨仓重放同步的实施记录与交接更新\n- fix(tools): pr_guard R4 精度收紧——允许范围精确到 glass 包并补扫 FQ 直引\n- fix(tools): P8-D pr_guard R4 精度收紧——glass 包精确归口 + FQ 直引补扫 + 5 仓重放同步",
-    "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.12.176"
+    "markdown": "- refactor(tools): publish_release.py 拆分为 publish/ 六模块 + 门面（P8-B，N-ENG-012 销记）\n- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）\n- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）",
+    "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.12.177"
   },
   "history": [
+    {
+      "versionName": "0.12.176",
+      "versionCode": 345,
+      "tag": "v0.12.176",
+      "date": "2026-12-30",
+      "title": "v0.12.176 —— docs(p8d): R4 收紧与跨仓重放同步的实施记录与交接更新",
+      "notes": [
+        "- docs(p8d): R4 收紧与跨仓重放同步的实施记录与交接更新",
+        "- fix(tools): pr_guard R4 精度收紧——允许范围精确到 glass 包并补扫 FQ 直引",
+        "- fix(tools): P8-D pr_guard R4 精度收紧——glass 包精确归口 + FQ 直引补扫 + 5 仓重放同步"
+      ],
+      "markdown": "- docs(p8d): R4 收紧与跨仓重放同步的实施记录与交接更新\n- fix(tools): pr_guard R4 精度收紧——允许范围精确到 glass 包并补扫 FQ 直引\n- fix(tools): P8-D pr_guard R4 精度收紧——glass 包精确归口 + FQ 直引补扫 + 5 仓重放同步",
+      "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.12.176"
+    },
     {
       "versionName": "0.12.175",
       "versionCode": 344,
@@ -307,23 +321,6 @@
       ],
       "markdown": "- test(appearance): rejectsWrongSchema 断言修正（schema 语义校验先于 revision 重算）\n- fix(appearance): 补 AbyssAppearanceResolverTest 缺失的 assertNotSame import\n- feat(appearance): N-APR-001 界面设置跨插件生效与原始主题回归（宿主侧 + 第 37 步门禁）",
       "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.12.157"
-    },
-    {
-      "versionName": "0.12.156",
-      "versionCode": 325,
-      "tag": "v0.12.156",
-      "date": "2026-12-28",
-      "title": "v0.12.156 —— docs(specs): N-ENG-012 收尾修正登记（AC-001 计数 / 变更记录 0.2 / QA-008 0.33）",
-      "notes": [
-        "- docs(specs): N-ENG-012 收尾修正登记（AC-001 计数 / 变更记录 0.2 / QA-008 0.33）",
-        "- docs(tools): verify_selfcheck.sh 主仓门禁步数 28 → 36（历史漂移修正）",
-        "- docs(readme): 门禁清单三十一 → 三十六步，补第 32–36 行",
-        "- fix(tools): test_presence_gate T4 销记义务不被过期状态豁免",
-        "- fix(tools): sync_copy_gate 远程审计取数通道改走 GitHub contents API",
-        "- fix(tools): N-ENG-012 收尾修正 —— 审计通道 API 化 / T4 销记补洞 / 门禁步数口径漂移"
-      ],
-      "markdown": "- docs(specs): N-ENG-012 收尾修正登记（AC-001 计数 / 变更记录 0.2 / QA-008 0.33）\n- docs(tools): verify_selfcheck.sh 主仓门禁步数 28 → 36（历史漂移修正）\n- docs(readme): 门禁清单三十一 → 三十六步，补第 32–36 行\n- fix(tools): test_presence_gate T4 销记义务不被过期状态豁免\n- fix(tools): sync_copy_gate 远程审计取数通道改走 GitHub contents API\n- fix(tools): N-ENG-012 收尾修正 —— 审计通道 API 化 / T4 销记补洞 / 门禁步数口径漂移",
-      "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.12.156"
     }
   ]
 }
