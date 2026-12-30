@@ -1,26 +1,41 @@
 {
   "schema": "abyss-changelog-v1",
-  "generatedAt": "2026-12-30T03:44:20Z",
+  "generatedAt": "2026-12-30T04:38:22Z",
   "latest": {
-    "versionName": "0.12.172",
-    "versionCode": 341,
-    "tag": "v0.12.172",
+    "versionName": "0.12.173",
+    "versionCode": 342,
+    "tag": "v0.12.173",
     "date": "2026-12-30",
-    "title": "v0.12.172 —— docs(p6): 最终独立复审轮——测试文件数实证修正 10→14 与基线漂移补记",
+    "title": "v0.12.173 —— docs(project): 路线图对齐 #417 已合并与 #418 待合并状态",
     "notes": [
-      "- docs(p6): 最终独立复审轮——测试文件数实证修正 10→14 与基线漂移补记",
-      "- chore(readme): 刷新仓库指标卡 [skip ci]",
-      "- docs(p6): 实施记录补录 PR #417 CI 4/4 证据",
-      "- docs: v0.12.171 发布报告与 P6 批次档案",
-      "- chore(tools): N-ENG-012 无测试台账八模块销记",
-      "- feat(feature): 七模块测试补齐与可测性提取",
-      "- feat(linux-runtime): P0 契约面测试与信任源动态优先序修复",
-      "- feat(p6): N-ENG-012 台账测试债务清偿（8 模块 93 例 + 动态优先序修复）"
+      "- docs(project): 路线图对齐 #417 已合并与 #418 待合并状态",
+      "- refactor(designsystem): HudGlass 玻璃背景形参改用 glass 包门面别名（R4 存量收口）",
+      "- chore(handover): 合入 main（v0.12.172）并按信息超集消解两份交接文档冲突",
+      "- feat(p7): N-ENG-012 超长文件拆分批——UI 三件清偿（5,323/2,522/1,795 行 → 19 文件）"
     ],
-    "markdown": "- docs(p6): 最终独立复审轮——测试文件数实证修正 10→14 与基线漂移补记\n- chore(readme): 刷新仓库指标卡 [skip ci]\n- docs(p6): 实施记录补录 PR #417 CI 4/4 证据\n- docs: v0.12.171 发布报告与 P6 批次档案\n- chore(tools): N-ENG-012 无测试台账八模块销记\n- feat(feature): 七模块测试补齐与可测性提取\n- feat(linux-runtime): P0 契约面测试与信任源动态优先序修复\n- feat(p6): N-ENG-012 台账测试债务清偿（8 模块 93 例 + 动态优先序修复）",
-    "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.12.172"
+    "markdown": "- docs(project): 路线图对齐 #417 已合并与 #418 待合并状态\n- refactor(designsystem): HudGlass 玻璃背景形参改用 glass 包门面别名（R4 存量收口）\n- chore(handover): 合入 main（v0.12.172）并按信息超集消解两份交接文档冲突\n- feat(p7): N-ENG-012 超长文件拆分批——UI 三件清偿（5,323/2,522/1,795 行 → 19 文件）",
+    "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.12.173"
   },
   "history": [
+    {
+      "versionName": "0.12.172",
+      "versionCode": 341,
+      "tag": "v0.12.172",
+      "date": "2026-12-30",
+      "title": "v0.12.172 —— docs(p6): 最终独立复审轮——测试文件数实证修正 10→14 与基线漂移补记",
+      "notes": [
+        "- docs(p6): 最终独立复审轮——测试文件数实证修正 10→14 与基线漂移补记",
+        "- chore(readme): 刷新仓库指标卡 [skip ci]",
+        "- docs(p6): 实施记录补录 PR #417 CI 4/4 证据",
+        "- docs: v0.12.171 发布报告与 P6 批次档案",
+        "- chore(tools): N-ENG-012 无测试台账八模块销记",
+        "- feat(feature): 七模块测试补齐与可测性提取",
+        "- feat(linux-runtime): P0 契约面测试与信任源动态优先序修复",
+        "- feat(p6): N-ENG-012 台账测试债务清偿（8 模块 93 例 + 动态优先序修复）"
+      ],
+      "markdown": "- docs(p6): 最终独立复审轮——测试文件数实证修正 10→14 与基线漂移补记\n- chore(readme): 刷新仓库指标卡 [skip ci]\n- docs(p6): 实施记录补录 PR #417 CI 4/4 证据\n- docs: v0.12.171 发布报告与 P6 批次档案\n- chore(tools): N-ENG-012 无测试台账八模块销记\n- feat(feature): 七模块测试补齐与可测性提取\n- feat(linux-runtime): P0 契约面测试与信任源动态优先序修复\n- feat(p6): N-ENG-012 台账测试债务清偿（8 模块 93 例 + 动态优先序修复）",
+      "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.12.172"
+    },
     {
       "versionName": "0.12.171",
       "versionCode": 340,
@@ -312,20 +327,6 @@
       ],
       "markdown": "- refactor(ui): 分级色板状态胶囊与功能页 M3 组件续推 (#392)\n- chore(readme): 刷新仓库指标卡 [skip ci]\n- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）",
       "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.12.153"
-    },
-    {
-      "versionName": "0.12.152",
-      "versionCode": 321,
-      "tag": "v0.12.152",
-      "date": "2026-12-26",
-      "title": "v0.12.152 —— refactor(ui): 多页面扩展 M3 组件并清理 emoji (#386)",
-      "notes": [
-        "- refactor(ui): 多页面扩展 M3 组件并清理 emoji (#386)",
-        "- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）",
-        "- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）"
-      ],
-      "markdown": "- refactor(ui): 多页面扩展 M3 组件并清理 emoji (#386)\n- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）\n- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）",
-      "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.12.152"
     }
   ]
 }
