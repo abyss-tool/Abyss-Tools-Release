@@ -1,22 +1,36 @@
 {
   "schema": "abyss-changelog-v1",
-  "generatedAt": "2026-12-30T23:02:22Z",
+  "generatedAt": "2026-12-30T23:26:45Z",
   "latest": {
-    "versionName": "0.12.184",
-    "versionCode": 353,
-    "tag": "v0.12.184",
+    "versionName": "0.12.185",
+    "versionCode": 354,
+    "tag": "v0.12.185",
     "date": "2026-12-30",
-    "title": "v0.12.184 —— fix(shizukukit): P9-3 识别文案单测编译修正 + root 管理器集合展示修正（CI Build & Test 失败）",
+    "title": "v0.12.185 —— docs(p9): P9-4 收尾——测试报告 + 安全审查 + 规格终态 N-DPR-001 0.6 + 交接终态（DL-018 执行完毕）",
     "notes": [
-      "- fix(shizukukit): P9-3 识别文案单测编译修正 + root 管理器集合展示修正（CI Build & Test 失败）",
-      "- test(app): P9-3 修复 describe() 作用域错误——profile 改为显式入参（CI androidTest 编译失败）",
-      "- test(app): P9-3 模拟器矩阵行——厂商断言改为声明值非空（AOSP default 镜像实测 MANUFACTURER=unknown）",
-      "- feat(shizukukit): P9-3 权限中心设备识别分区 + CI 模拟器识别矩阵行 + 识别矩阵文档"
+      "- docs(p9): P9-4 收尾——测试报告 + 安全审查 + 规格终态 N-DPR-001 0.6 + 交接终态（DL-018 执行完毕）",
+      "- docs(p9): P9-4 收尾——测试报告 + 安全审查 + 规格终态 + 交接终态（DL-018 执行完毕）",
+      "- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）"
     ],
-    "markdown": "- fix(shizukukit): P9-3 识别文案单测编译修正 + root 管理器集合展示修正（CI Build & Test 失败）\n- test(app): P9-3 修复 describe() 作用域错误——profile 改为显式入参（CI androidTest 编译失败）\n- test(app): P9-3 模拟器矩阵行——厂商断言改为声明值非空（AOSP default 镜像实测 MANUFACTURER=unknown）\n- feat(shizukukit): P9-3 权限中心设备识别分区 + CI 模拟器识别矩阵行 + 识别矩阵文档",
-    "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.12.184"
+    "markdown": "- docs(p9): P9-4 收尾——测试报告 + 安全审查 + 规格终态 N-DPR-001 0.6 + 交接终态（DL-018 执行完毕）\n- docs(p9): P9-4 收尾——测试报告 + 安全审查 + 规格终态 + 交接终态（DL-018 执行完毕）\n- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）",
+    "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.12.185"
   },
   "history": [
+    {
+      "versionName": "0.12.184",
+      "versionCode": 353,
+      "tag": "v0.12.184",
+      "date": "2026-12-30",
+      "title": "v0.12.184 —— fix(shizukukit): P9-3 识别文案单测编译修正 + root 管理器集合展示修正（CI Build & Test 失败）",
+      "notes": [
+        "- fix(shizukukit): P9-3 识别文案单测编译修正 + root 管理器集合展示修正（CI Build & Test 失败）",
+        "- test(app): P9-3 修复 describe() 作用域错误——profile 改为显式入参（CI androidTest 编译失败）",
+        "- test(app): P9-3 模拟器矩阵行——厂商断言改为声明值非空（AOSP default 镜像实测 MANUFACTURER=unknown）",
+        "- feat(shizukukit): P9-3 权限中心设备识别分区 + CI 模拟器识别矩阵行 + 识别矩阵文档"
+      ],
+      "markdown": "- fix(shizukukit): P9-3 识别文案单测编译修正 + root 管理器集合展示修正（CI Build & Test 失败）\n- test(app): P9-3 修复 describe() 作用域错误——profile 改为显式入参（CI androidTest 编译失败）\n- test(app): P9-3 模拟器矩阵行——厂商断言改为声明值非空（AOSP default 镜像实测 MANUFACTURER=unknown）\n- feat(shizukukit): P9-3 权限中心设备识别分区 + CI 模拟器识别矩阵行 + 识别矩阵文档",
+      "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.12.184"
+    },
     {
       "versionName": "0.12.183",
       "versionCode": 352,
@@ -309,20 +323,6 @@
       ],
       "markdown": "- docs(project): P2-A 独立验收——复验通过与收尾档案漂移修正（6 项）\n- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）\n- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）",
       "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.12.165"
-    },
-    {
-      "versionName": "0.12.164",
-      "versionCode": 333,
-      "tag": "v0.12.164",
-      "date": "2026-12-28",
-      "title": "v0.12.164 —— docs(project): P2-A 完成收尾——验收报告归档与档案全量更新",
-      "notes": [
-        "- docs(project): P2-A 完成收尾——验收报告归档与档案全量更新",
-        "- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）",
-        "- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）"
-      ],
-      "markdown": "- docs(project): P2-A 完成收尾——验收报告归档与档案全量更新\n- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）\n- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）",
-      "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.12.164"
     }
   ]
 }
