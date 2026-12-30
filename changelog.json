@@ -1,22 +1,36 @@
 {
   "schema": "abyss-changelog-v1",
-  "generatedAt": "2026-12-30T04:38:22Z",
+  "generatedAt": "2026-12-30T05:34:42Z",
   "latest": {
-    "versionName": "0.12.173",
-    "versionCode": 342,
-    "tag": "v0.12.173",
+    "versionName": "0.12.174",
+    "versionCode": 343,
+    "tag": "v0.12.174",
     "date": "2026-12-30",
-    "title": "v0.12.173 —— docs(project): 路线图对齐 #417 已合并与 #418 待合并状态",
+    "title": "v0.12.174 —— docs(release): P6/P7 正式合并与双版本发布验收报告",
     "notes": [
-      "- docs(project): 路线图对齐 #417 已合并与 #418 待合并状态",
-      "- refactor(designsystem): HudGlass 玻璃背景形参改用 glass 包门面别名（R4 存量收口）",
-      "- chore(handover): 合入 main（v0.12.172）并按信息超集消解两份交接文档冲突",
-      "- feat(p7): N-ENG-012 超长文件拆分批——UI 三件清偿（5,323/2,522/1,795 行 → 19 文件）"
+      "- docs(release): P6/P7 正式合并与双版本发布验收报告",
+      "- docs(handover): P6/P7 双版本发布完成态交接与 P8 只读准备材料",
+      "- docs(release): P6/P7 正式合并与双版本发布验收报告及 P8 准备材料"
     ],
-    "markdown": "- docs(project): 路线图对齐 #417 已合并与 #418 待合并状态\n- refactor(designsystem): HudGlass 玻璃背景形参改用 glass 包门面别名（R4 存量收口）\n- chore(handover): 合入 main（v0.12.172）并按信息超集消解两份交接文档冲突\n- feat(p7): N-ENG-012 超长文件拆分批——UI 三件清偿（5,323/2,522/1,795 行 → 19 文件）",
-    "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.12.173"
+    "markdown": "- docs(release): P6/P7 正式合并与双版本发布验收报告\n- docs(handover): P6/P7 双版本发布完成态交接与 P8 只读准备材料\n- docs(release): P6/P7 正式合并与双版本发布验收报告及 P8 准备材料",
+    "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.12.174"
   },
   "history": [
+    {
+      "versionName": "0.12.173",
+      "versionCode": 342,
+      "tag": "v0.12.173",
+      "date": "2026-12-30",
+      "title": "v0.12.173 —— docs(project): 路线图对齐 #417 已合并与 #418 待合并状态",
+      "notes": [
+        "- docs(project): 路线图对齐 #417 已合并与 #418 待合并状态",
+        "- refactor(designsystem): HudGlass 玻璃背景形参改用 glass 包门面别名（R4 存量收口）",
+        "- chore(handover): 合入 main（v0.12.172）并按信息超集消解两份交接文档冲突",
+        "- feat(p7): N-ENG-012 超长文件拆分批——UI 三件清偿（5,323/2,522/1,795 行 → 19 文件）"
+      ],
+      "markdown": "- docs(project): 路线图对齐 #417 已合并与 #418 待合并状态\n- refactor(designsystem): HudGlass 玻璃背景形参改用 glass 包门面别名（R4 存量收口）\n- chore(handover): 合入 main（v0.12.172）并按信息超集消解两份交接文档冲突\n- feat(p7): N-ENG-012 超长文件拆分批——UI 三件清偿（5,323/2,522/1,795 行 → 19 文件）",
+      "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.12.173"
+    },
     {
       "versionName": "0.12.172",
       "versionCode": 341,
@@ -313,20 +327,6 @@
       ],
       "markdown": "- refactor(core:common): 移除 virus 判定管线（已迁入统一病毒拦截插件）\n- refactor(app): 退役内置深渊护盾 —— 入口统一指向 abyss-plugin-virus-guard\n- chore(readme): 刷新贡献热力蛇 [skip ci]\n- chore(readme): 刷新仓库指标卡 [skip ci]\n- refactor(app): 退役内置深渊护盾 —— 病毒拦截统一由 abyss-plugin-virus-guard 承载",
       "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.12.154"
-    },
-    {
-      "versionName": "0.12.153",
-      "versionCode": 322,
-      "tag": "v0.12.153",
-      "date": "2026-12-26",
-      "title": "v0.12.153 —— refactor(ui): 分级色板状态胶囊与功能页 M3 组件续推 (#392)",
-      "notes": [
-        "- refactor(ui): 分级色板状态胶囊与功能页 M3 组件续推 (#392)",
-        "- chore(readme): 刷新仓库指标卡 [skip ci]",
-        "- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）"
-      ],
-      "markdown": "- refactor(ui): 分级色板状态胶囊与功能页 M3 组件续推 (#392)\n- chore(readme): 刷新仓库指标卡 [skip ci]\n- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）",
-      "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.12.153"
     }
   ]
 }
