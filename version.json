@@ -1,36 +1,36 @@
 {
   "schema": "abyss-version-v1",
-  "versionName": "0.12.182",
-  "versionCode": 351,
-  "tag": "v0.12.182",
-  "publishedAt": "2026-12-30T21:24:17Z",
+  "versionName": "0.12.183",
+  "versionCode": 352,
+  "tag": "v0.12.183",
+  "publishedAt": "2026-12-30T22:23:33Z",
   "channel": "stable",
-  "notes": "- feat(device): P9-1 设备识别内核——证据来源 / 可信度模型 + SoC / CPU / GPU / 构建 / 启动 / 权限环境识别（纯 JVM）\n- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）\n- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）",
+  "notes": "- test(app): P9-2 夹具硬件线索与厂商声明对齐（Qualcomm + qcom），消除自造的线索冲突\n- fix(device): P9-2 独立审查处置——来源标注 / 线索去重 / 取消传播 / 惰性 cpuinfo 等 14 项\n- fix(device): P9-2 测试期望修正 + SoC 型号规则大小写不敏感\n- fix(device): P9-2 复审修正——跨模块可空属性不可智能转换（kernelReading.note）\n- feat(device): P9-2 Android 采集扩展——本地读取缝 + GL 字符串 + 六条固定命令 + 识别结果随 DeviceProfile 产出",
   "download": {
-    "url": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/download/v0.12.182/abyss-tools-v0.12.182.apk",
-    "sizeBytes": 27151365,
-    "sha256": "aa38b0c192f739f8f312e2b9a84e10e9ae1afa004214c0fd3124674a10269bf6"
+    "url": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/download/v0.12.183/abyss-tools-v0.12.183.apk",
+    "sizeBytes": 27151501,
+    "sha256": "73df9120b32e919237c4b13ceeb44e72154018bc26ce81163a339b77824bfd71"
   },
   "patch": {
-    "fromTag": "v0.12.181",
-    "toTag": "v0.12.182",
-    "url": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/download/v0.12.182/abyss-v0.12.181-to-v0.12.182.vcdiff",
-    "sizeBytes": 9110074,
-    "sha256": "47a8f5ec2fcd8774af123ac5b5c2680922766352baf928b038d02d89fbb66af3",
-    "baseSha256": "ac371bde237cc5dba6ffab720c2ae48083a7bc83eab144762696822bb23bfcd4",
-    "targetSha256": "aa38b0c192f739f8f312e2b9a84e10e9ae1afa004214c0fd3124674a10269bf6",
+    "fromTag": "v0.12.182",
+    "toTag": "v0.12.183",
+    "url": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/download/v0.12.183/abyss-v0.12.182-to-v0.12.183.vcdiff",
+    "sizeBytes": 9160125,
+    "sha256": "fd425e64fa766cfde140503b7019e34063d717ce8c66d76a5204e58af380a50a",
+    "baseSha256": "aa38b0c192f739f8f312e2b9a84e10e9ae1afa004214c0fd3124674a10269bf6",
+    "targetSha256": "73df9120b32e919237c4b13ceeb44e72154018bc26ce81163a339b77824bfd71",
     "compression": "xdelta3-lzma"
   },
   "delivery": {
     "patch": true,
     "full": true,
-    "patchFromTag": "v0.12.181"
+    "patchFromTag": "v0.12.182"
   },
   "channelHealth": {
-    "latestTag": "v0.12.182",
+    "latestTag": "v0.12.183",
     "ingress": 8,
     "aggregates": 8,
     "skipReason": null
   },
-  "commitSha": "f9df7e15d9606539818d30681c5323f2c34c7171"
+  "commitSha": "fbd2f77f0c4bee7fce5ded46c397bc7ff5de6196"
 }
