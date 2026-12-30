@@ -1,25 +1,39 @@
 {
   "schema": "abyss-changelog-v1",
-  "generatedAt": "2026-12-30T06:58:26Z",
+  "generatedAt": "2026-12-30T07:21:11Z",
   "latest": {
-    "versionName": "0.12.175",
-    "versionCode": 344,
-    "tag": "v0.12.175",
+    "versionName": "0.12.176",
+    "versionCode": 345,
+    "tag": "v0.12.176",
     "date": "2026-12-30",
-    "title": "v0.12.175 —— chore(ci): PR 正文已补 R6 tools-rewrite 豁免说明，空提交触发复验",
+    "title": "v0.12.176 —— docs(p8d): R4 收紧与跨仓重放同步的实施记录与交接更新",
     "notes": [
-      "- chore(ci): PR 正文已补 R6 tools-rewrite 豁免说明，空提交触发复验",
-      "- docs(handover): 交接文档并入 P8-A 完成态",
-      "- docs(p8a): AbyssRoot 拆分批实施记录、测试报告与交接文档更新",
-      "- chore(tools): 三个门禁的事实源随 P8-A 拆分同批迁移",
-      "- refactor(ui): AbyssRoot.kt 提取式拆分——2,308 行 → 6 文件（最大 1,269），N-ENG-012 台账销记",
-      "- test(app): AbyssBackStack 操作语义基线——push/pop/replace/selectTab、门禁标记生命周期、tabIndex/tabDirection（P8-A 拆分前钉行为）",
-      "- refactor(ui): P8-A AbyssRoot 拆分——2,308 行 → 6 文件（零行为 + 16 例新测试）"
+      "- docs(p8d): R4 收紧与跨仓重放同步的实施记录与交接更新",
+      "- fix(tools): pr_guard R4 精度收紧——允许范围精确到 glass 包并补扫 FQ 直引",
+      "- fix(tools): P8-D pr_guard R4 精度收紧——glass 包精确归口 + FQ 直引补扫 + 5 仓重放同步"
     ],
-    "markdown": "- chore(ci): PR 正文已补 R6 tools-rewrite 豁免说明，空提交触发复验\n- docs(handover): 交接文档并入 P8-A 完成态\n- docs(p8a): AbyssRoot 拆分批实施记录、测试报告与交接文档更新\n- chore(tools): 三个门禁的事实源随 P8-A 拆分同批迁移\n- refactor(ui): AbyssRoot.kt 提取式拆分——2,308 行 → 6 文件（最大 1,269），N-ENG-012 台账销记\n- test(app): AbyssBackStack 操作语义基线——push/pop/replace/selectTab、门禁标记生命周期、tabIndex/tabDirection（P8-A 拆分前钉行为）\n- refactor(ui): P8-A AbyssRoot 拆分——2,308 行 → 6 文件（零行为 + 16 例新测试）",
-    "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.12.175"
+    "markdown": "- docs(p8d): R4 收紧与跨仓重放同步的实施记录与交接更新\n- fix(tools): pr_guard R4 精度收紧——允许范围精确到 glass 包并补扫 FQ 直引\n- fix(tools): P8-D pr_guard R4 精度收紧——glass 包精确归口 + FQ 直引补扫 + 5 仓重放同步",
+    "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.12.176"
   },
   "history": [
+    {
+      "versionName": "0.12.175",
+      "versionCode": 344,
+      "tag": "v0.12.175",
+      "date": "2026-12-30",
+      "title": "v0.12.175 —— chore(ci): PR 正文已补 R6 tools-rewrite 豁免说明，空提交触发复验",
+      "notes": [
+        "- chore(ci): PR 正文已补 R6 tools-rewrite 豁免说明，空提交触发复验",
+        "- docs(handover): 交接文档并入 P8-A 完成态",
+        "- docs(p8a): AbyssRoot 拆分批实施记录、测试报告与交接文档更新",
+        "- chore(tools): 三个门禁的事实源随 P8-A 拆分同批迁移",
+        "- refactor(ui): AbyssRoot.kt 提取式拆分——2,308 行 → 6 文件（最大 1,269），N-ENG-012 台账销记",
+        "- test(app): AbyssBackStack 操作语义基线——push/pop/replace/selectTab、门禁标记生命周期、tabIndex/tabDirection（P8-A 拆分前钉行为）",
+        "- refactor(ui): P8-A AbyssRoot 拆分——2,308 行 → 6 文件（零行为 + 16 例新测试）"
+      ],
+      "markdown": "- chore(ci): PR 正文已补 R6 tools-rewrite 豁免说明，空提交触发复验\n- docs(handover): 交接文档并入 P8-A 完成态\n- docs(p8a): AbyssRoot 拆分批实施记录、测试报告与交接文档更新\n- chore(tools): 三个门禁的事实源随 P8-A 拆分同批迁移\n- refactor(ui): AbyssRoot.kt 提取式拆分——2,308 行 → 6 文件（最大 1,269），N-ENG-012 台账销记\n- test(app): AbyssBackStack 操作语义基线——push/pop/replace/selectTab、门禁标记生命周期、tabIndex/tabDirection（P8-A 拆分前钉行为）\n- refactor(ui): P8-A AbyssRoot 拆分——2,308 行 → 6 文件（零行为 + 16 例新测试）",
+      "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.12.175"
+    },
     {
       "versionName": "0.12.174",
       "versionCode": 343,
@@ -310,25 +324,6 @@
       ],
       "markdown": "- docs(specs): N-ENG-012 收尾修正登记（AC-001 计数 / 变更记录 0.2 / QA-008 0.33）\n- docs(tools): verify_selfcheck.sh 主仓门禁步数 28 → 36（历史漂移修正）\n- docs(readme): 门禁清单三十一 → 三十六步，补第 32–36 行\n- fix(tools): test_presence_gate T4 销记义务不被过期状态豁免\n- fix(tools): sync_copy_gate 远程审计取数通道改走 GitHub contents API\n- fix(tools): N-ENG-012 收尾修正 —— 审计通道 API 化 / T4 销记补洞 / 门禁步数口径漂移",
       "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.12.156"
-    },
-    {
-      "versionName": "0.12.155",
-      "versionCode": 324,
-      "tag": "v0.12.155",
-      "date": "2026-12-28",
-      "title": "v0.12.155 —— ci(gates): local_gate 32 → 36 步接线、pr-guard 接入与地标登记",
-      "notes": [
-        "- ci(gates): local_gate 32 → 36 步接线、pr-guard 接入与地标登记",
-        "- docs(specs): N-ENG-012 规格登记与代码审查方案落档",
-        "- feat(tools): N-ENG-012 · PR 新增行敏感 API 理由门禁",
-        "- feat(tools): N-ENG-012 · 第 36 步跨仓同构同步台账门禁",
-        "- feat(tools): N-ENG-012 · 第 35 步无测试模块登记制门禁",
-        "- feat(tools): N-ENG-012 · 第 34 步超长文件拆分计划门禁",
-        "- feat(tools): N-ENG-012 · 第 33 步模块登记三方一致门禁",
-        "- feat(tools): N-ENG-012 代码审查防回潮门禁五件套（local_gate 32→36 步）"
-      ],
-      "markdown": "- ci(gates): local_gate 32 → 36 步接线、pr-guard 接入与地标登记\n- docs(specs): N-ENG-012 规格登记与代码审查方案落档\n- feat(tools): N-ENG-012 · PR 新增行敏感 API 理由门禁\n- feat(tools): N-ENG-012 · 第 36 步跨仓同构同步台账门禁\n- feat(tools): N-ENG-012 · 第 35 步无测试模块登记制门禁\n- feat(tools): N-ENG-012 · 第 34 步超长文件拆分计划门禁\n- feat(tools): N-ENG-012 · 第 33 步模块登记三方一致门禁\n- feat(tools): N-ENG-012 代码审查防回潮门禁五件套（local_gate 32→36 步）",
-      "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.12.155"
     }
   ]
 }
