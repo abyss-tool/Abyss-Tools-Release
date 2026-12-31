@@ -1,21 +1,35 @@
 {
   "schema": "abyss-changelog-v1",
-  "generatedAt": "2026-12-31T13:03:04Z",
+  "generatedAt": "2026-12-31T13:12:17Z",
   "latest": {
-    "versionName": "0.12.197",
-    "versionCode": 366,
-    "tag": "v0.12.197",
+    "versionName": "0.12.198",
+    "versionCode": 367,
+    "tag": "v0.12.198",
     "date": "2026-12-31",
-    "title": "v0.12.197 —— refactor(ui): 诊断/沙箱面板单选过滤收敛为 M3 SegmentedButton（GH #395） (#443)",
+    "title": "v0.12.198 —— feat(disguise): 伪装策略路由入口挂载四件套现有页面（N-DSG-004） (#444)",
     "notes": [
-      "- refactor(ui): 诊断/沙箱面板单选过滤收敛为 M3 SegmentedButton（GH #395） (#443)",
+      "- feat(disguise): 伪装策略路由入口挂载四件套现有页面（N-DSG-004） (#444)",
       "- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）",
       "- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）"
     ],
-    "markdown": "- refactor(ui): 诊断/沙箱面板单选过滤收敛为 M3 SegmentedButton（GH #395） (#443)\n- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）\n- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）",
-    "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.12.197"
+    "markdown": "- feat(disguise): 伪装策略路由入口挂载四件套现有页面（N-DSG-004） (#444)\n- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）\n- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）",
+    "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.12.198"
   },
   "history": [
+    {
+      "versionName": "0.12.197",
+      "versionCode": 366,
+      "tag": "v0.12.197",
+      "date": "2026-12-31",
+      "title": "v0.12.197 —— refactor(ui): 诊断/沙箱面板单选过滤收敛为 M3 SegmentedButton（GH #395） (#443)",
+      "notes": [
+        "- refactor(ui): 诊断/沙箱面板单选过滤收敛为 M3 SegmentedButton（GH #395） (#443)",
+        "- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）",
+        "- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）"
+      ],
+      "markdown": "- refactor(ui): 诊断/沙箱面板单选过滤收敛为 M3 SegmentedButton（GH #395） (#443)\n- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）\n- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）",
+      "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.12.197"
+    },
     {
       "versionName": "0.12.196",
       "versionCode": 365,
@@ -295,20 +309,6 @@
       ],
       "markdown": "- refactor(ui): 三件超长 UI 文件预防性拆分（P8-E，零行为 + 18 例钉子测试）\n- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）\n- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）",
       "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.12.178"
-    },
-    {
-      "versionName": "0.12.177",
-      "versionCode": 346,
-      "tag": "v0.12.177",
-      "date": "2026-12-30",
-      "title": "v0.12.177 —— refactor(tools): publish_release.py 拆分为 publish/ 六模块 + 门面（P8-B，N-ENG-012 销记）",
-      "notes": [
-        "- refactor(tools): publish_release.py 拆分为 publish/ 六模块 + 门面（P8-B，N-ENG-012 销记）",
-        "- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）",
-        "- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）"
-      ],
-      "markdown": "- refactor(tools): publish_release.py 拆分为 publish/ 六模块 + 门面（P8-B，N-ENG-012 销记）\n- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）\n- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）",
-      "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.12.177"
     }
   ]
 }
