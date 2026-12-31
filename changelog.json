@@ -1,21 +1,35 @@
 {
   "schema": "abyss-changelog-v1",
-  "generatedAt": "2026-12-31T00:55:59Z",
+  "generatedAt": "2026-12-31T01:01:35Z",
   "latest": {
-    "versionName": "0.12.188",
-    "versionCode": 357,
-    "tag": "v0.12.188",
+    "versionName": "0.12.189",
+    "versionCode": 358,
+    "tag": "v0.12.189",
     "date": "2026-12-31",
-    "title": "v0.12.188 —— fix(device): P10-B 独立审查处置——枚举 UNKNOWN 视同不可判 / Android 版本前缀偏序 / 测试与文档修正",
+    "title": "v0.12.189 —— feat(app): P10-C 设备档案磁盘存储 + 探测接线 + 模拟器持久化证据行",
     "notes": [
-      "- fix(device): P10-B 独立审查处置——枚举 UNKNOWN 视同不可判 / Android 版本前缀偏序 / 测试与文档修正",
-      "- feat(device): P10-B 兼容档案 abyss-compat-v2——SoC / GPU 家族 / Android 版本维度 + 域校验 + 高水位按域隔离（v1 可读）",
-      "- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）"
+      "- feat(app): P10-C 设备档案磁盘存储 + 探测接线 + 模拟器持久化证据行",
+      "- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）",
+      "- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）"
     ],
-    "markdown": "- fix(device): P10-B 独立审查处置——枚举 UNKNOWN 视同不可判 / Android 版本前缀偏序 / 测试与文档修正\n- feat(device): P10-B 兼容档案 abyss-compat-v2——SoC / GPU 家族 / Android 版本维度 + 域校验 + 高水位按域隔离（v1 可读）\n- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）",
-    "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.12.188"
+    "markdown": "- feat(app): P10-C 设备档案磁盘存储 + 探测接线 + 模拟器持久化证据行\n- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）\n- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）",
+    "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.12.189"
   },
   "history": [
+    {
+      "versionName": "0.12.188",
+      "versionCode": 357,
+      "tag": "v0.12.188",
+      "date": "2026-12-31",
+      "title": "v0.12.188 —— fix(device): P10-B 独立审查处置——枚举 UNKNOWN 视同不可判 / Android 版本前缀偏序 / 测试与文档修正",
+      "notes": [
+        "- fix(device): P10-B 独立审查处置——枚举 UNKNOWN 视同不可判 / Android 版本前缀偏序 / 测试与文档修正",
+        "- feat(device): P10-B 兼容档案 abyss-compat-v2——SoC / GPU 家族 / Android 版本维度 + 域校验 + 高水位按域隔离（v1 可读）",
+        "- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）"
+      ],
+      "markdown": "- fix(device): P10-B 独立审查处置——枚举 UNKNOWN 视同不可判 / Android 版本前缀偏序 / 测试与文档修正\n- feat(device): P10-B 兼容档案 abyss-compat-v2——SoC / GPU 家族 / Android 版本维度 + 域校验 + 高水位按域隔离（v1 可读）\n- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）",
+      "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.12.188"
+    },
     {
       "versionName": "0.12.187",
       "versionCode": 356,
@@ -309,20 +323,6 @@
       ],
       "markdown": "- feat(privilege): P2-B 后端 SPI + 注册表 + 六级模型 + 状态机前置段（纯 JVM）\n- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）\n- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）",
       "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.12.169"
-    },
-    {
-      "versionName": "0.12.168",
-      "versionCode": 337,
-      "tag": "v0.12.168",
-      "date": "2026-12-29",
-      "title": "v0.12.168 —— docs(project): P3 完成收尾——验收/测试/安全报告归档与交接档案终态",
-      "notes": [
-        "- docs(project): P3 完成收尾——验收/测试/安全报告归档与交接档案终态",
-        "- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）",
-        "- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）"
-      ],
-      "markdown": "- docs(project): P3 完成收尾——验收/测试/安全报告归档与交接档案终态\n- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）\n- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）",
-      "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.12.168"
     }
   ]
 }
