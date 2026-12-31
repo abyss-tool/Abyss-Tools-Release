@@ -1,39 +1,39 @@
 {
   "schema": "abyss-version-v1",
-  "versionName": "0.12.190",
-  "versionCode": 359,
-  "tag": "v0.12.190",
-  "publishedAt": "2026-12-31T01:17:50Z",
+  "versionName": "0.12.191",
+  "versionCode": 360,
+  "tag": "v0.12.191",
+  "publishedAt": "2026-12-31T01:31:45Z",
   "channel": "stable",
-  "notes": "- feat(shizukukit): P10-D 权限中心「设备档案（本机）」分区——型号档案 + 最近观测 + 存储状态\n- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）\n- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）",
+  "notes": "- docs(p10): P10-E 收尾——实施记录 + 测试报告 + 安全审查 + 模型 / 存储说明 + 证据矩阵 + 正式验收报告 + 交接终态（DL-019 执行完毕）\n- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）\n- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）",
   "download": {
-    "url": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/download/v0.12.190/abyss-tools-v0.12.190.apk",
+    "url": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/download/v0.12.191/abyss-tools-v0.12.191.apk",
     "sizeBytes": 27249805,
-    "sha256": "19307016e217793aeaf89f8a768627f21d67a156c861ea9113529eb5c8997198"
+    "sha256": "0b9c2352bb66d04db5a3132207d827f62a353775144d493f8752e8e4b9300bee"
   },
   "patch": {
-    "fromTag": "v0.12.189",
-    "toTag": "v0.12.190",
-    "url": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/download/v0.12.190/abyss-v0.12.189-to-v0.12.190.vcdiff",
-    "sizeBytes": 9073680,
-    "sha256": "0ae288a14eb5b50f0e030a5cf7809dc519db41fa55d70f33396eea8b5580b105",
-    "baseSha256": "f912db97b72d55a7e57ff0f7b57b8f05b10d3298b78001de65af804e6f19b71b",
-    "targetSha256": "19307016e217793aeaf89f8a768627f21d67a156c861ea9113529eb5c8997198",
+    "fromTag": "v0.12.190",
+    "toTag": "v0.12.191",
+    "url": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/download/v0.12.191/abyss-v0.12.190-to-v0.12.191.vcdiff",
+    "sizeBytes": 8244846,
+    "sha256": "45869b1cca8158d69475b2d57ad36077dbc22b0be7373c5bb9455a8ab1e863ba",
+    "baseSha256": "19307016e217793aeaf89f8a768627f21d67a156c861ea9113529eb5c8997198",
+    "targetSha256": "0b9c2352bb66d04db5a3132207d827f62a353775144d493f8752e8e4b9300bee",
     "compression": "xdelta3-lzma"
   },
   "delivery": {
     "patch": true,
     "full": true,
-    "patchFromTag": "v0.12.189"
+    "patchFromTag": "v0.12.190"
   },
   "channelHealth": {
-    "latestTag": "v0.12.190",
-    "ingress": 3,
-    "aggregates": 3,
+    "latestTag": "v0.12.191",
+    "ingress": 4,
+    "aggregates": 4,
     "skipReason": null,
     "aggregateSkips": {
-      "ratio-over-gate": 5
+      "ratio-over-gate": 4
     }
   },
-  "commitSha": "36d655a94d8b7857cf553e40cc555c5ff93c18f9"
+  "commitSha": "83b02f649ebc943ab68237d271063ae58985e7b5"
 }
