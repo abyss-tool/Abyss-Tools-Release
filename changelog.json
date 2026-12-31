@@ -1,21 +1,35 @@
 {
   "schema": "abyss-changelog-v1",
-  "generatedAt": "2026-12-31T17:50:08Z",
+  "generatedAt": "2026-12-31T17:59:11Z",
   "latest": {
-    "versionName": "0.12.209",
-    "versionCode": 378,
-    "tag": "v0.12.209",
+    "versionName": "0.12.210",
+    "versionCode": 379,
+    "tag": "v0.12.210",
     "date": "2026-12-31",
-    "title": "v0.12.209 —— fix(app): 签名档案装配补 InMemorySignedProfileHighWaterStore 导入（CI :app 编译红修正）",
+    "title": "v0.12.210 —— feat(privilege): 后端能力选择器与回退决策表——纯函数、零放行面（P11-D 批 4/6）",
     "notes": [
-      "- fix(app): 签名档案装配补 InMemorySignedProfileHighWaterStore 导入（CI :app 编译红修正）",
-      "- feat(device): 最小签名兼容档案验证与消费机制——信任根未配置即未激活（P11-D 批 3/6）",
-      "- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）"
+      "- feat(privilege): 后端能力选择器与回退决策表——纯函数、零放行面（P11-D 批 4/6）",
+      "- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）",
+      "- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）"
     ],
-    "markdown": "- fix(app): 签名档案装配补 InMemorySignedProfileHighWaterStore 导入（CI :app 编译红修正）\n- feat(device): 最小签名兼容档案验证与消费机制——信任根未配置即未激活（P11-D 批 3/6）\n- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）",
-    "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.12.209"
+    "markdown": "- feat(privilege): 后端能力选择器与回退决策表——纯函数、零放行面（P11-D 批 4/6）\n- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）\n- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）",
+    "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.12.210"
   },
   "history": [
+    {
+      "versionName": "0.12.209",
+      "versionCode": 378,
+      "tag": "v0.12.209",
+      "date": "2026-12-31",
+      "title": "v0.12.209 —— fix(app): 签名档案装配补 InMemorySignedProfileHighWaterStore 导入（CI :app 编译红修正）",
+      "notes": [
+        "- fix(app): 签名档案装配补 InMemorySignedProfileHighWaterStore 导入（CI :app 编译红修正）",
+        "- feat(device): 最小签名兼容档案验证与消费机制——信任根未配置即未激活（P11-D 批 3/6）",
+        "- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）"
+      ],
+      "markdown": "- fix(app): 签名档案装配补 InMemorySignedProfileHighWaterStore 导入（CI :app 编译红修正）\n- feat(device): 最小签名兼容档案验证与消费机制——信任根未配置即未激活（P11-D 批 3/6）\n- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）",
+      "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.12.209"
+    },
     {
       "versionName": "0.12.208",
       "versionCode": 377,
@@ -286,20 +300,6 @@
       ],
       "markdown": "- feat(shizukukit): P10-D 权限中心「设备档案（本机）」分区——型号档案 + 最近观测 + 存储状态\n- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）\n- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）",
       "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.12.190"
-    },
-    {
-      "versionName": "0.12.189",
-      "versionCode": 358,
-      "tag": "v0.12.189",
-      "date": "2026-12-31",
-      "title": "v0.12.189 —— feat(app): P10-C 设备档案磁盘存储 + 探测接线 + 模拟器持久化证据行",
-      "notes": [
-        "- feat(app): P10-C 设备档案磁盘存储 + 探测接线 + 模拟器持久化证据行",
-        "- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）",
-        "- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）"
-      ],
-      "markdown": "- feat(app): P10-C 设备档案磁盘存储 + 探测接线 + 模拟器持久化证据行\n- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）\n- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）",
-      "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.12.189"
     }
   ]
 }
