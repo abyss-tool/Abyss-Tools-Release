@@ -1,21 +1,35 @@
 {
   "schema": "abyss-changelog-v1",
-  "generatedAt": "2026-12-31T15:33:20Z",
+  "generatedAt": "2026-12-31T15:56:25Z",
   "latest": {
-    "versionName": "0.12.202",
-    "versionCode": 371,
-    "tag": "v0.12.202",
+    "versionName": "0.12.203",
+    "versionCode": 372,
+    "tag": "v0.12.203",
     "date": "2026-12-31",
-    "title": "v0.12.202 —— fix(app): F-4 NexusStarter 旁路销除——su 执行收口 RootShellGateway.spawn（早退探测），startNexus 经引擎闭环（P11-C）",
+    "title": "v0.12.203 —— chore(gates): I-13 su 执行面单落点 + su PATH 枚举唯一实现静态门禁（P11-C F-4/F-5 验收常态化）",
     "notes": [
-      "- fix(app): F-4 NexusStarter 旁路销除——su 执行收口 RootShellGateway.spawn（早退探测），startNexus 经引擎闭环（P11-C）",
-      "- fix(privilege): F-4 引擎授权点接入 nexus-daemon-start 操作——载荷封闭 + 全额资格门 + 会话审计（P11-C）",
-      "- fix(privilege): F-4 NexusStarter 旁路 su 销除——nexus-daemon-start 引擎授权点接入（P11-C 安全批 4/5）"
+      "- chore(gates): I-13 su 执行面单落点 + su PATH 枚举唯一实现静态门禁（P11-C F-4/F-5 验收常态化）",
+      "- chore(gates): I-13 su 执行面单落点与 PATH 枚举唯一实现静态门禁（P11-C 安全批 5/5）",
+      "- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）"
     ],
-    "markdown": "- fix(app): F-4 NexusStarter 旁路销除——su 执行收口 RootShellGateway.spawn（早退探测），startNexus 经引擎闭环（P11-C）\n- fix(privilege): F-4 引擎授权点接入 nexus-daemon-start 操作——载荷封闭 + 全额资格门 + 会话审计（P11-C）\n- fix(privilege): F-4 NexusStarter 旁路 su 销除——nexus-daemon-start 引擎授权点接入（P11-C 安全批 4/5）",
-    "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.12.202"
+    "markdown": "- chore(gates): I-13 su 执行面单落点 + su PATH 枚举唯一实现静态门禁（P11-C F-4/F-5 验收常态化）\n- chore(gates): I-13 su 执行面单落点与 PATH 枚举唯一实现静态门禁（P11-C 安全批 5/5）\n- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）",
+    "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.12.203"
   },
   "history": [
+    {
+      "versionName": "0.12.202",
+      "versionCode": 371,
+      "tag": "v0.12.202",
+      "date": "2026-12-31",
+      "title": "v0.12.202 —— fix(app): F-4 NexusStarter 旁路销除——su 执行收口 RootShellGateway.spawn（早退探测），startNexus 经引擎闭环（P11-C）",
+      "notes": [
+        "- fix(app): F-4 NexusStarter 旁路销除——su 执行收口 RootShellGateway.spawn（早退探测），startNexus 经引擎闭环（P11-C）",
+        "- fix(privilege): F-4 引擎授权点接入 nexus-daemon-start 操作——载荷封闭 + 全额资格门 + 会话审计（P11-C）",
+        "- fix(privilege): F-4 NexusStarter 旁路 su 销除——nexus-daemon-start 引擎授权点接入（P11-C 安全批 4/5）"
+      ],
+      "markdown": "- fix(app): F-4 NexusStarter 旁路销除——su 执行收口 RootShellGateway.spawn（早退探测），startNexus 经引擎闭环（P11-C）\n- fix(privilege): F-4 引擎授权点接入 nexus-daemon-start 操作——载荷封闭 + 全额资格门 + 会话审计（P11-C）\n- fix(privilege): F-4 NexusStarter 旁路 su 销除——nexus-daemon-start 引擎授权点接入（P11-C 安全批 4/5）",
+      "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.12.202"
+    },
     {
       "versionName": "0.12.201",
       "versionCode": 370,
@@ -289,20 +303,6 @@
       ],
       "markdown": "- test(app): P9-2 夹具硬件线索与厂商声明对齐（Qualcomm + qcom），消除自造的线索冲突\n- fix(device): P9-2 独立审查处置——来源标注 / 线索去重 / 取消传播 / 惰性 cpuinfo 等 14 项\n- fix(device): P9-2 测试期望修正 + SoC 型号规则大小写不敏感\n- fix(device): P9-2 复审修正——跨模块可空属性不可智能转换（kernelReading.note）\n- feat(device): P9-2 Android 采集扩展——本地读取缝 + GL 字符串 + 六条固定命令 + 识别结果随 DeviceProfile 产出",
       "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.12.183"
-    },
-    {
-      "versionName": "0.12.182",
-      "versionCode": 351,
-      "tag": "v0.12.182",
-      "date": "2026-12-30",
-      "title": "v0.12.182 —— feat(device): P9-1 设备识别内核——证据来源 / 可信度模型 + SoC / CPU / GPU / 构建 / 启动 / 权限环境识别（纯 JVM）",
-      "notes": [
-        "- feat(device): P9-1 设备识别内核——证据来源 / 可信度模型 + SoC / CPU / GPU / 构建 / 启动 / 权限环境识别（纯 JVM）",
-        "- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）",
-        "- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）"
-      ],
-      "markdown": "- feat(device): P9-1 设备识别内核——证据来源 / 可信度模型 + SoC / CPU / GPU / 构建 / 启动 / 权限环境识别（纯 JVM）\n- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）\n- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）",
-      "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.12.182"
     }
   ]
 }
