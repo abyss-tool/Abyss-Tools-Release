@@ -1,25 +1,21 @@
 {
   "schema": "abyss-channel-health-v1",
   "verdict": "DEGRADED",
-  "latestTag": "v0.12.190",
-  "versionCode": 359,
-  "publishedAt": "2026-12-31T01:17:50Z",
+  "latestTag": "v0.12.191",
+  "versionCode": 360,
+  "publishedAt": "2026-12-31T01:31:45Z",
   "fullSizeBytes": 27249805,
   "delivery": {
     "patch": true,
     "full": true,
-    "patchFromTag": "v0.12.189"
+    "patchFromTag": "v0.12.190"
   },
   "skipReason": null,
-  "legs": 46,
-  "aggregates": 3,
-  "ingressToLatest": 3,
+  "legs": 42,
+  "aggregates": 4,
+  "ingressToLatest": 4,
   "window": 8,
   "windowReachability": {
-    "v0.12.182": {
-      "hops": null,
-      "chainBytes": 0
-    },
     "v0.12.183": {
       "hops": null,
       "chainBytes": 0
@@ -38,40 +34,43 @@
     },
     "v0.12.187": {
       "hops": 1,
-      "chainBytes": 9175881
+      "chainBytes": 9175314
     },
     "v0.12.188": {
       "hops": 1,
-      "chainBytes": 9160892
+      "chainBytes": 9165623
     },
     "v0.12.189": {
       "hops": 1,
-      "chainBytes": 9073680
+      "chainBytes": 5836014
+    },
+    "v0.12.190": {
+      "hops": 1,
+      "chainBytes": 8244846
     }
   },
-  "reachableBases": 3,
+  "reachableBases": 4,
   "unreachableBases": [
-    "v0.12.182",
     "v0.12.183",
     "v0.12.184",
     "v0.12.185",
     "v0.12.186"
   ],
   "aggregateSkips": {
-    "ratio-over-gate": 5
+    "ratio-over-gate": 4
   },
   "unexplainedUnreachable": 0,
   "tagCount": 17,
-  "indexBytes": 21155,
+  "indexBytes": 19883,
   "indexLimitBytes": 32768,
   "patchRatio": {
-    "min": 0.25,
+    "min": 0.214,
     "median": 0.337,
     "max": 0.338
   },
   "assetsVerified": true,
   "failures": [],
   "warnings": [
-    "窗口内 5/8 个基座不可达：v0.12.182, v0.12.183, v0.12.184, v0.12.185, v0.12.186 —— 已解释（聚合腿 ratio-over-gate ×5）"
+    "窗口内 4/8 个基座不可达：v0.12.183, v0.12.184, v0.12.185, v0.12.186 —— 已解释（聚合腿 ratio-over-gate ×4）"
   ]
 }
