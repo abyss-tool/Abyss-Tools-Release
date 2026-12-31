@@ -1,21 +1,35 @@
 {
   "schema": "abyss-changelog-v1",
-  "generatedAt": "2026-12-31T21:30:48Z",
+  "generatedAt": "2026-12-31T22:11:34Z",
   "latest": {
-    "versionName": "0.12.213",
-    "versionCode": 382,
-    "tag": "v0.12.213",
+    "versionName": "0.12.214",
+    "versionCode": 383,
+    "tag": "v0.12.214",
     "date": "2026-12-31",
-    "title": "v0.12.213 —— fix(update): 回归钉审查修订——工作线程异常回传主线程断言、起跑门加超时、检出率表述去具体数字",
+    "title": "v0.12.214 —— docs(p11): 收尾文档批独立核对修订——DL-024 行补列、12-07 失败证据更正、重跑/覆盖口径与计数统一",
     "notes": [
-      "- fix(update): 回归钉审查修订——工作线程异常回传主线程断言、起跑门加超时、检出率表述去具体数字",
-      "- fix(update): 测试替身记录器改并发容器——消除 batch 模式下丢更新导致的偶发红灯",
+      "- docs(p11): 收尾文档批独立核对修订——DL-024 行补列、12-07 失败证据更正、重跑/覆盖口径与计数统一",
+      "- docs(p11): P11-D 收尾核查报告——#458 合并后 CI 红灯根因与证据、文档事实修正、P11-E 自动启动登记（DL-024）",
       "- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）"
     ],
-    "markdown": "- fix(update): 回归钉审查修订——工作线程异常回传主线程断言、起跑门加超时、检出率表述去具体数字\n- fix(update): 测试替身记录器改并发容器——消除 batch 模式下丢更新导致的偶发红灯\n- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）",
-    "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.12.213"
+    "markdown": "- docs(p11): 收尾文档批独立核对修订——DL-024 行补列、12-07 失败证据更正、重跑/覆盖口径与计数统一\n- docs(p11): P11-D 收尾核查报告——#458 合并后 CI 红灯根因与证据、文档事实修正、P11-E 自动启动登记（DL-024）\n- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）",
+    "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.12.214"
   },
   "history": [
+    {
+      "versionName": "0.12.213",
+      "versionCode": 382,
+      "tag": "v0.12.213",
+      "date": "2026-12-31",
+      "title": "v0.12.213 —— fix(update): 回归钉审查修订——工作线程异常回传主线程断言、起跑门加超时、检出率表述去具体数字",
+      "notes": [
+        "- fix(update): 回归钉审查修订——工作线程异常回传主线程断言、起跑门加超时、检出率表述去具体数字",
+        "- fix(update): 测试替身记录器改并发容器——消除 batch 模式下丢更新导致的偶发红灯",
+        "- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）"
+      ],
+      "markdown": "- fix(update): 回归钉审查修订——工作线程异常回传主线程断言、起跑门加超时、检出率表述去具体数字\n- fix(update): 测试替身记录器改并发容器——消除 batch 模式下丢更新导致的偶发红灯\n- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）",
+      "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.12.213"
+    },
     {
       "versionName": "0.12.212",
       "versionCode": 381,
@@ -282,24 +296,6 @@
       ],
       "markdown": "- chore(gates): 重新触发 PR 事件——R6 tools-rewrite 正文标记不随 rerun 传播（PR_BODY 取事件时快照）\n- chore(gates): P11-B 操作目录与放行面冻结门禁第 38 步——SPI 八方法/allows 消费点/零拼串/执行面/daemon 解耦/双源一致\n- chore(gates): P11-B 操作目录与放行面冻结门禁第 38 步（SPI 冻结/allows 消费点冻结/零拼串/执行面冻结/daemon 解耦/双源一致）",
       "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.12.194"
-    },
-    {
-      "versionName": "0.12.193",
-      "versionCode": 362,
-      "tag": "v0.12.193",
-      "date": "2026-12-31",
-      "title": "v0.12.193 —— fix(p11b): 独立审查修复——探测在途的通道事实如实「不可判」，不预判「未找到 su」（诚实纪律）",
-      "notes": [
-        "- fix(p11b): 独立审查修复——探测在途的通道事实如实「不可判」，不预判「未找到 su」（诚实纪律）",
-        "- fix(p11b): 敏感 API 新增行补决策注释——SA-3（getOrNull 吞没理由：fail-closed 不猜可用）",
-        "- fix(app): 控制器后端参数类型改全限定名——I-12 句法门禁下显式标注核心层引用（非实现类）",
-        "- test(core:privilege): 静态矩阵双源一致测试对齐文档行结构——§3.1 无 adb 占位列（占位零操作）",
-        "- feat(app,shizukukit): P11-B 多后端装配与权限中心只读总览——shellAvailable 解耦与五层状态接入",
-        "- feat(core:privilege): P11-B 多模式权限后端基础设施——操作目录/六轴矩阵/五层模型/四轨道/六后端视图与 SPI 兼容扩展",
-        "- feat(core:privilege): P11-B 多模式权限后端基础设施——操作目录/六轴矩阵/五层状态/四轨道后端视图与 SPI 兼容扩展"
-      ],
-      "markdown": "- fix(p11b): 独立审查修复——探测在途的通道事实如实「不可判」，不预判「未找到 su」（诚实纪律）\n- fix(p11b): 敏感 API 新增行补决策注释——SA-3（getOrNull 吞没理由：fail-closed 不猜可用）\n- fix(app): 控制器后端参数类型改全限定名——I-12 句法门禁下显式标注核心层引用（非实现类）\n- test(core:privilege): 静态矩阵双源一致测试对齐文档行结构——§3.1 无 adb 占位列（占位零操作）\n- feat(app,shizukukit): P11-B 多后端装配与权限中心只读总览——shellAvailable 解耦与五层状态接入\n- feat(core:privilege): P11-B 多模式权限后端基础设施——操作目录/六轴矩阵/五层模型/四轨道/六后端视图与 SPI 兼容扩展\n- feat(core:privilege): P11-B 多模式权限后端基础设施——操作目录/六轴矩阵/五层状态/四轨道后端视图与 SPI 兼容扩展",
-      "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.12.193"
     }
   ]
 }
