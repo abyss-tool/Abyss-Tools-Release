@@ -1,21 +1,35 @@
 {
   "schema": "abyss-changelog-v1",
-  "generatedAt": "2026-12-31T13:12:17Z",
+  "generatedAt": "2026-12-31T13:18:56Z",
   "latest": {
-    "versionName": "0.12.198",
-    "versionCode": 367,
-    "tag": "v0.12.198",
+    "versionName": "0.12.199",
+    "versionCode": 368,
+    "tag": "v0.12.199",
     "date": "2026-12-31",
-    "title": "v0.12.198 —— feat(disguise): 伪装策略路由入口挂载四件套现有页面（N-DSG-004） (#444)",
+    "title": "v0.12.199 —— feat(update): 实测吞吐择优 + 节点切换重连 + 国内/国外小标签 (#442)",
     "notes": [
-      "- feat(disguise): 伪装策略路由入口挂载四件套现有页面（N-DSG-004） (#444)",
+      "- feat(update): 实测吞吐择优 + 节点切换重连 + 国内/国外小标签 (#442)",
       "- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）",
       "- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）"
     ],
-    "markdown": "- feat(disguise): 伪装策略路由入口挂载四件套现有页面（N-DSG-004） (#444)\n- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）\n- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）",
-    "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.12.198"
+    "markdown": "- feat(update): 实测吞吐择优 + 节点切换重连 + 国内/国外小标签 (#442)\n- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）\n- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）",
+    "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.12.199"
   },
   "history": [
+    {
+      "versionName": "0.12.198",
+      "versionCode": 367,
+      "tag": "v0.12.198",
+      "date": "2026-12-31",
+      "title": "v0.12.198 —— feat(disguise): 伪装策略路由入口挂载四件套现有页面（N-DSG-004） (#444)",
+      "notes": [
+        "- feat(disguise): 伪装策略路由入口挂载四件套现有页面（N-DSG-004） (#444)",
+        "- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）",
+        "- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）"
+      ],
+      "markdown": "- feat(disguise): 伪装策略路由入口挂载四件套现有页面（N-DSG-004） (#444)\n- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）\n- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）",
+      "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.12.198"
+    },
     {
       "versionName": "0.12.197",
       "versionCode": 366,
@@ -295,20 +309,6 @@
       ],
       "markdown": "- fix(ci): 复审修正——adb 全部带超时 + 0 用例 fail-closed + 文档口径\n- docs(p8f): 实施记录 + 模拟器测试报告 + 文档实证回填\n- fix(ci): ANDROID_AVD_HOME 改步骤级 env（runner 上下文不允许在作业级使用）\n- fix(ci): 模拟器 AVD 搜索路径对齐 + 审查修正\n- docs(p8f): 仪器化测试指南 + N-ENG-002 修订 + 交接文档更新\n- ci: Instrumented (emulator) 模拟器仪器化测试作业（N-ENG-002 FR-003）\n- test(app): P8-F 仪器化测试基线——androidTest 源集 + AppLaunchSmokeTest 5 例\n- chore(readme): 刷新仓库指标卡 [skip ci]\n- test(app): P8-F 模拟器仪器化测试基线——androidTest 源集 + 启动冒烟 5 例 + CI 模拟器作业",
       "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.12.179"
-    },
-    {
-      "versionName": "0.12.178",
-      "versionCode": 347,
-      "tag": "v0.12.178",
-      "date": "2026-12-30",
-      "title": "v0.12.178 —— refactor(ui): 三件超长 UI 文件预防性拆分（P8-E，零行为 + 18 例钉子测试）",
-      "notes": [
-        "- refactor(ui): 三件超长 UI 文件预防性拆分（P8-E，零行为 + 18 例钉子测试）",
-        "- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）",
-        "- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）"
-      ],
-      "markdown": "- refactor(ui): 三件超长 UI 文件预防性拆分（P8-E，零行为 + 18 例钉子测试）\n- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）\n- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）",
-      "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.12.178"
     }
   ]
 }
