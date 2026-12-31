@@ -1,30 +1,39 @@
 {
   "schema": "abyss-version-v1",
-  "versionName": "0.12.193",
-  "versionCode": 362,
-  "tag": "v0.12.193",
-  "publishedAt": "2026-12-31T06:26:35Z",
+  "versionName": "0.12.194",
+  "versionCode": 363,
+  "tag": "v0.12.194",
+  "publishedAt": "2026-12-31T07:08:33Z",
   "channel": "stable",
-  "notes": "- fix(p11b): 独立审查修复——探测在途的通道事实如实「不可判」，不预判「未找到 su」（诚实纪律）\n- fix(p11b): 敏感 API 新增行补决策注释——SA-3（getOrNull 吞没理由：fail-closed 不猜可用）\n- fix(app): 控制器后端参数类型改全限定名——I-12 句法门禁下显式标注核心层引用（非实现类）\n- test(core:privilege): 静态矩阵双源一致测试对齐文档行结构——§3.1 无 adb 占位列（占位零操作）\n- feat(app,shizukukit): P11-B 多后端装配与权限中心只读总览——shellAvailable 解耦与五层状态接入\n- feat(core:privilege): P11-B 多模式权限后端基础设施——操作目录/六轴矩阵/五层模型/四轨道/六后端视图与 SPI 兼容扩展\n- feat(core:privilege): P11-B 多模式权限后端基础设施——操作目录/六轴矩阵/五层状态/四轨道后端视图与 SPI 兼容扩展",
+  "notes": "- chore(gates): 重新触发 PR 事件——R6 tools-rewrite 正文标记不随 rerun 传播（PR_BODY 取事件时快照）\n- chore(gates): P11-B 操作目录与放行面冻结门禁第 38 步——SPI 八方法/allows 消费点/零拼串/执行面/daemon 解耦/双源一致\n- chore(gates): P11-B 操作目录与放行面冻结门禁第 38 步（SPI 冻结/allows 消费点冻结/零拼串/执行面冻结/daemon 解耦/双源一致）",
   "download": {
-    "url": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/download/v0.12.193/abyss-tools-v0.12.193.apk",
+    "url": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/download/v0.12.194/abyss-tools-v0.12.194.apk",
     "sizeBytes": 27315341,
-    "sha256": "6ce912c5bd2ae338f9f4a60ff2501dcd0c8cb9cd17b83ac9cbc95cc9b3ee2a1e"
+    "sha256": "605791744ef9168a46d4f106c936222f032c4b325f9968f6012a81c70236bad2"
   },
-  "patch": null,
+  "patch": {
+    "fromTag": "v0.12.193",
+    "toTag": "v0.12.194",
+    "url": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/download/v0.12.194/abyss-v0.12.193-to-v0.12.194.vcdiff",
+    "sizeBytes": 6810337,
+    "sha256": "cb3fe0d780dcd3abeb432c06c8001402e233c2d6b4e79bb632dbf96f82949bd0",
+    "baseSha256": "6ce912c5bd2ae338f9f4a60ff2501dcd0c8cb9cd17b83ac9cbc95cc9b3ee2a1e",
+    "targetSha256": "605791744ef9168a46d4f106c936222f032c4b325f9968f6012a81c70236bad2",
+    "compression": "xdelta3-lzma"
+  },
   "delivery": {
-    "patch": false,
+    "patch": true,
     "full": true,
-    "patchFromTag": null
+    "patchFromTag": "v0.12.193"
   },
   "channelHealth": {
-    "latestTag": "v0.12.193",
-    "ingress": 0,
-    "aggregates": 0,
-    "skipReason": "ratio-over-gate",
+    "latestTag": "v0.12.194",
+    "ingress": 1,
+    "aggregates": 1,
+    "skipReason": null,
     "aggregateSkips": {
       "ratio-over-gate": 7
     }
   },
-  "commitSha": "72f033938d95b6973614a8a76d026c9876abac97"
+  "commitSha": "d006e1993e6b87cf2f76c56bde321ad64e3fcace"
 }
