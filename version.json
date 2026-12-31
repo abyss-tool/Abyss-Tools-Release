@@ -1,30 +1,39 @@
 {
   "schema": "abyss-version-v1",
-  "versionName": "0.12.187",
-  "versionCode": 356,
-  "tag": "v0.12.187",
-  "publishedAt": "2026-12-31T00:43:39Z",
+  "versionName": "0.12.188",
+  "versionCode": 357,
+  "tag": "v0.12.188",
+  "publishedAt": "2026-12-31T00:55:27Z",
   "channel": "stable",
-  "notes": "- fix(device): P10-A 独立审查处置——落盘前一致性自检 / 记录级解码排除 / 时钟回拨 / 读失败只读 / 注入兜底\n- feat(device): P10-A 设备档案内核——型号档案 + 运行时观测两层模型 / 识别键 FULL·WEAK 与升键合并 / 可信序更新 / 信封摘要 / 注册表（纯 JVM）\n- feat(device): P10-A 设备档案内核——型号档案 + 运行时观测两层模型 / 识别键与升键合并 / 可信序更新 / 信封摘要 / 注册表（纯 JVM）",
+  "notes": "- fix(device): P10-B 独立审查处置——枚举 UNKNOWN 视同不可判 / Android 版本前缀偏序 / 测试与文档修正\n- feat(device): P10-B 兼容档案 abyss-compat-v2——SoC / GPU 家族 / Android 版本维度 + 域校验 + 高水位按域隔离（v1 可读）\n- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）",
   "download": {
-    "url": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/download/v0.12.187/abyss-tools-v0.12.187.apk",
+    "url": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/download/v0.12.188/abyss-tools-v0.12.188.apk",
     "sizeBytes": 27233421,
-    "sha256": "c248ed18a4159ec7398afa45ebeae7adba91582e784d755a7b196081706860e5"
+    "sha256": "ecffa9342af2f2661f7dbe698d156ec04b5768fa066a9b5d32ab7f038eb1875b"
   },
-  "patch": null,
+  "patch": {
+    "fromTag": "v0.12.187",
+    "toTag": "v0.12.188",
+    "url": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/download/v0.12.188/abyss-v0.12.187-to-v0.12.188.vcdiff",
+    "sizeBytes": 8986542,
+    "sha256": "e7341357e5581d9d40a1bd59b8a3a893d6b626a3a63667102a4bd5756a89a224",
+    "baseSha256": "c248ed18a4159ec7398afa45ebeae7adba91582e784d755a7b196081706860e5",
+    "targetSha256": "ecffa9342af2f2661f7dbe698d156ec04b5768fa066a9b5d32ab7f038eb1875b",
+    "compression": "xdelta3-lzma"
+  },
   "delivery": {
-    "patch": false,
+    "patch": true,
     "full": true,
-    "patchFromTag": null
+    "patchFromTag": "v0.12.187"
   },
   "channelHealth": {
-    "latestTag": "v0.12.187",
-    "ingress": 0,
-    "aggregates": 0,
-    "skipReason": "ratio-over-gate",
+    "latestTag": "v0.12.188",
+    "ingress": 1,
+    "aggregates": 1,
+    "skipReason": null,
     "aggregateSkips": {
       "ratio-over-gate": 7
     }
   },
-  "commitSha": "ba48157fb31a0b3bb665caf028221d383a5b43f2"
+  "commitSha": "b1f5fe504a481d8b1f04be6e296ed7b21ef1aea9"
 }
