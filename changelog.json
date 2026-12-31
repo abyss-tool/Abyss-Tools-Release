@@ -1,21 +1,36 @@
 {
   "schema": "abyss-changelog-v1",
-  "generatedAt": "2026-12-31T23:15:09Z",
+  "generatedAt": "2026-12-31T23:50:21Z",
   "latest": {
-    "versionName": "0.12.216",
-    "versionCode": 385,
-    "tag": "v0.12.216",
+    "versionName": "0.12.217",
+    "versionCode": 386,
+    "tag": "v0.12.217",
     "date": "2026-12-31",
-    "title": "v0.12.216 —— fix(app): 批 2 复核意见收口——钉选损坏提示原子更新、回退审计镜像如实标注被拒、失败类型人话补全、测试断言加强",
+    "title": "v0.12.217 —— docs(p11): 文档核对增量意见——基线版本行按「批 2 变基后基线」写明、审查总表标注结转项",
     "notes": [
-      "- fix(app): 批 2 复核意见收口——钉选损坏提示原子更新、回退审计镜像如实标注被拒、失败类型人话补全、测试断言加强",
-      "- feat(app): 钉选偏好持久化 + 审计日志接线 + 权限中心钉选管理与调度结果卡（P11-E 批 2）",
-      "- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）"
+      "- docs(p11): 文档核对增量意见——基线版本行按「批 2 变基后基线」写明、审查总表标注结转项",
+      "- docs(p11): P11-E 文档批独立核对修订——评论条数与提交数更正、前状态历史行恢复原文、基线表口径、审查计数可对账",
+      "- docs(p11): P11-E 文档批——实施报告 / 测试报告 / 独立审查报告 + 交接终态 + DL-024 执行完毕",
+      "- docs(p11): P11-E 文档批——实施 / 测试 / 独立审查报告 + 交接终态 + DL-024 执行完毕"
     ],
-    "markdown": "- fix(app): 批 2 复核意见收口——钉选损坏提示原子更新、回退审计镜像如实标注被拒、失败类型人话补全、测试断言加强\n- feat(app): 钉选偏好持久化 + 审计日志接线 + 权限中心钉选管理与调度结果卡（P11-E 批 2）\n- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）",
-    "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.12.216"
+    "markdown": "- docs(p11): 文档核对增量意见——基线版本行按「批 2 变基后基线」写明、审查总表标注结转项\n- docs(p11): P11-E 文档批独立核对修订——评论条数与提交数更正、前状态历史行恢复原文、基线表口径、审查计数可对账\n- docs(p11): P11-E 文档批——实施报告 / 测试报告 / 独立审查报告 + 交接终态 + DL-024 执行完毕\n- docs(p11): P11-E 文档批——实施 / 测试 / 独立审查报告 + 交接终态 + DL-024 执行完毕",
+    "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.12.217"
   },
   "history": [
+    {
+      "versionName": "0.12.216",
+      "versionCode": 385,
+      "tag": "v0.12.216",
+      "date": "2026-12-31",
+      "title": "v0.12.216 —— fix(app): 批 2 复核意见收口——钉选损坏提示原子更新、回退审计镜像如实标注被拒、失败类型人话补全、测试断言加强",
+      "notes": [
+        "- fix(app): 批 2 复核意见收口——钉选损坏提示原子更新、回退审计镜像如实标注被拒、失败类型人话补全、测试断言加强",
+        "- feat(app): 钉选偏好持久化 + 审计日志接线 + 权限中心钉选管理与调度结果卡（P11-E 批 2）",
+        "- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）"
+      ],
+      "markdown": "- fix(app): 批 2 复核意见收口——钉选损坏提示原子更新、回退审计镜像如实标注被拒、失败类型人话补全、测试断言加强\n- feat(app): 钉选偏好持久化 + 审计日志接线 + 权限中心钉选管理与调度结果卡（P11-E 批 2）\n- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）",
+      "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.12.216"
+    },
     {
       "versionName": "0.12.215",
       "versionCode": 384,
@@ -282,20 +297,6 @@
       ],
       "markdown": "- refactor(ui): 诊断/沙箱面板单选过滤收敛为 M3 SegmentedButton（GH #395） (#443)\n- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）\n- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）",
       "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.12.197"
-    },
-    {
-      "versionName": "0.12.196",
-      "versionCode": 365,
-      "tag": "v0.12.196",
-      "date": "2026-12-31",
-      "title": "v0.12.196 —— refactor(ui): 单选过滤收敛为 M3 SegmentedButton（GH #393/#395） (#441)",
-      "notes": [
-        "- refactor(ui): 单选过滤收敛为 M3 SegmentedButton（GH #393/#395） (#441)",
-        "- chore(readme): 刷新仓库指标卡 [skip ci]",
-        "- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）"
-      ],
-      "markdown": "- refactor(ui): 单选过滤收敛为 M3 SegmentedButton（GH #393/#395） (#441)\n- chore(readme): 刷新仓库指标卡 [skip ci]\n- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）",
-      "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.12.196"
     }
   ]
 }
