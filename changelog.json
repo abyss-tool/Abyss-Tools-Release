@@ -1,21 +1,35 @@
 {
   "schema": "abyss-changelog-v1",
-  "generatedAt": "2026-12-31T13:18:56Z",
+  "generatedAt": "2026-12-31T14:56:58Z",
   "latest": {
-    "versionName": "0.12.199",
-    "versionCode": 368,
-    "tag": "v0.12.199",
+    "versionName": "0.12.200",
+    "versionCode": 369,
+    "tag": "v0.12.200",
     "date": "2026-12-31",
-    "title": "v0.12.199 —— feat(update): 实测吞吐择优 + 节点切换重连 + 国内/国外小标签 (#442)",
+    "title": "v0.12.200 —— fix(statusbar): F-1 回滚人话提示补 keep-text 注释（UI-001 错误类豁免，文案预算门禁）",
     "notes": [
-      "- feat(update): 实测吞吐择优 + 节点切换重连 + 国内/国外小标签 (#442)",
-      "- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）",
-      "- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）"
+      "- fix(statusbar): F-1 回滚人话提示补 keep-text 注释（UI-001 错误类豁免，文案预算门禁）",
+      "- fix(statusbar): F-1 icon_blacklist 二阶注入收口——原值逐段字符集校验、坏值走 delete 不猜原值（P11-C）",
+      "- fix(statusbar): F-1 icon_blacklist 回滚与写入二阶注入收口（P11-C 安全批 1/5）"
     ],
-    "markdown": "- feat(update): 实测吞吐择优 + 节点切换重连 + 国内/国外小标签 (#442)\n- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）\n- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）",
-    "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.12.199"
+    "markdown": "- fix(statusbar): F-1 回滚人话提示补 keep-text 注释（UI-001 错误类豁免，文案预算门禁）\n- fix(statusbar): F-1 icon_blacklist 二阶注入收口——原值逐段字符集校验、坏值走 delete 不猜原值（P11-C）\n- fix(statusbar): F-1 icon_blacklist 回滚与写入二阶注入收口（P11-C 安全批 1/5）",
+    "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.12.200"
   },
   "history": [
+    {
+      "versionName": "0.12.199",
+      "versionCode": 368,
+      "tag": "v0.12.199",
+      "date": "2026-12-31",
+      "title": "v0.12.199 —— feat(update): 实测吞吐择优 + 节点切换重连 + 国内/国外小标签 (#442)",
+      "notes": [
+        "- feat(update): 实测吞吐择优 + 节点切换重连 + 国内/国外小标签 (#442)",
+        "- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）",
+        "- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）"
+      ],
+      "markdown": "- feat(update): 实测吞吐择优 + 节点切换重连 + 国内/国外小标签 (#442)\n- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）\n- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）",
+      "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.12.199"
+    },
     {
       "versionName": "0.12.198",
       "versionCode": 367,
@@ -289,26 +303,6 @@
       ],
       "markdown": "- docs(p8f): P8-F 完整研发与验收报告 + 交接终态\n- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）\n- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）",
       "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.12.180"
-    },
-    {
-      "versionName": "0.12.179",
-      "versionCode": 348,
-      "tag": "v0.12.179",
-      "date": "2026-12-30",
-      "title": "v0.12.179 —— fix(ci): 复审修正——adb 全部带超时 + 0 用例 fail-closed + 文档口径",
-      "notes": [
-        "- fix(ci): 复审修正——adb 全部带超时 + 0 用例 fail-closed + 文档口径",
-        "- docs(p8f): 实施记录 + 模拟器测试报告 + 文档实证回填",
-        "- fix(ci): ANDROID_AVD_HOME 改步骤级 env（runner 上下文不允许在作业级使用）",
-        "- fix(ci): 模拟器 AVD 搜索路径对齐 + 审查修正",
-        "- docs(p8f): 仪器化测试指南 + N-ENG-002 修订 + 交接文档更新",
-        "- ci: Instrumented (emulator) 模拟器仪器化测试作业（N-ENG-002 FR-003）",
-        "- test(app): P8-F 仪器化测试基线——androidTest 源集 + AppLaunchSmokeTest 5 例",
-        "- chore(readme): 刷新仓库指标卡 [skip ci]",
-        "- test(app): P8-F 模拟器仪器化测试基线——androidTest 源集 + 启动冒烟 5 例 + CI 模拟器作业"
-      ],
-      "markdown": "- fix(ci): 复审修正——adb 全部带超时 + 0 用例 fail-closed + 文档口径\n- docs(p8f): 实施记录 + 模拟器测试报告 + 文档实证回填\n- fix(ci): ANDROID_AVD_HOME 改步骤级 env（runner 上下文不允许在作业级使用）\n- fix(ci): 模拟器 AVD 搜索路径对齐 + 审查修正\n- docs(p8f): 仪器化测试指南 + N-ENG-002 修订 + 交接文档更新\n- ci: Instrumented (emulator) 模拟器仪器化测试作业（N-ENG-002 FR-003）\n- test(app): P8-F 仪器化测试基线——androidTest 源集 + AppLaunchSmokeTest 5 例\n- chore(readme): 刷新仓库指标卡 [skip ci]\n- test(app): P8-F 模拟器仪器化测试基线——androidTest 源集 + 启动冒烟 5 例 + CI 模拟器作业",
-      "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.12.179"
     }
   ]
 }
