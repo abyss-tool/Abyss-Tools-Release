@@ -1,21 +1,35 @@
 {
   "schema": "abyss-changelog-v1",
-  "generatedAt": "2026-12-31T17:23:47Z",
+  "generatedAt": "2026-12-31T17:31:45Z",
   "latest": {
-    "versionName": "0.12.206",
-    "versionCode": 375,
-    "tag": "v0.12.206",
+    "versionName": "0.12.207",
+    "versionCode": 376,
+    "tag": "v0.12.207",
     "date": "2026-12-31",
-    "title": "v0.12.206 —— feat(disguise): 策略执行与恢复链首路接线（N-DSG-005） (#454)",
+    "title": "v0.12.207 —— feat(update): 网络重置清空失败冷却 + 补丁下载实时速度 (#453)",
     "notes": [
-      "- feat(disguise): 策略执行与恢复链首路接线（N-DSG-005） (#454)",
+      "- feat(update): 网络重置清空失败冷却 + 补丁下载实时速度 (#453)",
       "- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）",
       "- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）"
     ],
-    "markdown": "- feat(disguise): 策略执行与恢复链首路接线（N-DSG-005） (#454)\n- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）\n- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）",
-    "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.12.206"
+    "markdown": "- feat(update): 网络重置清空失败冷却 + 补丁下载实时速度 (#453)\n- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）\n- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）",
+    "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.12.207"
   },
   "history": [
+    {
+      "versionName": "0.12.206",
+      "versionCode": 375,
+      "tag": "v0.12.206",
+      "date": "2026-12-31",
+      "title": "v0.12.206 —— feat(disguise): 策略执行与恢复链首路接线（N-DSG-005） (#454)",
+      "notes": [
+        "- feat(disguise): 策略执行与恢复链首路接线（N-DSG-005） (#454)",
+        "- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）",
+        "- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）"
+      ],
+      "markdown": "- feat(disguise): 策略执行与恢复链首路接线（N-DSG-005） (#454)\n- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）\n- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）",
+      "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.12.206"
+    },
     {
       "versionName": "0.12.205",
       "versionCode": 374,
@@ -286,20 +300,6 @@
       ],
       "markdown": "- fix(device): P10-A 独立审查处置——落盘前一致性自检 / 记录级解码排除 / 时钟回拨 / 读失败只读 / 注入兜底\n- feat(device): P10-A 设备档案内核——型号档案 + 运行时观测两层模型 / 识别键 FULL·WEAK 与升键合并 / 可信序更新 / 信封摘要 / 注册表（纯 JVM）\n- feat(device): P10-A 设备档案内核——型号档案 + 运行时观测两层模型 / 识别键与升键合并 / 可信序更新 / 信封摘要 / 注册表（纯 JVM）",
       "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.12.187"
-    },
-    {
-      "versionName": "0.12.186",
-      "versionCode": 355,
-      "tag": "v0.12.186",
-      "date": "2026-12-31",
-      "title": "v0.12.186 —— docs(p10): P10-0 基线审计 + 技术方案 + DC-028 设备档案契约 + DL-019 授权登记",
-      "notes": [
-        "- docs(p10): P10-0 基线审计 + 技术方案 + DC-028 设备档案契约 + DL-019 授权登记",
-        "- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）",
-        "- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）"
-      ],
-      "markdown": "- docs(p10): P10-0 基线审计 + 技术方案 + DC-028 设备档案契约 + DL-019 授权登记\n- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）\n- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）",
-      "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.12.186"
     }
   ]
 }
