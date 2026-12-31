@@ -1,21 +1,35 @@
 {
   "schema": "abyss-changelog-v1",
-  "generatedAt": "2026-12-31T01:01:35Z",
+  "generatedAt": "2026-12-31T01:18:11Z",
   "latest": {
-    "versionName": "0.12.189",
-    "versionCode": 358,
-    "tag": "v0.12.189",
+    "versionName": "0.12.190",
+    "versionCode": 359,
+    "tag": "v0.12.190",
     "date": "2026-12-31",
-    "title": "v0.12.189 —— feat(app): P10-C 设备档案磁盘存储 + 探测接线 + 模拟器持久化证据行",
+    "title": "v0.12.190 —— feat(shizukukit): P10-D 权限中心「设备档案（本机）」分区——型号档案 + 最近观测 + 存储状态",
     "notes": [
-      "- feat(app): P10-C 设备档案磁盘存储 + 探测接线 + 模拟器持久化证据行",
+      "- feat(shizukukit): P10-D 权限中心「设备档案（本机）」分区——型号档案 + 最近观测 + 存储状态",
       "- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）",
       "- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）"
     ],
-    "markdown": "- feat(app): P10-C 设备档案磁盘存储 + 探测接线 + 模拟器持久化证据行\n- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）\n- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）",
-    "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.12.189"
+    "markdown": "- feat(shizukukit): P10-D 权限中心「设备档案（本机）」分区——型号档案 + 最近观测 + 存储状态\n- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）\n- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）",
+    "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.12.190"
   },
   "history": [
+    {
+      "versionName": "0.12.189",
+      "versionCode": 358,
+      "tag": "v0.12.189",
+      "date": "2026-12-31",
+      "title": "v0.12.189 —— feat(app): P10-C 设备档案磁盘存储 + 探测接线 + 模拟器持久化证据行",
+      "notes": [
+        "- feat(app): P10-C 设备档案磁盘存储 + 探测接线 + 模拟器持久化证据行",
+        "- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）",
+        "- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）"
+      ],
+      "markdown": "- feat(app): P10-C 设备档案磁盘存储 + 探测接线 + 模拟器持久化证据行\n- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）\n- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）",
+      "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.12.189"
+    },
     {
       "versionName": "0.12.188",
       "versionCode": 357,
@@ -309,20 +323,6 @@
       ],
       "markdown": "- docs(project): P2-B 完成收尾——验收/测试/安全报告归档与交接档案终态\n- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）\n- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）",
       "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.12.170"
-    },
-    {
-      "versionName": "0.12.169",
-      "versionCode": 338,
-      "tag": "v0.12.169",
-      "date": "2026-12-29",
-      "title": "v0.12.169 —— feat(privilege): P2-B 后端 SPI + 注册表 + 六级模型 + 状态机前置段（纯 JVM）",
-      "notes": [
-        "- feat(privilege): P2-B 后端 SPI + 注册表 + 六级模型 + 状态机前置段（纯 JVM）",
-        "- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）",
-        "- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）"
-      ],
-      "markdown": "- feat(privilege): P2-B 后端 SPI + 注册表 + 六级模型 + 状态机前置段（纯 JVM）\n- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）\n- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）",
-      "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.12.169"
     }
   ]
 }
