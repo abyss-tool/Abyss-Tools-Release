@@ -1,21 +1,35 @@
 {
   "schema": "abyss-changelog-v1",
-  "generatedAt": "2026-12-31T17:38:49Z",
+  "generatedAt": "2026-12-31T17:50:08Z",
   "latest": {
-    "versionName": "0.12.208",
-    "versionCode": 377,
-    "tag": "v0.12.208",
+    "versionName": "0.12.209",
+    "versionCode": 378,
+    "tag": "v0.12.209",
     "date": "2026-12-31",
-    "title": "v0.12.208 —— fix(privilege): F-4 复审四项 NOTE 收口——apkPath 等值断言 / 结构化穷尽 when / suCommand 清理 / nexus-daemon-start 目录化（P11-D 批 2/6）",
+    "title": "v0.12.209 —— fix(app): 签名档案装配补 InMemorySignedProfileHighWaterStore 导入（CI :app 编译红修正）",
     "notes": [
-      "- fix(privilege): F-4 复审四项 NOTE 收口——apkPath 等值断言 / 结构化穷尽 when / suCommand 清理 / nexus-daemon-start 目录化（P11-D 批 2/6）",
-      "- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）",
-      "- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）"
+      "- fix(app): 签名档案装配补 InMemorySignedProfileHighWaterStore 导入（CI :app 编译红修正）",
+      "- feat(device): 最小签名兼容档案验证与消费机制——信任根未配置即未激活（P11-D 批 3/6）",
+      "- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）"
     ],
-    "markdown": "- fix(privilege): F-4 复审四项 NOTE 收口——apkPath 等值断言 / 结构化穷尽 when / suCommand 清理 / nexus-daemon-start 目录化（P11-D 批 2/6）\n- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）\n- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）",
-    "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.12.208"
+    "markdown": "- fix(app): 签名档案装配补 InMemorySignedProfileHighWaterStore 导入（CI :app 编译红修正）\n- feat(device): 最小签名兼容档案验证与消费机制——信任根未配置即未激活（P11-D 批 3/6）\n- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）",
+    "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.12.209"
   },
   "history": [
+    {
+      "versionName": "0.12.208",
+      "versionCode": 377,
+      "tag": "v0.12.208",
+      "date": "2026-12-31",
+      "title": "v0.12.208 —— fix(privilege): F-4 复审四项 NOTE 收口——apkPath 等值断言 / 结构化穷尽 when / suCommand 清理 / nexus-daemon-start 目录化（P11-D 批 2/6）",
+      "notes": [
+        "- fix(privilege): F-4 复审四项 NOTE 收口——apkPath 等值断言 / 结构化穷尽 when / suCommand 清理 / nexus-daemon-start 目录化（P11-D 批 2/6）",
+        "- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）",
+        "- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）"
+      ],
+      "markdown": "- fix(privilege): F-4 复审四项 NOTE 收口——apkPath 等值断言 / 结构化穷尽 when / suCommand 清理 / nexus-daemon-start 目录化（P11-D 批 2/6）\n- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）\n- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）",
+      "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.12.208"
+    },
     {
       "versionName": "0.12.207",
       "versionCode": 376,
@@ -286,20 +300,6 @@
       ],
       "markdown": "- feat(app): P10-C 设备档案磁盘存储 + 探测接线 + 模拟器持久化证据行\n- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）\n- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）",
       "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.12.189"
-    },
-    {
-      "versionName": "0.12.188",
-      "versionCode": 357,
-      "tag": "v0.12.188",
-      "date": "2026-12-31",
-      "title": "v0.12.188 —— fix(device): P10-B 独立审查处置——枚举 UNKNOWN 视同不可判 / Android 版本前缀偏序 / 测试与文档修正",
-      "notes": [
-        "- fix(device): P10-B 独立审查处置——枚举 UNKNOWN 视同不可判 / Android 版本前缀偏序 / 测试与文档修正",
-        "- feat(device): P10-B 兼容档案 abyss-compat-v2——SoC / GPU 家族 / Android 版本维度 + 域校验 + 高水位按域隔离（v1 可读）",
-        "- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）"
-      ],
-      "markdown": "- fix(device): P10-B 独立审查处置——枚举 UNKNOWN 视同不可判 / Android 版本前缀偏序 / 测试与文档修正\n- feat(device): P10-B 兼容档案 abyss-compat-v2——SoC / GPU 家族 / Android 版本维度 + 域校验 + 高水位按域隔离（v1 可读）\n- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）",
-      "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.12.188"
     }
   ]
 }
