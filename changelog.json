@@ -1,21 +1,36 @@
 {
   "schema": "abyss-changelog-v1",
-  "generatedAt": "2026-12-31T17:59:11Z",
+  "generatedAt": "2026-12-31T19:03:12Z",
   "latest": {
-    "versionName": "0.12.210",
-    "versionCode": 379,
-    "tag": "v0.12.210",
+    "versionName": "0.12.211",
+    "versionCode": 380,
+    "tag": "v0.12.211",
     "date": "2026-12-31",
-    "title": "v0.12.210 —— feat(privilege): 后端能力选择器与回退决策表——纯函数、零放行面（P11-D 批 4/6）",
+    "title": "v0.12.211 —— fix(privilege): 调度器第二轮复核修订——每次尝试重新等待确认、钉选结果带失败类型、异常沿用尝试轨迹（P11-D 批 5）",
     "notes": [
-      "- feat(privilege): 后端能力选择器与回退决策表——纯函数、零放行面（P11-D 批 4/6）",
-      "- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）",
-      "- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）"
+      "- fix(privilege): 调度器第二轮复核修订——每次尝试重新等待确认、钉选结果带失败类型、异常沿用尝试轨迹（P11-D 批 5）",
+      "- fix(privilege): 调度器审查修订——截止自用户确认起算、异常边界、复核按操作同口径、回退计数与轨迹校正（P11-D 批 5）",
+      "- fix(app): 调度器接线补 schedule 包导入（CI :app 编译红修正，P11-D 批 5）",
+      "- feat(privilege): 统一权限调度器 + 统一执行结果 + 审计 + :app 接线（P11-D 批 5/6）"
     ],
-    "markdown": "- feat(privilege): 后端能力选择器与回退决策表——纯函数、零放行面（P11-D 批 4/6）\n- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）\n- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）",
-    "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.12.210"
+    "markdown": "- fix(privilege): 调度器第二轮复核修订——每次尝试重新等待确认、钉选结果带失败类型、异常沿用尝试轨迹（P11-D 批 5）\n- fix(privilege): 调度器审查修订——截止自用户确认起算、异常边界、复核按操作同口径、回退计数与轨迹校正（P11-D 批 5）\n- fix(app): 调度器接线补 schedule 包导入（CI :app 编译红修正，P11-D 批 5）\n- feat(privilege): 统一权限调度器 + 统一执行结果 + 审计 + :app 接线（P11-D 批 5/6）",
+    "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.12.211"
   },
   "history": [
+    {
+      "versionName": "0.12.210",
+      "versionCode": 379,
+      "tag": "v0.12.210",
+      "date": "2026-12-31",
+      "title": "v0.12.210 —— feat(privilege): 后端能力选择器与回退决策表——纯函数、零放行面（P11-D 批 4/6）",
+      "notes": [
+        "- feat(privilege): 后端能力选择器与回退决策表——纯函数、零放行面（P11-D 批 4/6）",
+        "- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）",
+        "- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）"
+      ],
+      "markdown": "- feat(privilege): 后端能力选择器与回退决策表——纯函数、零放行面（P11-D 批 4/6）\n- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）\n- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）",
+      "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.12.210"
+    },
     {
       "versionName": "0.12.209",
       "versionCode": 378,
@@ -286,20 +301,6 @@
       ],
       "markdown": "- docs(p10): P10-E 收尾——实施记录 + 测试报告 + 安全审查 + 模型 / 存储说明 + 证据矩阵 + 正式验收报告 + 交接终态（DL-019 执行完毕）\n- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）\n- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）",
       "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.12.191"
-    },
-    {
-      "versionName": "0.12.190",
-      "versionCode": 359,
-      "tag": "v0.12.190",
-      "date": "2026-12-31",
-      "title": "v0.12.190 —— feat(shizukukit): P10-D 权限中心「设备档案（本机）」分区——型号档案 + 最近观测 + 存储状态",
-      "notes": [
-        "- feat(shizukukit): P10-D 权限中心「设备档案（本机）」分区——型号档案 + 最近观测 + 存储状态",
-        "- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）",
-        "- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）"
-      ],
-      "markdown": "- feat(shizukukit): P10-D 权限中心「设备档案（本机）」分区——型号档案 + 最近观测 + 存储状态\n- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）\n- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）",
-      "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.12.190"
     }
   ]
 }
