@@ -1,21 +1,35 @@
 {
   "schema": "abyss-changelog-v1",
-  "generatedAt": "2026-12-31T00:01:02Z",
+  "generatedAt": "2026-12-31T00:44:03Z",
   "latest": {
-    "versionName": "0.12.186",
-    "versionCode": 355,
-    "tag": "v0.12.186",
+    "versionName": "0.12.187",
+    "versionCode": 356,
+    "tag": "v0.12.187",
     "date": "2026-12-31",
-    "title": "v0.12.186 —— docs(p10): P10-0 基线审计 + 技术方案 + DC-028 设备档案契约 + DL-019 授权登记",
+    "title": "v0.12.187 —— fix(device): P10-A 独立审查处置——落盘前一致性自检 / 记录级解码排除 / 时钟回拨 / 读失败只读 / 注入兜底",
     "notes": [
-      "- docs(p10): P10-0 基线审计 + 技术方案 + DC-028 设备档案契约 + DL-019 授权登记",
-      "- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）",
-      "- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）"
+      "- fix(device): P10-A 独立审查处置——落盘前一致性自检 / 记录级解码排除 / 时钟回拨 / 读失败只读 / 注入兜底",
+      "- feat(device): P10-A 设备档案内核——型号档案 + 运行时观测两层模型 / 识别键 FULL·WEAK 与升键合并 / 可信序更新 / 信封摘要 / 注册表（纯 JVM）",
+      "- feat(device): P10-A 设备档案内核——型号档案 + 运行时观测两层模型 / 识别键与升键合并 / 可信序更新 / 信封摘要 / 注册表（纯 JVM）"
     ],
-    "markdown": "- docs(p10): P10-0 基线审计 + 技术方案 + DC-028 设备档案契约 + DL-019 授权登记\n- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）\n- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）",
-    "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.12.186"
+    "markdown": "- fix(device): P10-A 独立审查处置——落盘前一致性自检 / 记录级解码排除 / 时钟回拨 / 读失败只读 / 注入兜底\n- feat(device): P10-A 设备档案内核——型号档案 + 运行时观测两层模型 / 识别键 FULL·WEAK 与升键合并 / 可信序更新 / 信封摘要 / 注册表（纯 JVM）\n- feat(device): P10-A 设备档案内核——型号档案 + 运行时观测两层模型 / 识别键与升键合并 / 可信序更新 / 信封摘要 / 注册表（纯 JVM）",
+    "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.12.187"
   },
   "history": [
+    {
+      "versionName": "0.12.186",
+      "versionCode": 355,
+      "tag": "v0.12.186",
+      "date": "2026-12-31",
+      "title": "v0.12.186 —— docs(p10): P10-0 基线审计 + 技术方案 + DC-028 设备档案契约 + DL-019 授权登记",
+      "notes": [
+        "- docs(p10): P10-0 基线审计 + 技术方案 + DC-028 设备档案契约 + DL-019 授权登记",
+        "- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）",
+        "- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）"
+      ],
+      "markdown": "- docs(p10): P10-0 基线审计 + 技术方案 + DC-028 设备档案契约 + DL-019 授权登记\n- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）\n- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）",
+      "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.12.186"
+    },
     {
       "versionName": "0.12.185",
       "versionCode": 354,
@@ -309,20 +323,6 @@
       ],
       "markdown": "- feat(device): P3 设备装配 + UNTESTED 组合层 + 权限中心设备分区\n- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）\n- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）",
       "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.12.167"
-    },
-    {
-      "versionName": "0.12.166",
-      "versionCode": 335,
-      "tag": "v0.12.166",
-      "date": "2026-12-29",
-      "title": "v0.12.166 —— docs(p3): P3 编码启动准备 + 准入核验 + N-DCP-001 0.4 + DL-012 授权登记",
-      "notes": [
-        "- docs(p3): P3 编码启动准备 + 准入核验 + N-DCP-001 0.4 + DL-012 授权登记",
-        "- docs(p3): P3 编码启动准备 + 准入核验 11/11 PASS + N-DCP-001 0.4 + DL-012",
-        "- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）"
-      ],
-      "markdown": "- docs(p3): P3 编码启动准备 + 准入核验 + N-DCP-001 0.4 + DL-012 授权登记\n- docs(p3): P3 编码启动准备 + 准入核验 11/11 PASS + N-DCP-001 0.4 + DL-012\n- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）",
-      "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.12.166"
     }
   ]
 }
