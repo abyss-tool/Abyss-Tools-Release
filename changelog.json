@@ -1,21 +1,35 @@
 {
   "schema": "abyss-changelog-v1",
-  "generatedAt": "2026-12-30T23:26:45Z",
+  "generatedAt": "2026-12-31T00:01:02Z",
   "latest": {
-    "versionName": "0.12.185",
-    "versionCode": 354,
-    "tag": "v0.12.185",
-    "date": "2026-12-30",
-    "title": "v0.12.185 —— docs(p9): P9-4 收尾——测试报告 + 安全审查 + 规格终态 N-DPR-001 0.6 + 交接终态（DL-018 执行完毕）",
+    "versionName": "0.12.186",
+    "versionCode": 355,
+    "tag": "v0.12.186",
+    "date": "2026-12-31",
+    "title": "v0.12.186 —— docs(p10): P10-0 基线审计 + 技术方案 + DC-028 设备档案契约 + DL-019 授权登记",
     "notes": [
-      "- docs(p9): P9-4 收尾——测试报告 + 安全审查 + 规格终态 N-DPR-001 0.6 + 交接终态（DL-018 执行完毕）",
-      "- docs(p9): P9-4 收尾——测试报告 + 安全审查 + 规格终态 + 交接终态（DL-018 执行完毕）",
-      "- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）"
+      "- docs(p10): P10-0 基线审计 + 技术方案 + DC-028 设备档案契约 + DL-019 授权登记",
+      "- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）",
+      "- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）"
     ],
-    "markdown": "- docs(p9): P9-4 收尾——测试报告 + 安全审查 + 规格终态 N-DPR-001 0.6 + 交接终态（DL-018 执行完毕）\n- docs(p9): P9-4 收尾——测试报告 + 安全审查 + 规格终态 + 交接终态（DL-018 执行完毕）\n- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）",
-    "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.12.185"
+    "markdown": "- docs(p10): P10-0 基线审计 + 技术方案 + DC-028 设备档案契约 + DL-019 授权登记\n- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）\n- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）",
+    "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.12.186"
   },
   "history": [
+    {
+      "versionName": "0.12.185",
+      "versionCode": 354,
+      "tag": "v0.12.185",
+      "date": "2026-12-30",
+      "title": "v0.12.185 —— docs(p9): P9-4 收尾——测试报告 + 安全审查 + 规格终态 N-DPR-001 0.6 + 交接终态（DL-018 执行完毕）",
+      "notes": [
+        "- docs(p9): P9-4 收尾——测试报告 + 安全审查 + 规格终态 N-DPR-001 0.6 + 交接终态（DL-018 执行完毕）",
+        "- docs(p9): P9-4 收尾——测试报告 + 安全审查 + 规格终态 + 交接终态（DL-018 执行完毕）",
+        "- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）"
+      ],
+      "markdown": "- docs(p9): P9-4 收尾——测试报告 + 安全审查 + 规格终态 N-DPR-001 0.6 + 交接终态（DL-018 执行完毕）\n- docs(p9): P9-4 收尾——测试报告 + 安全审查 + 规格终态 + 交接终态（DL-018 执行完毕）\n- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）",
+      "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.12.185"
+    },
     {
       "versionName": "0.12.184",
       "versionCode": 353,
@@ -309,20 +323,6 @@
       ],
       "markdown": "- docs(p3): P3 编码启动准备 + 准入核验 + N-DCP-001 0.4 + DL-012 授权登记\n- docs(p3): P3 编码启动准备 + 准入核验 11/11 PASS + N-DCP-001 0.4 + DL-012\n- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）",
       "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.12.166"
-    },
-    {
-      "versionName": "0.12.165",
-      "versionCode": 334,
-      "tag": "v0.12.165",
-      "date": "2026-12-29",
-      "title": "v0.12.165 —— docs(project): P2-A 独立验收——复验通过与收尾档案漂移修正（6 项）",
-      "notes": [
-        "- docs(project): P2-A 独立验收——复验通过与收尾档案漂移修正（6 项）",
-        "- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）",
-        "- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）"
-      ],
-      "markdown": "- docs(project): P2-A 独立验收——复验通过与收尾档案漂移修正（6 项）\n- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）\n- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）",
-      "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.12.165"
     }
   ]
 }
