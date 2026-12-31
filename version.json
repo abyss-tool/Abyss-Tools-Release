@@ -1,36 +1,30 @@
 {
   "schema": "abyss-version-v1",
-  "versionName": "0.12.215",
-  "versionCode": 384,
-  "tag": "v0.12.215",
-  "publishedAt": "2026-12-31T22:48:54Z",
+  "versionName": "0.12.216",
+  "versionCode": 385,
+  "tag": "v0.12.216",
+  "publishedAt": "2026-12-31T23:14:55Z",
   "channel": "stable",
-  "notes": "- fix(privilege): E1 复核修订——resolve 兼容路径回落全局默认、全局默认损坏如实上报、互斥断言同一实例、已发出分支构造先前回退\n- fix(privilege): E1 独立审查修订——拒绝路径保留已发生回退、审计日志 fsync、钉选损坏不静默回落、补取消与轮转用例\n- feat(privilege): 钉选偏好存取 + 审计耐久门 + JSONL 调度审计日志（P11-E 批 1，纯 JVM）",
+  "notes": "- fix(app): 批 2 复核意见收口——钉选损坏提示原子更新、回退审计镜像如实标注被拒、失败类型人话补全、测试断言加强\n- feat(app): 钉选偏好持久化 + 审计日志接线 + 权限中心钉选管理与调度结果卡（P11-E 批 2）\n- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）",
   "download": {
-    "url": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/download/v0.12.215/abyss-tools-v0.12.215.apk",
-    "sizeBytes": 27413617,
-    "sha256": "5db05cc9b09971e1d0f447f2885f1132275a64516efa44d6968e36aa03c6dfb3"
+    "url": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/download/v0.12.216/abyss-tools-v0.12.216.apk",
+    "sizeBytes": 27446385,
+    "sha256": "c0a33ebf108819475c8ad0e36221276d04364519de2f61054cf1174923ccf0c5"
   },
-  "patch": {
-    "fromTag": "v0.12.214",
-    "toTag": "v0.12.215",
-    "url": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/download/v0.12.215/abyss-v0.12.214-to-v0.12.215.vcdiff",
-    "sizeBytes": 9079960,
-    "sha256": "ad19d49e292e19185ba3e94a7b660b0a1d95da608392e4822222948771261a28",
-    "baseSha256": "3bfe016875fda8936e7d2377e0084e1638006b085a420473e1e7d293e08971e3",
-    "targetSha256": "5db05cc9b09971e1d0f447f2885f1132275a64516efa44d6968e36aa03c6dfb3",
-    "compression": "xdelta3-lzma"
-  },
+  "patch": null,
   "delivery": {
-    "patch": true,
+    "patch": false,
     "full": true,
-    "patchFromTag": "v0.12.214"
+    "patchFromTag": null
   },
   "channelHealth": {
-    "latestTag": "v0.12.215",
-    "ingress": 8,
-    "aggregates": 8,
-    "skipReason": null
+    "latestTag": "v0.12.216",
+    "ingress": 0,
+    "aggregates": 0,
+    "skipReason": "ratio-over-gate",
+    "aggregateSkips": {
+      "ratio-over-gate": 7
+    }
   },
-  "commitSha": "aa9a0b06c9052aebd724d74647300d63c8a2580a"
+  "commitSha": "2723fb6a860e57719cf61b5786babe87f3dc3179"
 }
