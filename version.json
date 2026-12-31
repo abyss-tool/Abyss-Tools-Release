@@ -1,30 +1,39 @@
 {
   "schema": "abyss-version-v1",
-  "versionName": "0.12.197",
-  "versionCode": 366,
-  "tag": "v0.12.197",
-  "publishedAt": "2026-12-31T13:02:52Z",
+  "versionName": "0.12.198",
+  "versionCode": 367,
+  "tag": "v0.12.198",
+  "publishedAt": "2026-12-31T13:12:04Z",
   "channel": "stable",
-  "notes": "- refactor(ui): 诊断/沙箱面板单选过滤收敛为 M3 SegmentedButton（GH #395） (#443)\n- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）\n- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）",
+  "notes": "- feat(disguise): 伪装策略路由入口挂载四件套现有页面（N-DSG-004） (#444)\n- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）\n- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）",
   "download": {
-    "url": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/download/v0.12.197/abyss-tools-v0.12.197.apk",
-    "sizeBytes": 27315345,
-    "sha256": "12aeb9cd735d2c9e5eeeaafc457d5db91807bcbacac39b63a112d12911870227"
+    "url": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/download/v0.12.198/abyss-tools-v0.12.198.apk",
+    "sizeBytes": 27315341,
+    "sha256": "512c6e98a054af17e902a69966f3ae45b3674748eb7e692761d413848aa741a0"
   },
-  "patch": null,
+  "patch": {
+    "fromTag": "v0.12.197",
+    "toTag": "v0.12.198",
+    "url": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/download/v0.12.198/abyss-v0.12.197-to-v0.12.198.vcdiff",
+    "sizeBytes": 7948735,
+    "sha256": "f00b6b30278749519ac0ab632a04f18f53a4798360f6022abd363a87aed9342d",
+    "baseSha256": "12aeb9cd735d2c9e5eeeaafc457d5db91807bcbacac39b63a112d12911870227",
+    "targetSha256": "512c6e98a054af17e902a69966f3ae45b3674748eb7e692761d413848aa741a0",
+    "compression": "xdelta3-lzma"
+  },
   "delivery": {
-    "patch": false,
+    "patch": true,
     "full": true,
-    "patchFromTag": null
+    "patchFromTag": "v0.12.197"
   },
   "channelHealth": {
-    "latestTag": "v0.12.197",
-    "ingress": 0,
-    "aggregates": 0,
-    "skipReason": "ratio-over-gate",
+    "latestTag": "v0.12.198",
+    "ingress": 1,
+    "aggregates": 1,
+    "skipReason": null,
     "aggregateSkips": {
       "ratio-over-gate": 7
     }
   },
-  "commitSha": "bd4c98eecc0f6762dce26c1009ea34f8ba9a99e2"
+  "commitSha": "d9a8bf12796b46af9ede917a23f3e6cc6018bb28"
 }
