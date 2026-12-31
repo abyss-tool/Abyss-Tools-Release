@@ -1,21 +1,35 @@
 {
   "schema": "abyss-changelog-v1",
-  "generatedAt": "2026-12-31T22:49:46Z",
+  "generatedAt": "2026-12-31T23:15:09Z",
   "latest": {
-    "versionName": "0.12.215",
-    "versionCode": 384,
-    "tag": "v0.12.215",
+    "versionName": "0.12.216",
+    "versionCode": 385,
+    "tag": "v0.12.216",
     "date": "2026-12-31",
-    "title": "v0.12.215 —— fix(privilege): E1 复核修订——resolve 兼容路径回落全局默认、全局默认损坏如实上报、互斥断言同一实例、已发出分支构造先前回退",
+    "title": "v0.12.216 —— fix(app): 批 2 复核意见收口——钉选损坏提示原子更新、回退审计镜像如实标注被拒、失败类型人话补全、测试断言加强",
     "notes": [
-      "- fix(privilege): E1 复核修订——resolve 兼容路径回落全局默认、全局默认损坏如实上报、互斥断言同一实例、已发出分支构造先前回退",
-      "- fix(privilege): E1 独立审查修订——拒绝路径保留已发生回退、审计日志 fsync、钉选损坏不静默回落、补取消与轮转用例",
-      "- feat(privilege): 钉选偏好存取 + 审计耐久门 + JSONL 调度审计日志（P11-E 批 1，纯 JVM）"
+      "- fix(app): 批 2 复核意见收口——钉选损坏提示原子更新、回退审计镜像如实标注被拒、失败类型人话补全、测试断言加强",
+      "- feat(app): 钉选偏好持久化 + 审计日志接线 + 权限中心钉选管理与调度结果卡（P11-E 批 2）",
+      "- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）"
     ],
-    "markdown": "- fix(privilege): E1 复核修订——resolve 兼容路径回落全局默认、全局默认损坏如实上报、互斥断言同一实例、已发出分支构造先前回退\n- fix(privilege): E1 独立审查修订——拒绝路径保留已发生回退、审计日志 fsync、钉选损坏不静默回落、补取消与轮转用例\n- feat(privilege): 钉选偏好存取 + 审计耐久门 + JSONL 调度审计日志（P11-E 批 1，纯 JVM）",
-    "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.12.215"
+    "markdown": "- fix(app): 批 2 复核意见收口——钉选损坏提示原子更新、回退审计镜像如实标注被拒、失败类型人话补全、测试断言加强\n- feat(app): 钉选偏好持久化 + 审计日志接线 + 权限中心钉选管理与调度结果卡（P11-E 批 2）\n- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）",
+    "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.12.216"
   },
   "history": [
+    {
+      "versionName": "0.12.215",
+      "versionCode": 384,
+      "tag": "v0.12.215",
+      "date": "2026-12-31",
+      "title": "v0.12.215 —— fix(privilege): E1 复核修订——resolve 兼容路径回落全局默认、全局默认损坏如实上报、互斥断言同一实例、已发出分支构造先前回退",
+      "notes": [
+        "- fix(privilege): E1 复核修订——resolve 兼容路径回落全局默认、全局默认损坏如实上报、互斥断言同一实例、已发出分支构造先前回退",
+        "- fix(privilege): E1 独立审查修订——拒绝路径保留已发生回退、审计日志 fsync、钉选损坏不静默回落、补取消与轮转用例",
+        "- feat(privilege): 钉选偏好存取 + 审计耐久门 + JSONL 调度审计日志（P11-E 批 1，纯 JVM）"
+      ],
+      "markdown": "- fix(privilege): E1 复核修订——resolve 兼容路径回落全局默认、全局默认损坏如实上报、互斥断言同一实例、已发出分支构造先前回退\n- fix(privilege): E1 独立审查修订——拒绝路径保留已发生回退、审计日志 fsync、钉选损坏不静默回落、补取消与轮转用例\n- feat(privilege): 钉选偏好存取 + 审计耐久门 + JSONL 调度审计日志（P11-E 批 1，纯 JVM）",
+      "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.12.215"
+    },
     {
       "versionName": "0.12.214",
       "versionCode": 383,
@@ -282,20 +296,6 @@
       ],
       "markdown": "- refactor(ui): 单选过滤收敛为 M3 SegmentedButton（GH #393/#395） (#441)\n- chore(readme): 刷新仓库指标卡 [skip ci]\n- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）",
       "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.12.196"
-    },
-    {
-      "versionName": "0.12.195",
-      "versionCode": 364,
-      "tag": "v0.12.195",
-      "date": "2026-12-31",
-      "title": "v0.12.195 —— docs(p11): P11-B 收尾四件套——实施记录/测试报告/独立审查报告 + DL-021 + 交接终态（停在 P11-C 门槛前）",
-      "notes": [
-        "- docs(p11): P11-B 收尾四件套——实施记录/测试报告/独立审查报告 + DL-021 + 交接终态（停在 P11-C 门槛前）",
-        "- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）",
-        "- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）"
-      ],
-      "markdown": "- docs(p11): P11-B 收尾四件套——实施记录/测试报告/独立审查报告 + DL-021 + 交接终态（停在 P11-C 门槛前）\n- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）\n- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）",
-      "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.12.195"
     }
   ]
 }
