@@ -1,25 +1,21 @@
 {
   "schema": "abyss-channel-health-v1",
   "verdict": "DEGRADED",
-  "latestTag": "v0.12.202",
-  "versionCode": 371,
-  "publishedAt": "2026-12-31T15:32:23Z",
+  "latestTag": "v0.12.203",
+  "versionCode": 372,
+  "publishedAt": "2026-12-31T15:55:27Z",
   "fullSizeBytes": 27331697,
   "delivery": {
     "patch": true,
     "full": true,
-    "patchFromTag": "v0.12.201"
+    "patchFromTag": "v0.12.202"
   },
   "skipReason": null,
-  "legs": 21,
-  "aggregates": 5,
-  "ingressToLatest": 5,
+  "legs": 26,
+  "aggregates": 6,
+  "ingressToLatest": 6,
   "window": 8,
   "windowReachability": {
-    "v0.12.194": {
-      "hops": null,
-      "chainBytes": 0
-    },
     "v0.12.195": {
       "hops": null,
       "chainBytes": 0
@@ -30,46 +26,49 @@
     },
     "v0.12.197": {
       "hops": 1,
-      "chainBytes": 9221439
+      "chainBytes": 9221280
     },
     "v0.12.198": {
       "hops": 1,
-      "chainBytes": 9208611
+      "chainBytes": 9205730
     },
     "v0.12.199": {
       "hops": 1,
-      "chainBytes": 9101893
+      "chainBytes": 9148987
     },
     "v0.12.200": {
       "hops": 1,
-      "chainBytes": 9170071
+      "chainBytes": 9170755
     },
     "v0.12.201": {
       "hops": 1,
-      "chainBytes": 9157961
+      "chainBytes": 9152780
+    },
+    "v0.12.202": {
+      "hops": 1,
+      "chainBytes": 4524694
     }
   },
-  "reachableBases": 5,
+  "reachableBases": 6,
   "unreachableBases": [
-    "v0.12.194",
     "v0.12.195",
     "v0.12.196"
   ],
   "aggregateSkips": {
-    "ratio-over-gate": 3
+    "ratio-over-gate": 2
   },
   "unexplainedUnreachable": 0,
-  "tagCount": 10,
-  "indexBytes": 11403,
+  "tagCount": 11,
+  "indexBytes": 13947,
   "indexLimitBytes": 32768,
   "patchRatio": {
-    "min": 0.249,
+    "min": 0.166,
     "median": 0.335,
     "max": 0.337
   },
   "assetsVerified": true,
   "failures": [],
   "warnings": [
-    "窗口内 3/8 个基座不可达：v0.12.194, v0.12.195, v0.12.196 —— 已解释（聚合腿 ratio-over-gate ×3）"
+    "窗口内 2/8 个基座不可达：v0.12.195, v0.12.196 —— 已解释（聚合腿 ratio-over-gate ×2）"
   ]
 }
