@@ -1,21 +1,35 @@
 {
   "schema": "abyss-changelog-v1",
-  "generatedAt": "2026-12-31T22:11:34Z",
+  "generatedAt": "2026-12-31T22:49:46Z",
   "latest": {
-    "versionName": "0.12.214",
-    "versionCode": 383,
-    "tag": "v0.12.214",
+    "versionName": "0.12.215",
+    "versionCode": 384,
+    "tag": "v0.12.215",
     "date": "2026-12-31",
-    "title": "v0.12.214 —— docs(p11): 收尾文档批独立核对修订——DL-024 行补列、12-07 失败证据更正、重跑/覆盖口径与计数统一",
+    "title": "v0.12.215 —— fix(privilege): E1 复核修订——resolve 兼容路径回落全局默认、全局默认损坏如实上报、互斥断言同一实例、已发出分支构造先前回退",
     "notes": [
-      "- docs(p11): 收尾文档批独立核对修订——DL-024 行补列、12-07 失败证据更正、重跑/覆盖口径与计数统一",
-      "- docs(p11): P11-D 收尾核查报告——#458 合并后 CI 红灯根因与证据、文档事实修正、P11-E 自动启动登记（DL-024）",
-      "- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）"
+      "- fix(privilege): E1 复核修订——resolve 兼容路径回落全局默认、全局默认损坏如实上报、互斥断言同一实例、已发出分支构造先前回退",
+      "- fix(privilege): E1 独立审查修订——拒绝路径保留已发生回退、审计日志 fsync、钉选损坏不静默回落、补取消与轮转用例",
+      "- feat(privilege): 钉选偏好存取 + 审计耐久门 + JSONL 调度审计日志（P11-E 批 1，纯 JVM）"
     ],
-    "markdown": "- docs(p11): 收尾文档批独立核对修订——DL-024 行补列、12-07 失败证据更正、重跑/覆盖口径与计数统一\n- docs(p11): P11-D 收尾核查报告——#458 合并后 CI 红灯根因与证据、文档事实修正、P11-E 自动启动登记（DL-024）\n- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）",
-    "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.12.214"
+    "markdown": "- fix(privilege): E1 复核修订——resolve 兼容路径回落全局默认、全局默认损坏如实上报、互斥断言同一实例、已发出分支构造先前回退\n- fix(privilege): E1 独立审查修订——拒绝路径保留已发生回退、审计日志 fsync、钉选损坏不静默回落、补取消与轮转用例\n- feat(privilege): 钉选偏好存取 + 审计耐久门 + JSONL 调度审计日志（P11-E 批 1，纯 JVM）",
+    "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.12.215"
   },
   "history": [
+    {
+      "versionName": "0.12.214",
+      "versionCode": 383,
+      "tag": "v0.12.214",
+      "date": "2026-12-31",
+      "title": "v0.12.214 —— docs(p11): 收尾文档批独立核对修订——DL-024 行补列、12-07 失败证据更正、重跑/覆盖口径与计数统一",
+      "notes": [
+        "- docs(p11): 收尾文档批独立核对修订——DL-024 行补列、12-07 失败证据更正、重跑/覆盖口径与计数统一",
+        "- docs(p11): P11-D 收尾核查报告——#458 合并后 CI 红灯根因与证据、文档事实修正、P11-E 自动启动登记（DL-024）",
+        "- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）"
+      ],
+      "markdown": "- docs(p11): 收尾文档批独立核对修订——DL-024 行补列、12-07 失败证据更正、重跑/覆盖口径与计数统一\n- docs(p11): P11-D 收尾核查报告——#458 合并后 CI 红灯根因与证据、文档事实修正、P11-E 自动启动登记（DL-024）\n- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）",
+      "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.12.214"
+    },
     {
       "versionName": "0.12.213",
       "versionCode": 382,
@@ -282,20 +296,6 @@
       ],
       "markdown": "- docs(p11): P11-B 收尾四件套——实施记录/测试报告/独立审查报告 + DL-021 + 交接终态（停在 P11-C 门槛前）\n- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）\n- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）",
       "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.12.195"
-    },
-    {
-      "versionName": "0.12.194",
-      "versionCode": 363,
-      "tag": "v0.12.194",
-      "date": "2026-12-31",
-      "title": "v0.12.194 —— chore(gates): 重新触发 PR 事件——R6 tools-rewrite 正文标记不随 rerun 传播（PR_BODY 取事件时快照）",
-      "notes": [
-        "- chore(gates): 重新触发 PR 事件——R6 tools-rewrite 正文标记不随 rerun 传播（PR_BODY 取事件时快照）",
-        "- chore(gates): P11-B 操作目录与放行面冻结门禁第 38 步——SPI 八方法/allows 消费点/零拼串/执行面/daemon 解耦/双源一致",
-        "- chore(gates): P11-B 操作目录与放行面冻结门禁第 38 步（SPI 冻结/allows 消费点冻结/零拼串/执行面冻结/daemon 解耦/双源一致）"
-      ],
-      "markdown": "- chore(gates): 重新触发 PR 事件——R6 tools-rewrite 正文标记不随 rerun 传播（PR_BODY 取事件时快照）\n- chore(gates): P11-B 操作目录与放行面冻结门禁第 38 步——SPI 八方法/allows 消费点/零拼串/执行面/daemon 解耦/双源一致\n- chore(gates): P11-B 操作目录与放行面冻结门禁第 38 步（SPI 冻结/allows 消费点冻结/零拼串/执行面冻结/daemon 解耦/双源一致）",
-      "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.12.194"
     }
   ]
 }
