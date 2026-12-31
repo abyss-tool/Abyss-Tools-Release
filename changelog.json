@@ -1,22 +1,40 @@
 {
   "schema": "abyss-changelog-v1",
-  "generatedAt": "2026-12-31T04:50:35Z",
+  "generatedAt": "2026-12-31T06:26:46Z",
   "latest": {
-    "versionName": "0.12.192",
-    "versionCode": 361,
-    "tag": "v0.12.192",
+    "versionName": "0.12.193",
+    "versionCode": 362,
+    "tag": "v0.12.193",
     "date": "2026-12-31",
-    "title": "v0.12.192 —— docs(spec): N-RTB-001 0.6 四轨道多模式扩展 + DC-027 0.6 adapterId 命名空间 + 索引 + DL-020 + 路线图 0.4 + 交接终态",
+    "title": "v0.12.193 —— fix(p11b): 独立审查修复——探测在途的通道事实如实「不可判」，不预判「未找到 su」（诚实纪律）",
     "notes": [
-      "- docs(spec): N-RTB-001 0.6 四轨道多模式扩展 + DC-027 0.6 adapterId 命名空间 + 索引 + DL-020 + 路线图 0.4 + 交接终态",
-      "- docs(p11): P11-A 正式材料七份——架构规格/矩阵正式版/安全登记/决策登记/死锁方案/准入规格",
-      "- docs(p11): P11-0 基线审计与多模式权限后端设计九份原始文档入库",
-      "- docs(p11): P11-A 规格修订与编码准入准备（DL-020）——正式规格入库 + 安全/决策登记 + 死锁方案 + 准入规格"
+      "- fix(p11b): 独立审查修复——探测在途的通道事实如实「不可判」，不预判「未找到 su」（诚实纪律）",
+      "- fix(p11b): 敏感 API 新增行补决策注释——SA-3（getOrNull 吞没理由：fail-closed 不猜可用）",
+      "- fix(app): 控制器后端参数类型改全限定名——I-12 句法门禁下显式标注核心层引用（非实现类）",
+      "- test(core:privilege): 静态矩阵双源一致测试对齐文档行结构——§3.1 无 adb 占位列（占位零操作）",
+      "- feat(app,shizukukit): P11-B 多后端装配与权限中心只读总览——shellAvailable 解耦与五层状态接入",
+      "- feat(core:privilege): P11-B 多模式权限后端基础设施——操作目录/六轴矩阵/五层模型/四轨道/六后端视图与 SPI 兼容扩展",
+      "- feat(core:privilege): P11-B 多模式权限后端基础设施——操作目录/六轴矩阵/五层状态/四轨道后端视图与 SPI 兼容扩展"
     ],
-    "markdown": "- docs(spec): N-RTB-001 0.6 四轨道多模式扩展 + DC-027 0.6 adapterId 命名空间 + 索引 + DL-020 + 路线图 0.4 + 交接终态\n- docs(p11): P11-A 正式材料七份——架构规格/矩阵正式版/安全登记/决策登记/死锁方案/准入规格\n- docs(p11): P11-0 基线审计与多模式权限后端设计九份原始文档入库\n- docs(p11): P11-A 规格修订与编码准入准备（DL-020）——正式规格入库 + 安全/决策登记 + 死锁方案 + 准入规格",
-    "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.12.192"
+    "markdown": "- fix(p11b): 独立审查修复——探测在途的通道事实如实「不可判」，不预判「未找到 su」（诚实纪律）\n- fix(p11b): 敏感 API 新增行补决策注释——SA-3（getOrNull 吞没理由：fail-closed 不猜可用）\n- fix(app): 控制器后端参数类型改全限定名——I-12 句法门禁下显式标注核心层引用（非实现类）\n- test(core:privilege): 静态矩阵双源一致测试对齐文档行结构——§3.1 无 adb 占位列（占位零操作）\n- feat(app,shizukukit): P11-B 多后端装配与权限中心只读总览——shellAvailable 解耦与五层状态接入\n- feat(core:privilege): P11-B 多模式权限后端基础设施——操作目录/六轴矩阵/五层模型/四轨道/六后端视图与 SPI 兼容扩展\n- feat(core:privilege): P11-B 多模式权限后端基础设施——操作目录/六轴矩阵/五层状态/四轨道后端视图与 SPI 兼容扩展",
+    "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.12.193"
   },
   "history": [
+    {
+      "versionName": "0.12.192",
+      "versionCode": 361,
+      "tag": "v0.12.192",
+      "date": "2026-12-31",
+      "title": "v0.12.192 —— docs(spec): N-RTB-001 0.6 四轨道多模式扩展 + DC-027 0.6 adapterId 命名空间 + 索引 + DL-020 + 路线图 0.4 + 交接终态",
+      "notes": [
+        "- docs(spec): N-RTB-001 0.6 四轨道多模式扩展 + DC-027 0.6 adapterId 命名空间 + 索引 + DL-020 + 路线图 0.4 + 交接终态",
+        "- docs(p11): P11-A 正式材料七份——架构规格/矩阵正式版/安全登记/决策登记/死锁方案/准入规格",
+        "- docs(p11): P11-0 基线审计与多模式权限后端设计九份原始文档入库",
+        "- docs(p11): P11-A 规格修订与编码准入准备（DL-020）——正式规格入库 + 安全/决策登记 + 死锁方案 + 准入规格"
+      ],
+      "markdown": "- docs(spec): N-RTB-001 0.6 四轨道多模式扩展 + DC-027 0.6 adapterId 命名空间 + 索引 + DL-020 + 路线图 0.4 + 交接终态\n- docs(p11): P11-A 正式材料七份——架构规格/矩阵正式版/安全登记/决策登记/死锁方案/准入规格\n- docs(p11): P11-0 基线审计与多模式权限后端设计九份原始文档入库\n- docs(p11): P11-A 规格修订与编码准入准备（DL-020）——正式规格入库 + 安全/决策登记 + 死锁方案 + 准入规格",
+      "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.12.192"
+    },
     {
       "versionName": "0.12.191",
       "versionCode": 360,
@@ -296,25 +314,6 @@
       ],
       "markdown": "- docs(project): 路线图对齐 #417 已合并与 #418 待合并状态\n- refactor(designsystem): HudGlass 玻璃背景形参改用 glass 包门面别名（R4 存量收口）\n- chore(handover): 合入 main（v0.12.172）并按信息超集消解两份交接文档冲突\n- feat(p7): N-ENG-012 超长文件拆分批——UI 三件清偿（5,323/2,522/1,795 行 → 19 文件）",
       "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.12.173"
-    },
-    {
-      "versionName": "0.12.172",
-      "versionCode": 341,
-      "tag": "v0.12.172",
-      "date": "2026-12-30",
-      "title": "v0.12.172 —— docs(p6): 最终独立复审轮——测试文件数实证修正 10→14 与基线漂移补记",
-      "notes": [
-        "- docs(p6): 最终独立复审轮——测试文件数实证修正 10→14 与基线漂移补记",
-        "- chore(readme): 刷新仓库指标卡 [skip ci]",
-        "- docs(p6): 实施记录补录 PR #417 CI 4/4 证据",
-        "- docs: v0.12.171 发布报告与 P6 批次档案",
-        "- chore(tools): N-ENG-012 无测试台账八模块销记",
-        "- feat(feature): 七模块测试补齐与可测性提取",
-        "- feat(linux-runtime): P0 契约面测试与信任源动态优先序修复",
-        "- feat(p6): N-ENG-012 台账测试债务清偿（8 模块 93 例 + 动态优先序修复）"
-      ],
-      "markdown": "- docs(p6): 最终独立复审轮——测试文件数实证修正 10→14 与基线漂移补记\n- chore(readme): 刷新仓库指标卡 [skip ci]\n- docs(p6): 实施记录补录 PR #417 CI 4/4 证据\n- docs: v0.12.171 发布报告与 P6 批次档案\n- chore(tools): N-ENG-012 无测试台账八模块销记\n- feat(feature): 七模块测试补齐与可测性提取\n- feat(linux-runtime): P0 契约面测试与信任源动态优先序修复\n- feat(p6): N-ENG-012 台账测试债务清偿（8 模块 93 例 + 动态优先序修复）",
-      "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.12.172"
     }
   ]
 }
