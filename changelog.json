@@ -1,21 +1,35 @@
 {
   "schema": "abyss-changelog-v1",
-  "generatedAt": "2026-12-31T16:10:29Z",
+  "generatedAt": "2026-12-31T17:15:23Z",
   "latest": {
-    "versionName": "0.12.204",
-    "versionCode": 373,
-    "tag": "v0.12.204",
+    "versionName": "0.12.205",
+    "versionCode": 374,
+    "tag": "v0.12.205",
     "date": "2026-12-31",
-    "title": "v0.12.204 —— docs(p11): P11-C 安全收口批交付——实施报告/逐项关闭证据/独立安全审查/测试与回归报告 + 登记表销记 + 交接终态",
+    "title": "v0.12.205 —— docs(p11): OPEN-3 裁决落库审查修订——架构规格 shizuku-shell 行 REQUIRED、目标态标注、测试命名去「豁免轨道」",
     "notes": [
-      "- docs(p11): P11-C 安全收口批交付——实施报告/逐项关闭证据/独立安全审查/测试与回归报告 + 登记表销记 + 交接终态",
-      "- docs(p11): P11-C 安全收口批交付——报告四件套 + 登记表销记 + 交接终态",
+      "- docs(p11): OPEN-3 裁决落库审查修订——架构规格 shizuku-shell 行 REQUIRED、目标态标注、测试命名去「豁免轨道」",
+      "- refactor(privilege): OPEN-3 裁决落库——ArchiveGate 废止 EXEMPT、identity-probe 回归 REQUIRED 全额资格门（P11-D 批 1/6）",
       "- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）"
     ],
-    "markdown": "- docs(p11): P11-C 安全收口批交付——实施报告/逐项关闭证据/独立安全审查/测试与回归报告 + 登记表销记 + 交接终态\n- docs(p11): P11-C 安全收口批交付——报告四件套 + 登记表销记 + 交接终态\n- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）",
-    "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.12.204"
+    "markdown": "- docs(p11): OPEN-3 裁决落库审查修订——架构规格 shizuku-shell 行 REQUIRED、目标态标注、测试命名去「豁免轨道」\n- refactor(privilege): OPEN-3 裁决落库——ArchiveGate 废止 EXEMPT、identity-probe 回归 REQUIRED 全额资格门（P11-D 批 1/6）\n- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）",
+    "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.12.205"
   },
   "history": [
+    {
+      "versionName": "0.12.204",
+      "versionCode": 373,
+      "tag": "v0.12.204",
+      "date": "2026-12-31",
+      "title": "v0.12.204 —— docs(p11): P11-C 安全收口批交付——实施报告/逐项关闭证据/独立安全审查/测试与回归报告 + 登记表销记 + 交接终态",
+      "notes": [
+        "- docs(p11): P11-C 安全收口批交付——实施报告/逐项关闭证据/独立安全审查/测试与回归报告 + 登记表销记 + 交接终态",
+        "- docs(p11): P11-C 安全收口批交付——报告四件套 + 登记表销记 + 交接终态",
+        "- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）"
+      ],
+      "markdown": "- docs(p11): P11-C 安全收口批交付——实施报告/逐项关闭证据/独立安全审查/测试与回归报告 + 登记表销记 + 交接终态\n- docs(p11): P11-C 安全收口批交付——报告四件套 + 登记表销记 + 交接终态\n- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）",
+      "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.12.204"
+    },
     {
       "versionName": "0.12.203",
       "versionCode": 372,
@@ -286,21 +300,6 @@
       ],
       "markdown": "- docs(p9): P9-4 收尾——测试报告 + 安全审查 + 规格终态 N-DPR-001 0.6 + 交接终态（DL-018 执行完毕）\n- docs(p9): P9-4 收尾——测试报告 + 安全审查 + 规格终态 + 交接终态（DL-018 执行完毕）\n- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）",
       "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.12.185"
-    },
-    {
-      "versionName": "0.12.184",
-      "versionCode": 353,
-      "tag": "v0.12.184",
-      "date": "2026-12-30",
-      "title": "v0.12.184 —— fix(shizukukit): P9-3 识别文案单测编译修正 + root 管理器集合展示修正（CI Build & Test 失败）",
-      "notes": [
-        "- fix(shizukukit): P9-3 识别文案单测编译修正 + root 管理器集合展示修正（CI Build & Test 失败）",
-        "- test(app): P9-3 修复 describe() 作用域错误——profile 改为显式入参（CI androidTest 编译失败）",
-        "- test(app): P9-3 模拟器矩阵行——厂商断言改为声明值非空（AOSP default 镜像实测 MANUFACTURER=unknown）",
-        "- feat(shizukukit): P9-3 权限中心设备识别分区 + CI 模拟器识别矩阵行 + 识别矩阵文档"
-      ],
-      "markdown": "- fix(shizukukit): P9-3 识别文案单测编译修正 + root 管理器集合展示修正（CI Build & Test 失败）\n- test(app): P9-3 修复 describe() 作用域错误——profile 改为显式入参（CI androidTest 编译失败）\n- test(app): P9-3 模拟器矩阵行——厂商断言改为声明值非空（AOSP default 镜像实测 MANUFACTURER=unknown）\n- feat(shizukukit): P9-3 权限中心设备识别分区 + CI 模拟器识别矩阵行 + 识别矩阵文档",
-      "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.12.184"
     }
   ]
 }
