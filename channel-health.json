@@ -1,65 +1,64 @@
 {
   "schema": "abyss-channel-health-v1",
   "verdict": "DEGRADED",
-  "latestTag": "v0.12.203",
-  "versionCode": 372,
-  "publishedAt": "2026-12-31T15:55:27Z",
+  "latestTag": "v0.12.204",
+  "versionCode": 373,
+  "publishedAt": "2026-12-31T16:09:26Z",
   "fullSizeBytes": 27331697,
   "delivery": {
     "patch": true,
     "full": true,
-    "patchFromTag": "v0.12.202"
+    "patchFromTag": "v0.12.203"
   },
   "skipReason": null,
-  "legs": 26,
-  "aggregates": 6,
-  "ingressToLatest": 6,
+  "legs": 31,
+  "aggregates": 7,
+  "ingressToLatest": 7,
   "window": 8,
   "windowReachability": {
-    "v0.12.195": {
-      "hops": null,
-      "chainBytes": 0
-    },
     "v0.12.196": {
       "hops": null,
       "chainBytes": 0
     },
     "v0.12.197": {
       "hops": 1,
-      "chainBytes": 9221280
+      "chainBytes": 9221107
     },
     "v0.12.198": {
       "hops": 1,
-      "chainBytes": 9205730
+      "chainBytes": 9205983
     },
     "v0.12.199": {
       "hops": 1,
-      "chainBytes": 9148987
+      "chainBytes": 9147844
     },
     "v0.12.200": {
       "hops": 1,
-      "chainBytes": 9170755
+      "chainBytes": 9167123
     },
     "v0.12.201": {
       "hops": 1,
-      "chainBytes": 9152780
+      "chainBytes": 9156312
     },
     "v0.12.202": {
       "hops": 1,
-      "chainBytes": 4524694
+      "chainBytes": 9071766
+    },
+    "v0.12.203": {
+      "hops": 1,
+      "chainBytes": 8392469
     }
   },
-  "reachableBases": 6,
+  "reachableBases": 7,
   "unreachableBases": [
-    "v0.12.195",
     "v0.12.196"
   ],
   "aggregateSkips": {
-    "ratio-over-gate": 2
+    "ratio-over-gate": 1
   },
   "unexplainedUnreachable": 0,
-  "tagCount": 11,
-  "indexBytes": 13947,
+  "tagCount": 12,
+  "indexBytes": 16491,
   "indexLimitBytes": 32768,
   "patchRatio": {
     "min": 0.166,
@@ -69,6 +68,6 @@
   "assetsVerified": true,
   "failures": [],
   "warnings": [
-    "窗口内 2/8 个基座不可达：v0.12.195, v0.12.196 —— 已解释（聚合腿 ratio-over-gate ×2）"
+    "窗口内 1/8 个基座不可达：v0.12.196 —— 已解释（聚合腿 ratio-over-gate ×1）"
   ]
 }
