@@ -1,60 +1,71 @@
 {
   "schema": "abyss-channel-health-v1",
-  "verdict": "HEALTHY",
-  "latestTag": "v0.12.186",
-  "versionCode": 355,
-  "publishedAt": "2026-12-31T00:00:08Z",
-  "fullSizeBytes": 27167885,
+  "verdict": "DEGRADED",
+  "latestTag": "v0.12.187",
+  "versionCode": 356,
+  "publishedAt": "2026-12-31T00:43:39Z",
+  "fullSizeBytes": 27233421,
   "delivery": {
-    "patch": true,
+    "patch": false,
     "full": true,
-    "patchFromTag": "v0.12.185"
+    "patchFromTag": null
   },
-  "skipReason": null,
-  "legs": 64,
-  "aggregates": 8,
-  "ingressToLatest": 8,
+  "skipReason": "ratio-over-gate",
+  "legs": 56,
+  "aggregates": 0,
+  "ingressToLatest": 0,
   "window": 8,
   "windowReachability": {
-    "v0.12.178": {
-      "hops": 1,
-      "chainBytes": 9216012
-    },
     "v0.12.179": {
-      "hops": 1,
-      "chainBytes": 9214980
+      "hops": null,
+      "chainBytes": 0
     },
     "v0.12.180": {
-      "hops": 1,
-      "chainBytes": 9213012
+      "hops": null,
+      "chainBytes": 0
     },
     "v0.12.181": {
-      "hops": 1,
-      "chainBytes": 9211287
+      "hops": null,
+      "chainBytes": 0
     },
     "v0.12.182": {
-      "hops": 1,
-      "chainBytes": 9219295
+      "hops": null,
+      "chainBytes": 0
     },
     "v0.12.183": {
-      "hops": 1,
-      "chainBytes": 8961045
+      "hops": null,
+      "chainBytes": 0
     },
     "v0.12.184": {
-      "hops": 1,
-      "chainBytes": 6911814
+      "hops": null,
+      "chainBytes": 0
     },
     "v0.12.185": {
-      "hops": 1,
-      "chainBytes": 9019892
+      "hops": null,
+      "chainBytes": 0
+    },
+    "v0.12.186": {
+      "hops": null,
+      "chainBytes": 0
     }
   },
-  "reachableBases": 8,
-  "unreachableBases": [],
-  "aggregateSkips": null,
+  "reachableBases": 0,
+  "unreachableBases": [
+    "v0.12.179",
+    "v0.12.180",
+    "v0.12.181",
+    "v0.12.182",
+    "v0.12.183",
+    "v0.12.184",
+    "v0.12.185",
+    "v0.12.186"
+  ],
+  "aggregateSkips": {
+    "ratio-over-gate": 7
+  },
   "unexplainedUnreachable": 0,
   "tagCount": 16,
-  "indexBytes": 30907,
+  "indexBytes": 24066,
   "indexLimitBytes": 32768,
   "patchRatio": {
     "min": 0.2,
@@ -63,5 +74,7 @@
   },
   "assetsVerified": true,
   "failures": [],
-  "warnings": []
+  "warnings": [
+    "latestTag v0.12.187 无差分入边 —— 已解释降级（skipReason=ratio-over-gate），本版整包交付"
+  ]
 }
