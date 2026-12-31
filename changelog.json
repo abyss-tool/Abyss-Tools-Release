@@ -1,22 +1,36 @@
 {
   "schema": "abyss-changelog-v1",
-  "generatedAt": "2026-12-31T19:03:12Z",
+  "generatedAt": "2026-12-31T19:43:54Z",
   "latest": {
-    "versionName": "0.12.211",
-    "versionCode": 380,
-    "tag": "v0.12.211",
+    "versionName": "0.12.212",
+    "versionCode": 381,
+    "tag": "v0.12.212",
     "date": "2026-12-31",
-    "title": "v0.12.211 —— fix(privilege): 调度器第二轮复核修订——每次尝试重新等待确认、钉选结果带失败类型、异常沿用尝试轨迹（P11-D 批 5）",
+    "title": "v0.12.212 —— docs(p11): P11-D 文档批事实核查修订——测试计数 / 用例名 / 合并后 main CI 偶发红灯登记 / 交接文档陈旧表述清理",
     "notes": [
-      "- fix(privilege): 调度器第二轮复核修订——每次尝试重新等待确认、钉选结果带失败类型、异常沿用尝试轨迹（P11-D 批 5）",
-      "- fix(privilege): 调度器审查修订——截止自用户确认起算、异常边界、复核按操作同口径、回退计数与轨迹校正（P11-D 批 5）",
-      "- fix(app): 调度器接线补 schedule 包导入（CI :app 编译红修正，P11-D 批 5）",
-      "- feat(privilege): 统一权限调度器 + 统一执行结果 + 审计 + :app 接线（P11-D 批 5/6）"
+      "- docs(p11): P11-D 文档批事实核查修订——测试计数 / 用例名 / 合并后 main CI 偶发红灯登记 / 交接文档陈旧表述清理",
+      "- docs(p11): P11-D 统一权限调度交付——实施报告 / 后端选择 / 安全回退 / 测试 / 独立审查 + F-4 NOTE 复审结论 + 登记表与交接终态",
+      "- docs(p11): P11-D 统一权限调度交付——文档七件套 + 登记表与交接终态（P11-D 批 6/6）"
     ],
-    "markdown": "- fix(privilege): 调度器第二轮复核修订——每次尝试重新等待确认、钉选结果带失败类型、异常沿用尝试轨迹（P11-D 批 5）\n- fix(privilege): 调度器审查修订——截止自用户确认起算、异常边界、复核按操作同口径、回退计数与轨迹校正（P11-D 批 5）\n- fix(app): 调度器接线补 schedule 包导入（CI :app 编译红修正，P11-D 批 5）\n- feat(privilege): 统一权限调度器 + 统一执行结果 + 审计 + :app 接线（P11-D 批 5/6）",
-    "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.12.211"
+    "markdown": "- docs(p11): P11-D 文档批事实核查修订——测试计数 / 用例名 / 合并后 main CI 偶发红灯登记 / 交接文档陈旧表述清理\n- docs(p11): P11-D 统一权限调度交付——实施报告 / 后端选择 / 安全回退 / 测试 / 独立审查 + F-4 NOTE 复审结论 + 登记表与交接终态\n- docs(p11): P11-D 统一权限调度交付——文档七件套 + 登记表与交接终态（P11-D 批 6/6）",
+    "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.12.212"
   },
   "history": [
+    {
+      "versionName": "0.12.211",
+      "versionCode": 380,
+      "tag": "v0.12.211",
+      "date": "2026-12-31",
+      "title": "v0.12.211 —— fix(privilege): 调度器第二轮复核修订——每次尝试重新等待确认、钉选结果带失败类型、异常沿用尝试轨迹（P11-D 批 5）",
+      "notes": [
+        "- fix(privilege): 调度器第二轮复核修订——每次尝试重新等待确认、钉选结果带失败类型、异常沿用尝试轨迹（P11-D 批 5）",
+        "- fix(privilege): 调度器审查修订——截止自用户确认起算、异常边界、复核按操作同口径、回退计数与轨迹校正（P11-D 批 5）",
+        "- fix(app): 调度器接线补 schedule 包导入（CI :app 编译红修正，P11-D 批 5）",
+        "- feat(privilege): 统一权限调度器 + 统一执行结果 + 审计 + :app 接线（P11-D 批 5/6）"
+      ],
+      "markdown": "- fix(privilege): 调度器第二轮复核修订——每次尝试重新等待确认、钉选结果带失败类型、异常沿用尝试轨迹（P11-D 批 5）\n- fix(privilege): 调度器审查修订——截止自用户确认起算、异常边界、复核按操作同口径、回退计数与轨迹校正（P11-D 批 5）\n- fix(app): 调度器接线补 schedule 包导入（CI :app 编译红修正，P11-D 批 5）\n- feat(privilege): 统一权限调度器 + 统一执行结果 + 审计 + :app 接线（P11-D 批 5/6）",
+      "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.12.211"
+    },
     {
       "versionName": "0.12.210",
       "versionCode": 379,
@@ -287,20 +301,6 @@
       ],
       "markdown": "- docs(spec): N-RTB-001 0.6 四轨道多模式扩展 + DC-027 0.6 adapterId 命名空间 + 索引 + DL-020 + 路线图 0.4 + 交接终态\n- docs(p11): P11-A 正式材料七份——架构规格/矩阵正式版/安全登记/决策登记/死锁方案/准入规格\n- docs(p11): P11-0 基线审计与多模式权限后端设计九份原始文档入库\n- docs(p11): P11-A 规格修订与编码准入准备（DL-020）——正式规格入库 + 安全/决策登记 + 死锁方案 + 准入规格",
       "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.12.192"
-    },
-    {
-      "versionName": "0.12.191",
-      "versionCode": 360,
-      "tag": "v0.12.191",
-      "date": "2026-12-31",
-      "title": "v0.12.191 —— docs(p10): P10-E 收尾——实施记录 + 测试报告 + 安全审查 + 模型 / 存储说明 + 证据矩阵 + 正式验收报告 + 交接终态（DL-019 执行完毕）",
-      "notes": [
-        "- docs(p10): P10-E 收尾——实施记录 + 测试报告 + 安全审查 + 模型 / 存储说明 + 证据矩阵 + 正式验收报告 + 交接终态（DL-019 执行完毕）",
-        "- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）",
-        "- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）"
-      ],
-      "markdown": "- docs(p10): P10-E 收尾——实施记录 + 测试报告 + 安全审查 + 模型 / 存储说明 + 证据矩阵 + 正式验收报告 + 交接终态（DL-019 执行完毕）\n- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）\n- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）",
-      "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.12.191"
     }
   ]
 }
