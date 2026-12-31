@@ -1,25 +1,21 @@
 {
   "schema": "abyss-channel-health-v1",
   "verdict": "DEGRADED",
-  "latestTag": "v0.12.196",
-  "versionCode": 365,
-  "publishedAt": "2026-12-31T12:05:00Z",
-  "fullSizeBytes": 27315341,
+  "latestTag": "v0.12.197",
+  "versionCode": 366,
+  "publishedAt": "2026-12-31T13:02:52Z",
+  "fullSizeBytes": 27315345,
   "delivery": {
-    "patch": true,
+    "patch": false,
     "full": true,
-    "patchFromTag": "v0.12.195"
+    "patchFromTag": null
   },
-  "skipReason": null,
-  "legs": 21,
-  "aggregates": 3,
-  "ingressToLatest": 3,
+  "skipReason": "ratio-over-gate",
+  "legs": 20,
+  "aggregates": 0,
+  "ingressToLatest": 0,
   "window": 8,
   "windowReachability": {
-    "v0.12.188": {
-      "hops": null,
-      "chainBytes": 0
-    },
     "v0.12.189": {
       "hops": null,
       "chainBytes": 0
@@ -37,41 +33,48 @@
       "chainBytes": 0
     },
     "v0.12.193": {
-      "hops": 1,
-      "chainBytes": 9129242
+      "hops": null,
+      "chainBytes": 0
     },
     "v0.12.194": {
-      "hops": 1,
-      "chainBytes": 9135962
+      "hops": null,
+      "chainBytes": 0
     },
     "v0.12.195": {
-      "hops": 1,
-      "chainBytes": 9132702
+      "hops": null,
+      "chainBytes": 0
+    },
+    "v0.12.196": {
+      "hops": null,
+      "chainBytes": 0
     }
   },
-  "reachableBases": 3,
+  "reachableBases": 0,
   "unreachableBases": [
-    "v0.12.188",
     "v0.12.189",
     "v0.12.190",
     "v0.12.191",
-    "v0.12.192"
+    "v0.12.192",
+    "v0.12.193",
+    "v0.12.194",
+    "v0.12.195",
+    "v0.12.196"
   ],
   "aggregateSkips": {
-    "ratio-over-gate": 5
+    "ratio-over-gate": 7
   },
   "unexplainedUnreachable": 0,
-  "tagCount": 10,
-  "indexBytes": 10555,
+  "tagCount": 11,
+  "indexBytes": 8802,
   "indexLimitBytes": 32768,
   "patchRatio": {
     "min": 0.214,
-    "median": 0.332,
+    "median": 0.333,
     "max": 0.336
   },
   "assetsVerified": true,
   "failures": [],
   "warnings": [
-    "窗口内 5/8 个基座不可达：v0.12.188, v0.12.189, v0.12.190, v0.12.191, v0.12.192 —— 已解释（聚合腿 ratio-over-gate ×5）"
+    "latestTag v0.12.197 无差分入边 —— 已解释降级（skipReason=ratio-over-gate），本版整包交付"
   ]
 }
