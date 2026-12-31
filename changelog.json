@@ -1,21 +1,35 @@
 {
   "schema": "abyss-changelog-v1",
-  "generatedAt": "2026-12-31T15:11:37Z",
+  "generatedAt": "2026-12-31T15:33:20Z",
   "latest": {
-    "versionName": "0.12.201",
-    "versionCode": 370,
-    "tag": "v0.12.201",
+    "versionName": "0.12.202",
+    "versionCode": 371,
+    "tag": "v0.12.202",
     "date": "2026-12-31",
-    "title": "v0.12.201 —— fix(app): F-2+F-6 PACKAGE_USAGE_STATS 声明补齐与 Sui 探测语义修正（P11-C 安全批 2/5）",
+    "title": "v0.12.202 —— fix(app): F-4 NexusStarter 旁路销除——su 执行收口 RootShellGateway.spawn（早退探测），startNexus 经引擎闭环（P11-C）",
     "notes": [
-      "- fix(app): F-2+F-6 PACKAGE_USAGE_STATS 声明补齐与 Sui 探测语义修正（P11-C 安全批 2/5）",
-      "- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）",
-      "- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）"
+      "- fix(app): F-4 NexusStarter 旁路销除——su 执行收口 RootShellGateway.spawn（早退探测），startNexus 经引擎闭环（P11-C）",
+      "- fix(privilege): F-4 引擎授权点接入 nexus-daemon-start 操作——载荷封闭 + 全额资格门 + 会话审计（P11-C）",
+      "- fix(privilege): F-4 NexusStarter 旁路 su 销除——nexus-daemon-start 引擎授权点接入（P11-C 安全批 4/5）"
     ],
-    "markdown": "- fix(app): F-2+F-6 PACKAGE_USAGE_STATS 声明补齐与 Sui 探测语义修正（P11-C 安全批 2/5）\n- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）\n- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）",
-    "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.12.201"
+    "markdown": "- fix(app): F-4 NexusStarter 旁路销除——su 执行收口 RootShellGateway.spawn（早退探测），startNexus 经引擎闭环（P11-C）\n- fix(privilege): F-4 引擎授权点接入 nexus-daemon-start 操作——载荷封闭 + 全额资格门 + 会话审计（P11-C）\n- fix(privilege): F-4 NexusStarter 旁路 su 销除——nexus-daemon-start 引擎授权点接入（P11-C 安全批 4/5）",
+    "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.12.202"
   },
   "history": [
+    {
+      "versionName": "0.12.201",
+      "versionCode": 370,
+      "tag": "v0.12.201",
+      "date": "2026-12-31",
+      "title": "v0.12.201 —— fix(app): F-2+F-6 PACKAGE_USAGE_STATS 声明补齐与 Sui 探测语义修正（P11-C 安全批 2/5）",
+      "notes": [
+        "- fix(app): F-2+F-6 PACKAGE_USAGE_STATS 声明补齐与 Sui 探测语义修正（P11-C 安全批 2/5）",
+        "- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）",
+        "- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）"
+      ],
+      "markdown": "- fix(app): F-2+F-6 PACKAGE_USAGE_STATS 声明补齐与 Sui 探测语义修正（P11-C 安全批 2/5）\n- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）\n- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）",
+      "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.12.201"
+    },
     {
       "versionName": "0.12.200",
       "versionCode": 369,
@@ -289,20 +303,6 @@
       ],
       "markdown": "- feat(device): P9-1 设备识别内核——证据来源 / 可信度模型 + SoC / CPU / GPU / 构建 / 启动 / 权限环境识别（纯 JVM）\n- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）\n- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）",
       "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.12.182"
-    },
-    {
-      "versionName": "0.12.181",
-      "versionCode": 350,
-      "tag": "v0.12.181",
-      "date": "2026-12-30",
-      "title": "v0.12.181 —— docs(p8-p9): P8 阶段正式收尾 + P8–P15 完整研发路线 + P9 基线审计与技术设计 + N-DPR-001 0.5",
-      "notes": [
-        "- docs(p8-p9): P8 阶段正式收尾 + P8–P15 完整研发路线 + P9 基线审计与技术设计 + N-DPR-001 0.5",
-        "- docs(p8-p9): P8 阶段正式收尾 + P8–P15 完整研发路线 + P9 基线审计与技术设计 + N-DPR-001 0.5 (PR #426)",
-        "- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）"
-      ],
-      "markdown": "- docs(p8-p9): P8 阶段正式收尾 + P8–P15 完整研发路线 + P9 基线审计与技术设计 + N-DPR-001 0.5\n- docs(p8-p9): P8 阶段正式收尾 + P8–P15 完整研发路线 + P9 基线审计与技术设计 + N-DPR-001 0.5 (PR #426)\n- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）",
-      "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.12.181"
     }
   ]
 }
