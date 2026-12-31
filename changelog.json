@@ -1,21 +1,35 @@
 {
   "schema": "abyss-changelog-v1",
-  "generatedAt": "2026-12-31T12:05:17Z",
+  "generatedAt": "2026-12-31T13:03:04Z",
   "latest": {
-    "versionName": "0.12.196",
-    "versionCode": 365,
-    "tag": "v0.12.196",
+    "versionName": "0.12.197",
+    "versionCode": 366,
+    "tag": "v0.12.197",
     "date": "2026-12-31",
-    "title": "v0.12.196 —— refactor(ui): 单选过滤收敛为 M3 SegmentedButton（GH #393/#395） (#441)",
+    "title": "v0.12.197 —— refactor(ui): 诊断/沙箱面板单选过滤收敛为 M3 SegmentedButton（GH #395） (#443)",
     "notes": [
-      "- refactor(ui): 单选过滤收敛为 M3 SegmentedButton（GH #393/#395） (#441)",
-      "- chore(readme): 刷新仓库指标卡 [skip ci]",
-      "- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）"
+      "- refactor(ui): 诊断/沙箱面板单选过滤收敛为 M3 SegmentedButton（GH #395） (#443)",
+      "- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）",
+      "- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）"
     ],
-    "markdown": "- refactor(ui): 单选过滤收敛为 M3 SegmentedButton（GH #393/#395） (#441)\n- chore(readme): 刷新仓库指标卡 [skip ci]\n- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）",
-    "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.12.196"
+    "markdown": "- refactor(ui): 诊断/沙箱面板单选过滤收敛为 M3 SegmentedButton（GH #395） (#443)\n- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）\n- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）",
+    "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.12.197"
   },
   "history": [
+    {
+      "versionName": "0.12.196",
+      "versionCode": 365,
+      "tag": "v0.12.196",
+      "date": "2026-12-31",
+      "title": "v0.12.196 —— refactor(ui): 单选过滤收敛为 M3 SegmentedButton（GH #393/#395） (#441)",
+      "notes": [
+        "- refactor(ui): 单选过滤收敛为 M3 SegmentedButton（GH #393/#395） (#441)",
+        "- chore(readme): 刷新仓库指标卡 [skip ci]",
+        "- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）"
+      ],
+      "markdown": "- refactor(ui): 单选过滤收敛为 M3 SegmentedButton（GH #393/#395） (#441)\n- chore(readme): 刷新仓库指标卡 [skip ci]\n- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）",
+      "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.12.196"
+    },
     {
       "versionName": "0.12.195",
       "versionCode": 364,
@@ -295,20 +309,6 @@
       ],
       "markdown": "- refactor(tools): publish_release.py 拆分为 publish/ 六模块 + 门面（P8-B，N-ENG-012 销记）\n- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）\n- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）",
       "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.12.177"
-    },
-    {
-      "versionName": "0.12.176",
-      "versionCode": 345,
-      "tag": "v0.12.176",
-      "date": "2026-12-30",
-      "title": "v0.12.176 —— docs(p8d): R4 收紧与跨仓重放同步的实施记录与交接更新",
-      "notes": [
-        "- docs(p8d): R4 收紧与跨仓重放同步的实施记录与交接更新",
-        "- fix(tools): pr_guard R4 精度收紧——允许范围精确到 glass 包并补扫 FQ 直引",
-        "- fix(tools): P8-D pr_guard R4 精度收紧——glass 包精确归口 + FQ 直引补扫 + 5 仓重放同步"
-      ],
-      "markdown": "- docs(p8d): R4 收紧与跨仓重放同步的实施记录与交接更新\n- fix(tools): pr_guard R4 精度收紧——允许范围精确到 glass 包并补扫 FQ 直引\n- fix(tools): P8-D pr_guard R4 精度收紧——glass 包精确归口 + FQ 直引补扫 + 5 仓重放同步",
-      "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.12.176"
     }
   ]
 }
