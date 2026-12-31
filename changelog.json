@@ -1,21 +1,35 @@
 {
   "schema": "abyss-changelog-v1",
-  "generatedAt": "2026-12-31T15:56:25Z",
+  "generatedAt": "2026-12-31T16:10:29Z",
   "latest": {
-    "versionName": "0.12.203",
-    "versionCode": 372,
-    "tag": "v0.12.203",
+    "versionName": "0.12.204",
+    "versionCode": 373,
+    "tag": "v0.12.204",
     "date": "2026-12-31",
-    "title": "v0.12.203 —— chore(gates): I-13 su 执行面单落点 + su PATH 枚举唯一实现静态门禁（P11-C F-4/F-5 验收常态化）",
+    "title": "v0.12.204 —— docs(p11): P11-C 安全收口批交付——实施报告/逐项关闭证据/独立安全审查/测试与回归报告 + 登记表销记 + 交接终态",
     "notes": [
-      "- chore(gates): I-13 su 执行面单落点 + su PATH 枚举唯一实现静态门禁（P11-C F-4/F-5 验收常态化）",
-      "- chore(gates): I-13 su 执行面单落点与 PATH 枚举唯一实现静态门禁（P11-C 安全批 5/5）",
+      "- docs(p11): P11-C 安全收口批交付——实施报告/逐项关闭证据/独立安全审查/测试与回归报告 + 登记表销记 + 交接终态",
+      "- docs(p11): P11-C 安全收口批交付——报告四件套 + 登记表销记 + 交接终态",
       "- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）"
     ],
-    "markdown": "- chore(gates): I-13 su 执行面单落点 + su PATH 枚举唯一实现静态门禁（P11-C F-4/F-5 验收常态化）\n- chore(gates): I-13 su 执行面单落点与 PATH 枚举唯一实现静态门禁（P11-C 安全批 5/5）\n- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）",
-    "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.12.203"
+    "markdown": "- docs(p11): P11-C 安全收口批交付——实施报告/逐项关闭证据/独立安全审查/测试与回归报告 + 登记表销记 + 交接终态\n- docs(p11): P11-C 安全收口批交付——报告四件套 + 登记表销记 + 交接终态\n- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）",
+    "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.12.204"
   },
   "history": [
+    {
+      "versionName": "0.12.203",
+      "versionCode": 372,
+      "tag": "v0.12.203",
+      "date": "2026-12-31",
+      "title": "v0.12.203 —— chore(gates): I-13 su 执行面单落点 + su PATH 枚举唯一实现静态门禁（P11-C F-4/F-5 验收常态化）",
+      "notes": [
+        "- chore(gates): I-13 su 执行面单落点 + su PATH 枚举唯一实现静态门禁（P11-C F-4/F-5 验收常态化）",
+        "- chore(gates): I-13 su 执行面单落点与 PATH 枚举唯一实现静态门禁（P11-C 安全批 5/5）",
+        "- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）"
+      ],
+      "markdown": "- chore(gates): I-13 su 执行面单落点 + su PATH 枚举唯一实现静态门禁（P11-C F-4/F-5 验收常态化）\n- chore(gates): I-13 su 执行面单落点与 PATH 枚举唯一实现静态门禁（P11-C 安全批 5/5）\n- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）",
+      "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.12.203"
+    },
     {
       "versionName": "0.12.202",
       "versionCode": 371,
@@ -287,22 +301,6 @@
       ],
       "markdown": "- fix(shizukukit): P9-3 识别文案单测编译修正 + root 管理器集合展示修正（CI Build & Test 失败）\n- test(app): P9-3 修复 describe() 作用域错误——profile 改为显式入参（CI androidTest 编译失败）\n- test(app): P9-3 模拟器矩阵行——厂商断言改为声明值非空（AOSP default 镜像实测 MANUFACTURER=unknown）\n- feat(shizukukit): P9-3 权限中心设备识别分区 + CI 模拟器识别矩阵行 + 识别矩阵文档",
       "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.12.184"
-    },
-    {
-      "versionName": "0.12.183",
-      "versionCode": 352,
-      "tag": "v0.12.183",
-      "date": "2026-12-30",
-      "title": "v0.12.183 —— test(app): P9-2 夹具硬件线索与厂商声明对齐（Qualcomm + qcom），消除自造的线索冲突",
-      "notes": [
-        "- test(app): P9-2 夹具硬件线索与厂商声明对齐（Qualcomm + qcom），消除自造的线索冲突",
-        "- fix(device): P9-2 独立审查处置——来源标注 / 线索去重 / 取消传播 / 惰性 cpuinfo 等 14 项",
-        "- fix(device): P9-2 测试期望修正 + SoC 型号规则大小写不敏感",
-        "- fix(device): P9-2 复审修正——跨模块可空属性不可智能转换（kernelReading.note）",
-        "- feat(device): P9-2 Android 采集扩展——本地读取缝 + GL 字符串 + 六条固定命令 + 识别结果随 DeviceProfile 产出"
-      ],
-      "markdown": "- test(app): P9-2 夹具硬件线索与厂商声明对齐（Qualcomm + qcom），消除自造的线索冲突\n- fix(device): P9-2 独立审查处置——来源标注 / 线索去重 / 取消传播 / 惰性 cpuinfo 等 14 项\n- fix(device): P9-2 测试期望修正 + SoC 型号规则大小写不敏感\n- fix(device): P9-2 复审修正——跨模块可空属性不可智能转换（kernelReading.note）\n- feat(device): P9-2 Android 采集扩展——本地读取缝 + GL 字符串 + 六条固定命令 + 识别结果随 DeviceProfile 产出",
-      "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.12.183"
     }
   ]
 }
