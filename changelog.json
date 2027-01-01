@@ -1,23 +1,37 @@
 {
   "schema": "abyss-changelog-v1",
-  "generatedAt": "2027-01-01T02:07:00Z",
+  "generatedAt": "2027-01-01T02:51:12Z",
   "latest": {
-    "versionName": "0.12.218",
-    "versionCode": 387,
-    "tag": "v0.12.218",
+    "versionName": "0.12.219",
+    "versionCode": 388,
+    "tag": "v0.12.219",
     "date": "2027-01-01",
-    "title": "v0.12.218 —— fix(publish): 自测注释措辞——三月样例不是边界陷阱（终审意见）",
+    "title": "v0.12.219 —— fix(privilege): 审计日志先封口再轮转 + KDoc 措辞 + 回归用例（独立审查 Nit 收口）",
     "notes": [
-      "- fix(publish): 自测注释措辞——三月样例不是边界陷阱（终审意见）",
-      "- fix(publish): 自测终审意见落实——回补三月样例、notes 断言用 get、时钟替身注释与标注",
-      "- fix(publish): 自测复核意见落实——季度边界样例补全 7–11 月、notes 保留断言、时钟恢复断言、冻结时钟改上下文管理器",
-      "- fix(publish): 自测修订——独立审查意见落实（归档时刻对账 publishedAt、quarter 字段断言、补发保留断言去同义反复）",
-      "- fix(publish): 发布仿真自测按归档时刻取归档路径——消除跨季度日期触发的门禁误报"
+      "- fix(privilege): 审计日志先封口再轮转 + KDoc 措辞 + 回归用例（独立审查 Nit 收口）",
+      "- fix(privilege): 钉选偏好 restoreDefault 恢复通道 + 调度审计日志残行封口（P11-F 批 1，纯 JVM）",
+      "- fix(privilege): 钉选偏好 restoreDefault 恢复通道 + 调度审计日志残行封口（P11-F 批 1）"
     ],
-    "markdown": "- fix(publish): 自测注释措辞——三月样例不是边界陷阱（终审意见）\n- fix(publish): 自测终审意见落实——回补三月样例、notes 断言用 get、时钟替身注释与标注\n- fix(publish): 自测复核意见落实——季度边界样例补全 7–11 月、notes 保留断言、时钟恢复断言、冻结时钟改上下文管理器\n- fix(publish): 自测修订——独立审查意见落实（归档时刻对账 publishedAt、quarter 字段断言、补发保留断言去同义反复）\n- fix(publish): 发布仿真自测按归档时刻取归档路径——消除跨季度日期触发的门禁误报",
-    "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.12.218"
+    "markdown": "- fix(privilege): 审计日志先封口再轮转 + KDoc 措辞 + 回归用例（独立审查 Nit 收口）\n- fix(privilege): 钉选偏好 restoreDefault 恢复通道 + 调度审计日志残行封口（P11-F 批 1，纯 JVM）\n- fix(privilege): 钉选偏好 restoreDefault 恢复通道 + 调度审计日志残行封口（P11-F 批 1）",
+    "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.12.219"
   },
   "history": [
+    {
+      "versionName": "0.12.218",
+      "versionCode": 387,
+      "tag": "v0.12.218",
+      "date": "2027-01-01",
+      "title": "v0.12.218 —— fix(publish): 自测注释措辞——三月样例不是边界陷阱（终审意见）",
+      "notes": [
+        "- fix(publish): 自测注释措辞——三月样例不是边界陷阱（终审意见）",
+        "- fix(publish): 自测终审意见落实——回补三月样例、notes 断言用 get、时钟替身注释与标注",
+        "- fix(publish): 自测复核意见落实——季度边界样例补全 7–11 月、notes 保留断言、时钟恢复断言、冻结时钟改上下文管理器",
+        "- fix(publish): 自测修订——独立审查意见落实（归档时刻对账 publishedAt、quarter 字段断言、补发保留断言去同义反复）",
+        "- fix(publish): 发布仿真自测按归档时刻取归档路径——消除跨季度日期触发的门禁误报"
+      ],
+      "markdown": "- fix(publish): 自测注释措辞——三月样例不是边界陷阱（终审意见）\n- fix(publish): 自测终审意见落实——回补三月样例、notes 断言用 get、时钟替身注释与标注\n- fix(publish): 自测复核意见落实——季度边界样例补全 7–11 月、notes 保留断言、时钟恢复断言、冻结时钟改上下文管理器\n- fix(publish): 自测修订——独立审查意见落实（归档时刻对账 publishedAt、quarter 字段断言、补发保留断言去同义反复）\n- fix(publish): 发布仿真自测按归档时刻取归档路径——消除跨季度日期触发的门禁误报",
+      "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.12.218"
+    },
     {
       "versionName": "0.12.217",
       "versionCode": 386,
@@ -285,20 +299,6 @@
       ],
       "markdown": "- feat(update): 实测吞吐择优 + 节点切换重连 + 国内/国外小标签 (#442)\n- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）\n- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）",
       "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.12.199"
-    },
-    {
-      "versionName": "0.12.198",
-      "versionCode": 367,
-      "tag": "v0.12.198",
-      "date": "2026-12-31",
-      "title": "v0.12.198 —— feat(disguise): 伪装策略路由入口挂载四件套现有页面（N-DSG-004） (#444)",
-      "notes": [
-        "- feat(disguise): 伪装策略路由入口挂载四件套现有页面（N-DSG-004） (#444)",
-        "- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）",
-        "- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）"
-      ],
-      "markdown": "- feat(disguise): 伪装策略路由入口挂载四件套现有页面（N-DSG-004） (#444)\n- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）\n- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）",
-      "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.12.198"
     }
   ]
 }
