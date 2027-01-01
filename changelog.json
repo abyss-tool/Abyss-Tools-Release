@@ -1,21 +1,35 @@
 {
   "schema": "abyss-changelog-v1",
-  "generatedAt": "2027-01-01T02:51:12Z",
+  "generatedAt": "2027-01-01T03:36:25Z",
   "latest": {
-    "versionName": "0.12.219",
-    "versionCode": 388,
-    "tag": "v0.12.219",
+    "versionName": "0.12.220",
+    "versionCode": 389,
+    "tag": "v0.12.220",
     "date": "2027-01-01",
-    "title": "v0.12.219 —— fix(privilege): 审计日志先封口再轮转 + KDoc 措辞 + 回归用例（独立审查 Nit 收口）",
+    "title": "v0.12.220 —— test(app): 控制器测试终审 Nit——等待超时信息延迟求值、多余空格",
     "notes": [
-      "- fix(privilege): 审计日志先封口再轮转 + KDoc 措辞 + 回归用例（独立审查 Nit 收口）",
-      "- fix(privilege): 钉选偏好 restoreDefault 恢复通道 + 调度审计日志残行封口（P11-F 批 1，纯 JVM）",
-      "- fix(privilege): 钉选偏好 restoreDefault 恢复通道 + 调度审计日志残行封口（P11-F 批 1）"
+      "- test(app): 控制器测试终审 Nit——等待超时信息延迟求值、多余空格",
+      "- fix(app): 复审 Nit 收口——KDoc 措辞、夹具注册表同源、恢复失败后钉选重取具区分度 + 可执行配置下的损坏拒绝",
+      "- fix(app): 控制器「恢复默认」连全局损坏键一并恢复 + 控制器零 Android 依赖 + 钉选管理 JVM 测试（P11-F 批 2）"
     ],
-    "markdown": "- fix(privilege): 审计日志先封口再轮转 + KDoc 措辞 + 回归用例（独立审查 Nit 收口）\n- fix(privilege): 钉选偏好 restoreDefault 恢复通道 + 调度审计日志残行封口（P11-F 批 1，纯 JVM）\n- fix(privilege): 钉选偏好 restoreDefault 恢复通道 + 调度审计日志残行封口（P11-F 批 1）",
-    "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.12.219"
+    "markdown": "- test(app): 控制器测试终审 Nit——等待超时信息延迟求值、多余空格\n- fix(app): 复审 Nit 收口——KDoc 措辞、夹具注册表同源、恢复失败后钉选重取具区分度 + 可执行配置下的损坏拒绝\n- fix(app): 控制器「恢复默认」连全局损坏键一并恢复 + 控制器零 Android 依赖 + 钉选管理 JVM 测试（P11-F 批 2）",
+    "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.12.220"
   },
   "history": [
+    {
+      "versionName": "0.12.219",
+      "versionCode": 388,
+      "tag": "v0.12.219",
+      "date": "2027-01-01",
+      "title": "v0.12.219 —— fix(privilege): 审计日志先封口再轮转 + KDoc 措辞 + 回归用例（独立审查 Nit 收口）",
+      "notes": [
+        "- fix(privilege): 审计日志先封口再轮转 + KDoc 措辞 + 回归用例（独立审查 Nit 收口）",
+        "- fix(privilege): 钉选偏好 restoreDefault 恢复通道 + 调度审计日志残行封口（P11-F 批 1，纯 JVM）",
+        "- fix(privilege): 钉选偏好 restoreDefault 恢复通道 + 调度审计日志残行封口（P11-F 批 1）"
+      ],
+      "markdown": "- fix(privilege): 审计日志先封口再轮转 + KDoc 措辞 + 回归用例（独立审查 Nit 收口）\n- fix(privilege): 钉选偏好 restoreDefault 恢复通道 + 调度审计日志残行封口（P11-F 批 1，纯 JVM）\n- fix(privilege): 钉选偏好 restoreDefault 恢复通道 + 调度审计日志残行封口（P11-F 批 1）",
+      "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.12.219"
+    },
     {
       "versionName": "0.12.218",
       "versionCode": 387,
@@ -285,20 +299,6 @@
       ],
       "markdown": "- fix(statusbar): F-1 回滚人话提示补 keep-text 注释（UI-001 错误类豁免，文案预算门禁）\n- fix(statusbar): F-1 icon_blacklist 二阶注入收口——原值逐段字符集校验、坏值走 delete 不猜原值（P11-C）\n- fix(statusbar): F-1 icon_blacklist 回滚与写入二阶注入收口（P11-C 安全批 1/5）",
       "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.12.200"
-    },
-    {
-      "versionName": "0.12.199",
-      "versionCode": 368,
-      "tag": "v0.12.199",
-      "date": "2026-12-31",
-      "title": "v0.12.199 —— feat(update): 实测吞吐择优 + 节点切换重连 + 国内/国外小标签 (#442)",
-      "notes": [
-        "- feat(update): 实测吞吐择优 + 节点切换重连 + 国内/国外小标签 (#442)",
-        "- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）",
-        "- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）"
-      ],
-      "markdown": "- feat(update): 实测吞吐择优 + 节点切换重连 + 国内/国外小标签 (#442)\n- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）\n- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）",
-      "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.12.199"
     }
   ]
 }
