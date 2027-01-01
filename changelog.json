@@ -1,21 +1,36 @@
 {
   "schema": "abyss-changelog-v1",
-  "generatedAt": "2027-01-01T06:56:46Z",
+  "generatedAt": "2027-01-01T07:29:22Z",
   "latest": {
-    "versionName": "0.12.224",
-    "versionCode": 393,
-    "tag": "v0.12.224",
+    "versionName": "0.12.225",
+    "versionCode": 394,
+    "tag": "v0.12.225",
     "date": "2027-01-01",
-    "title": "v0.12.224 —— fix(app): BackendPanelUiTest 补 assertFalse 导入（CI 红灯根因）",
+    "title": "v0.12.225 —— test(app): Shell 身份基线与 DO 路径可行性仪器化用例（P11 顺延 ①③）(#481)",
     "notes": [
-      "- fix(app): BackendPanelUiTest 补 assertFalse 导入（CI 红灯根因）",
-      "- test(app): 并发串行化用例改为可判别设计 + UI 夹具生产同形化（PR #480 审查修正）",
-      "- feat(app): 钉选动作互斥串行化 + 审计轮转健康呈现 + 权限中心多后端 UI 断言（F-POST-03/04）"
+      "- test(app): Shell 身份基线与 DO 路径可行性仪器化用例（P11 顺延 ①③）(#481)",
+      "- fix(app): ShellIdentityBaselineTest 补 SignalThresholdPolicy 导入（CI 红灯根因）",
+      "- test(app): 审查建议随批落地——DO 用例幂等前提 + 基线断言补强 + 指南回填（PR #481 审查响应）",
+      "- test(app): Shell 身份基线与 DO 路径可行性仪器化用例（P11 原路线图顺延项 ①③）"
     ],
-    "markdown": "- fix(app): BackendPanelUiTest 补 assertFalse 导入（CI 红灯根因）\n- test(app): 并发串行化用例改为可判别设计 + UI 夹具生产同形化（PR #480 审查修正）\n- feat(app): 钉选动作互斥串行化 + 审计轮转健康呈现 + 权限中心多后端 UI 断言（F-POST-03/04）",
-    "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.12.224"
+    "markdown": "- test(app): Shell 身份基线与 DO 路径可行性仪器化用例（P11 顺延 ①③）(#481)\n- fix(app): ShellIdentityBaselineTest 补 SignalThresholdPolicy 导入（CI 红灯根因）\n- test(app): 审查建议随批落地——DO 用例幂等前提 + 基线断言补强 + 指南回填（PR #481 审查响应）\n- test(app): Shell 身份基线与 DO 路径可行性仪器化用例（P11 原路线图顺延项 ①③）",
+    "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.12.225"
   },
   "history": [
+    {
+      "versionName": "0.12.224",
+      "versionCode": 393,
+      "tag": "v0.12.224",
+      "date": "2027-01-01",
+      "title": "v0.12.224 —— fix(app): BackendPanelUiTest 补 assertFalse 导入（CI 红灯根因）",
+      "notes": [
+        "- fix(app): BackendPanelUiTest 补 assertFalse 导入（CI 红灯根因）",
+        "- test(app): 并发串行化用例改为可判别设计 + UI 夹具生产同形化（PR #480 审查修正）",
+        "- feat(app): 钉选动作互斥串行化 + 审计轮转健康呈现 + 权限中心多后端 UI 断言（F-POST-03/04）"
+      ],
+      "markdown": "- fix(app): BackendPanelUiTest 补 assertFalse 导入（CI 红灯根因）\n- test(app): 并发串行化用例改为可判别设计 + UI 夹具生产同形化（PR #480 审查修正）\n- feat(app): 钉选动作互斥串行化 + 审计轮转健康呈现 + 权限中心多后端 UI 断言（F-POST-03/04）",
+      "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.12.224"
+    },
     {
       "versionName": "0.12.223",
       "versionCode": 392,
@@ -289,20 +304,6 @@
       ],
       "markdown": "- docs(p11): OPEN-3 裁决落库审查修订——架构规格 shizuku-shell 行 REQUIRED、目标态标注、测试命名去「豁免轨道」\n- refactor(privilege): OPEN-3 裁决落库——ArchiveGate 废止 EXEMPT、identity-probe 回归 REQUIRED 全额资格门（P11-D 批 1/6）\n- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）",
       "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.12.205"
-    },
-    {
-      "versionName": "0.12.204",
-      "versionCode": 373,
-      "tag": "v0.12.204",
-      "date": "2026-12-31",
-      "title": "v0.12.204 —— docs(p11): P11-C 安全收口批交付——实施报告/逐项关闭证据/独立安全审查/测试与回归报告 + 登记表销记 + 交接终态",
-      "notes": [
-        "- docs(p11): P11-C 安全收口批交付——实施报告/逐项关闭证据/独立安全审查/测试与回归报告 + 登记表销记 + 交接终态",
-        "- docs(p11): P11-C 安全收口批交付——报告四件套 + 登记表销记 + 交接终态",
-        "- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）"
-      ],
-      "markdown": "- docs(p11): P11-C 安全收口批交付——实施报告/逐项关闭证据/独立安全审查/测试与回归报告 + 登记表销记 + 交接终态\n- docs(p11): P11-C 安全收口批交付——报告四件套 + 登记表销记 + 交接终态\n- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）",
-      "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.12.204"
     }
   ]
 }
