@@ -1,21 +1,35 @@
 {
   "schema": "abyss-changelog-v1",
-  "generatedAt": "2027-01-01T16:49:56Z",
+  "generatedAt": "2027-01-01T17:01:47Z",
   "latest": {
-    "versionName": "0.12.242",
-    "versionCode": 411,
-    "tag": "v0.12.242",
+    "versionName": "0.12.243",
+    "versionCode": 412,
+    "tag": "v0.12.243",
     "date": "2027-01-01",
-    "title": "v0.12.242 —— feat(github): GitHub 登录 + 设置反馈自动开 Issue + 更新后作者公告→更新日志（含第二轮审查修复）",
+    "title": "v0.12.243 —— feat(ui): 更新页显式补丁/整包双选与加粗下载进度条",
     "notes": [
-      "- feat(github): GitHub 登录 + 设置反馈自动开 Issue + 更新后作者公告→更新日志（含第二轮审查修复）",
+      "- feat(ui): 更新页显式补丁/整包双选与加粗下载进度条",
       "- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）",
       "- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）"
     ],
-    "markdown": "- feat(github): GitHub 登录 + 设置反馈自动开 Issue + 更新后作者公告→更新日志（含第二轮审查修复）\n- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）\n- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）",
-    "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.12.242"
+    "markdown": "- feat(ui): 更新页显式补丁/整包双选与加粗下载进度条\n- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）\n- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）",
+    "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.12.243"
   },
   "history": [
+    {
+      "versionName": "0.12.242",
+      "versionCode": 411,
+      "tag": "v0.12.242",
+      "date": "2027-01-01",
+      "title": "v0.12.242 —— feat(github): GitHub 登录 + 设置反馈自动开 Issue + 更新后作者公告→更新日志（含第二轮审查修复）",
+      "notes": [
+        "- feat(github): GitHub 登录 + 设置反馈自动开 Issue + 更新后作者公告→更新日志（含第二轮审查修复）",
+        "- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）",
+        "- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）"
+      ],
+      "markdown": "- feat(github): GitHub 登录 + 设置反馈自动开 Issue + 更新后作者公告→更新日志（含第二轮审查修复）\n- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）\n- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）",
+      "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.12.242"
+    },
     {
       "versionName": "0.12.241",
       "versionCode": 410,
@@ -290,22 +304,6 @@
       ],
       "markdown": "- fix(privilege): 审计轮转失败可见化 + 选择阶段早退补结构化失败类型（F-POST-01/02）\n- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）\n- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）",
       "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.12.223"
-    },
-    {
-      "versionName": "0.12.222",
-      "versionCode": 391,
-      "tag": "v0.12.222",
-      "date": "2027-01-01",
-      "title": "v0.12.222 —— docs(p11f): 最终验收报告节号引用更正与文档批提交链如实列出",
-      "notes": [
-        "- docs(p11f): 最终验收报告节号引用更正与文档批提交链如实列出",
-        "- docs(p11f): 复核措辞微调——UI 测试覆盖面列举补全、#474 提交信息说明精确化",
-        "- docs(p11f): 修正复核意见落实——「多后端渲染」覆盖如实降级、P8–P15 路线图头部与总览表同步、OPEN-8 编号口径",
-        "- docs(p11f): 文档批独立事实核对修正——交接残留旧表述、计数与提交链、下一阶段编号口径",
-        "- docs(p11f): P11-F 四份报告 + 真机验证台账 + 交接 / 决策 / 路线图更新（DL-025）"
-      ],
-      "markdown": "- docs(p11f): 最终验收报告节号引用更正与文档批提交链如实列出\n- docs(p11f): 复核措辞微调——UI 测试覆盖面列举补全、#474 提交信息说明精确化\n- docs(p11f): 修正复核意见落实——「多后端渲染」覆盖如实降级、P8–P15 路线图头部与总览表同步、OPEN-8 编号口径\n- docs(p11f): 文档批独立事实核对修正——交接残留旧表述、计数与提交链、下一阶段编号口径\n- docs(p11f): P11-F 四份报告 + 真机验证台账 + 交接 / 决策 / 路线图更新（DL-025）",
-      "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.12.222"
     }
   ]
 }
