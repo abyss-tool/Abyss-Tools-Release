@@ -1,21 +1,35 @@
 {
   "schema": "abyss-changelog-v1",
-  "generatedAt": "2027-01-01T15:05:47Z",
+  "generatedAt": "2027-01-01T15:40:38Z",
   "latest": {
-    "versionName": "0.12.238",
-    "versionCode": 407,
-    "tag": "v0.12.238",
+    "versionName": "0.12.239",
+    "versionCode": 408,
+    "tag": "v0.12.239",
     "date": "2027-01-01",
-    "title": "v0.12.238 —— ci(anur): 新增 Sign Anur Registry 工作流——为模块仓库 registry.json 产出 detached 签名 (#507)",
+    "title": "v0.12.239 —— feat(anur): 模块仓库在线接入——签名索引 anur-registry-v1 + 商店页签 + 下载校验 (#509)",
     "notes": [
-      "- ci(anur): 新增 Sign Anur Registry 工作流——为模块仓库 registry.json 产出 detached 签名 (#507)",
-      "- fix(designsystem): 删除 ThemeBottomBars 里重复的 NavGlyph 副本，修复 main 编译失败 (#500)",
-      "- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）"
+      "- feat(anur): 模块仓库在线接入——签名索引 anur-registry-v1 + 商店页签 + 下载校验 (#509)",
+      "- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）",
+      "- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）"
     ],
-    "markdown": "- ci(anur): 新增 Sign Anur Registry 工作流——为模块仓库 registry.json 产出 detached 签名 (#507)\n- fix(designsystem): 删除 ThemeBottomBars 里重复的 NavGlyph 副本，修复 main 编译失败 (#500)\n- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）",
-    "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.12.238"
+    "markdown": "- feat(anur): 模块仓库在线接入——签名索引 anur-registry-v1 + 商店页签 + 下载校验 (#509)\n- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）\n- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）",
+    "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.12.239"
   },
   "history": [
+    {
+      "versionName": "0.12.238",
+      "versionCode": 407,
+      "tag": "v0.12.238",
+      "date": "2027-01-01",
+      "title": "v0.12.238 —— ci(anur): 新增 Sign Anur Registry 工作流——为模块仓库 registry.json 产出 detached 签名 (#507)",
+      "notes": [
+        "- ci(anur): 新增 Sign Anur Registry 工作流——为模块仓库 registry.json 产出 detached 签名 (#507)",
+        "- fix(designsystem): 删除 ThemeBottomBars 里重复的 NavGlyph 副本，修复 main 编译失败 (#500)",
+        "- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）"
+      ],
+      "markdown": "- ci(anur): 新增 Sign Anur Registry 工作流——为模块仓库 registry.json 产出 detached 签名 (#507)\n- fix(designsystem): 删除 ThemeBottomBars 里重复的 NavGlyph 副本，修复 main 编译失败 (#500)\n- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）",
+      "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.12.238"
+    },
     {
       "versionName": "0.12.237",
       "versionCode": 406,
@@ -294,22 +308,6 @@
       ],
       "markdown": "- fix(privilege): 审计日志先封口再轮转 + KDoc 措辞 + 回归用例（独立审查 Nit 收口）\n- fix(privilege): 钉选偏好 restoreDefault 恢复通道 + 调度审计日志残行封口（P11-F 批 1，纯 JVM）\n- fix(privilege): 钉选偏好 restoreDefault 恢复通道 + 调度审计日志残行封口（P11-F 批 1）",
       "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.12.219"
-    },
-    {
-      "versionName": "0.12.218",
-      "versionCode": 387,
-      "tag": "v0.12.218",
-      "date": "2027-01-01",
-      "title": "v0.12.218 —— fix(publish): 自测注释措辞——三月样例不是边界陷阱（终审意见）",
-      "notes": [
-        "- fix(publish): 自测注释措辞——三月样例不是边界陷阱（终审意见）",
-        "- fix(publish): 自测终审意见落实——回补三月样例、notes 断言用 get、时钟替身注释与标注",
-        "- fix(publish): 自测复核意见落实——季度边界样例补全 7–11 月、notes 保留断言、时钟恢复断言、冻结时钟改上下文管理器",
-        "- fix(publish): 自测修订——独立审查意见落实（归档时刻对账 publishedAt、quarter 字段断言、补发保留断言去同义反复）",
-        "- fix(publish): 发布仿真自测按归档时刻取归档路径——消除跨季度日期触发的门禁误报"
-      ],
-      "markdown": "- fix(publish): 自测注释措辞——三月样例不是边界陷阱（终审意见）\n- fix(publish): 自测终审意见落实——回补三月样例、notes 断言用 get、时钟替身注释与标注\n- fix(publish): 自测复核意见落实——季度边界样例补全 7–11 月、notes 保留断言、时钟恢复断言、冻结时钟改上下文管理器\n- fix(publish): 自测修订——独立审查意见落实（归档时刻对账 publishedAt、quarter 字段断言、补发保留断言去同义反复）\n- fix(publish): 发布仿真自测按归档时刻取归档路径——消除跨季度日期触发的门禁误报",
-      "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.12.218"
     }
   ]
 }
