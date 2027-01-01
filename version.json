@@ -1,39 +1,39 @@
 {
   "schema": "abyss-version-v1",
-  "versionName": "0.12.237",
-  "versionCode": 406,
-  "tag": "v0.12.237",
-  "publishedAt": "2027-01-01T14:33:35Z",
+  "versionName": "0.12.238",
+  "versionCode": 407,
+  "tag": "v0.12.238",
+  "publishedAt": "2027-01-01T15:05:17Z",
   "channel": "stable",
-  "notes": "- fix(review): 修复深度审查问题 #462 #463 #464 #465 #466 #467 #468\n- fix(app): PagingShellRoot 装配点沿用 ServiceRegistry 取设置仓储\n- fix(disguise): 机型选择弹层按仓库纪律显式 OptIn 实验 API\n- fix(theme): 动态取色派生色板在 Composable 侧派生；清理拆分底栏重复导入\n- fix(glass): 夜间液态玻璃去塑料感 —— 深色膜中心清透 / 冷调膜色 / 亮度更高的 rim 与饱和增益\n- feat(theme): 主题完全隔离架构 + 主题中心汇聚页 + 机型伪装 / 插件页重做",
+  "notes": "- ci(anur): 新增 Sign Anur Registry 工作流——为模块仓库 registry.json 产出 detached 签名 (#507)\n- fix(designsystem): 删除 ThemeBottomBars 里重复的 NavGlyph 副本，修复 main 编译失败 (#500)\n- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）",
   "download": {
-    "url": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/download/v0.12.237/abyss-tools-v0.12.237.apk",
+    "url": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/download/v0.12.238/abyss-tools-v0.12.238.apk",
     "sizeBytes": 29074134,
-    "sha256": "9fbd5a1b7bbff996ad7e31f386755b18870dc5d5c673b977bad0e3bbffa9e308"
+    "sha256": "c5d491fb1e596a0054fe40a9e7b4faefe17a39ea328fcdaf043f2ea1eb9c42b9"
   },
   "patch": {
-    "fromTag": "v0.12.236",
-    "toTag": "v0.12.237",
-    "url": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/download/v0.12.237/abyss-v0.12.236-to-v0.12.237.vcdiff",
-    "sizeBytes": 9174735,
-    "sha256": "22376515f27f661293aa66a8b8505621e4ea36b7c1c265380538725c8fdf5dbf",
-    "baseSha256": "102fa627b485c360f0d0989ec9a5eab1990f4ff73f265f9d2f7edff2d77226ad",
-    "targetSha256": "9fbd5a1b7bbff996ad7e31f386755b18870dc5d5c673b977bad0e3bbffa9e308",
+    "fromTag": "v0.12.237",
+    "toTag": "v0.12.238",
+    "url": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/download/v0.12.238/abyss-v0.12.237-to-v0.12.238.vcdiff",
+    "sizeBytes": 8987167,
+    "sha256": "b3aa52eb98d08aba2e1a6c2d470a58255a996bebbb3d28cd34313d6903f13d83",
+    "baseSha256": "9fbd5a1b7bbff996ad7e31f386755b18870dc5d5c673b977bad0e3bbffa9e308",
+    "targetSha256": "c5d491fb1e596a0054fe40a9e7b4faefe17a39ea328fcdaf043f2ea1eb9c42b9",
     "compression": "xdelta3-lzma"
   },
   "delivery": {
     "patch": true,
     "full": true,
-    "patchFromTag": "v0.12.236"
+    "patchFromTag": "v0.12.237"
   },
   "channelHealth": {
-    "latestTag": "v0.12.237",
-    "ingress": 5,
-    "aggregates": 5,
+    "latestTag": "v0.12.238",
+    "ingress": 6,
+    "aggregates": 6,
     "skipReason": null,
     "aggregateSkips": {
-      "ratio-over-gate": 3
+      "ratio-over-gate": 2
     }
   },
-  "commitSha": "0ea881e3f0e7e53b9dc239b98762484fe28f1ddd"
+  "commitSha": "27ad4b69275c0dfb197efba54c08dab0eefb614a"
 }
