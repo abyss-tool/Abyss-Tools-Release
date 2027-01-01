@@ -1,22 +1,36 @@
 {
   "schema": "abyss-changelog-v1",
-  "generatedAt": "2027-01-01T07:29:22Z",
+  "generatedAt": "2027-01-01T07:44:14Z",
   "latest": {
-    "versionName": "0.12.225",
-    "versionCode": 394,
-    "tag": "v0.12.225",
+    "versionName": "0.12.226",
+    "versionCode": 395,
+    "tag": "v0.12.226",
     "date": "2027-01-01",
-    "title": "v0.12.225 —— test(app): Shell 身份基线与 DO 路径可行性仪器化用例（P11 顺延 ①③）(#481)",
+    "title": "v0.12.226 —— docs(p11): 矩阵文档终版——生成区与单测同源 + A/B/U/E 四层验证分层（顺延 ④）(#483)",
     "notes": [
-      "- test(app): Shell 身份基线与 DO 路径可行性仪器化用例（P11 顺延 ①③）(#481)",
-      "- fix(app): ShellIdentityBaselineTest 补 SignalThresholdPolicy 导入（CI 红灯根因）",
-      "- test(app): 审查建议随批落地——DO 用例幂等前提 + 基线断言补强 + 指南回填（PR #481 审查响应）",
-      "- test(app): Shell 身份基线与 DO 路径可行性仪器化用例（P11 原路线图顺延项 ①③）"
+      "- docs(p11): 矩阵文档终版——生成区与单测同源 + A/B/U/E 四层验证分层（顺延 ④）(#483)",
+      "- docs(p11): 矩阵文档终版——生成区与单测同源 + A/B/U/E 四层验证分层（顺延项 ④）",
+      "- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）"
     ],
-    "markdown": "- test(app): Shell 身份基线与 DO 路径可行性仪器化用例（P11 顺延 ①③）(#481)\n- fix(app): ShellIdentityBaselineTest 补 SignalThresholdPolicy 导入（CI 红灯根因）\n- test(app): 审查建议随批落地——DO 用例幂等前提 + 基线断言补强 + 指南回填（PR #481 审查响应）\n- test(app): Shell 身份基线与 DO 路径可行性仪器化用例（P11 原路线图顺延项 ①③）",
-    "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.12.225"
+    "markdown": "- docs(p11): 矩阵文档终版——生成区与单测同源 + A/B/U/E 四层验证分层（顺延 ④）(#483)\n- docs(p11): 矩阵文档终版——生成区与单测同源 + A/B/U/E 四层验证分层（顺延项 ④）\n- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）",
+    "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.12.226"
   },
   "history": [
+    {
+      "versionName": "0.12.225",
+      "versionCode": 394,
+      "tag": "v0.12.225",
+      "date": "2027-01-01",
+      "title": "v0.12.225 —— test(app): Shell 身份基线与 DO 路径可行性仪器化用例（P11 顺延 ①③）(#481)",
+      "notes": [
+        "- test(app): Shell 身份基线与 DO 路径可行性仪器化用例（P11 顺延 ①③）(#481)",
+        "- fix(app): ShellIdentityBaselineTest 补 SignalThresholdPolicy 导入（CI 红灯根因）",
+        "- test(app): 审查建议随批落地——DO 用例幂等前提 + 基线断言补强 + 指南回填（PR #481 审查响应）",
+        "- test(app): Shell 身份基线与 DO 路径可行性仪器化用例（P11 原路线图顺延项 ①③）"
+      ],
+      "markdown": "- test(app): Shell 身份基线与 DO 路径可行性仪器化用例（P11 顺延 ①③）(#481)\n- fix(app): ShellIdentityBaselineTest 补 SignalThresholdPolicy 导入（CI 红灯根因）\n- test(app): 审查建议随批落地——DO 用例幂等前提 + 基线断言补强 + 指南回填（PR #481 审查响应）\n- test(app): Shell 身份基线与 DO 路径可行性仪器化用例（P11 原路线图顺延项 ①③）",
+      "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.12.225"
+    },
     {
       "versionName": "0.12.224",
       "versionCode": 393,
@@ -290,20 +304,6 @@
       ],
       "markdown": "- feat(disguise): 策略执行与恢复链首路接线（N-DSG-005） (#454)\n- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）\n- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）",
       "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.12.206"
-    },
-    {
-      "versionName": "0.12.205",
-      "versionCode": 374,
-      "tag": "v0.12.205",
-      "date": "2026-12-31",
-      "title": "v0.12.205 —— docs(p11): OPEN-3 裁决落库审查修订——架构规格 shizuku-shell 行 REQUIRED、目标态标注、测试命名去「豁免轨道」",
-      "notes": [
-        "- docs(p11): OPEN-3 裁决落库审查修订——架构规格 shizuku-shell 行 REQUIRED、目标态标注、测试命名去「豁免轨道」",
-        "- refactor(privilege): OPEN-3 裁决落库——ArchiveGate 废止 EXEMPT、identity-probe 回归 REQUIRED 全额资格门（P11-D 批 1/6）",
-        "- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）"
-      ],
-      "markdown": "- docs(p11): OPEN-3 裁决落库审查修订——架构规格 shizuku-shell 行 REQUIRED、目标态标注、测试命名去「豁免轨道」\n- refactor(privilege): OPEN-3 裁决落库——ArchiveGate 废止 EXEMPT、identity-probe 回归 REQUIRED 全额资格门（P11-D 批 1/6）\n- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）",
-      "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.12.205"
     }
   ]
 }
