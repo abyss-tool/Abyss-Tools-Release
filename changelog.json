@@ -1,24 +1,38 @@
 {
   "schema": "abyss-changelog-v1",
-  "generatedAt": "2027-01-01T09:51:12Z",
+  "generatedAt": "2027-01-01T10:05:05Z",
   "latest": {
-    "versionName": "0.12.231",
-    "versionCode": 400,
-    "tag": "v0.12.231",
+    "versionName": "0.12.232",
+    "versionCode": 401,
+    "tag": "v0.12.232",
     "date": "2027-01-01",
-    "title": "v0.12.231 —— fix(privilege): M7 合并后核查修复——SPAKE2 对齐 BoringSSL、无线启动设备端直跑与撤销配对闭环 (#491)",
+    "title": "v0.12.232 —— feat(agent): AppFunctions 代理工具提供者；取消「以受限模式进入」并按 AOSP 真实语法修正臆造命令",
     "notes": [
-      "- fix(privilege): M7 合并后核查修复——SPAKE2 对齐 BoringSSL、无线启动设备端直跑与撤销配对闭环 (#491)",
-      "- feat(privilege): 无线通道撤销配对闭环——断开删钥、重新连接须重新配对（M7 C5-D）",
-      "- test(shell): 协议流确定性 fuzz 与无密钥伪造对端完整性拒绝（M7 C1-D）",
-      "- fix(app): 无线路线启动命令设备端直跑 app_process——去掉误用的 adb 前缀",
-      "- fix(shell): TLS 服务端验签 fail-closed 收口 + 密钥落盘权限窗口消除 + 损坏凭据回归",
-      "- fix(shell): SPAKE2 密码标量对齐 BoringSSL 全 64 字节摘要约减——修复对真机 adbd 配对必然失败"
+      "- feat(agent): AppFunctions 代理工具提供者；取消「以受限模式进入」并按 AOSP 真实语法修正臆造命令",
+      "- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）",
+      "- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）"
     ],
-    "markdown": "- fix(privilege): M7 合并后核查修复——SPAKE2 对齐 BoringSSL、无线启动设备端直跑与撤销配对闭环 (#491)\n- feat(privilege): 无线通道撤销配对闭环——断开删钥、重新连接须重新配对（M7 C5-D）\n- test(shell): 协议流确定性 fuzz 与无密钥伪造对端完整性拒绝（M7 C1-D）\n- fix(app): 无线路线启动命令设备端直跑 app_process——去掉误用的 adb 前缀\n- fix(shell): TLS 服务端验签 fail-closed 收口 + 密钥落盘权限窗口消除 + 损坏凭据回归\n- fix(shell): SPAKE2 密码标量对齐 BoringSSL 全 64 字节摘要约减——修复对真机 adbd 配对必然失败",
-    "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.12.231"
+    "markdown": "- feat(agent): AppFunctions 代理工具提供者；取消「以受限模式进入」并按 AOSP 真实语法修正臆造命令\n- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）\n- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）",
+    "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.12.232"
   },
   "history": [
+    {
+      "versionName": "0.12.231",
+      "versionCode": 400,
+      "tag": "v0.12.231",
+      "date": "2027-01-01",
+      "title": "v0.12.231 —— fix(privilege): M7 合并后核查修复——SPAKE2 对齐 BoringSSL、无线启动设备端直跑与撤销配对闭环 (#491)",
+      "notes": [
+        "- fix(privilege): M7 合并后核查修复——SPAKE2 对齐 BoringSSL、无线启动设备端直跑与撤销配对闭环 (#491)",
+        "- feat(privilege): 无线通道撤销配对闭环——断开删钥、重新连接须重新配对（M7 C5-D）",
+        "- test(shell): 协议流确定性 fuzz 与无密钥伪造对端完整性拒绝（M7 C1-D）",
+        "- fix(app): 无线路线启动命令设备端直跑 app_process——去掉误用的 adb 前缀",
+        "- fix(shell): TLS 服务端验签 fail-closed 收口 + 密钥落盘权限窗口消除 + 损坏凭据回归",
+        "- fix(shell): SPAKE2 密码标量对齐 BoringSSL 全 64 字节摘要约减——修复对真机 adbd 配对必然失败"
+      ],
+      "markdown": "- fix(privilege): M7 合并后核查修复——SPAKE2 对齐 BoringSSL、无线启动设备端直跑与撤销配对闭环 (#491)\n- feat(privilege): 无线通道撤销配对闭环——断开删钥、重新连接须重新配对（M7 C5-D）\n- test(shell): 协议流确定性 fuzz 与无密钥伪造对端完整性拒绝（M7 C1-D）\n- fix(app): 无线路线启动命令设备端直跑 app_process——去掉误用的 adb 前缀\n- fix(shell): TLS 服务端验签 fail-closed 收口 + 密钥落盘权限窗口消除 + 损坏凭据回归\n- fix(shell): SPAKE2 密码标量对齐 BoringSSL 全 64 字节摘要约减——修复对真机 adbd 配对必然失败",
+      "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.12.231"
+    },
     {
       "versionName": "0.12.230",
       "versionCode": 399,
@@ -292,21 +306,6 @@
       ],
       "markdown": "- docs(p11): P11-D 文档批事实核查修订——测试计数 / 用例名 / 合并后 main CI 偶发红灯登记 / 交接文档陈旧表述清理\n- docs(p11): P11-D 统一权限调度交付——实施报告 / 后端选择 / 安全回退 / 测试 / 独立审查 + F-4 NOTE 复审结论 + 登记表与交接终态\n- docs(p11): P11-D 统一权限调度交付——文档七件套 + 登记表与交接终态（P11-D 批 6/6）",
       "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.12.212"
-    },
-    {
-      "versionName": "0.12.211",
-      "versionCode": 380,
-      "tag": "v0.12.211",
-      "date": "2026-12-31",
-      "title": "v0.12.211 —— fix(privilege): 调度器第二轮复核修订——每次尝试重新等待确认、钉选结果带失败类型、异常沿用尝试轨迹（P11-D 批 5）",
-      "notes": [
-        "- fix(privilege): 调度器第二轮复核修订——每次尝试重新等待确认、钉选结果带失败类型、异常沿用尝试轨迹（P11-D 批 5）",
-        "- fix(privilege): 调度器审查修订——截止自用户确认起算、异常边界、复核按操作同口径、回退计数与轨迹校正（P11-D 批 5）",
-        "- fix(app): 调度器接线补 schedule 包导入（CI :app 编译红修正，P11-D 批 5）",
-        "- feat(privilege): 统一权限调度器 + 统一执行结果 + 审计 + :app 接线（P11-D 批 5/6）"
-      ],
-      "markdown": "- fix(privilege): 调度器第二轮复核修订——每次尝试重新等待确认、钉选结果带失败类型、异常沿用尝试轨迹（P11-D 批 5）\n- fix(privilege): 调度器审查修订——截止自用户确认起算、异常边界、复核按操作同口径、回退计数与轨迹校正（P11-D 批 5）\n- fix(app): 调度器接线补 schedule 包导入（CI :app 编译红修正，P11-D 批 5）\n- feat(privilege): 统一权限调度器 + 统一执行结果 + 审计 + :app 接线（P11-D 批 5/6）",
-      "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.12.211"
     }
   ]
 }
