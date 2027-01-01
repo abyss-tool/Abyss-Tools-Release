@@ -1,21 +1,36 @@
 {
   "schema": "abyss-changelog-v1",
-  "generatedAt": "2027-01-01T10:05:05Z",
+  "generatedAt": "2027-01-01T10:22:01Z",
   "latest": {
-    "versionName": "0.12.232",
-    "versionCode": 401,
-    "tag": "v0.12.232",
+    "versionName": "0.12.233",
+    "versionCode": 402,
+    "tag": "v0.12.233",
     "date": "2027-01-01",
-    "title": "v0.12.232 —— feat(agent): AppFunctions 代理工具提供者；取消「以受限模式进入」并按 AOSP 真实语法修正臆造命令",
+    "title": "v0.12.233 —— docs(m7): M7 合并后核查交付——C1~C5 报告、真机台账 M7-T1~T-8、口径刷新与准入结论 (#495)",
     "notes": [
-      "- feat(agent): AppFunctions 代理工具提供者；取消「以受限模式进入」并按 AOSP 真实语法修正臆造命令",
-      "- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）",
-      "- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）"
+      "- docs(m7): M7 合并后核查交付——C1~C5 报告、真机台账 M7-T1~T-8、口径刷新与准入结论 (#495)",
+      "- docs(m7): C3 并入独立调查成果——逐版本差异锚点、厂商矩阵证据升级与 CVE-2026-0073 平台风险登记",
+      "- docs(m7): 正式报告补文档批 PR #495 台账行",
+      "- docs(m7): M7 合并后核查交付——C1~C5 报告、真机台账 M7-T1~T-8、口径刷新与准入结论（DL-028）"
     ],
-    "markdown": "- feat(agent): AppFunctions 代理工具提供者；取消「以受限模式进入」并按 AOSP 真实语法修正臆造命令\n- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）\n- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）",
-    "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.12.232"
+    "markdown": "- docs(m7): M7 合并后核查交付——C1~C5 报告、真机台账 M7-T1~T-8、口径刷新与准入结论 (#495)\n- docs(m7): C3 并入独立调查成果——逐版本差异锚点、厂商矩阵证据升级与 CVE-2026-0073 平台风险登记\n- docs(m7): 正式报告补文档批 PR #495 台账行\n- docs(m7): M7 合并后核查交付——C1~C5 报告、真机台账 M7-T1~T-8、口径刷新与准入结论（DL-028）",
+    "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.12.233"
   },
   "history": [
+    {
+      "versionName": "0.12.232",
+      "versionCode": 401,
+      "tag": "v0.12.232",
+      "date": "2027-01-01",
+      "title": "v0.12.232 —— feat(agent): AppFunctions 代理工具提供者；取消「以受限模式进入」并按 AOSP 真实语法修正臆造命令",
+      "notes": [
+        "- feat(agent): AppFunctions 代理工具提供者；取消「以受限模式进入」并按 AOSP 真实语法修正臆造命令",
+        "- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）",
+        "- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）"
+      ],
+      "markdown": "- feat(agent): AppFunctions 代理工具提供者；取消「以受限模式进入」并按 AOSP 真实语法修正臆造命令\n- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）\n- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）",
+      "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.12.232"
+    },
     {
       "versionName": "0.12.231",
       "versionCode": 400,
@@ -292,20 +307,6 @@
       ],
       "markdown": "- fix(update): 回归钉审查修订——工作线程异常回传主线程断言、起跑门加超时、检出率表述去具体数字\n- fix(update): 测试替身记录器改并发容器——消除 batch 模式下丢更新导致的偶发红灯\n- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）",
       "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.12.213"
-    },
-    {
-      "versionName": "0.12.212",
-      "versionCode": 381,
-      "tag": "v0.12.212",
-      "date": "2026-12-31",
-      "title": "v0.12.212 —— docs(p11): P11-D 文档批事实核查修订——测试计数 / 用例名 / 合并后 main CI 偶发红灯登记 / 交接文档陈旧表述清理",
-      "notes": [
-        "- docs(p11): P11-D 文档批事实核查修订——测试计数 / 用例名 / 合并后 main CI 偶发红灯登记 / 交接文档陈旧表述清理",
-        "- docs(p11): P11-D 统一权限调度交付——实施报告 / 后端选择 / 安全回退 / 测试 / 独立审查 + F-4 NOTE 复审结论 + 登记表与交接终态",
-        "- docs(p11): P11-D 统一权限调度交付——文档七件套 + 登记表与交接终态（P11-D 批 6/6）"
-      ],
-      "markdown": "- docs(p11): P11-D 文档批事实核查修订——测试计数 / 用例名 / 合并后 main CI 偶发红灯登记 / 交接文档陈旧表述清理\n- docs(p11): P11-D 统一权限调度交付——实施报告 / 后端选择 / 安全回退 / 测试 / 独立审查 + F-4 NOTE 复审结论 + 登记表与交接终态\n- docs(p11): P11-D 统一权限调度交付——文档七件套 + 登记表与交接终态（P11-D 批 6/6）",
-      "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.12.212"
     }
   ]
 }
