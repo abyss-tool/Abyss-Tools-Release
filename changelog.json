@@ -1,23 +1,37 @@
 {
   "schema": "abyss-changelog-v1",
-  "generatedAt": "2027-01-01T05:21:38Z",
+  "generatedAt": "2027-01-01T06:11:47Z",
   "latest": {
-    "versionName": "0.12.222",
-    "versionCode": 391,
-    "tag": "v0.12.222",
+    "versionName": "0.12.223",
+    "versionCode": 392,
+    "tag": "v0.12.223",
     "date": "2027-01-01",
-    "title": "v0.12.222 —— docs(p11f): 最终验收报告节号引用更正与文档批提交链如实列出",
+    "title": "v0.12.223 —— fix(privilege): 审计轮转失败可见化 + 选择阶段早退补结构化失败类型（F-POST-01/02）",
     "notes": [
-      "- docs(p11f): 最终验收报告节号引用更正与文档批提交链如实列出",
-      "- docs(p11f): 复核措辞微调——UI 测试覆盖面列举补全、#474 提交信息说明精确化",
-      "- docs(p11f): 修正复核意见落实——「多后端渲染」覆盖如实降级、P8–P15 路线图头部与总览表同步、OPEN-8 编号口径",
-      "- docs(p11f): 文档批独立事实核对修正——交接残留旧表述、计数与提交链、下一阶段编号口径",
-      "- docs(p11f): P11-F 四份报告 + 真机验证台账 + 交接 / 决策 / 路线图更新（DL-025）"
+      "- fix(privilege): 审计轮转失败可见化 + 选择阶段早退补结构化失败类型（F-POST-01/02）",
+      "- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）",
+      "- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）"
     ],
-    "markdown": "- docs(p11f): 最终验收报告节号引用更正与文档批提交链如实列出\n- docs(p11f): 复核措辞微调——UI 测试覆盖面列举补全、#474 提交信息说明精确化\n- docs(p11f): 修正复核意见落实——「多后端渲染」覆盖如实降级、P8–P15 路线图头部与总览表同步、OPEN-8 编号口径\n- docs(p11f): 文档批独立事实核对修正——交接残留旧表述、计数与提交链、下一阶段编号口径\n- docs(p11f): P11-F 四份报告 + 真机验证台账 + 交接 / 决策 / 路线图更新（DL-025）",
-    "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.12.222"
+    "markdown": "- fix(privilege): 审计轮转失败可见化 + 选择阶段早退补结构化失败类型（F-POST-01/02）\n- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）\n- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）",
+    "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.12.223"
   },
   "history": [
+    {
+      "versionName": "0.12.222",
+      "versionCode": 391,
+      "tag": "v0.12.222",
+      "date": "2027-01-01",
+      "title": "v0.12.222 —— docs(p11f): 最终验收报告节号引用更正与文档批提交链如实列出",
+      "notes": [
+        "- docs(p11f): 最终验收报告节号引用更正与文档批提交链如实列出",
+        "- docs(p11f): 复核措辞微调——UI 测试覆盖面列举补全、#474 提交信息说明精确化",
+        "- docs(p11f): 修正复核意见落实——「多后端渲染」覆盖如实降级、P8–P15 路线图头部与总览表同步、OPEN-8 编号口径",
+        "- docs(p11f): 文档批独立事实核对修正——交接残留旧表述、计数与提交链、下一阶段编号口径",
+        "- docs(p11f): P11-F 四份报告 + 真机验证台账 + 交接 / 决策 / 路线图更新（DL-025）"
+      ],
+      "markdown": "- docs(p11f): 最终验收报告节号引用更正与文档批提交链如实列出\n- docs(p11f): 复核措辞微调——UI 测试覆盖面列举补全、#474 提交信息说明精确化\n- docs(p11f): 修正复核意见落实——「多后端渲染」覆盖如实降级、P8–P15 路线图头部与总览表同步、OPEN-8 编号口径\n- docs(p11f): 文档批独立事实核对修正——交接残留旧表述、计数与提交链、下一阶段编号口径\n- docs(p11f): P11-F 四份报告 + 真机验证台账 + 交接 / 决策 / 路线图更新（DL-025）",
+      "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.12.222"
+    },
     {
       "versionName": "0.12.221",
       "versionCode": 390,
@@ -289,20 +303,6 @@
       ],
       "markdown": "- chore(gates): I-13 su 执行面单落点 + su PATH 枚举唯一实现静态门禁（P11-C F-4/F-5 验收常态化）\n- chore(gates): I-13 su 执行面单落点与 PATH 枚举唯一实现静态门禁（P11-C 安全批 5/5）\n- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）",
       "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.12.203"
-    },
-    {
-      "versionName": "0.12.202",
-      "versionCode": 371,
-      "tag": "v0.12.202",
-      "date": "2026-12-31",
-      "title": "v0.12.202 —— fix(app): F-4 NexusStarter 旁路销除——su 执行收口 RootShellGateway.spawn（早退探测），startNexus 经引擎闭环（P11-C）",
-      "notes": [
-        "- fix(app): F-4 NexusStarter 旁路销除——su 执行收口 RootShellGateway.spawn（早退探测），startNexus 经引擎闭环（P11-C）",
-        "- fix(privilege): F-4 引擎授权点接入 nexus-daemon-start 操作——载荷封闭 + 全额资格门 + 会话审计（P11-C）",
-        "- fix(privilege): F-4 NexusStarter 旁路 su 销除——nexus-daemon-start 引擎授权点接入（P11-C 安全批 4/5）"
-      ],
-      "markdown": "- fix(app): F-4 NexusStarter 旁路销除——su 执行收口 RootShellGateway.spawn（早退探测），startNexus 经引擎闭环（P11-C）\n- fix(privilege): F-4 引擎授权点接入 nexus-daemon-start 操作——载荷封闭 + 全额资格门 + 会话审计（P11-C）\n- fix(privilege): F-4 NexusStarter 旁路 su 销除——nexus-daemon-start 引擎授权点接入（P11-C 安全批 4/5）",
-      "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.12.202"
     }
   ]
 }
