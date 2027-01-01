@@ -1,24 +1,38 @@
 {
   "schema": "abyss-changelog-v1",
-  "generatedAt": "2027-01-01T14:34:12Z",
+  "generatedAt": "2027-01-01T15:05:47Z",
   "latest": {
-    "versionName": "0.12.237",
-    "versionCode": 406,
-    "tag": "v0.12.237",
+    "versionName": "0.12.238",
+    "versionCode": 407,
+    "tag": "v0.12.238",
     "date": "2027-01-01",
-    "title": "v0.12.237 —— fix(review): 修复深度审查问题 #462 #463 #464 #465 #466 #467 #468",
+    "title": "v0.12.238 —— ci(anur): 新增 Sign Anur Registry 工作流——为模块仓库 registry.json 产出 detached 签名 (#507)",
     "notes": [
-      "- fix(review): 修复深度审查问题 #462 #463 #464 #465 #466 #467 #468",
-      "- fix(app): PagingShellRoot 装配点沿用 ServiceRegistry 取设置仓储",
-      "- fix(disguise): 机型选择弹层按仓库纪律显式 OptIn 实验 API",
-      "- fix(theme): 动态取色派生色板在 Composable 侧派生；清理拆分底栏重复导入",
-      "- fix(glass): 夜间液态玻璃去塑料感 —— 深色膜中心清透 / 冷调膜色 / 亮度更高的 rim 与饱和增益",
-      "- feat(theme): 主题完全隔离架构 + 主题中心汇聚页 + 机型伪装 / 插件页重做"
+      "- ci(anur): 新增 Sign Anur Registry 工作流——为模块仓库 registry.json 产出 detached 签名 (#507)",
+      "- fix(designsystem): 删除 ThemeBottomBars 里重复的 NavGlyph 副本，修复 main 编译失败 (#500)",
+      "- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）"
     ],
-    "markdown": "- fix(review): 修复深度审查问题 #462 #463 #464 #465 #466 #467 #468\n- fix(app): PagingShellRoot 装配点沿用 ServiceRegistry 取设置仓储\n- fix(disguise): 机型选择弹层按仓库纪律显式 OptIn 实验 API\n- fix(theme): 动态取色派生色板在 Composable 侧派生；清理拆分底栏重复导入\n- fix(glass): 夜间液态玻璃去塑料感 —— 深色膜中心清透 / 冷调膜色 / 亮度更高的 rim 与饱和增益\n- feat(theme): 主题完全隔离架构 + 主题中心汇聚页 + 机型伪装 / 插件页重做",
-    "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.12.237"
+    "markdown": "- ci(anur): 新增 Sign Anur Registry 工作流——为模块仓库 registry.json 产出 detached 签名 (#507)\n- fix(designsystem): 删除 ThemeBottomBars 里重复的 NavGlyph 副本，修复 main 编译失败 (#500)\n- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）",
+    "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.12.238"
   },
   "history": [
+    {
+      "versionName": "0.12.237",
+      "versionCode": 406,
+      "tag": "v0.12.237",
+      "date": "2027-01-01",
+      "title": "v0.12.237 —— fix(review): 修复深度审查问题 #462 #463 #464 #465 #466 #467 #468",
+      "notes": [
+        "- fix(review): 修复深度审查问题 #462 #463 #464 #465 #466 #467 #468",
+        "- fix(app): PagingShellRoot 装配点沿用 ServiceRegistry 取设置仓储",
+        "- fix(disguise): 机型选择弹层按仓库纪律显式 OptIn 实验 API",
+        "- fix(theme): 动态取色派生色板在 Composable 侧派生；清理拆分底栏重复导入",
+        "- fix(glass): 夜间液态玻璃去塑料感 —— 深色膜中心清透 / 冷调膜色 / 亮度更高的 rim 与饱和增益",
+        "- feat(theme): 主题完全隔离架构 + 主题中心汇聚页 + 机型伪装 / 插件页重做"
+      ],
+      "markdown": "- fix(review): 修复深度审查问题 #462 #463 #464 #465 #466 #467 #468\n- fix(app): PagingShellRoot 装配点沿用 ServiceRegistry 取设置仓储\n- fix(disguise): 机型选择弹层按仓库纪律显式 OptIn 实验 API\n- fix(theme): 动态取色派生色板在 Composable 侧派生；清理拆分底栏重复导入\n- fix(glass): 夜间液态玻璃去塑料感 —— 深色膜中心清透 / 冷调膜色 / 亮度更高的 rim 与饱和增益\n- feat(theme): 主题完全隔离架构 + 主题中心汇聚页 + 机型伪装 / 插件页重做",
+      "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.12.237"
+    },
     {
       "versionName": "0.12.236",
       "versionCode": 405,
@@ -296,21 +310,6 @@
       ],
       "markdown": "- fix(publish): 自测注释措辞——三月样例不是边界陷阱（终审意见）\n- fix(publish): 自测终审意见落实——回补三月样例、notes 断言用 get、时钟替身注释与标注\n- fix(publish): 自测复核意见落实——季度边界样例补全 7–11 月、notes 保留断言、时钟恢复断言、冻结时钟改上下文管理器\n- fix(publish): 自测修订——独立审查意见落实（归档时刻对账 publishedAt、quarter 字段断言、补发保留断言去同义反复）\n- fix(publish): 发布仿真自测按归档时刻取归档路径——消除跨季度日期触发的门禁误报",
       "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.12.218"
-    },
-    {
-      "versionName": "0.12.217",
-      "versionCode": 386,
-      "tag": "v0.12.217",
-      "date": "2026-12-31",
-      "title": "v0.12.217 —— docs(p11): 文档核对增量意见——基线版本行按「批 2 变基后基线」写明、审查总表标注结转项",
-      "notes": [
-        "- docs(p11): 文档核对增量意见——基线版本行按「批 2 变基后基线」写明、审查总表标注结转项",
-        "- docs(p11): P11-E 文档批独立核对修订——评论条数与提交数更正、前状态历史行恢复原文、基线表口径、审查计数可对账",
-        "- docs(p11): P11-E 文档批——实施报告 / 测试报告 / 独立审查报告 + 交接终态 + DL-024 执行完毕",
-        "- docs(p11): P11-E 文档批——实施 / 测试 / 独立审查报告 + 交接终态 + DL-024 执行完毕"
-      ],
-      "markdown": "- docs(p11): 文档核对增量意见——基线版本行按「批 2 变基后基线」写明、审查总表标注结转项\n- docs(p11): P11-E 文档批独立核对修订——评论条数与提交数更正、前状态历史行恢复原文、基线表口径、审查计数可对账\n- docs(p11): P11-E 文档批——实施报告 / 测试报告 / 独立审查报告 + 交接终态 + DL-024 执行完毕\n- docs(p11): P11-E 文档批——实施 / 测试 / 独立审查报告 + 交接终态 + DL-024 执行完毕",
-      "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.12.217"
     }
   ]
 }
