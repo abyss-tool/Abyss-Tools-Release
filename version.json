@@ -1,39 +1,39 @@
 {
   "schema": "abyss-version-v1",
-  "versionName": "0.12.247",
-  "versionCode": 416,
-  "tag": "v0.12.247",
-  "publishedAt": "2027-01-01T19:18:46Z",
+  "versionName": "0.12.248",
+  "versionCode": 417,
+  "tag": "v0.12.248",
+  "publishedAt": "2027-01-01T20:29:12Z",
   "channel": "stable",
-  "notes": "- docs(handover): anurjs 模块仓库页签完善与随包自选模块——实施记录 / DL-030 / 状态快照 / 会话交接\n- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）\n- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）",
+  "notes": "- test(nexus): 前奏阶段改为无缓冲读，重配对后等待有效连接端口\n- docs(handover): 登记内置特权无线自连矩阵与 Binder 交接批次的状态与待办\n- fix(nexus): 停用时先回复 Binder 事务再退出，仪器化假设备补 STLS 回包与 shell v2 长度字段\n- docs(nexus): ADR-027 Binder 经宿主 Provider 交接与启动脚本形态，进度补 B14–B17\n- merge(main): 同步 main 至 v0.12.247\n- fix(nexus): 无线启动脚本不再让子壳等待常驻服务，就绪即判启动成功\n- fix(shell): 无线连接通道对真实 adbd 可用，Android 11–16 模拟器矩阵全链往返",
   "download": {
-    "url": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/download/v0.12.247/abyss-tools-v0.12.247.apk",
-    "sizeBytes": 30013089,
-    "sha256": "349f0876f65d0c3aeb67ed827b3c67d6deb1d7cf78c78d7e2786f9003dcb63d9"
+    "url": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/download/v0.12.248/abyss-tools-v0.12.248.apk",
+    "sizeBytes": 30029529,
+    "sha256": "34754acc8514b20391eadcffc634ccd5b32691fc474c308368bc9a47a108c2a4"
   },
   "patch": {
-    "fromTag": "v0.12.246",
-    "toTag": "v0.12.247",
-    "url": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/download/v0.12.247/abyss-v0.12.246-to-v0.12.247.vcdiff",
-    "sizeBytes": 5637412,
-    "sha256": "e3274c10ea96c0e35d31072e463b1b9989fd399b47ca4e1d544f1de4b6b821ff",
-    "baseSha256": "9a18bc285fd6cdc9c39cfc2c693dd1c853e122ba40dbf49f94b9ae95ee9de781",
-    "targetSha256": "349f0876f65d0c3aeb67ed827b3c67d6deb1d7cf78c78d7e2786f9003dcb63d9",
+    "fromTag": "v0.12.247",
+    "toTag": "v0.12.248",
+    "url": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/download/v0.12.248/abyss-v0.12.247-to-v0.12.248.vcdiff",
+    "sizeBytes": 9632884,
+    "sha256": "27ae64b4a491429b841172ffa68b9e916b7f950738dbf9b95c41398b9965d820",
+    "baseSha256": "349f0876f65d0c3aeb67ed827b3c67d6deb1d7cf78c78d7e2786f9003dcb63d9",
+    "targetSha256": "34754acc8514b20391eadcffc634ccd5b32691fc474c308368bc9a47a108c2a4",
     "compression": "xdelta3-lzma"
   },
   "delivery": {
     "patch": true,
     "full": true,
-    "patchFromTag": "v0.12.246"
+    "patchFromTag": "v0.12.247"
   },
   "channelHealth": {
-    "latestTag": "v0.12.247",
-    "ingress": 4,
-    "aggregates": 4,
+    "latestTag": "v0.12.248",
+    "ingress": 5,
+    "aggregates": 5,
     "skipReason": null,
     "aggregateSkips": {
-      "ratio-over-gate": 4
+      "ratio-over-gate": 3
     }
   },
-  "commitSha": "2dad9cb5d9147e6508145cbcc45a737e4eb9d3e7"
+  "commitSha": "83f52fc6bcf0299aaa383510cd3508a7d9e68ce0"
 }
