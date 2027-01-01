@@ -1,39 +1,39 @@
 {
   "schema": "abyss-version-v1",
-  "versionName": "0.12.219",
-  "versionCode": 388,
-  "tag": "v0.12.219",
-  "publishedAt": "2027-01-01T02:50:38Z",
+  "versionName": "0.12.220",
+  "versionCode": 389,
+  "tag": "v0.12.220",
+  "publishedAt": "2027-01-01T03:35:55Z",
   "channel": "stable",
-  "notes": "- fix(privilege): 审计日志先封口再轮转 + KDoc 措辞 + 回归用例（独立审查 Nit 收口）\n- fix(privilege): 钉选偏好 restoreDefault 恢复通道 + 调度审计日志残行封口（P11-F 批 1，纯 JVM）\n- fix(privilege): 钉选偏好 restoreDefault 恢复通道 + 调度审计日志残行封口（P11-F 批 1）",
+  "notes": "- test(app): 控制器测试终审 Nit——等待超时信息延迟求值、多余空格\n- fix(app): 复审 Nit 收口——KDoc 措辞、夹具注册表同源、恢复失败后钉选重取具区分度 + 可执行配置下的损坏拒绝\n- fix(app): 控制器「恢复默认」连全局损坏键一并恢复 + 控制器零 Android 依赖 + 钉选管理 JVM 测试（P11-F 批 2）",
   "download": {
-    "url": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/download/v0.12.219/abyss-tools-v0.12.219.apk",
+    "url": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/download/v0.12.220/abyss-tools-v0.12.220.apk",
     "sizeBytes": 27446385,
-    "sha256": "f9ab2f4492169ff198e185e816f3564a7750f285beaa7c15dcb63f722c6e2398"
+    "sha256": "2885f0c576804e3bbf642e2128f3622222b90f14bfcbe30eaf597e08a19e8f1f"
   },
   "patch": {
-    "fromTag": "v0.12.218",
-    "toTag": "v0.12.219",
-    "url": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/download/v0.12.219/abyss-v0.12.218-to-v0.12.219.vcdiff",
-    "sizeBytes": 9070292,
-    "sha256": "e46052ec368ca4ec500d488f2dc705738e610c30929fb875a1688e590540caef",
-    "baseSha256": "17d3dd6de961def3d4887ab7c93685cfdfdb8df4b840e3d7e9070f44d536c984",
-    "targetSha256": "f9ab2f4492169ff198e185e816f3564a7750f285beaa7c15dcb63f722c6e2398",
+    "fromTag": "v0.12.219",
+    "toTag": "v0.12.220",
+    "url": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/download/v0.12.220/abyss-v0.12.219-to-v0.12.220.vcdiff",
+    "sizeBytes": 9181444,
+    "sha256": "e18f6dff373a3228dd01c948be7a8d528168b0f615b9c2c3ae4dd5adbb0716cf",
+    "baseSha256": "f9ab2f4492169ff198e185e816f3564a7750f285beaa7c15dcb63f722c6e2398",
+    "targetSha256": "2885f0c576804e3bbf642e2128f3622222b90f14bfcbe30eaf597e08a19e8f1f",
     "compression": "xdelta3-lzma"
   },
   "delivery": {
     "patch": true,
     "full": true,
-    "patchFromTag": "v0.12.218"
+    "patchFromTag": "v0.12.219"
   },
   "channelHealth": {
-    "latestTag": "v0.12.219",
-    "ingress": 3,
-    "aggregates": 3,
+    "latestTag": "v0.12.220",
+    "ingress": 4,
+    "aggregates": 4,
     "skipReason": null,
     "aggregateSkips": {
-      "ratio-over-gate": 5
+      "ratio-over-gate": 4
     }
   },
-  "commitSha": "282fd8d05e508a0c5c456ffa90a5b5b355881004"
+  "commitSha": "494e1be0bed789d3c22a29ec1e8302900ec246c9"
 }
