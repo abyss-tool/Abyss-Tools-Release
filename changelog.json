@@ -1,22 +1,36 @@
 {
   "schema": "abyss-changelog-v1",
-  "generatedAt": "2027-01-01T17:42:44Z",
+  "generatedAt": "2027-01-01T17:49:41Z",
   "latest": {
-    "versionName": "0.12.244",
-    "versionCode": 413,
-    "tag": "v0.12.244",
+    "versionName": "0.12.245",
+    "versionCode": 414,
+    "tag": "v0.12.245",
     "date": "2027-01-01",
-    "title": "v0.12.244 —— Merge commit '08592ca9'：并入 PR #497 合并后的协议与密钥修正",
+    "title": "v0.12.245 —— chore(auth): 填入 GitHub OAuth App Client ID",
     "notes": [
-      "- Merge commit '08592ca9'：并入 PR #497 合并后的协议与密钥修正",
-      "- chore(docs): 登记 N-DL-006 / N-DL-007 规格并清理重复导入",
-      "- Merge commit 046945d3：恢复被改写掉的 PR #385 与 #497",
-      "- fix(repo): 恢复被改写掉的 PR #385 与 #497（下载配额、AndroidKeyStore 配对密钥迁移）"
+      "- chore(auth): 填入 GitHub OAuth App Client ID",
+      "- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）",
+      "- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）"
     ],
-    "markdown": "- Merge commit '08592ca9'：并入 PR #497 合并后的协议与密钥修正\n- chore(docs): 登记 N-DL-006 / N-DL-007 规格并清理重复导入\n- Merge commit 046945d3：恢复被改写掉的 PR #385 与 #497\n- fix(repo): 恢复被改写掉的 PR #385 与 #497（下载配额、AndroidKeyStore 配对密钥迁移）",
-    "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.12.244"
+    "markdown": "- chore(auth): 填入 GitHub OAuth App Client ID\n- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）\n- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）",
+    "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.12.245"
   },
   "history": [
+    {
+      "versionName": "0.12.244",
+      "versionCode": 413,
+      "tag": "v0.12.244",
+      "date": "2027-01-01",
+      "title": "v0.12.244 —— Merge commit '08592ca9'：并入 PR #497 合并后的协议与密钥修正",
+      "notes": [
+        "- Merge commit '08592ca9'：并入 PR #497 合并后的协议与密钥修正",
+        "- chore(docs): 登记 N-DL-006 / N-DL-007 规格并清理重复导入",
+        "- Merge commit 046945d3：恢复被改写掉的 PR #385 与 #497",
+        "- fix(repo): 恢复被改写掉的 PR #385 与 #497（下载配额、AndroidKeyStore 配对密钥迁移）"
+      ],
+      "markdown": "- Merge commit '08592ca9'：并入 PR #497 合并后的协议与密钥修正\n- chore(docs): 登记 N-DL-006 / N-DL-007 规格并清理重复导入\n- Merge commit 046945d3：恢复被改写掉的 PR #385 与 #497\n- fix(repo): 恢复被改写掉的 PR #385 与 #497（下载配额、AndroidKeyStore 配对密钥迁移）",
+      "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.12.244"
+    },
     {
       "versionName": "0.12.243",
       "versionCode": 412,
@@ -291,20 +305,6 @@
       ],
       "markdown": "- test(app): Shell 身份基线与 DO 路径可行性仪器化用例（P11 顺延 ①③）(#481)\n- fix(app): ShellIdentityBaselineTest 补 SignalThresholdPolicy 导入（CI 红灯根因）\n- test(app): 审查建议随批落地——DO 用例幂等前提 + 基线断言补强 + 指南回填（PR #481 审查响应）\n- test(app): Shell 身份基线与 DO 路径可行性仪器化用例（P11 原路线图顺延项 ①③）",
       "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.12.225"
-    },
-    {
-      "versionName": "0.12.224",
-      "versionCode": 393,
-      "tag": "v0.12.224",
-      "date": "2027-01-01",
-      "title": "v0.12.224 —— fix(app): BackendPanelUiTest 补 assertFalse 导入（CI 红灯根因）",
-      "notes": [
-        "- fix(app): BackendPanelUiTest 补 assertFalse 导入（CI 红灯根因）",
-        "- test(app): 并发串行化用例改为可判别设计 + UI 夹具生产同形化（PR #480 审查修正）",
-        "- feat(app): 钉选动作互斥串行化 + 审计轮转健康呈现 + 权限中心多后端 UI 断言（F-POST-03/04）"
-      ],
-      "markdown": "- fix(app): BackendPanelUiTest 补 assertFalse 导入（CI 红灯根因）\n- test(app): 并发串行化用例改为可判别设计 + UI 夹具生产同形化（PR #480 审查修正）\n- feat(app): 钉选动作互斥串行化 + 审计轮转健康呈现 + 权限中心多后端 UI 断言（F-POST-03/04）",
-      "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.12.224"
     }
   ]
 }
