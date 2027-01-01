@@ -1,22 +1,36 @@
 {
   "schema": "abyss-changelog-v1",
-  "generatedAt": "2027-01-01T12:19:06Z",
+  "generatedAt": "2027-01-01T12:34:25Z",
   "latest": {
-    "versionName": "0.12.235",
-    "versionCode": 404,
-    "tag": "v0.12.235",
+    "versionName": "0.12.236",
+    "versionCode": 405,
+    "tag": "v0.12.236",
     "date": "2027-01-01",
-    "title": "v0.12.235 —— docs(handover): 深渊图标集与组件层动效归档——实施记录 / 会话交接 / 索引登记 / CURRENT_STATE 开放 PR 表",
+    "title": "v0.12.236 —— test(downloader): 配额清理断言前等待 IO 侧清理落定（修 CI 时序抖动：超配额时完成即按 LRU 清理最久未用的旧完成件）",
     "notes": [
-      "- docs(handover): 深渊图标集与组件层动效归档——实施记录 / 会话交接 / 索引登记 / CURRENT_STATE 开放 PR 表",
-      "- feat(designsystem): 组件层动效——状态色交叉淡入 / 错误态呼吸 / 三态占位件入场 / 主题底栏选中过渡",
-      "- feat(designsystem): 深渊图标集——111 枚自绘矢量替换 Material 别名，50 个工具各有专属图标",
-      "- feat(designsystem): 深渊图标集与组件层动效升级——自绘图标 / 专属工具图标 / 弹簧微交互"
+      "- test(downloader): 配额清理断言前等待 IO 侧清理落定（修 CI 时序抖动：超配额时完成即按 LRU 清理最久未用的旧完成件）",
+      "- feat(downloader): 下载目录容量配额与 LRU 清理（N-DL-007）+ 恢复 N-DL-006 安装衔接",
+      "- feat(downloader): 容量配额与 LRU 清理（N-DL-007）+ 恢复 N-DL-006 安装衔接"
     ],
-    "markdown": "- docs(handover): 深渊图标集与组件层动效归档——实施记录 / 会话交接 / 索引登记 / CURRENT_STATE 开放 PR 表\n- feat(designsystem): 组件层动效——状态色交叉淡入 / 错误态呼吸 / 三态占位件入场 / 主题底栏选中过渡\n- feat(designsystem): 深渊图标集——111 枚自绘矢量替换 Material 别名，50 个工具各有专属图标\n- feat(designsystem): 深渊图标集与组件层动效升级——自绘图标 / 专属工具图标 / 弹簧微交互",
-    "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.12.235"
+    "markdown": "- test(downloader): 配额清理断言前等待 IO 侧清理落定（修 CI 时序抖动：超配额时完成即按 LRU 清理最久未用的旧完成件）\n- feat(downloader): 下载目录容量配额与 LRU 清理（N-DL-007）+ 恢复 N-DL-006 安装衔接\n- feat(downloader): 容量配额与 LRU 清理（N-DL-007）+ 恢复 N-DL-006 安装衔接",
+    "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.12.236"
   },
   "history": [
+    {
+      "versionName": "0.12.235",
+      "versionCode": 404,
+      "tag": "v0.12.235",
+      "date": "2027-01-01",
+      "title": "v0.12.235 —— docs(handover): 深渊图标集与组件层动效归档——实施记录 / 会话交接 / 索引登记 / CURRENT_STATE 开放 PR 表",
+      "notes": [
+        "- docs(handover): 深渊图标集与组件层动效归档——实施记录 / 会话交接 / 索引登记 / CURRENT_STATE 开放 PR 表",
+        "- feat(designsystem): 组件层动效——状态色交叉淡入 / 错误态呼吸 / 三态占位件入场 / 主题底栏选中过渡",
+        "- feat(designsystem): 深渊图标集——111 枚自绘矢量替换 Material 别名，50 个工具各有专属图标",
+        "- feat(designsystem): 深渊图标集与组件层动效升级——自绘图标 / 专属工具图标 / 弹簧微交互"
+      ],
+      "markdown": "- docs(handover): 深渊图标集与组件层动效归档——实施记录 / 会话交接 / 索引登记 / CURRENT_STATE 开放 PR 表\n- feat(designsystem): 组件层动效——状态色交叉淡入 / 错误态呼吸 / 三态占位件入场 / 主题底栏选中过渡\n- feat(designsystem): 深渊图标集——111 枚自绘矢量替换 Material 别名，50 个工具各有专属图标\n- feat(designsystem): 深渊图标集与组件层动效升级——自绘图标 / 专属工具图标 / 弹簧微交互",
+      "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.12.235"
+    },
     {
       "versionName": "0.12.234",
       "versionCode": 403,
@@ -294,20 +308,6 @@
       ],
       "markdown": "- fix(app): 批 2 复核意见收口——钉选损坏提示原子更新、回退审计镜像如实标注被拒、失败类型人话补全、测试断言加强\n- feat(app): 钉选偏好持久化 + 审计日志接线 + 权限中心钉选管理与调度结果卡（P11-E 批 2）\n- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）",
       "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.12.216"
-    },
-    {
-      "versionName": "0.12.215",
-      "versionCode": 384,
-      "tag": "v0.12.215",
-      "date": "2026-12-31",
-      "title": "v0.12.215 —— fix(privilege): E1 复核修订——resolve 兼容路径回落全局默认、全局默认损坏如实上报、互斥断言同一实例、已发出分支构造先前回退",
-      "notes": [
-        "- fix(privilege): E1 复核修订——resolve 兼容路径回落全局默认、全局默认损坏如实上报、互斥断言同一实例、已发出分支构造先前回退",
-        "- fix(privilege): E1 独立审查修订——拒绝路径保留已发生回退、审计日志 fsync、钉选损坏不静默回落、补取消与轮转用例",
-        "- feat(privilege): 钉选偏好存取 + 审计耐久门 + JSONL 调度审计日志（P11-E 批 1，纯 JVM）"
-      ],
-      "markdown": "- fix(privilege): E1 复核修订——resolve 兼容路径回落全局默认、全局默认损坏如实上报、互斥断言同一实例、已发出分支构造先前回退\n- fix(privilege): E1 独立审查修订——拒绝路径保留已发生回退、审计日志 fsync、钉选损坏不静默回落、补取消与轮转用例\n- feat(privilege): 钉选偏好存取 + 审计耐久门 + JSONL 调度审计日志（P11-E 批 1，纯 JVM）",
-      "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.12.215"
     }
   ]
 }
