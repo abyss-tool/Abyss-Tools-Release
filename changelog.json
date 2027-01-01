@@ -1,21 +1,39 @@
 {
   "schema": "abyss-changelog-v1",
-  "generatedAt": "2027-01-01T19:19:15Z",
+  "generatedAt": "2027-01-01T20:29:55Z",
   "latest": {
-    "versionName": "0.12.247",
-    "versionCode": 416,
-    "tag": "v0.12.247",
+    "versionName": "0.12.248",
+    "versionCode": 417,
+    "tag": "v0.12.248",
     "date": "2027-01-01",
-    "title": "v0.12.247 —— docs(handover): anurjs 模块仓库页签完善与随包自选模块——实施记录 / DL-030 / 状态快照 / 会话交接",
+    "title": "v0.12.248 —— test(nexus): 前奏阶段改为无缓冲读，重配对后等待有效连接端口",
     "notes": [
-      "- docs(handover): anurjs 模块仓库页签完善与随包自选模块——实施记录 / DL-030 / 状态快照 / 会话交接",
-      "- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）",
-      "- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）"
+      "- test(nexus): 前奏阶段改为无缓冲读，重配对后等待有效连接端口",
+      "- docs(handover): 登记内置特权无线自连矩阵与 Binder 交接批次的状态与待办",
+      "- fix(nexus): 停用时先回复 Binder 事务再退出，仪器化假设备补 STLS 回包与 shell v2 长度字段",
+      "- docs(nexus): ADR-027 Binder 经宿主 Provider 交接与启动脚本形态，进度补 B14–B17",
+      "- merge(main): 同步 main 至 v0.12.247",
+      "- fix(nexus): 无线启动脚本不再让子壳等待常驻服务，就绪即判启动成功",
+      "- fix(shell): 无线连接通道对真实 adbd 可用，Android 11–16 模拟器矩阵全链往返"
     ],
-    "markdown": "- docs(handover): anurjs 模块仓库页签完善与随包自选模块——实施记录 / DL-030 / 状态快照 / 会话交接\n- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）\n- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）",
-    "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.12.247"
+    "markdown": "- test(nexus): 前奏阶段改为无缓冲读，重配对后等待有效连接端口\n- docs(handover): 登记内置特权无线自连矩阵与 Binder 交接批次的状态与待办\n- fix(nexus): 停用时先回复 Binder 事务再退出，仪器化假设备补 STLS 回包与 shell v2 长度字段\n- docs(nexus): ADR-027 Binder 经宿主 Provider 交接与启动脚本形态，进度补 B14–B17\n- merge(main): 同步 main 至 v0.12.247\n- fix(nexus): 无线启动脚本不再让子壳等待常驻服务，就绪即判启动成功\n- fix(shell): 无线连接通道对真实 adbd 可用，Android 11–16 模拟器矩阵全链往返",
+    "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.12.248"
   },
   "history": [
+    {
+      "versionName": "0.12.247",
+      "versionCode": 416,
+      "tag": "v0.12.247",
+      "date": "2027-01-01",
+      "title": "v0.12.247 —— docs(handover): anurjs 模块仓库页签完善与随包自选模块——实施记录 / DL-030 / 状态快照 / 会话交接",
+      "notes": [
+        "- docs(handover): anurjs 模块仓库页签完善与随包自选模块——实施记录 / DL-030 / 状态快照 / 会话交接",
+        "- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）",
+        "- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）"
+      ],
+      "markdown": "- docs(handover): anurjs 模块仓库页签完善与随包自选模块——实施记录 / DL-030 / 状态快照 / 会话交接\n- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）\n- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）",
+      "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.12.247"
+    },
     {
       "versionName": "0.12.246",
       "versionCode": 415,
@@ -291,20 +309,6 @@
       ],
       "markdown": "- feat(disguise): N-DSG-006 扩展策略执行白名单至三条真实闭环路由\n- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）\n- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）",
       "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.12.228"
-    },
-    {
-      "versionName": "0.12.227",
-      "versionCode": 396,
-      "tag": "v0.12.227",
-      "date": "2027-01-01",
-      "title": "v0.12.227 —— test(privilege): 后端矩阵夹具与单测随真实实现更新（nexus-daemon 内置特权 / adb-wireless-local 真实后端）",
-      "notes": [
-        "- test(privilege): 后端矩阵夹具与单测随真实实现更新（nexus-daemon 内置特权 / adb-wireless-local 真实后端）",
-        "- fix(shizukukit): 归墟引擎页副标题与 main 的界面测试对齐；「内置特权为主」移到授权卡",
-        "- 内置特权替代 Shizuku：统一特权通道、归墟授权闭环与 daemon 鉴权（ADR-025）；工具箱真实输出、状态栏与性能优化"
-      ],
-      "markdown": "- test(privilege): 后端矩阵夹具与单测随真实实现更新（nexus-daemon 内置特权 / adb-wireless-local 真实后端）\n- fix(shizukukit): 归墟引擎页副标题与 main 的界面测试对齐；「内置特权为主」移到授权卡\n- 内置特权替代 Shizuku：统一特权通道、归墟授权闭环与 daemon 鉴权（ADR-025）；工具箱真实输出、状态栏与性能优化",
-      "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.12.227"
     }
   ]
 }
