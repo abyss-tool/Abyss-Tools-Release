@@ -1,25 +1,21 @@
 {
   "schema": "abyss-channel-health-v1",
   "verdict": "DEGRADED",
-  "latestTag": "v0.12.236",
-  "versionCode": 405,
-  "publishedAt": "2027-01-01T12:33:48Z",
-  "fullSizeBytes": 28992214,
+  "latestTag": "v0.12.237",
+  "versionCode": 406,
+  "publishedAt": "2027-01-01T14:33:35Z",
+  "fullSizeBytes": 29074134,
   "delivery": {
     "patch": true,
     "full": true,
-    "patchFromTag": "v0.12.235"
+    "patchFromTag": "v0.12.236"
   },
   "skipReason": null,
-  "legs": 20,
-  "aggregates": 4,
-  "ingressToLatest": 4,
+  "legs": 24,
+  "aggregates": 5,
+  "ingressToLatest": 5,
   "window": 8,
   "windowReachability": {
-    "v0.12.228": {
-      "hops": null,
-      "chainBytes": 0
-    },
     "v0.12.229": {
       "hops": null,
       "chainBytes": 0
@@ -34,43 +30,46 @@
     },
     "v0.12.232": {
       "hops": 1,
-      "chainBytes": 12774014
+      "chainBytes": 12843346
     },
     "v0.12.233": {
       "hops": 1,
-      "chainBytes": 12774343
+      "chainBytes": 12843486
     },
     "v0.12.234": {
       "hops": 1,
-      "chainBytes": 12773292
+      "chainBytes": 12837778
     },
     "v0.12.235": {
       "hops": 1,
-      "chainBytes": 9107307
+      "chainBytes": 9178755
+    },
+    "v0.12.236": {
+      "hops": 1,
+      "chainBytes": 9174735
     }
   },
-  "reachableBases": 4,
+  "reachableBases": 5,
   "unreachableBases": [
-    "v0.12.228",
     "v0.12.229",
     "v0.12.230",
     "v0.12.231"
   ],
   "aggregateSkips": {
-    "ratio-over-gate": 4
+    "ratio-over-gate": 3
   },
   "unexplainedUnreachable": 0,
-  "tagCount": 10,
-  "indexBytes": 10564,
+  "tagCount": 11,
+  "indexBytes": 12687,
   "indexLimitBytes": 32768,
   "patchRatio": {
-    "min": 0.301,
+    "min": 0.3,
     "median": 0.318,
-    "max": 0.441
+    "max": 0.442
   },
   "assetsVerified": true,
   "failures": [],
   "warnings": [
-    "窗口内 4/8 个基座不可达：v0.12.228, v0.12.229, v0.12.230, v0.12.231 —— 已解释（聚合腿 ratio-over-gate ×4）"
+    "窗口内 3/8 个基座不可达：v0.12.229, v0.12.230, v0.12.231 —— 已解释（聚合腿 ratio-over-gate ×3）"
   ]
 }
