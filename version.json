@@ -1,39 +1,39 @@
 {
   "schema": "abyss-version-v1",
-  "versionName": "0.12.217",
-  "versionCode": 386,
-  "tag": "v0.12.217",
-  "publishedAt": "2026-12-31T23:50:11Z",
+  "versionName": "0.12.218",
+  "versionCode": 387,
+  "tag": "v0.12.218",
+  "publishedAt": "2027-01-01T02:06:35Z",
   "channel": "stable",
-  "notes": "- docs(p11): 文档核对增量意见——基线版本行按「批 2 变基后基线」写明、审查总表标注结转项\n- docs(p11): P11-E 文档批独立核对修订——评论条数与提交数更正、前状态历史行恢复原文、基线表口径、审查计数可对账\n- docs(p11): P11-E 文档批——实施报告 / 测试报告 / 独立审查报告 + 交接终态 + DL-024 执行完毕\n- docs(p11): P11-E 文档批——实施 / 测试 / 独立审查报告 + 交接终态 + DL-024 执行完毕",
+  "notes": "- fix(publish): 自测注释措辞——三月样例不是边界陷阱（终审意见）\n- fix(publish): 自测终审意见落实——回补三月样例、notes 断言用 get、时钟替身注释与标注\n- fix(publish): 自测复核意见落实——季度边界样例补全 7–11 月、notes 保留断言、时钟恢复断言、冻结时钟改上下文管理器\n- fix(publish): 自测修订——独立审查意见落实（归档时刻对账 publishedAt、quarter 字段断言、补发保留断言去同义反复）\n- fix(publish): 发布仿真自测按归档时刻取归档路径——消除跨季度日期触发的门禁误报",
   "download": {
-    "url": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/download/v0.12.217/abyss-tools-v0.12.217.apk",
+    "url": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/download/v0.12.218/abyss-tools-v0.12.218.apk",
     "sizeBytes": 27446385,
-    "sha256": "6a8e6ae6760b28bc4f371c94c1aa16ab5a8a6818ce87b9e4c3c01d6a823b9b46"
+    "sha256": "17d3dd6de961def3d4887ab7c93685cfdfdb8df4b840e3d7e9070f44d536c984"
   },
   "patch": {
-    "fromTag": "v0.12.216",
-    "toTag": "v0.12.217",
-    "url": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/download/v0.12.217/abyss-v0.12.216-to-v0.12.217.vcdiff",
-    "sizeBytes": 9019332,
-    "sha256": "686fffc6f521ac503a0933a47aea761112c9edbf07e2429bbd0bb31d0f583c8a",
-    "baseSha256": "c0a33ebf108819475c8ad0e36221276d04364519de2f61054cf1174923ccf0c5",
-    "targetSha256": "6a8e6ae6760b28bc4f371c94c1aa16ab5a8a6818ce87b9e4c3c01d6a823b9b46",
+    "fromTag": "v0.12.217",
+    "toTag": "v0.12.218",
+    "url": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/download/v0.12.218/abyss-v0.12.217-to-v0.12.218.vcdiff",
+    "sizeBytes": 8866358,
+    "sha256": "119396ea10fbbd4f6b1a92ec4673339d91cbb5f034b2e253771d4fbee9ea9b88",
+    "baseSha256": "6a8e6ae6760b28bc4f371c94c1aa16ab5a8a6818ce87b9e4c3c01d6a823b9b46",
+    "targetSha256": "17d3dd6de961def3d4887ab7c93685cfdfdb8df4b840e3d7e9070f44d536c984",
     "compression": "xdelta3-lzma"
   },
   "delivery": {
     "patch": true,
     "full": true,
-    "patchFromTag": "v0.12.216"
+    "patchFromTag": "v0.12.217"
   },
   "channelHealth": {
-    "latestTag": "v0.12.217",
-    "ingress": 1,
-    "aggregates": 1,
+    "latestTag": "v0.12.218",
+    "ingress": 2,
+    "aggregates": 2,
     "skipReason": null,
     "aggregateSkips": {
-      "ratio-over-gate": 7
+      "ratio-over-gate": 6
     }
   },
-  "commitSha": "8982fd3faded8215496ded2f2132aa4a91668412"
+  "commitSha": "9e65f18d7358a3683a504c5128cb2a4df60bae11"
 }
