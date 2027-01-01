@@ -1,21 +1,35 @@
 {
   "schema": "abyss-changelog-v1",
-  "generatedAt": "2027-01-01T08:37:03Z",
+  "generatedAt": "2027-01-01T08:44:53Z",
   "latest": {
-    "versionName": "0.12.229",
-    "versionCode": 398,
-    "tag": "v0.12.229",
+    "versionName": "0.12.230",
+    "versionCode": 399,
+    "tag": "v0.12.230",
     "date": "2027-01-01",
-    "title": "v0.12.229 —— docs(p11): M7 准入研究四件套 + 完整型研发路线图 + P11 整体验收 + OPEN-6/7/8 裁决落库（DL-027 文档批）(#484)",
+    "title": "v0.12.230 —— feat(ui): 下载通道与补丁更新界面精修 (#487)",
     "notes": [
-      "- docs(p11): M7 准入研究四件套 + 完整型研发路线图 + P11 整体验收 + OPEN-6/7/8 裁决落库（DL-027 文档批）(#484)",
-      "- docs(p11): 勘误——PR #391 文件数 143→140（第三轮复核 ISSUE 修复；143 误含 bump 提交 3 个版本文件）",
-      "- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）"
+      "- feat(ui): 下载通道与补丁更新界面精修 (#487)",
+      "- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）",
+      "- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）"
     ],
-    "markdown": "- docs(p11): M7 准入研究四件套 + 完整型研发路线图 + P11 整体验收 + OPEN-6/7/8 裁决落库（DL-027 文档批）(#484)\n- docs(p11): 勘误——PR #391 文件数 143→140（第三轮复核 ISSUE 修复；143 误含 bump 提交 3 个版本文件）\n- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）",
-    "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.12.229"
+    "markdown": "- feat(ui): 下载通道与补丁更新界面精修 (#487)\n- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）\n- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）",
+    "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.12.230"
   },
   "history": [
+    {
+      "versionName": "0.12.229",
+      "versionCode": 398,
+      "tag": "v0.12.229",
+      "date": "2027-01-01",
+      "title": "v0.12.229 —— docs(p11): M7 准入研究四件套 + 完整型研发路线图 + P11 整体验收 + OPEN-6/7/8 裁决落库（DL-027 文档批）(#484)",
+      "notes": [
+        "- docs(p11): M7 准入研究四件套 + 完整型研发路线图 + P11 整体验收 + OPEN-6/7/8 裁决落库（DL-027 文档批）(#484)",
+        "- docs(p11): 勘误——PR #391 文件数 143→140（第三轮复核 ISSUE 修复；143 误含 bump 提交 3 个版本文件）",
+        "- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）"
+      ],
+      "markdown": "- docs(p11): M7 准入研究四件套 + 完整型研发路线图 + P11 整体验收 + OPEN-6/7/8 裁决落库（DL-027 文档批）(#484)\n- docs(p11): 勘误——PR #391 文件数 143→140（第三轮复核 ISSUE 修复；143 误含 bump 提交 3 个版本文件）\n- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）",
+      "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.12.229"
+    },
     {
       "versionName": "0.12.228",
       "versionCode": 397,
@@ -290,20 +304,6 @@
       ],
       "markdown": "- feat(privilege): 后端能力选择器与回退决策表——纯函数、零放行面（P11-D 批 4/6）\n- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）\n- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）",
       "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.12.210"
-    },
-    {
-      "versionName": "0.12.209",
-      "versionCode": 378,
-      "tag": "v0.12.209",
-      "date": "2026-12-31",
-      "title": "v0.12.209 —— fix(app): 签名档案装配补 InMemorySignedProfileHighWaterStore 导入（CI :app 编译红修正）",
-      "notes": [
-        "- fix(app): 签名档案装配补 InMemorySignedProfileHighWaterStore 导入（CI :app 编译红修正）",
-        "- feat(device): 最小签名兼容档案验证与消费机制——信任根未配置即未激活（P11-D 批 3/6）",
-        "- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）"
-      ],
-      "markdown": "- fix(app): 签名档案装配补 InMemorySignedProfileHighWaterStore 导入（CI :app 编译红修正）\n- feat(device): 最小签名兼容档案验证与消费机制——信任根未配置即未激活（P11-D 批 3/6）\n- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）",
-      "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.12.209"
     }
   ]
 }
