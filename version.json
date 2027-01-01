@@ -1,39 +1,39 @@
 {
   "schema": "abyss-version-v1",
-  "versionName": "0.12.221",
-  "versionCode": 390,
-  "tag": "v0.12.221",
-  "publishedAt": "2027-01-01T04:04:02Z",
+  "versionName": "0.12.222",
+  "versionCode": 391,
+  "tag": "v0.12.222",
+  "publishedAt": "2027-01-01T05:20:52Z",
   "channel": "stable",
-  "notes": "- test(app): 终审加固——E.5 在同一次状态快照里判轨迹与提示；结构钉注释按实际路径改准\n- test(app): 复审二轮——钉选按钮滚动的最小位移语义 + 提示等待按「相对动作前已变化」+ 结构钉\n- fix(p11f): 复审收口——轨迹换算单一入口可测 + 组件 UI 测试宿主改内容替换 + 模拟器测试滚动 / 审计断言（独立审查）\n- feat(p11f): 调度回退结构化贯穿核心→宿主→界面，补权限中心 UI / 端到端自动化测试（F-03/F-05）\n- feat(p11f): 调度回退结构化贯穿核心→宿主→界面，补权限中心 UI / 端到端模拟器测试（P11-F 批 3）",
+  "notes": "- docs(p11f): 最终验收报告节号引用更正与文档批提交链如实列出\n- docs(p11f): 复核措辞微调——UI 测试覆盖面列举补全、#474 提交信息说明精确化\n- docs(p11f): 修正复核意见落实——「多后端渲染」覆盖如实降级、P8–P15 路线图头部与总览表同步、OPEN-8 编号口径\n- docs(p11f): 文档批独立事实核对修正——交接残留旧表述、计数与提交链、下一阶段编号口径\n- docs(p11f): P11-F 四份报告 + 真机验证台账 + 交接 / 决策 / 路线图更新（DL-025）",
   "download": {
-    "url": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/download/v0.12.221/abyss-tools-v0.12.221.apk",
+    "url": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/download/v0.12.222/abyss-tools-v0.12.222.apk",
     "sizeBytes": 27446385,
-    "sha256": "5ea483b053def1324803c613b178fd8e49eb8267dc34bf1c32bd7f76d928c948"
+    "sha256": "b29e91a3a4367167a7f844517d74d03ccd99ccb2ccae2b39c170e9b91eeda5af"
   },
   "patch": {
-    "fromTag": "v0.12.220",
-    "toTag": "v0.12.221",
-    "url": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/download/v0.12.221/abyss-v0.12.220-to-v0.12.221.vcdiff",
-    "sizeBytes": 9068496,
-    "sha256": "223b6327ef4f7a0c474d40f6ed93f5139859f1844f925350665cb8d7d8d7aa86",
-    "baseSha256": "2885f0c576804e3bbf642e2128f3622222b90f14bfcbe30eaf597e08a19e8f1f",
-    "targetSha256": "5ea483b053def1324803c613b178fd8e49eb8267dc34bf1c32bd7f76d928c948",
+    "fromTag": "v0.12.221",
+    "toTag": "v0.12.222",
+    "url": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/download/v0.12.222/abyss-v0.12.221-to-v0.12.222.vcdiff",
+    "sizeBytes": 8806254,
+    "sha256": "03737509ee97fe2580ee29884b8598890ad1fb5fd0c4259630905ae23e8b020c",
+    "baseSha256": "5ea483b053def1324803c613b178fd8e49eb8267dc34bf1c32bd7f76d928c948",
+    "targetSha256": "b29e91a3a4367167a7f844517d74d03ccd99ccb2ccae2b39c170e9b91eeda5af",
     "compression": "xdelta3-lzma"
   },
   "delivery": {
     "patch": true,
     "full": true,
-    "patchFromTag": "v0.12.220"
+    "patchFromTag": "v0.12.221"
   },
   "channelHealth": {
-    "latestTag": "v0.12.221",
-    "ingress": 5,
-    "aggregates": 5,
+    "latestTag": "v0.12.222",
+    "ingress": 6,
+    "aggregates": 6,
     "skipReason": null,
     "aggregateSkips": {
-      "ratio-over-gate": 3
+      "ratio-over-gate": 2
     }
   },
-  "commitSha": "50524a439ff5840eed4e6de6826b69bb22d0a788"
+  "commitSha": "3e60471b8c64237ce0c4e435ddf012146bbcfb5a"
 }
