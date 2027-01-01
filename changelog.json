@@ -1,21 +1,35 @@
 {
   "schema": "abyss-changelog-v1",
-  "generatedAt": "2027-01-01T15:40:38Z",
+  "generatedAt": "2027-01-01T15:50:56Z",
   "latest": {
-    "versionName": "0.12.239",
-    "versionCode": 408,
-    "tag": "v0.12.239",
+    "versionName": "0.12.240",
+    "versionCode": 409,
+    "tag": "v0.12.240",
     "date": "2027-01-01",
-    "title": "v0.12.239 —— feat(anur): 模块仓库在线接入——签名索引 anur-registry-v1 + 商店页签 + 下载校验 (#509)",
+    "title": "v0.12.240 —— docs(handover): anurjs 模块仓库在线接入——实施记录、会话交接与状态快照 (#511)",
     "notes": [
-      "- feat(anur): 模块仓库在线接入——签名索引 anur-registry-v1 + 商店页签 + 下载校验 (#509)",
+      "- docs(handover): anurjs 模块仓库在线接入——实施记录、会话交接与状态快照 (#511)",
       "- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）",
       "- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）"
     ],
-    "markdown": "- feat(anur): 模块仓库在线接入——签名索引 anur-registry-v1 + 商店页签 + 下载校验 (#509)\n- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）\n- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）",
-    "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.12.239"
+    "markdown": "- docs(handover): anurjs 模块仓库在线接入——实施记录、会话交接与状态快照 (#511)\n- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）\n- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）",
+    "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.12.240"
   },
   "history": [
+    {
+      "versionName": "0.12.239",
+      "versionCode": 408,
+      "tag": "v0.12.239",
+      "date": "2027-01-01",
+      "title": "v0.12.239 —— feat(anur): 模块仓库在线接入——签名索引 anur-registry-v1 + 商店页签 + 下载校验 (#509)",
+      "notes": [
+        "- feat(anur): 模块仓库在线接入——签名索引 anur-registry-v1 + 商店页签 + 下载校验 (#509)",
+        "- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）",
+        "- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）"
+      ],
+      "markdown": "- feat(anur): 模块仓库在线接入——签名索引 anur-registry-v1 + 商店页签 + 下载校验 (#509)\n- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）\n- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）",
+      "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.12.239"
+    },
     {
       "versionName": "0.12.238",
       "versionCode": 407,
@@ -294,20 +308,6 @@
       ],
       "markdown": "- test(app): 控制器测试终审 Nit——等待超时信息延迟求值、多余空格\n- fix(app): 复审 Nit 收口——KDoc 措辞、夹具注册表同源、恢复失败后钉选重取具区分度 + 可执行配置下的损坏拒绝\n- fix(app): 控制器「恢复默认」连全局损坏键一并恢复 + 控制器零 Android 依赖 + 钉选管理 JVM 测试（P11-F 批 2）",
       "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.12.220"
-    },
-    {
-      "versionName": "0.12.219",
-      "versionCode": 388,
-      "tag": "v0.12.219",
-      "date": "2027-01-01",
-      "title": "v0.12.219 —— fix(privilege): 审计日志先封口再轮转 + KDoc 措辞 + 回归用例（独立审查 Nit 收口）",
-      "notes": [
-        "- fix(privilege): 审计日志先封口再轮转 + KDoc 措辞 + 回归用例（独立审查 Nit 收口）",
-        "- fix(privilege): 钉选偏好 restoreDefault 恢复通道 + 调度审计日志残行封口（P11-F 批 1，纯 JVM）",
-        "- fix(privilege): 钉选偏好 restoreDefault 恢复通道 + 调度审计日志残行封口（P11-F 批 1）"
-      ],
-      "markdown": "- fix(privilege): 审计日志先封口再轮转 + KDoc 措辞 + 回归用例（独立审查 Nit 收口）\n- fix(privilege): 钉选偏好 restoreDefault 恢复通道 + 调度审计日志残行封口（P11-F 批 1，纯 JVM）\n- fix(privilege): 钉选偏好 restoreDefault 恢复通道 + 调度审计日志残行封口（P11-F 批 1）",
-      "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.12.219"
     }
   ]
 }
