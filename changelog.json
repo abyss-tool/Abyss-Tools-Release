@@ -1,21 +1,35 @@
 {
   "schema": "abyss-changelog-v1",
-  "generatedAt": "2027-01-01T08:26:22Z",
+  "generatedAt": "2027-01-01T08:37:03Z",
   "latest": {
-    "versionName": "0.12.228",
-    "versionCode": 397,
-    "tag": "v0.12.228",
+    "versionName": "0.12.229",
+    "versionCode": 398,
+    "tag": "v0.12.229",
     "date": "2027-01-01",
-    "title": "v0.12.228 —— feat(disguise): N-DSG-006 扩展策略执行白名单至三条真实闭环路由",
+    "title": "v0.12.229 —— docs(p11): M7 准入研究四件套 + 完整型研发路线图 + P11 整体验收 + OPEN-6/7/8 裁决落库（DL-027 文档批）(#484)",
     "notes": [
-      "- feat(disguise): N-DSG-006 扩展策略执行白名单至三条真实闭环路由",
-      "- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）",
-      "- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）"
+      "- docs(p11): M7 准入研究四件套 + 完整型研发路线图 + P11 整体验收 + OPEN-6/7/8 裁决落库（DL-027 文档批）(#484)",
+      "- docs(p11): 勘误——PR #391 文件数 143→140（第三轮复核 ISSUE 修复；143 误含 bump 提交 3 个版本文件）",
+      "- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）"
     ],
-    "markdown": "- feat(disguise): N-DSG-006 扩展策略执行白名单至三条真实闭环路由\n- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）\n- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）",
-    "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.12.228"
+    "markdown": "- docs(p11): M7 准入研究四件套 + 完整型研发路线图 + P11 整体验收 + OPEN-6/7/8 裁决落库（DL-027 文档批）(#484)\n- docs(p11): 勘误——PR #391 文件数 143→140（第三轮复核 ISSUE 修复；143 误含 bump 提交 3 个版本文件）\n- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）",
+    "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.12.229"
   },
   "history": [
+    {
+      "versionName": "0.12.228",
+      "versionCode": 397,
+      "tag": "v0.12.228",
+      "date": "2027-01-01",
+      "title": "v0.12.228 —— feat(disguise): N-DSG-006 扩展策略执行白名单至三条真实闭环路由",
+      "notes": [
+        "- feat(disguise): N-DSG-006 扩展策略执行白名单至三条真实闭环路由",
+        "- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）",
+        "- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）"
+      ],
+      "markdown": "- feat(disguise): N-DSG-006 扩展策略执行白名单至三条真实闭环路由\n- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）\n- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）",
+      "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.12.228"
+    },
     {
       "versionName": "0.12.227",
       "versionCode": 396,
@@ -290,20 +304,6 @@
       ],
       "markdown": "- fix(app): 签名档案装配补 InMemorySignedProfileHighWaterStore 导入（CI :app 编译红修正）\n- feat(device): 最小签名兼容档案验证与消费机制——信任根未配置即未激活（P11-D 批 3/6）\n- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）",
       "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.12.209"
-    },
-    {
-      "versionName": "0.12.208",
-      "versionCode": 377,
-      "tag": "v0.12.208",
-      "date": "2026-12-31",
-      "title": "v0.12.208 —— fix(privilege): F-4 复审四项 NOTE 收口——apkPath 等值断言 / 结构化穷尽 when / suCommand 清理 / nexus-daemon-start 目录化（P11-D 批 2/6）",
-      "notes": [
-        "- fix(privilege): F-4 复审四项 NOTE 收口——apkPath 等值断言 / 结构化穷尽 when / suCommand 清理 / nexus-daemon-start 目录化（P11-D 批 2/6）",
-        "- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）",
-        "- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）"
-      ],
-      "markdown": "- fix(privilege): F-4 复审四项 NOTE 收口——apkPath 等值断言 / 结构化穷尽 when / suCommand 清理 / nexus-daemon-start 目录化（P11-D 批 2/6）\n- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）\n- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）",
-      "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.12.208"
     }
   ]
 }
