@@ -1,23 +1,39 @@
 {
   "schema": "abyss-changelog-v1",
-  "generatedAt": "2027-01-01T04:04:24Z",
+  "generatedAt": "2027-01-01T05:21:38Z",
   "latest": {
-    "versionName": "0.12.221",
-    "versionCode": 390,
-    "tag": "v0.12.221",
+    "versionName": "0.12.222",
+    "versionCode": 391,
+    "tag": "v0.12.222",
     "date": "2027-01-01",
-    "title": "v0.12.221 —— test(app): 终审加固——E.5 在同一次状态快照里判轨迹与提示；结构钉注释按实际路径改准",
+    "title": "v0.12.222 —— docs(p11f): 最终验收报告节号引用更正与文档批提交链如实列出",
     "notes": [
-      "- test(app): 终审加固——E.5 在同一次状态快照里判轨迹与提示；结构钉注释按实际路径改准",
-      "- test(app): 复审二轮——钉选按钮滚动的最小位移语义 + 提示等待按「相对动作前已变化」+ 结构钉",
-      "- fix(p11f): 复审收口——轨迹换算单一入口可测 + 组件 UI 测试宿主改内容替换 + 模拟器测试滚动 / 审计断言（独立审查）",
-      "- feat(p11f): 调度回退结构化贯穿核心→宿主→界面，补权限中心 UI / 端到端自动化测试（F-03/F-05）",
-      "- feat(p11f): 调度回退结构化贯穿核心→宿主→界面，补权限中心 UI / 端到端模拟器测试（P11-F 批 3）"
+      "- docs(p11f): 最终验收报告节号引用更正与文档批提交链如实列出",
+      "- docs(p11f): 复核措辞微调——UI 测试覆盖面列举补全、#474 提交信息说明精确化",
+      "- docs(p11f): 修正复核意见落实——「多后端渲染」覆盖如实降级、P8–P15 路线图头部与总览表同步、OPEN-8 编号口径",
+      "- docs(p11f): 文档批独立事实核对修正——交接残留旧表述、计数与提交链、下一阶段编号口径",
+      "- docs(p11f): P11-F 四份报告 + 真机验证台账 + 交接 / 决策 / 路线图更新（DL-025）"
     ],
-    "markdown": "- test(app): 终审加固——E.5 在同一次状态快照里判轨迹与提示；结构钉注释按实际路径改准\n- test(app): 复审二轮——钉选按钮滚动的最小位移语义 + 提示等待按「相对动作前已变化」+ 结构钉\n- fix(p11f): 复审收口——轨迹换算单一入口可测 + 组件 UI 测试宿主改内容替换 + 模拟器测试滚动 / 审计断言（独立审查）\n- feat(p11f): 调度回退结构化贯穿核心→宿主→界面，补权限中心 UI / 端到端自动化测试（F-03/F-05）\n- feat(p11f): 调度回退结构化贯穿核心→宿主→界面，补权限中心 UI / 端到端模拟器测试（P11-F 批 3）",
-    "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.12.221"
+    "markdown": "- docs(p11f): 最终验收报告节号引用更正与文档批提交链如实列出\n- docs(p11f): 复核措辞微调——UI 测试覆盖面列举补全、#474 提交信息说明精确化\n- docs(p11f): 修正复核意见落实——「多后端渲染」覆盖如实降级、P8–P15 路线图头部与总览表同步、OPEN-8 编号口径\n- docs(p11f): 文档批独立事实核对修正——交接残留旧表述、计数与提交链、下一阶段编号口径\n- docs(p11f): P11-F 四份报告 + 真机验证台账 + 交接 / 决策 / 路线图更新（DL-025）",
+    "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.12.222"
   },
   "history": [
+    {
+      "versionName": "0.12.221",
+      "versionCode": 390,
+      "tag": "v0.12.221",
+      "date": "2027-01-01",
+      "title": "v0.12.221 —— test(app): 终审加固——E.5 在同一次状态快照里判轨迹与提示；结构钉注释按实际路径改准",
+      "notes": [
+        "- test(app): 终审加固——E.5 在同一次状态快照里判轨迹与提示；结构钉注释按实际路径改准",
+        "- test(app): 复审二轮——钉选按钮滚动的最小位移语义 + 提示等待按「相对动作前已变化」+ 结构钉",
+        "- fix(p11f): 复审收口——轨迹换算单一入口可测 + 组件 UI 测试宿主改内容替换 + 模拟器测试滚动 / 审计断言（独立审查）",
+        "- feat(p11f): 调度回退结构化贯穿核心→宿主→界面，补权限中心 UI / 端到端自动化测试（F-03/F-05）",
+        "- feat(p11f): 调度回退结构化贯穿核心→宿主→界面，补权限中心 UI / 端到端模拟器测试（P11-F 批 3）"
+      ],
+      "markdown": "- test(app): 终审加固——E.5 在同一次状态快照里判轨迹与提示；结构钉注释按实际路径改准\n- test(app): 复审二轮——钉选按钮滚动的最小位移语义 + 提示等待按「相对动作前已变化」+ 结构钉\n- fix(p11f): 复审收口——轨迹换算单一入口可测 + 组件 UI 测试宿主改内容替换 + 模拟器测试滚动 / 审计断言（独立审查）\n- feat(p11f): 调度回退结构化贯穿核心→宿主→界面，补权限中心 UI / 端到端自动化测试（F-03/F-05）\n- feat(p11f): 调度回退结构化贯穿核心→宿主→界面，补权限中心 UI / 端到端模拟器测试（P11-F 批 3）",
+      "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.12.221"
+    },
     {
       "versionName": "0.12.220",
       "versionCode": 389,
@@ -287,20 +303,6 @@
       ],
       "markdown": "- fix(app): F-4 NexusStarter 旁路销除——su 执行收口 RootShellGateway.spawn（早退探测），startNexus 经引擎闭环（P11-C）\n- fix(privilege): F-4 引擎授权点接入 nexus-daemon-start 操作——载荷封闭 + 全额资格门 + 会话审计（P11-C）\n- fix(privilege): F-4 NexusStarter 旁路 su 销除——nexus-daemon-start 引擎授权点接入（P11-C 安全批 4/5）",
       "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.12.202"
-    },
-    {
-      "versionName": "0.12.201",
-      "versionCode": 370,
-      "tag": "v0.12.201",
-      "date": "2026-12-31",
-      "title": "v0.12.201 —— fix(app): F-2+F-6 PACKAGE_USAGE_STATS 声明补齐与 Sui 探测语义修正（P11-C 安全批 2/5）",
-      "notes": [
-        "- fix(app): F-2+F-6 PACKAGE_USAGE_STATS 声明补齐与 Sui 探测语义修正（P11-C 安全批 2/5）",
-        "- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）",
-        "- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）"
-      ],
-      "markdown": "- fix(app): F-2+F-6 PACKAGE_USAGE_STATS 声明补齐与 Sui 探测语义修正（P11-C 安全批 2/5）\n- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）\n- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）",
-      "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.12.201"
     }
   ]
 }
