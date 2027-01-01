@@ -1,36 +1,30 @@
 {
   "schema": "abyss-version-v1",
-  "versionName": "0.12.226",
-  "versionCode": 395,
-  "tag": "v0.12.226",
-  "publishedAt": "2027-01-01T07:43:24Z",
+  "versionName": "0.12.227",
+  "versionCode": 396,
+  "tag": "v0.12.227",
+  "publishedAt": "2027-01-01T08:02:51Z",
   "channel": "stable",
-  "notes": "- docs(p11): 矩阵文档终版——生成区与单测同源 + A/B/U/E 四层验证分层（顺延 ④）(#483)\n- docs(p11): 矩阵文档终版——生成区与单测同源 + A/B/U/E 四层验证分层（顺延项 ④）\n- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）",
+  "notes": "- test(privilege): 后端矩阵夹具与单测随真实实现更新（nexus-daemon 内置特权 / adb-wireless-local 真实后端）\n- fix(shizukukit): 归墟引擎页副标题与 main 的界面测试对齐；「内置特权为主」移到授权卡\n- 内置特权替代 Shizuku：统一特权通道、归墟授权闭环与 daemon 鉴权（ADR-025）；工具箱真实输出、状态栏与性能优化",
   "download": {
-    "url": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/download/v0.12.226/abyss-tools-v0.12.226.apk",
-    "sizeBytes": 27446385,
-    "sha256": "b49206a9e6a76f6a1365498d27730370174866d7c4187977dbb22a5758e09909"
+    "url": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/download/v0.12.227/abyss-tools-v0.12.227.apk",
+    "sizeBytes": 27659377,
+    "sha256": "4188936dde8a3fdd3f6628e918bcfdba9af755234e73d963eed33141a2966ffe"
   },
-  "patch": {
-    "fromTag": "v0.12.225",
-    "toTag": "v0.12.226",
-    "url": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/download/v0.12.226/abyss-v0.12.225-to-v0.12.226.vcdiff",
-    "sizeBytes": 8791699,
-    "sha256": "afc4bde81c84f8229e751bf5c27ae46ebb13383ac13e811aaed728b065724918",
-    "baseSha256": "93a7a3ab53da766b0e88c72f745b312006ddd3e6a60ba49c01d37264270c2aa7",
-    "targetSha256": "b49206a9e6a76f6a1365498d27730370174866d7c4187977dbb22a5758e09909",
-    "compression": "xdelta3-lzma"
-  },
+  "patch": null,
   "delivery": {
-    "patch": true,
+    "patch": false,
     "full": true,
-    "patchFromTag": "v0.12.225"
+    "patchFromTag": null
   },
   "channelHealth": {
-    "latestTag": "v0.12.226",
-    "ingress": 8,
-    "aggregates": 8,
-    "skipReason": null
+    "latestTag": "v0.12.227",
+    "ingress": 0,
+    "aggregates": 0,
+    "skipReason": "ratio-over-gate",
+    "aggregateSkips": {
+      "ratio-over-gate": 7
+    }
   },
-  "commitSha": "4ec698abed30b69adb1164265ff1cc4f2f0f00a1"
+  "commitSha": "e27290ab79e51722cc63bd67324bf4953ff5aee4"
 }
