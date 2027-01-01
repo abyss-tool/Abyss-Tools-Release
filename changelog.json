@@ -1,21 +1,36 @@
 {
   "schema": "abyss-changelog-v1",
-  "generatedAt": "2027-01-01T17:01:47Z",
+  "generatedAt": "2027-01-01T17:42:44Z",
   "latest": {
-    "versionName": "0.12.243",
-    "versionCode": 412,
-    "tag": "v0.12.243",
+    "versionName": "0.12.244",
+    "versionCode": 413,
+    "tag": "v0.12.244",
     "date": "2027-01-01",
-    "title": "v0.12.243 —— feat(ui): 更新页显式补丁/整包双选与加粗下载进度条",
+    "title": "v0.12.244 —— Merge commit '08592ca9'：并入 PR #497 合并后的协议与密钥修正",
     "notes": [
-      "- feat(ui): 更新页显式补丁/整包双选与加粗下载进度条",
-      "- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）",
-      "- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）"
+      "- Merge commit '08592ca9'：并入 PR #497 合并后的协议与密钥修正",
+      "- chore(docs): 登记 N-DL-006 / N-DL-007 规格并清理重复导入",
+      "- Merge commit 046945d3：恢复被改写掉的 PR #385 与 #497",
+      "- fix(repo): 恢复被改写掉的 PR #385 与 #497（下载配额、AndroidKeyStore 配对密钥迁移）"
     ],
-    "markdown": "- feat(ui): 更新页显式补丁/整包双选与加粗下载进度条\n- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）\n- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）",
-    "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.12.243"
+    "markdown": "- Merge commit '08592ca9'：并入 PR #497 合并后的协议与密钥修正\n- chore(docs): 登记 N-DL-006 / N-DL-007 规格并清理重复导入\n- Merge commit 046945d3：恢复被改写掉的 PR #385 与 #497\n- fix(repo): 恢复被改写掉的 PR #385 与 #497（下载配额、AndroidKeyStore 配对密钥迁移）",
+    "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.12.244"
   },
   "history": [
+    {
+      "versionName": "0.12.243",
+      "versionCode": 412,
+      "tag": "v0.12.243",
+      "date": "2027-01-01",
+      "title": "v0.12.243 —— feat(ui): 更新页显式补丁/整包双选与加粗下载进度条",
+      "notes": [
+        "- feat(ui): 更新页显式补丁/整包双选与加粗下载进度条",
+        "- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）",
+        "- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）"
+      ],
+      "markdown": "- feat(ui): 更新页显式补丁/整包双选与加粗下载进度条\n- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）\n- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）",
+      "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.12.243"
+    },
     {
       "versionName": "0.12.242",
       "versionCode": 411,
@@ -290,20 +305,6 @@
       ],
       "markdown": "- fix(app): BackendPanelUiTest 补 assertFalse 导入（CI 红灯根因）\n- test(app): 并发串行化用例改为可判别设计 + UI 夹具生产同形化（PR #480 审查修正）\n- feat(app): 钉选动作互斥串行化 + 审计轮转健康呈现 + 权限中心多后端 UI 断言（F-POST-03/04）",
       "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.12.224"
-    },
-    {
-      "versionName": "0.12.223",
-      "versionCode": 392,
-      "tag": "v0.12.223",
-      "date": "2027-01-01",
-      "title": "v0.12.223 —— fix(privilege): 审计轮转失败可见化 + 选择阶段早退补结构化失败类型（F-POST-01/02）",
-      "notes": [
-        "- fix(privilege): 审计轮转失败可见化 + 选择阶段早退补结构化失败类型（F-POST-01/02）",
-        "- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）",
-        "- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）"
-      ],
-      "markdown": "- fix(privilege): 审计轮转失败可见化 + 选择阶段早退补结构化失败类型（F-POST-01/02）\n- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）\n- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）",
-      "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.12.223"
     }
   ]
 }
