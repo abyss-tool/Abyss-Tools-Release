@@ -1,39 +1,30 @@
 {
   "schema": "abyss-version-v1",
-  "versionName": "0.12.231",
-  "versionCode": 400,
-  "tag": "v0.12.231",
-  "publishedAt": "2027-01-01T09:50:43Z",
+  "versionName": "0.12.232",
+  "versionCode": 401,
+  "tag": "v0.12.232",
+  "publishedAt": "2027-01-01T10:04:55Z",
   "channel": "stable",
-  "notes": "- fix(privilege): M7 合并后核查修复——SPAKE2 对齐 BoringSSL、无线启动设备端直跑与撤销配对闭环 (#491)\n- feat(privilege): 无线通道撤销配对闭环——断开删钥、重新连接须重新配对（M7 C5-D）\n- test(shell): 协议流确定性 fuzz 与无密钥伪造对端完整性拒绝（M7 C1-D）\n- fix(app): 无线路线启动命令设备端直跑 app_process——去掉误用的 adb 前缀\n- fix(shell): TLS 服务端验签 fail-closed 收口 + 密钥落盘权限窗口消除 + 损坏凭据回归\n- fix(shell): SPAKE2 密码标量对齐 BoringSSL 全 64 字节摘要约减——修复对真机 adbd 配对必然失败",
+  "notes": "- feat(agent): AppFunctions 代理工具提供者；取消「以受限模式进入」并按 AOSP 真实语法修正臆造命令\n- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）\n- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）",
   "download": {
-    "url": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/download/v0.12.231/abyss-tools-v0.12.231.apk",
-    "sizeBytes": 27675761,
-    "sha256": "9b1e33f263b068b433f2621cd4da7fdd34b8a2277d721867a526f31ab2cbcd8f"
+    "url": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/download/v0.12.232/abyss-tools-v0.12.232.apk",
+    "sizeBytes": 28892766,
+    "sha256": "5fce84a27c7b871f177721874bf984e16a01cfbcc40b623dc6378bf9961ec555"
   },
-  "patch": {
-    "fromTag": "v0.12.230",
-    "toTag": "v0.12.231",
-    "url": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/download/v0.12.231/abyss-v0.12.230-to-v0.12.231.vcdiff",
-    "sizeBytes": 9242679,
-    "sha256": "5f6e2c8e7446104859c105262b11727124ee0b10d19152e15ecdeb4459c080dc",
-    "baseSha256": "364a512465959e14da5af1db7e3578f5586689844a6cae8f37565a8b954f11de",
-    "targetSha256": "9b1e33f263b068b433f2621cd4da7fdd34b8a2277d721867a526f31ab2cbcd8f",
-    "compression": "xdelta3-lzma"
-  },
+  "patch": null,
   "delivery": {
-    "patch": true,
+    "patch": false,
     "full": true,
-    "patchFromTag": "v0.12.230"
+    "patchFromTag": null
   },
   "channelHealth": {
-    "latestTag": "v0.12.231",
-    "ingress": 4,
-    "aggregates": 4,
-    "skipReason": null,
+    "latestTag": "v0.12.232",
+    "ingress": 0,
+    "aggregates": 0,
+    "skipReason": "ratio-over-gate",
     "aggregateSkips": {
-      "ratio-over-gate": 4
+      "ratio-over-gate": 7
     }
   },
-  "commitSha": "a4dcf76fc10044af0de25e2e715cd92fa9163894"
+  "commitSha": "f67a8423c2f813b781308eba45c85c75ee258def"
 }
