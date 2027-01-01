@@ -1,22 +1,36 @@
 {
   "schema": "abyss-changelog-v1",
-  "generatedAt": "2027-01-01T10:22:01Z",
+  "generatedAt": "2027-01-01T10:28:11Z",
   "latest": {
-    "versionName": "0.12.233",
-    "versionCode": 402,
-    "tag": "v0.12.233",
+    "versionName": "0.12.234",
+    "versionCode": 403,
+    "tag": "v0.12.234",
     "date": "2027-01-01",
-    "title": "v0.12.233 —— docs(m7): M7 合并后核查交付——C1~C5 报告、真机台账 M7-T1~T-8、口径刷新与准入结论 (#495)",
+    "title": "v0.12.234 —— fix(disguise): 第二轮真实性审计——修正模拟位置授权写法、音量回读解析与伪装套件的状态结论",
     "notes": [
-      "- docs(m7): M7 合并后核查交付——C1~C5 报告、真机台账 M7-T1~T-8、口径刷新与准入结论 (#495)",
-      "- docs(m7): C3 并入独立调查成果——逐版本差异锚点、厂商矩阵证据升级与 CVE-2026-0073 平台风险登记",
-      "- docs(m7): 正式报告补文档批 PR #495 台账行",
-      "- docs(m7): M7 合并后核查交付——C1~C5 报告、真机台账 M7-T1~T-8、口径刷新与准入结论（DL-028）"
+      "- fix(disguise): 第二轮真实性审计——修正模拟位置授权写法、音量回读解析与伪装套件的状态结论",
+      "- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）",
+      "- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）"
     ],
-    "markdown": "- docs(m7): M7 合并后核查交付——C1~C5 报告、真机台账 M7-T1~T-8、口径刷新与准入结论 (#495)\n- docs(m7): C3 并入独立调查成果——逐版本差异锚点、厂商矩阵证据升级与 CVE-2026-0073 平台风险登记\n- docs(m7): 正式报告补文档批 PR #495 台账行\n- docs(m7): M7 合并后核查交付——C1~C5 报告、真机台账 M7-T1~T-8、口径刷新与准入结论（DL-028）",
-    "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.12.233"
+    "markdown": "- fix(disguise): 第二轮真实性审计——修正模拟位置授权写法、音量回读解析与伪装套件的状态结论\n- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）\n- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）",
+    "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.12.234"
   },
   "history": [
+    {
+      "versionName": "0.12.233",
+      "versionCode": 402,
+      "tag": "v0.12.233",
+      "date": "2027-01-01",
+      "title": "v0.12.233 —— docs(m7): M7 合并后核查交付——C1~C5 报告、真机台账 M7-T1~T-8、口径刷新与准入结论 (#495)",
+      "notes": [
+        "- docs(m7): M7 合并后核查交付——C1~C5 报告、真机台账 M7-T1~T-8、口径刷新与准入结论 (#495)",
+        "- docs(m7): C3 并入独立调查成果——逐版本差异锚点、厂商矩阵证据升级与 CVE-2026-0073 平台风险登记",
+        "- docs(m7): 正式报告补文档批 PR #495 台账行",
+        "- docs(m7): M7 合并后核查交付——C1~C5 报告、真机台账 M7-T1~T-8、口径刷新与准入结论（DL-028）"
+      ],
+      "markdown": "- docs(m7): M7 合并后核查交付——C1~C5 报告、真机台账 M7-T1~T-8、口径刷新与准入结论 (#495)\n- docs(m7): C3 并入独立调查成果——逐版本差异锚点、厂商矩阵证据升级与 CVE-2026-0073 平台风险登记\n- docs(m7): 正式报告补文档批 PR #495 台账行\n- docs(m7): M7 合并后核查交付——C1~C5 报告、真机台账 M7-T1~T-8、口径刷新与准入结论（DL-028）",
+      "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.12.233"
+    },
     {
       "versionName": "0.12.232",
       "versionCode": 401,
@@ -293,20 +307,6 @@
       ],
       "markdown": "- docs(p11): 收尾文档批独立核对修订——DL-024 行补列、12-07 失败证据更正、重跑/覆盖口径与计数统一\n- docs(p11): P11-D 收尾核查报告——#458 合并后 CI 红灯根因与证据、文档事实修正、P11-E 自动启动登记（DL-024）\n- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）",
       "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.12.214"
-    },
-    {
-      "versionName": "0.12.213",
-      "versionCode": 382,
-      "tag": "v0.12.213",
-      "date": "2026-12-31",
-      "title": "v0.12.213 —— fix(update): 回归钉审查修订——工作线程异常回传主线程断言、起跑门加超时、检出率表述去具体数字",
-      "notes": [
-        "- fix(update): 回归钉审查修订——工作线程异常回传主线程断言、起跑门加超时、检出率表述去具体数字",
-        "- fix(update): 测试替身记录器改并发容器——消除 batch 模式下丢更新导致的偶发红灯",
-        "- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）"
-      ],
-      "markdown": "- fix(update): 回归钉审查修订——工作线程异常回传主线程断言、起跑门加超时、检出率表述去具体数字\n- fix(update): 测试替身记录器改并发容器——消除 batch 模式下丢更新导致的偶发红灯\n- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）",
-      "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.12.213"
     }
   ]
 }
