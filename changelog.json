@@ -1,21 +1,38 @@
 {
   "schema": "abyss-changelog-v1",
-  "generatedAt": "2027-01-01T12:34:25Z",
+  "generatedAt": "2027-01-01T14:34:12Z",
   "latest": {
-    "versionName": "0.12.236",
-    "versionCode": 405,
-    "tag": "v0.12.236",
+    "versionName": "0.12.237",
+    "versionCode": 406,
+    "tag": "v0.12.237",
     "date": "2027-01-01",
-    "title": "v0.12.236 —— test(downloader): 配额清理断言前等待 IO 侧清理落定（修 CI 时序抖动：超配额时完成即按 LRU 清理最久未用的旧完成件）",
+    "title": "v0.12.237 —— fix(review): 修复深度审查问题 #462 #463 #464 #465 #466 #467 #468",
     "notes": [
-      "- test(downloader): 配额清理断言前等待 IO 侧清理落定（修 CI 时序抖动：超配额时完成即按 LRU 清理最久未用的旧完成件）",
-      "- feat(downloader): 下载目录容量配额与 LRU 清理（N-DL-007）+ 恢复 N-DL-006 安装衔接",
-      "- feat(downloader): 容量配额与 LRU 清理（N-DL-007）+ 恢复 N-DL-006 安装衔接"
+      "- fix(review): 修复深度审查问题 #462 #463 #464 #465 #466 #467 #468",
+      "- fix(app): PagingShellRoot 装配点沿用 ServiceRegistry 取设置仓储",
+      "- fix(disguise): 机型选择弹层按仓库纪律显式 OptIn 实验 API",
+      "- fix(theme): 动态取色派生色板在 Composable 侧派生；清理拆分底栏重复导入",
+      "- fix(glass): 夜间液态玻璃去塑料感 —— 深色膜中心清透 / 冷调膜色 / 亮度更高的 rim 与饱和增益",
+      "- feat(theme): 主题完全隔离架构 + 主题中心汇聚页 + 机型伪装 / 插件页重做"
     ],
-    "markdown": "- test(downloader): 配额清理断言前等待 IO 侧清理落定（修 CI 时序抖动：超配额时完成即按 LRU 清理最久未用的旧完成件）\n- feat(downloader): 下载目录容量配额与 LRU 清理（N-DL-007）+ 恢复 N-DL-006 安装衔接\n- feat(downloader): 容量配额与 LRU 清理（N-DL-007）+ 恢复 N-DL-006 安装衔接",
-    "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.12.236"
+    "markdown": "- fix(review): 修复深度审查问题 #462 #463 #464 #465 #466 #467 #468\n- fix(app): PagingShellRoot 装配点沿用 ServiceRegistry 取设置仓储\n- fix(disguise): 机型选择弹层按仓库纪律显式 OptIn 实验 API\n- fix(theme): 动态取色派生色板在 Composable 侧派生；清理拆分底栏重复导入\n- fix(glass): 夜间液态玻璃去塑料感 —— 深色膜中心清透 / 冷调膜色 / 亮度更高的 rim 与饱和增益\n- feat(theme): 主题完全隔离架构 + 主题中心汇聚页 + 机型伪装 / 插件页重做",
+    "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.12.237"
   },
   "history": [
+    {
+      "versionName": "0.12.236",
+      "versionCode": 405,
+      "tag": "v0.12.236",
+      "date": "2027-01-01",
+      "title": "v0.12.236 —— test(downloader): 配额清理断言前等待 IO 侧清理落定（修 CI 时序抖动：超配额时完成即按 LRU 清理最久未用的旧完成件）",
+      "notes": [
+        "- test(downloader): 配额清理断言前等待 IO 侧清理落定（修 CI 时序抖动：超配额时完成即按 LRU 清理最久未用的旧完成件）",
+        "- feat(downloader): 下载目录容量配额与 LRU 清理（N-DL-007）+ 恢复 N-DL-006 安装衔接",
+        "- feat(downloader): 容量配额与 LRU 清理（N-DL-007）+ 恢复 N-DL-006 安装衔接"
+      ],
+      "markdown": "- test(downloader): 配额清理断言前等待 IO 侧清理落定（修 CI 时序抖动：超配额时完成即按 LRU 清理最久未用的旧完成件）\n- feat(downloader): 下载目录容量配额与 LRU 清理（N-DL-007）+ 恢复 N-DL-006 安装衔接\n- feat(downloader): 容量配额与 LRU 清理（N-DL-007）+ 恢复 N-DL-006 安装衔接",
+      "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.12.236"
+    },
     {
       "versionName": "0.12.235",
       "versionCode": 404,
@@ -294,20 +311,6 @@
       ],
       "markdown": "- docs(p11): 文档核对增量意见——基线版本行按「批 2 变基后基线」写明、审查总表标注结转项\n- docs(p11): P11-E 文档批独立核对修订——评论条数与提交数更正、前状态历史行恢复原文、基线表口径、审查计数可对账\n- docs(p11): P11-E 文档批——实施报告 / 测试报告 / 独立审查报告 + 交接终态 + DL-024 执行完毕\n- docs(p11): P11-E 文档批——实施 / 测试 / 独立审查报告 + 交接终态 + DL-024 执行完毕",
       "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.12.217"
-    },
-    {
-      "versionName": "0.12.216",
-      "versionCode": 385,
-      "tag": "v0.12.216",
-      "date": "2026-12-31",
-      "title": "v0.12.216 —— fix(app): 批 2 复核意见收口——钉选损坏提示原子更新、回退审计镜像如实标注被拒、失败类型人话补全、测试断言加强",
-      "notes": [
-        "- fix(app): 批 2 复核意见收口——钉选损坏提示原子更新、回退审计镜像如实标注被拒、失败类型人话补全、测试断言加强",
-        "- feat(app): 钉选偏好持久化 + 审计日志接线 + 权限中心钉选管理与调度结果卡（P11-E 批 2）",
-        "- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）"
-      ],
-      "markdown": "- fix(app): 批 2 复核意见收口——钉选损坏提示原子更新、回退审计镜像如实标注被拒、失败类型人话补全、测试断言加强\n- feat(app): 钉选偏好持久化 + 审计日志接线 + 权限中心钉选管理与调度结果卡（P11-E 批 2）\n- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）",
-      "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.12.216"
     }
   ]
 }
