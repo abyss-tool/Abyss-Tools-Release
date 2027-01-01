@@ -1,22 +1,36 @@
 {
   "schema": "abyss-changelog-v1",
-  "generatedAt": "2027-01-01T18:46:16Z",
+  "generatedAt": "2027-01-01T19:19:15Z",
   "latest": {
-    "versionName": "0.12.246",
-    "versionCode": 415,
-    "tag": "v0.12.246",
+    "versionName": "0.12.247",
+    "versionCode": 416,
+    "tag": "v0.12.247",
     "date": "2027-01-01",
-    "title": "v0.12.246 —— fix(anur): 独立审查修正——下载失败不再卡住安装按钮 / 全部更新汇报未完成原因 / L1 同意改队列 / 随包路径同样比对清单 / 分类消失回落全部",
+    "title": "v0.12.247 —— docs(handover): anurjs 模块仓库页签完善与随包自选模块——实施记录 / DL-030 / 状态快照 / 会话交接",
     "notes": [
-      "- fix(anur): 独立审查修正——下载失败不再卡住安装按钮 / 全部更新汇报未完成原因 / L1 同意改队列 / 随包路径同样比对清单 / 分类消失回落全部",
-      "- test(anur): 自选模块装机用例对局部函数改用 lambda（Kotlin 不支持局部函数引用）",
-      "- test(anur): 错配用例的局部函数声明为 suspend（调用挂起的 fetchPackage）",
-      "- feat(anur): 模块仓库页签完善 + 四个随包自选官方模块"
+      "- docs(handover): anurjs 模块仓库页签完善与随包自选模块——实施记录 / DL-030 / 状态快照 / 会话交接",
+      "- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）",
+      "- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）"
     ],
-    "markdown": "- fix(anur): 独立审查修正——下载失败不再卡住安装按钮 / 全部更新汇报未完成原因 / L1 同意改队列 / 随包路径同样比对清单 / 分类消失回落全部\n- test(anur): 自选模块装机用例对局部函数改用 lambda（Kotlin 不支持局部函数引用）\n- test(anur): 错配用例的局部函数声明为 suspend（调用挂起的 fetchPackage）\n- feat(anur): 模块仓库页签完善 + 四个随包自选官方模块",
-    "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.12.246"
+    "markdown": "- docs(handover): anurjs 模块仓库页签完善与随包自选模块——实施记录 / DL-030 / 状态快照 / 会话交接\n- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）\n- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）",
+    "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.12.247"
   },
   "history": [
+    {
+      "versionName": "0.12.246",
+      "versionCode": 415,
+      "tag": "v0.12.246",
+      "date": "2027-01-01",
+      "title": "v0.12.246 —— fix(anur): 独立审查修正——下载失败不再卡住安装按钮 / 全部更新汇报未完成原因 / L1 同意改队列 / 随包路径同样比对清单 / 分类消失回落全部",
+      "notes": [
+        "- fix(anur): 独立审查修正——下载失败不再卡住安装按钮 / 全部更新汇报未完成原因 / L1 同意改队列 / 随包路径同样比对清单 / 分类消失回落全部",
+        "- test(anur): 自选模块装机用例对局部函数改用 lambda（Kotlin 不支持局部函数引用）",
+        "- test(anur): 错配用例的局部函数声明为 suspend（调用挂起的 fetchPackage）",
+        "- feat(anur): 模块仓库页签完善 + 四个随包自选官方模块"
+      ],
+      "markdown": "- fix(anur): 独立审查修正——下载失败不再卡住安装按钮 / 全部更新汇报未完成原因 / L1 同意改队列 / 随包路径同样比对清单 / 分类消失回落全部\n- test(anur): 自选模块装机用例对局部函数改用 lambda（Kotlin 不支持局部函数引用）\n- test(anur): 错配用例的局部函数声明为 suspend（调用挂起的 fetchPackage）\n- feat(anur): 模块仓库页签完善 + 四个随包自选官方模块",
+      "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.12.246"
+    },
     {
       "versionName": "0.12.245",
       "versionCode": 414,
@@ -291,20 +305,6 @@
       ],
       "markdown": "- test(privilege): 后端矩阵夹具与单测随真实实现更新（nexus-daemon 内置特权 / adb-wireless-local 真实后端）\n- fix(shizukukit): 归墟引擎页副标题与 main 的界面测试对齐；「内置特权为主」移到授权卡\n- 内置特权替代 Shizuku：统一特权通道、归墟授权闭环与 daemon 鉴权（ADR-025）；工具箱真实输出、状态栏与性能优化",
       "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.12.227"
-    },
-    {
-      "versionName": "0.12.226",
-      "versionCode": 395,
-      "tag": "v0.12.226",
-      "date": "2027-01-01",
-      "title": "v0.12.226 —— docs(p11): 矩阵文档终版——生成区与单测同源 + A/B/U/E 四层验证分层（顺延 ④）(#483)",
-      "notes": [
-        "- docs(p11): 矩阵文档终版——生成区与单测同源 + A/B/U/E 四层验证分层（顺延 ④）(#483)",
-        "- docs(p11): 矩阵文档终版——生成区与单测同源 + A/B/U/E 四层验证分层（顺延项 ④）",
-        "- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）"
-      ],
-      "markdown": "- docs(p11): 矩阵文档终版——生成区与单测同源 + A/B/U/E 四层验证分层（顺延 ④）(#483)\n- docs(p11): 矩阵文档终版——生成区与单测同源 + A/B/U/E 四层验证分层（顺延项 ④）\n- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）",
-      "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.12.226"
     }
   ]
 }
