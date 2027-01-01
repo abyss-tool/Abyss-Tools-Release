@@ -1,21 +1,36 @@
 {
   "schema": "abyss-changelog-v1",
-  "generatedAt": "2027-01-01T17:49:41Z",
+  "generatedAt": "2027-01-01T18:46:16Z",
   "latest": {
-    "versionName": "0.12.245",
-    "versionCode": 414,
-    "tag": "v0.12.245",
+    "versionName": "0.12.246",
+    "versionCode": 415,
+    "tag": "v0.12.246",
     "date": "2027-01-01",
-    "title": "v0.12.245 —— chore(auth): 填入 GitHub OAuth App Client ID",
+    "title": "v0.12.246 —— fix(anur): 独立审查修正——下载失败不再卡住安装按钮 / 全部更新汇报未完成原因 / L1 同意改队列 / 随包路径同样比对清单 / 分类消失回落全部",
     "notes": [
-      "- chore(auth): 填入 GitHub OAuth App Client ID",
-      "- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）",
-      "- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）"
+      "- fix(anur): 独立审查修正——下载失败不再卡住安装按钮 / 全部更新汇报未完成原因 / L1 同意改队列 / 随包路径同样比对清单 / 分类消失回落全部",
+      "- test(anur): 自选模块装机用例对局部函数改用 lambda（Kotlin 不支持局部函数引用）",
+      "- test(anur): 错配用例的局部函数声明为 suspend（调用挂起的 fetchPackage）",
+      "- feat(anur): 模块仓库页签完善 + 四个随包自选官方模块"
     ],
-    "markdown": "- chore(auth): 填入 GitHub OAuth App Client ID\n- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）\n- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）",
-    "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.12.245"
+    "markdown": "- fix(anur): 独立审查修正——下载失败不再卡住安装按钮 / 全部更新汇报未完成原因 / L1 同意改队列 / 随包路径同样比对清单 / 分类消失回落全部\n- test(anur): 自选模块装机用例对局部函数改用 lambda（Kotlin 不支持局部函数引用）\n- test(anur): 错配用例的局部函数声明为 suspend（调用挂起的 fetchPackage）\n- feat(anur): 模块仓库页签完善 + 四个随包自选官方模块",
+    "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.12.246"
   },
   "history": [
+    {
+      "versionName": "0.12.245",
+      "versionCode": 414,
+      "tag": "v0.12.245",
+      "date": "2027-01-01",
+      "title": "v0.12.245 —— chore(auth): 填入 GitHub OAuth App Client ID",
+      "notes": [
+        "- chore(auth): 填入 GitHub OAuth App Client ID",
+        "- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）",
+        "- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）"
+      ],
+      "markdown": "- chore(auth): 填入 GitHub OAuth App Client ID\n- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）\n- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）",
+      "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.12.245"
+    },
     {
       "versionName": "0.12.244",
       "versionCode": 413,
@@ -290,21 +305,6 @@
       ],
       "markdown": "- docs(p11): 矩阵文档终版——生成区与单测同源 + A/B/U/E 四层验证分层（顺延 ④）(#483)\n- docs(p11): 矩阵文档终版——生成区与单测同源 + A/B/U/E 四层验证分层（顺延项 ④）\n- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）",
       "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.12.226"
-    },
-    {
-      "versionName": "0.12.225",
-      "versionCode": 394,
-      "tag": "v0.12.225",
-      "date": "2027-01-01",
-      "title": "v0.12.225 —— test(app): Shell 身份基线与 DO 路径可行性仪器化用例（P11 顺延 ①③）(#481)",
-      "notes": [
-        "- test(app): Shell 身份基线与 DO 路径可行性仪器化用例（P11 顺延 ①③）(#481)",
-        "- fix(app): ShellIdentityBaselineTest 补 SignalThresholdPolicy 导入（CI 红灯根因）",
-        "- test(app): 审查建议随批落地——DO 用例幂等前提 + 基线断言补强 + 指南回填（PR #481 审查响应）",
-        "- test(app): Shell 身份基线与 DO 路径可行性仪器化用例（P11 原路线图顺延项 ①③）"
-      ],
-      "markdown": "- test(app): Shell 身份基线与 DO 路径可行性仪器化用例（P11 顺延 ①③）(#481)\n- fix(app): ShellIdentityBaselineTest 补 SignalThresholdPolicy 导入（CI 红灯根因）\n- test(app): 审查建议随批落地——DO 用例幂等前提 + 基线断言补强 + 指南回填（PR #481 审查响应）\n- test(app): Shell 身份基线与 DO 路径可行性仪器化用例（P11 原路线图顺延项 ①③）",
-      "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.12.225"
     }
   ]
 }
