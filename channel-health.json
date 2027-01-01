@@ -1,74 +1,73 @@
 {
   "schema": "abyss-channel-health-v1",
   "verdict": "DEGRADED",
-  "latestTag": "v0.12.222",
-  "versionCode": 391,
-  "publishedAt": "2027-01-01T05:20:52Z",
+  "latestTag": "v0.12.223",
+  "versionCode": 392,
+  "publishedAt": "2027-01-01T06:11:04Z",
   "fullSizeBytes": 27446385,
   "delivery": {
     "patch": true,
     "full": true,
-    "patchFromTag": "v0.12.221"
+    "patchFromTag": "v0.12.222"
   },
   "skipReason": null,
-  "legs": 37,
-  "aggregates": 6,
-  "ingressToLatest": 6,
+  "legs": 36,
+  "aggregates": 7,
+  "ingressToLatest": 7,
   "window": 8,
   "windowReachability": {
-    "v0.12.214": {
-      "hops": null,
-      "chainBytes": 0
-    },
     "v0.12.215": {
       "hops": null,
       "chainBytes": 0
     },
     "v0.12.216": {
       "hops": 1,
-      "chainBytes": 9208156
+      "chainBytes": 9215132
     },
     "v0.12.217": {
       "hops": 1,
-      "chainBytes": 9213753
+      "chainBytes": 9219611
     },
     "v0.12.218": {
       "hops": 1,
-      "chainBytes": 9212360
+      "chainBytes": 9216224
     },
     "v0.12.219": {
       "hops": 1,
-      "chainBytes": 9209097
+      "chainBytes": 9218707
     },
     "v0.12.220": {
       "hops": 1,
-      "chainBytes": 9141335
+      "chainBytes": 9208198
     },
     "v0.12.221": {
       "hops": 1,
-      "chainBytes": 8806254
+      "chainBytes": 9169759
+    },
+    "v0.12.222": {
+      "hops": 1,
+      "chainBytes": 9142311
     }
   },
-  "reachableBases": 6,
+  "reachableBases": 7,
   "unreachableBases": [
-    "v0.12.214",
     "v0.12.215"
   ],
   "aggregateSkips": {
-    "ratio-over-gate": 2
+    "ratio-over-gate": 1
   },
   "unexplainedUnreachable": 0,
   "tagCount": 17,
-  "indexBytes": 18616,
+  "indexBytes": 18613,
   "indexLimitBytes": 32768,
   "patchRatio": {
     "min": 0.207,
-    "median": 0.333,
+    "median": 0.334,
     "max": 0.438
   },
   "assetsVerified": true,
   "failures": [],
   "warnings": [
-    "窗口内 2/8 个基座不可达：v0.12.214, v0.12.215 —— 已解释（聚合腿 ratio-over-gate ×2）"
+    "窗口内 1/8 个基座不可达：v0.12.215 —— 已解释（聚合腿 ratio-over-gate ×1）"
   ]
 }
