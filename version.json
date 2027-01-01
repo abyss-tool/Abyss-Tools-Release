@@ -1,15 +1,15 @@
 {
   "schema": "abyss-version-v1",
-  "versionName": "0.12.241",
-  "versionCode": 410,
-  "tag": "v0.12.241",
-  "publishedAt": "2027-01-01T16:43:29Z",
+  "versionName": "0.12.242",
+  "versionCode": 411,
+  "tag": "v0.12.242",
+  "publishedAt": "2027-01-01T16:49:32Z",
   "channel": "stable",
-  "notes": "- feat(filemgr): 文件管理器重塑——多选批处理/网格排序/压缩解压/哈希/存储分析/自定义书签\n- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）\n- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）",
+  "notes": "- feat(github): GitHub 登录 + 设置反馈自动开 Issue + 更新后作者公告→更新日志（含第二轮审查修复）\n- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）\n- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）",
   "download": {
-    "url": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/download/v0.12.241/abyss-tools-v0.12.241.apk",
-    "sizeBytes": 29270742,
-    "sha256": "07b9ca64f573b78adc9da240b88d2e9fc74ecd9ee9bd6c0a5a15074ab745158b"
+    "url": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/download/v0.12.242/abyss-tools-v0.12.242.apk",
+    "sizeBytes": 29369658,
+    "sha256": "1a956d49b3a192b4895e7f573e284a7c43b2225849f9ba80124df1653fb189e8"
   },
   "patch": null,
   "delivery": {
@@ -18,7 +18,7 @@
     "patchFromTag": null
   },
   "channelHealth": {
-    "latestTag": "v0.12.241",
+    "latestTag": "v0.12.242",
     "ingress": 0,
     "aggregates": 0,
     "skipReason": "ratio-over-gate",
@@ -26,5 +26,5 @@
       "ratio-over-gate": 7
     }
   },
-  "commitSha": "54d3996554abe193c356eb2e07fb4422493b0348"
+  "commitSha": "b67a9b143bb2e33ca26dfdd5c8efc05839eda02b"
 }
