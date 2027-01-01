@@ -1,22 +1,38 @@
 {
   "schema": "abyss-changelog-v1",
-  "generatedAt": "2026-12-31T23:50:21Z",
+  "generatedAt": "2027-01-01T02:07:00Z",
   "latest": {
-    "versionName": "0.12.217",
-    "versionCode": 386,
-    "tag": "v0.12.217",
-    "date": "2026-12-31",
-    "title": "v0.12.217 —— docs(p11): 文档核对增量意见——基线版本行按「批 2 变基后基线」写明、审查总表标注结转项",
+    "versionName": "0.12.218",
+    "versionCode": 387,
+    "tag": "v0.12.218",
+    "date": "2027-01-01",
+    "title": "v0.12.218 —— fix(publish): 自测注释措辞——三月样例不是边界陷阱（终审意见）",
     "notes": [
-      "- docs(p11): 文档核对增量意见——基线版本行按「批 2 变基后基线」写明、审查总表标注结转项",
-      "- docs(p11): P11-E 文档批独立核对修订——评论条数与提交数更正、前状态历史行恢复原文、基线表口径、审查计数可对账",
-      "- docs(p11): P11-E 文档批——实施报告 / 测试报告 / 独立审查报告 + 交接终态 + DL-024 执行完毕",
-      "- docs(p11): P11-E 文档批——实施 / 测试 / 独立审查报告 + 交接终态 + DL-024 执行完毕"
+      "- fix(publish): 自测注释措辞——三月样例不是边界陷阱（终审意见）",
+      "- fix(publish): 自测终审意见落实——回补三月样例、notes 断言用 get、时钟替身注释与标注",
+      "- fix(publish): 自测复核意见落实——季度边界样例补全 7–11 月、notes 保留断言、时钟恢复断言、冻结时钟改上下文管理器",
+      "- fix(publish): 自测修订——独立审查意见落实（归档时刻对账 publishedAt、quarter 字段断言、补发保留断言去同义反复）",
+      "- fix(publish): 发布仿真自测按归档时刻取归档路径——消除跨季度日期触发的门禁误报"
     ],
-    "markdown": "- docs(p11): 文档核对增量意见——基线版本行按「批 2 变基后基线」写明、审查总表标注结转项\n- docs(p11): P11-E 文档批独立核对修订——评论条数与提交数更正、前状态历史行恢复原文、基线表口径、审查计数可对账\n- docs(p11): P11-E 文档批——实施报告 / 测试报告 / 独立审查报告 + 交接终态 + DL-024 执行完毕\n- docs(p11): P11-E 文档批——实施 / 测试 / 独立审查报告 + 交接终态 + DL-024 执行完毕",
-    "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.12.217"
+    "markdown": "- fix(publish): 自测注释措辞——三月样例不是边界陷阱（终审意见）\n- fix(publish): 自测终审意见落实——回补三月样例、notes 断言用 get、时钟替身注释与标注\n- fix(publish): 自测复核意见落实——季度边界样例补全 7–11 月、notes 保留断言、时钟恢复断言、冻结时钟改上下文管理器\n- fix(publish): 自测修订——独立审查意见落实（归档时刻对账 publishedAt、quarter 字段断言、补发保留断言去同义反复）\n- fix(publish): 发布仿真自测按归档时刻取归档路径——消除跨季度日期触发的门禁误报",
+    "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.12.218"
   },
   "history": [
+    {
+      "versionName": "0.12.217",
+      "versionCode": 386,
+      "tag": "v0.12.217",
+      "date": "2026-12-31",
+      "title": "v0.12.217 —— docs(p11): 文档核对增量意见——基线版本行按「批 2 变基后基线」写明、审查总表标注结转项",
+      "notes": [
+        "- docs(p11): 文档核对增量意见——基线版本行按「批 2 变基后基线」写明、审查总表标注结转项",
+        "- docs(p11): P11-E 文档批独立核对修订——评论条数与提交数更正、前状态历史行恢复原文、基线表口径、审查计数可对账",
+        "- docs(p11): P11-E 文档批——实施报告 / 测试报告 / 独立审查报告 + 交接终态 + DL-024 执行完毕",
+        "- docs(p11): P11-E 文档批——实施 / 测试 / 独立审查报告 + 交接终态 + DL-024 执行完毕"
+      ],
+      "markdown": "- docs(p11): 文档核对增量意见——基线版本行按「批 2 变基后基线」写明、审查总表标注结转项\n- docs(p11): P11-E 文档批独立核对修订——评论条数与提交数更正、前状态历史行恢复原文、基线表口径、审查计数可对账\n- docs(p11): P11-E 文档批——实施报告 / 测试报告 / 独立审查报告 + 交接终态 + DL-024 执行完毕\n- docs(p11): P11-E 文档批——实施 / 测试 / 独立审查报告 + 交接终态 + DL-024 执行完毕",
+      "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.12.217"
+    },
     {
       "versionName": "0.12.216",
       "versionCode": 385,
@@ -283,20 +299,6 @@
       ],
       "markdown": "- feat(disguise): 伪装策略路由入口挂载四件套现有页面（N-DSG-004） (#444)\n- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）\n- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）",
       "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.12.198"
-    },
-    {
-      "versionName": "0.12.197",
-      "versionCode": 366,
-      "tag": "v0.12.197",
-      "date": "2026-12-31",
-      "title": "v0.12.197 —— refactor(ui): 诊断/沙箱面板单选过滤收敛为 M3 SegmentedButton（GH #395） (#443)",
-      "notes": [
-        "- refactor(ui): 诊断/沙箱面板单选过滤收敛为 M3 SegmentedButton（GH #395） (#443)",
-        "- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）",
-        "- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）"
-      ],
-      "markdown": "- refactor(ui): 诊断/沙箱面板单选过滤收敛为 M3 SegmentedButton（GH #395） (#443)\n- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）\n- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）",
-      "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.12.197"
     }
   ]
 }
