@@ -1,25 +1,21 @@
 {
   "schema": "abyss-channel-health-v1",
   "verdict": "DEGRADED",
-  "latestTag": "v0.12.227",
-  "versionCode": 396,
-  "publishedAt": "2027-01-01T08:02:51Z",
+  "latestTag": "v0.12.228",
+  "versionCode": 397,
+  "publishedAt": "2027-01-01T08:26:12Z",
   "fullSizeBytes": 27659377,
   "delivery": {
-    "patch": false,
+    "patch": true,
     "full": true,
-    "patchFromTag": null
+    "patchFromTag": "v0.12.227"
   },
-  "skipReason": "ratio-over-gate",
-  "legs": 46,
-  "aggregates": 0,
-  "ingressToLatest": 0,
+  "skipReason": null,
+  "legs": 47,
+  "aggregates": 1,
+  "ingressToLatest": 1,
   "window": 8,
   "windowReachability": {
-    "v0.12.219": {
-      "hops": null,
-      "chainBytes": 0
-    },
     "v0.12.220": {
       "hops": null,
       "chainBytes": 0
@@ -47,11 +43,14 @@
     "v0.12.226": {
       "hops": null,
       "chainBytes": 0
+    },
+    "v0.12.227": {
+      "hops": 1,
+      "chainBytes": 9198635
     }
   },
-  "reachableBases": 0,
+  "reachableBases": 1,
   "unreachableBases": [
-    "v0.12.219",
     "v0.12.220",
     "v0.12.221",
     "v0.12.222",
@@ -64,8 +63,8 @@
     "ratio-over-gate": 7
   },
   "unexplainedUnreachable": 0,
-  "tagCount": 12,
-  "indexBytes": 19826,
+  "tagCount": 13,
+  "indexBytes": 20731,
   "indexLimitBytes": 32768,
   "patchRatio": {
     "min": 0.211,
@@ -75,6 +74,6 @@
   "assetsVerified": true,
   "failures": [],
   "warnings": [
-    "latestTag v0.12.227 无差分入边 —— 已解释降级（skipReason=ratio-over-gate），本版整包交付"
+    "窗口内 7/8 个基座不可达：v0.12.220, v0.12.221, v0.12.222, v0.12.223, v0.12.224, v0.12.225, v0.12.226 —— 已解释（聚合腿 ratio-over-gate ×7）"
   ]
 }
