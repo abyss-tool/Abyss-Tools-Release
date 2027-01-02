@@ -1,21 +1,35 @@
 {
   "schema": "abyss-changelog-v1",
-  "generatedAt": "2027-01-02T13:04:39Z",
+  "generatedAt": "2027-01-02T13:10:02Z",
   "latest": {
-    "versionName": "0.12.265",
-    "versionCode": 434,
-    "tag": "v0.12.265",
+    "versionName": "0.12.266",
+    "versionCode": 435,
+    "tag": "v0.12.266",
     "date": "2027-01-02",
-    "title": "v0.12.265 —— feat(ui): 设置首页分组与账号卡片视觉精修 (#539)",
+    "title": "v0.12.266 —— fix(plugins): 插件没有桌面入口时也能从宿主内打开",
     "notes": [
-      "- feat(ui): 设置首页分组与账号卡片视觉精修 (#539)",
+      "- fix(plugins): 插件没有桌面入口时也能从宿主内打开",
       "- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）",
       "- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）"
     ],
-    "markdown": "- feat(ui): 设置首页分组与账号卡片视觉精修 (#539)\n- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）\n- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）",
-    "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.12.265"
+    "markdown": "- fix(plugins): 插件没有桌面入口时也能从宿主内打开\n- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）\n- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）",
+    "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.12.266"
   },
   "history": [
+    {
+      "versionName": "0.12.265",
+      "versionCode": 434,
+      "tag": "v0.12.265",
+      "date": "2027-01-02",
+      "title": "v0.12.265 —— feat(ui): 设置首页分组与账号卡片视觉精修 (#539)",
+      "notes": [
+        "- feat(ui): 设置首页分组与账号卡片视觉精修 (#539)",
+        "- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）",
+        "- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）"
+      ],
+      "markdown": "- feat(ui): 设置首页分组与账号卡片视觉精修 (#539)\n- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）\n- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）",
+      "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.12.265"
+    },
     {
       "versionName": "0.12.264",
       "versionCode": 433,
@@ -287,20 +301,6 @@
       ],
       "markdown": "- fix(anur): 独立审查修正——下载失败不再卡住安装按钮 / 全部更新汇报未完成原因 / L1 同意改队列 / 随包路径同样比对清单 / 分类消失回落全部\n- test(anur): 自选模块装机用例对局部函数改用 lambda（Kotlin 不支持局部函数引用）\n- test(anur): 错配用例的局部函数声明为 suspend（调用挂起的 fetchPackage）\n- feat(anur): 模块仓库页签完善 + 四个随包自选官方模块",
       "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.12.246"
-    },
-    {
-      "versionName": "0.12.245",
-      "versionCode": 414,
-      "tag": "v0.12.245",
-      "date": "2027-01-01",
-      "title": "v0.12.245 —— chore(auth): 填入 GitHub OAuth App Client ID",
-      "notes": [
-        "- chore(auth): 填入 GitHub OAuth App Client ID",
-        "- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）",
-        "- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）"
-      ],
-      "markdown": "- chore(auth): 填入 GitHub OAuth App Client ID\n- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）\n- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）",
-      "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.12.245"
     }
   ]
 }
