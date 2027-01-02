@@ -1,21 +1,35 @@
 {
   "schema": "abyss-changelog-v1",
-  "generatedAt": "2027-01-02T11:54:20Z",
+  "generatedAt": "2027-01-02T12:08:23Z",
   "latest": {
-    "versionName": "0.12.260",
-    "versionCode": 429,
-    "tag": "v0.12.260",
+    "versionName": "0.12.261",
+    "versionCode": 430,
+    "tag": "v0.12.261",
     "date": "2027-01-02",
-    "title": "v0.12.260 —— feat(anur): 第三批官方随包模块——充电常亮 / 显示密度 / 应用统计 / 通知测试 / 久坐提醒 / 公网 IP 查询 (#534)",
+    "title": "v0.12.261 —— feat(anur): 模块仓库页签增加开发者入口——写一个模块 / 投稿我的模块 (#535)",
     "notes": [
-      "- feat(anur): 第三批官方随包模块——充电常亮 / 显示密度 / 应用统计 / 通知测试 / 久坐提醒 / 公网 IP 查询 (#534)",
+      "- feat(anur): 模块仓库页签增加开发者入口——写一个模块 / 投稿我的模块 (#535)",
       "- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）",
       "- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）"
     ],
-    "markdown": "- feat(anur): 第三批官方随包模块——充电常亮 / 显示密度 / 应用统计 / 通知测试 / 久坐提醒 / 公网 IP 查询 (#534)\n- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）\n- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）",
-    "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.12.260"
+    "markdown": "- feat(anur): 模块仓库页签增加开发者入口——写一个模块 / 投稿我的模块 (#535)\n- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）\n- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）",
+    "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.12.261"
   },
   "history": [
+    {
+      "versionName": "0.12.260",
+      "versionCode": 429,
+      "tag": "v0.12.260",
+      "date": "2027-01-02",
+      "title": "v0.12.260 —— feat(anur): 第三批官方随包模块——充电常亮 / 显示密度 / 应用统计 / 通知测试 / 久坐提醒 / 公网 IP 查询 (#534)",
+      "notes": [
+        "- feat(anur): 第三批官方随包模块——充电常亮 / 显示密度 / 应用统计 / 通知测试 / 久坐提醒 / 公网 IP 查询 (#534)",
+        "- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）",
+        "- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）"
+      ],
+      "markdown": "- feat(anur): 第三批官方随包模块——充电常亮 / 显示密度 / 应用统计 / 通知测试 / 久坐提醒 / 公网 IP 查询 (#534)\n- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）\n- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）",
+      "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.12.260"
+    },
     {
       "versionName": "0.12.259",
       "versionCode": 428,
@@ -288,20 +302,6 @@
       ],
       "markdown": "- feat(filemgr): 文件管理器重塑——多选批处理/网格排序/压缩解压/哈希/存储分析/自定义书签\n- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）\n- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）",
       "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.12.241"
-    },
-    {
-      "versionName": "0.12.240",
-      "versionCode": 409,
-      "tag": "v0.12.240",
-      "date": "2027-01-01",
-      "title": "v0.12.240 —— docs(handover): anurjs 模块仓库在线接入——实施记录、会话交接与状态快照 (#511)",
-      "notes": [
-        "- docs(handover): anurjs 模块仓库在线接入——实施记录、会话交接与状态快照 (#511)",
-        "- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）",
-        "- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）"
-      ],
-      "markdown": "- docs(handover): anurjs 模块仓库在线接入——实施记录、会话交接与状态快照 (#511)\n- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）\n- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）",
-      "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.12.240"
     }
   ]
 }
