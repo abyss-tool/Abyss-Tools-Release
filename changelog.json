@@ -1,21 +1,36 @@
 {
   "schema": "abyss-changelog-v1",
-  "generatedAt": "2027-01-02T13:10:02Z",
+  "generatedAt": "2027-01-02T14:23:51Z",
   "latest": {
-    "versionName": "0.12.266",
-    "versionCode": 435,
-    "tag": "v0.12.266",
+    "versionName": "0.12.267",
+    "versionCode": 436,
+    "tag": "v0.12.267",
     "date": "2027-01-02",
-    "title": "v0.12.266 —— fix(plugins): 插件没有桌面入口时也能从宿主内打开",
+    "title": "v0.12.267 —— fix(fg2): 第七轮复审 P3 处置——形状自测真实触发、F5-2/F5-7 接线自测、F5-6 继承正例、写盘失败人话错误",
     "notes": [
-      "- fix(plugins): 插件没有桌面入口时也能从宿主内打开",
-      "- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）",
-      "- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）"
+      "- fix(fg2): 第七轮复审 P3 处置——形状自测真实触发、F5-2/F5-7 接线自测、F5-6 继承正例、写盘失败人话错误",
+      "- fix(fg2): 第六轮增量复审修正——判定先于写盘、部分缓存来源告警、悬空链接不跟随、报告渲染拆出",
+      "- fix(fg2): 第五轮独立复审修正——基线缺席 / 空洞扫描 / 索引为空 fail-closed、索引键↔POM 坐标绑定、dex 头校验",
+      "- fix(fg2): FG-2 字节扫描器 1.3——第五～七轮独立复审修正（基线缺席 / 空洞扫描 / 缓存来源 fail-closed、索引键↔POM 坐标绑定）"
     ],
-    "markdown": "- fix(plugins): 插件没有桌面入口时也能从宿主内打开\n- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）\n- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）",
-    "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.12.266"
+    "markdown": "- fix(fg2): 第七轮复审 P3 处置——形状自测真实触发、F5-2/F5-7 接线自测、F5-6 继承正例、写盘失败人话错误\n- fix(fg2): 第六轮增量复审修正——判定先于写盘、部分缓存来源告警、悬空链接不跟随、报告渲染拆出\n- fix(fg2): 第五轮独立复审修正——基线缺席 / 空洞扫描 / 索引为空 fail-closed、索引键↔POM 坐标绑定、dex 头校验\n- fix(fg2): FG-2 字节扫描器 1.3——第五～七轮独立复审修正（基线缺席 / 空洞扫描 / 缓存来源 fail-closed、索引键↔POM 坐标绑定）",
+    "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.12.267"
   },
   "history": [
+    {
+      "versionName": "0.12.266",
+      "versionCode": 435,
+      "tag": "v0.12.266",
+      "date": "2027-01-02",
+      "title": "v0.12.266 —— fix(plugins): 插件没有桌面入口时也能从宿主内打开",
+      "notes": [
+        "- fix(plugins): 插件没有桌面入口时也能从宿主内打开",
+        "- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）",
+        "- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）"
+      ],
+      "markdown": "- fix(plugins): 插件没有桌面入口时也能从宿主内打开\n- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）\n- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）",
+      "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.12.266"
+    },
     {
       "versionName": "0.12.265",
       "versionCode": 434,
@@ -286,21 +301,6 @@
       ],
       "markdown": "- docs(handover): anurjs 模块仓库页签完善与随包自选模块——实施记录 / DL-030 / 状态快照 / 会话交接\n- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）\n- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）",
       "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.12.247"
-    },
-    {
-      "versionName": "0.12.246",
-      "versionCode": 415,
-      "tag": "v0.12.246",
-      "date": "2027-01-01",
-      "title": "v0.12.246 —— fix(anur): 独立审查修正——下载失败不再卡住安装按钮 / 全部更新汇报未完成原因 / L1 同意改队列 / 随包路径同样比对清单 / 分类消失回落全部",
-      "notes": [
-        "- fix(anur): 独立审查修正——下载失败不再卡住安装按钮 / 全部更新汇报未完成原因 / L1 同意改队列 / 随包路径同样比对清单 / 分类消失回落全部",
-        "- test(anur): 自选模块装机用例对局部函数改用 lambda（Kotlin 不支持局部函数引用）",
-        "- test(anur): 错配用例的局部函数声明为 suspend（调用挂起的 fetchPackage）",
-        "- feat(anur): 模块仓库页签完善 + 四个随包自选官方模块"
-      ],
-      "markdown": "- fix(anur): 独立审查修正——下载失败不再卡住安装按钮 / 全部更新汇报未完成原因 / L1 同意改队列 / 随包路径同样比对清单 / 分类消失回落全部\n- test(anur): 自选模块装机用例对局部函数改用 lambda（Kotlin 不支持局部函数引用）\n- test(anur): 错配用例的局部函数声明为 suspend（调用挂起的 fetchPackage）\n- feat(anur): 模块仓库页签完善 + 四个随包自选官方模块",
-      "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.12.246"
     }
   ]
 }
