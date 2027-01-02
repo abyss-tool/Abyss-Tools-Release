@@ -1,21 +1,35 @@
 {
   "schema": "abyss-changelog-v1",
-  "generatedAt": "2027-01-02T08:32:07Z",
+  "generatedAt": "2027-01-02T09:20:39Z",
   "latest": {
-    "versionName": "0.12.252",
-    "versionCode": 421,
-    "tag": "v0.12.252",
+    "versionName": "0.12.253",
+    "versionCode": 422,
+    "tag": "v0.12.253",
     "date": "2027-01-02",
-    "title": "v0.12.252 —— feat(anur): 第二批官方随包模块——提示音与震动试听 / 猜数字 / 开发者状态速查 / 应用版本速查 (#528)",
+    "title": "v0.12.253 —— fix(anur): 第二批模块按宿主装载规则修正——参数名与动作名只用小写，三个模块升 1.0.1 (#531)",
     "notes": [
-      "- feat(anur): 第二批官方随包模块——提示音与震动试听 / 猜数字 / 开发者状态速查 / 应用版本速查 (#528)",
+      "- fix(anur): 第二批模块按宿主装载规则修正——参数名与动作名只用小写，三个模块升 1.0.1 (#531)",
       "- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）",
       "- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）"
     ],
-    "markdown": "- feat(anur): 第二批官方随包模块——提示音与震动试听 / 猜数字 / 开发者状态速查 / 应用版本速查 (#528)\n- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）\n- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）",
-    "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.12.252"
+    "markdown": "- fix(anur): 第二批模块按宿主装载规则修正——参数名与动作名只用小写，三个模块升 1.0.1 (#531)\n- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）\n- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）",
+    "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.12.253"
   },
   "history": [
+    {
+      "versionName": "0.12.252",
+      "versionCode": 421,
+      "tag": "v0.12.252",
+      "date": "2027-01-02",
+      "title": "v0.12.252 —— feat(anur): 第二批官方随包模块——提示音与震动试听 / 猜数字 / 开发者状态速查 / 应用版本速查 (#528)",
+      "notes": [
+        "- feat(anur): 第二批官方随包模块——提示音与震动试听 / 猜数字 / 开发者状态速查 / 应用版本速查 (#528)",
+        "- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）",
+        "- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）"
+      ],
+      "markdown": "- feat(anur): 第二批官方随包模块——提示音与震动试听 / 猜数字 / 开发者状态速查 / 应用版本速查 (#528)\n- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）\n- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）",
+      "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.12.252"
+    },
     {
       "versionName": "0.12.251",
       "versionCode": 420,
@@ -292,20 +306,6 @@
       ],
       "markdown": "- docs(m7): M7 合并后核查交付——C1~C5 报告、真机台账 M7-T1~T-8、口径刷新与准入结论 (#495)\n- docs(m7): C3 并入独立调查成果——逐版本差异锚点、厂商矩阵证据升级与 CVE-2026-0073 平台风险登记\n- docs(m7): 正式报告补文档批 PR #495 台账行\n- docs(m7): M7 合并后核查交付——C1~C5 报告、真机台账 M7-T1~T-8、口径刷新与准入结论（DL-028）",
       "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.12.233"
-    },
-    {
-      "versionName": "0.12.232",
-      "versionCode": 401,
-      "tag": "v0.12.232",
-      "date": "2027-01-01",
-      "title": "v0.12.232 —— feat(agent): AppFunctions 代理工具提供者；取消「以受限模式进入」并按 AOSP 真实语法修正臆造命令",
-      "notes": [
-        "- feat(agent): AppFunctions 代理工具提供者；取消「以受限模式进入」并按 AOSP 真实语法修正臆造命令",
-        "- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）",
-        "- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）"
-      ],
-      "markdown": "- feat(agent): AppFunctions 代理工具提供者；取消「以受限模式进入」并按 AOSP 真实语法修正臆造命令\n- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）\n- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）",
-      "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.12.232"
     }
   ]
 }
