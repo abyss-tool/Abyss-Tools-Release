@@ -1,14 +1,14 @@
 {
   "schema": "abyss-channel-health-v1",
   "verdict": "HEALTHY",
-  "latestTag": "v0.12.264",
-  "versionCode": 433,
-  "publishedAt": "2027-01-02T12:48:25Z",
-  "fullSizeBytes": 30146810,
+  "latestTag": "v0.12.265",
+  "versionCode": 434,
+  "publishedAt": "2027-01-02T13:04:04Z",
+  "fullSizeBytes": 30163194,
   "delivery": {
     "patch": true,
     "full": true,
-    "patchFromTag": "v0.12.263"
+    "patchFromTag": "v0.12.264"
   },
   "skipReason": null,
   "legs": 64,
@@ -16,37 +16,37 @@
   "ingressToLatest": 8,
   "window": 8,
   "windowReachability": {
-    "v0.12.256": {
-      "hops": 1,
-      "chainBytes": 9778148
-    },
     "v0.12.257": {
       "hops": 1,
-      "chainBytes": 9776270
+      "chainBytes": 9774733
     },
     "v0.12.258": {
       "hops": 1,
-      "chainBytes": 9759263
+      "chainBytes": 9782291
     },
     "v0.12.259": {
       "hops": 1,
-      "chainBytes": 9776828
+      "chainBytes": 9775028
     },
     "v0.12.260": {
       "hops": 1,
-      "chainBytes": 9760426
+      "chainBytes": 9761865
     },
     "v0.12.261": {
       "hops": 1,
-      "chainBytes": 9756925
+      "chainBytes": 9754200
     },
     "v0.12.262": {
       "hops": 1,
-      "chainBytes": 9764166
+      "chainBytes": 9769552
     },
     "v0.12.263": {
       "hops": 1,
-      "chainBytes": 9764692
+      "chainBytes": 9767845
+    },
+    "v0.12.264": {
+      "hops": 1,
+      "chainBytes": 9523025
     }
   },
   "reachableBases": 8,
@@ -54,12 +54,12 @@
   "aggregateSkips": null,
   "unexplainedUnreachable": 0,
   "tagCount": 16,
-  "indexBytes": 30910,
+  "indexBytes": 30908,
   "indexLimitBytes": 32768,
   "patchRatio": {
     "min": 0.214,
     "median": 0.322,
-    "max": 0.442
+    "max": 0.441
   },
   "assetsVerified": true,
   "failures": [],
