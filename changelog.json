@@ -1,21 +1,35 @@
 {
   "schema": "abyss-changelog-v1",
-  "generatedAt": "2027-01-02T14:32:57Z",
+  "generatedAt": "2027-01-02T14:43:33Z",
   "latest": {
-    "versionName": "0.12.268",
-    "versionCode": 437,
-    "tag": "v0.12.268",
+    "versionName": "0.12.269",
+    "versionCode": 438,
+    "tag": "v0.12.269",
     "date": "2027-01-02",
-    "title": "v0.12.268 —— docs(m7): 收尾审计与决策编号修正——DL-032 撞号修正（M7 保留 DL-032，anurjs 第三批改登 DL-034）、M7 决策条目按合并事实更正、第五～八轮独立复审归档",
+    "title": "v0.12.269 —— feat(ui): 反馈页卡片化重做与账号状态引导 (#541)",
     "notes": [
-      "- docs(m7): 收尾审计与决策编号修正——DL-032 撞号修正（M7 保留 DL-032，anurjs 第三批改登 DL-034）、M7 决策条目按合并事实更正、第五～八轮独立复审归档",
+      "- feat(ui): 反馈页卡片化重做与账号状态引导 (#541)",
       "- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）",
       "- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）"
     ],
-    "markdown": "- docs(m7): 收尾审计与决策编号修正——DL-032 撞号修正（M7 保留 DL-032，anurjs 第三批改登 DL-034）、M7 决策条目按合并事实更正、第五～八轮独立复审归档\n- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）\n- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）",
-    "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.12.268"
+    "markdown": "- feat(ui): 反馈页卡片化重做与账号状态引导 (#541)\n- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）\n- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）",
+    "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.12.269"
   },
   "history": [
+    {
+      "versionName": "0.12.268",
+      "versionCode": 437,
+      "tag": "v0.12.268",
+      "date": "2027-01-02",
+      "title": "v0.12.268 —— docs(m7): 收尾审计与决策编号修正——DL-032 撞号修正（M7 保留 DL-032，anurjs 第三批改登 DL-034）、M7 决策条目按合并事实更正、第五～八轮独立复审归档",
+      "notes": [
+        "- docs(m7): 收尾审计与决策编号修正——DL-032 撞号修正（M7 保留 DL-032，anurjs 第三批改登 DL-034）、M7 决策条目按合并事实更正、第五～八轮独立复审归档",
+        "- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）",
+        "- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）"
+      ],
+      "markdown": "- docs(m7): 收尾审计与决策编号修正——DL-032 撞号修正（M7 保留 DL-032，anurjs 第三批改登 DL-034）、M7 决策条目按合并事实更正、第五～八轮独立复审归档\n- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）\n- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）",
+      "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.12.268"
+    },
     {
       "versionName": "0.12.267",
       "versionCode": 436,
@@ -283,24 +297,6 @@
       ],
       "markdown": "- test(shell): 独立复审 P3 收口——前奏精确读钉子、版本前向兼容正例、假设备负例逐项断言原因\n- test(app): 模拟器假设备逐字段验证客户端 STLS，不再只看 command\n- fix(shell): 入站 ADB 帧严格校验 magic 与长度上限，STLS 全字段核对——DL-029 合并后协议安全收尾",
       "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.12.249"
-    },
-    {
-      "versionName": "0.12.248",
-      "versionCode": 417,
-      "tag": "v0.12.248",
-      "date": "2027-01-01",
-      "title": "v0.12.248 —— test(nexus): 前奏阶段改为无缓冲读，重配对后等待有效连接端口",
-      "notes": [
-        "- test(nexus): 前奏阶段改为无缓冲读，重配对后等待有效连接端口",
-        "- docs(handover): 登记内置特权无线自连矩阵与 Binder 交接批次的状态与待办",
-        "- fix(nexus): 停用时先回复 Binder 事务再退出，仪器化假设备补 STLS 回包与 shell v2 长度字段",
-        "- docs(nexus): ADR-027 Binder 经宿主 Provider 交接与启动脚本形态，进度补 B14–B17",
-        "- merge(main): 同步 main 至 v0.12.247",
-        "- fix(nexus): 无线启动脚本不再让子壳等待常驻服务，就绪即判启动成功",
-        "- fix(shell): 无线连接通道对真实 adbd 可用，Android 11–16 模拟器矩阵全链往返"
-      ],
-      "markdown": "- test(nexus): 前奏阶段改为无缓冲读，重配对后等待有效连接端口\n- docs(handover): 登记内置特权无线自连矩阵与 Binder 交接批次的状态与待办\n- fix(nexus): 停用时先回复 Binder 事务再退出，仪器化假设备补 STLS 回包与 shell v2 长度字段\n- docs(nexus): ADR-027 Binder 经宿主 Provider 交接与启动脚本形态，进度补 B14–B17\n- merge(main): 同步 main 至 v0.12.247\n- fix(nexus): 无线启动脚本不再让子壳等待常驻服务，就绪即判启动成功\n- fix(shell): 无线连接通道对真实 adbd 可用，Android 11–16 模拟器矩阵全链往返",
-      "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.12.248"
     }
   ]
 }
