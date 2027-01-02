@@ -1,25 +1,39 @@
 {
   "schema": "abyss-changelog-v1",
-  "generatedAt": "2027-01-01T20:29:55Z",
+  "generatedAt": "2027-01-02T06:06:51Z",
   "latest": {
-    "versionName": "0.12.248",
-    "versionCode": 417,
-    "tag": "v0.12.248",
-    "date": "2027-01-01",
-    "title": "v0.12.248 —— test(nexus): 前奏阶段改为无缓冲读，重配对后等待有效连接端口",
+    "versionName": "0.12.249",
+    "versionCode": 418,
+    "tag": "v0.12.249",
+    "date": "2027-01-02",
+    "title": "v0.12.249 —— test(shell): 独立复审 P3 收口——前奏精确读钉子、版本前向兼容正例、假设备负例逐项断言原因",
     "notes": [
-      "- test(nexus): 前奏阶段改为无缓冲读，重配对后等待有效连接端口",
-      "- docs(handover): 登记内置特权无线自连矩阵与 Binder 交接批次的状态与待办",
-      "- fix(nexus): 停用时先回复 Binder 事务再退出，仪器化假设备补 STLS 回包与 shell v2 长度字段",
-      "- docs(nexus): ADR-027 Binder 经宿主 Provider 交接与启动脚本形态，进度补 B14–B17",
-      "- merge(main): 同步 main 至 v0.12.247",
-      "- fix(nexus): 无线启动脚本不再让子壳等待常驻服务，就绪即判启动成功",
-      "- fix(shell): 无线连接通道对真实 adbd 可用，Android 11–16 模拟器矩阵全链往返"
+      "- test(shell): 独立复审 P3 收口——前奏精确读钉子、版本前向兼容正例、假设备负例逐项断言原因",
+      "- test(app): 模拟器假设备逐字段验证客户端 STLS，不再只看 command",
+      "- fix(shell): 入站 ADB 帧严格校验 magic 与长度上限，STLS 全字段核对——DL-029 合并后协议安全收尾"
     ],
-    "markdown": "- test(nexus): 前奏阶段改为无缓冲读，重配对后等待有效连接端口\n- docs(handover): 登记内置特权无线自连矩阵与 Binder 交接批次的状态与待办\n- fix(nexus): 停用时先回复 Binder 事务再退出，仪器化假设备补 STLS 回包与 shell v2 长度字段\n- docs(nexus): ADR-027 Binder 经宿主 Provider 交接与启动脚本形态，进度补 B14–B17\n- merge(main): 同步 main 至 v0.12.247\n- fix(nexus): 无线启动脚本不再让子壳等待常驻服务，就绪即判启动成功\n- fix(shell): 无线连接通道对真实 adbd 可用，Android 11–16 模拟器矩阵全链往返",
-    "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.12.248"
+    "markdown": "- test(shell): 独立复审 P3 收口——前奏精确读钉子、版本前向兼容正例、假设备负例逐项断言原因\n- test(app): 模拟器假设备逐字段验证客户端 STLS，不再只看 command\n- fix(shell): 入站 ADB 帧严格校验 magic 与长度上限，STLS 全字段核对——DL-029 合并后协议安全收尾",
+    "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.12.249"
   },
   "history": [
+    {
+      "versionName": "0.12.248",
+      "versionCode": 417,
+      "tag": "v0.12.248",
+      "date": "2027-01-01",
+      "title": "v0.12.248 —— test(nexus): 前奏阶段改为无缓冲读，重配对后等待有效连接端口",
+      "notes": [
+        "- test(nexus): 前奏阶段改为无缓冲读，重配对后等待有效连接端口",
+        "- docs(handover): 登记内置特权无线自连矩阵与 Binder 交接批次的状态与待办",
+        "- fix(nexus): 停用时先回复 Binder 事务再退出，仪器化假设备补 STLS 回包与 shell v2 长度字段",
+        "- docs(nexus): ADR-027 Binder 经宿主 Provider 交接与启动脚本形态，进度补 B14–B17",
+        "- merge(main): 同步 main 至 v0.12.247",
+        "- fix(nexus): 无线启动脚本不再让子壳等待常驻服务，就绪即判启动成功",
+        "- fix(shell): 无线连接通道对真实 adbd 可用，Android 11–16 模拟器矩阵全链往返"
+      ],
+      "markdown": "- test(nexus): 前奏阶段改为无缓冲读，重配对后等待有效连接端口\n- docs(handover): 登记内置特权无线自连矩阵与 Binder 交接批次的状态与待办\n- fix(nexus): 停用时先回复 Binder 事务再退出，仪器化假设备补 STLS 回包与 shell v2 长度字段\n- docs(nexus): ADR-027 Binder 经宿主 Provider 交接与启动脚本形态，进度补 B14–B17\n- merge(main): 同步 main 至 v0.12.247\n- fix(nexus): 无线启动脚本不再让子壳等待常驻服务，就绪即判启动成功\n- fix(shell): 无线连接通道对真实 adbd 可用，Android 11–16 模拟器矩阵全链往返",
+      "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.12.248"
+    },
     {
       "versionName": "0.12.247",
       "versionCode": 416,
@@ -295,20 +309,6 @@
       ],
       "markdown": "- docs(p11): M7 准入研究四件套 + 完整型研发路线图 + P11 整体验收 + OPEN-6/7/8 裁决落库（DL-027 文档批）(#484)\n- docs(p11): 勘误——PR #391 文件数 143→140（第三轮复核 ISSUE 修复；143 误含 bump 提交 3 个版本文件）\n- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）",
       "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.12.229"
-    },
-    {
-      "versionName": "0.12.228",
-      "versionCode": 397,
-      "tag": "v0.12.228",
-      "date": "2027-01-01",
-      "title": "v0.12.228 —— feat(disguise): N-DSG-006 扩展策略执行白名单至三条真实闭环路由",
-      "notes": [
-        "- feat(disguise): N-DSG-006 扩展策略执行白名单至三条真实闭环路由",
-        "- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）",
-        "- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）"
-      ],
-      "markdown": "- feat(disguise): N-DSG-006 扩展策略执行白名单至三条真实闭环路由\n- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）\n- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）",
-      "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.12.228"
     }
   ]
 }
