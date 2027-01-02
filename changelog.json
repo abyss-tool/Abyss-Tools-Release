@@ -1,21 +1,35 @@
 {
   "schema": "abyss-changelog-v1",
-  "generatedAt": "2027-01-02T11:45:22Z",
+  "generatedAt": "2027-01-02T11:54:20Z",
   "latest": {
-    "versionName": "0.12.259",
-    "versionCode": 428,
-    "tag": "v0.12.259",
+    "versionName": "0.12.260",
+    "versionCode": 429,
+    "tag": "v0.12.260",
     "date": "2027-01-02",
-    "title": "v0.12.259 —— docs(m7): M7-PROD-GATE 收口第二轮——CI 首跑红灯根因与修正、合并事实、DL-032 避让、门禁首次真实漂移检出",
+    "title": "v0.12.260 —— feat(anur): 第三批官方随包模块——充电常亮 / 显示密度 / 应用统计 / 通知测试 / 久坐提醒 / 公网 IP 查询 (#534)",
     "notes": [
-      "- docs(m7): M7-PROD-GATE 收口第二轮——CI 首跑红灯根因与修正、合并事实、DL-032 避让、门禁首次真实漂移检出",
-      "- docs(handover): M7-PROD-GATE 收尾——自动化条件关闭报告、独立复审报告与原文、最终条件对账、DL-031、交接锚点",
-      "- docs(handover): M7-PROD-GATE 收尾——自动化条件关闭报告、独立复审、最终条件对账、DL-031 与交接锚点"
+      "- feat(anur): 第三批官方随包模块——充电常亮 / 显示密度 / 应用统计 / 通知测试 / 久坐提醒 / 公网 IP 查询 (#534)",
+      "- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）",
+      "- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）"
     ],
-    "markdown": "- docs(m7): M7-PROD-GATE 收口第二轮——CI 首跑红灯根因与修正、合并事实、DL-032 避让、门禁首次真实漂移检出\n- docs(handover): M7-PROD-GATE 收尾——自动化条件关闭报告、独立复审报告与原文、最终条件对账、DL-031、交接锚点\n- docs(handover): M7-PROD-GATE 收尾——自动化条件关闭报告、独立复审、最终条件对账、DL-031 与交接锚点",
-    "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.12.259"
+    "markdown": "- feat(anur): 第三批官方随包模块——充电常亮 / 显示密度 / 应用统计 / 通知测试 / 久坐提醒 / 公网 IP 查询 (#534)\n- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）\n- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）",
+    "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.12.260"
   },
   "history": [
+    {
+      "versionName": "0.12.259",
+      "versionCode": 428,
+      "tag": "v0.12.259",
+      "date": "2027-01-02",
+      "title": "v0.12.259 —— docs(m7): M7-PROD-GATE 收口第二轮——CI 首跑红灯根因与修正、合并事实、DL-032 避让、门禁首次真实漂移检出",
+      "notes": [
+        "- docs(m7): M7-PROD-GATE 收口第二轮——CI 首跑红灯根因与修正、合并事实、DL-032 避让、门禁首次真实漂移检出",
+        "- docs(handover): M7-PROD-GATE 收尾——自动化条件关闭报告、独立复审报告与原文、最终条件对账、DL-031、交接锚点",
+        "- docs(handover): M7-PROD-GATE 收尾——自动化条件关闭报告、独立复审、最终条件对账、DL-031 与交接锚点"
+      ],
+      "markdown": "- docs(m7): M7-PROD-GATE 收口第二轮——CI 首跑红灯根因与修正、合并事实、DL-032 避让、门禁首次真实漂移检出\n- docs(handover): M7-PROD-GATE 收尾——自动化条件关闭报告、独立复审报告与原文、最终条件对账、DL-031、交接锚点\n- docs(handover): M7-PROD-GATE 收尾——自动化条件关闭报告、独立复审、最终条件对账、DL-031 与交接锚点",
+      "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.12.259"
+    },
     {
       "versionName": "0.12.258",
       "versionCode": 427,
@@ -288,20 +302,6 @@
       ],
       "markdown": "- docs(handover): anurjs 模块仓库在线接入——实施记录、会话交接与状态快照 (#511)\n- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）\n- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）",
       "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.12.240"
-    },
-    {
-      "versionName": "0.12.239",
-      "versionCode": 408,
-      "tag": "v0.12.239",
-      "date": "2027-01-01",
-      "title": "v0.12.239 —— feat(anur): 模块仓库在线接入——签名索引 anur-registry-v1 + 商店页签 + 下载校验 (#509)",
-      "notes": [
-        "- feat(anur): 模块仓库在线接入——签名索引 anur-registry-v1 + 商店页签 + 下载校验 (#509)",
-        "- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）",
-        "- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）"
-      ],
-      "markdown": "- feat(anur): 模块仓库在线接入——签名索引 anur-registry-v1 + 商店页签 + 下载校验 (#509)\n- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）\n- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）",
-      "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.12.239"
     }
   ]
 }
