@@ -1,36 +1,36 @@
 {
   "schema": "abyss-version-v1",
-  "versionName": "0.12.262",
-  "versionCode": 431,
-  "tag": "v0.12.262",
-  "publishedAt": "2027-01-02T12:16:01Z",
+  "versionName": "0.12.263",
+  "versionCode": 432,
+  "tag": "v0.12.263",
+  "publishedAt": "2027-01-02T12:25:32Z",
   "channel": "stable",
-  "notes": "- feat(ui): 设置首页账号卡片与 GitHub 头像展示 (#537)\n- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）\n- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）",
+  "notes": "- docs(anur): anurjs 生态产品化——实施记录 / DL-032 / 规格与验收同步 / 仓库矩阵 / 交接 (#538)\n- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）\n- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）",
   "download": {
-    "url": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/download/v0.12.262/abyss-tools-v0.12.262.apk",
-    "sizeBytes": 30097654,
-    "sha256": "9f166166a0619ed1fa2d48ec1327b0635b92645f380f48f605c7e620b398d1ff"
+    "url": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/download/v0.12.263/abyss-tools-v0.12.263.apk",
+    "sizeBytes": 30097658,
+    "sha256": "7906d2916d790913120f70e01340be66de66b852366e4bfcce12ff57f1c48dc5"
   },
   "patch": {
-    "fromTag": "v0.12.261",
-    "toTag": "v0.12.262",
-    "url": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/download/v0.12.262/abyss-v0.12.261-to-v0.12.262.vcdiff",
-    "sizeBytes": 9677125,
-    "sha256": "143bb0dd04807595bc517100c4d69da8051d93bd0e637bfc98c98f9541047402",
-    "baseSha256": "695ab3afe211aedc835ad4a784131f14468e72d8967cc37a8dc38a43f414b671",
-    "targetSha256": "9f166166a0619ed1fa2d48ec1327b0635b92645f380f48f605c7e620b398d1ff",
+    "fromTag": "v0.12.262",
+    "toTag": "v0.12.263",
+    "url": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/download/v0.12.263/abyss-v0.12.262-to-v0.12.263.vcdiff",
+    "sizeBytes": 9494985,
+    "sha256": "ad0a2b1da267feb3a7be63d60e99eb3fe163b13b23bac0dcfa9eecbcb5af64a2",
+    "baseSha256": "9f166166a0619ed1fa2d48ec1327b0635b92645f380f48f605c7e620b398d1ff",
+    "targetSha256": "7906d2916d790913120f70e01340be66de66b852366e4bfcce12ff57f1c48dc5",
     "compression": "xdelta3-lzma"
   },
   "delivery": {
     "patch": true,
     "full": true,
-    "patchFromTag": "v0.12.261"
+    "patchFromTag": "v0.12.262"
   },
   "channelHealth": {
-    "latestTag": "v0.12.262",
+    "latestTag": "v0.12.263",
     "ingress": 8,
     "aggregates": 8,
     "skipReason": null
   },
-  "commitSha": "8c412616c31e165788c97ff6f3ff9ea40da1e75c"
+  "commitSha": "71488d8f67719cf92eafd58365accae5f406cc03"
 }
