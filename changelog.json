@@ -1,21 +1,35 @@
 {
   "schema": "abyss-changelog-v1",
-  "generatedAt": "2027-01-02T12:08:23Z",
+  "generatedAt": "2027-01-02T12:17:16Z",
   "latest": {
-    "versionName": "0.12.261",
-    "versionCode": 430,
-    "tag": "v0.12.261",
+    "versionName": "0.12.262",
+    "versionCode": 431,
+    "tag": "v0.12.262",
     "date": "2027-01-02",
-    "title": "v0.12.261 —— feat(anur): 模块仓库页签增加开发者入口——写一个模块 / 投稿我的模块 (#535)",
+    "title": "v0.12.262 —— feat(ui): 设置首页账号卡片与 GitHub 头像展示 (#537)",
     "notes": [
-      "- feat(anur): 模块仓库页签增加开发者入口——写一个模块 / 投稿我的模块 (#535)",
+      "- feat(ui): 设置首页账号卡片与 GitHub 头像展示 (#537)",
       "- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）",
       "- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）"
     ],
-    "markdown": "- feat(anur): 模块仓库页签增加开发者入口——写一个模块 / 投稿我的模块 (#535)\n- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）\n- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）",
-    "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.12.261"
+    "markdown": "- feat(ui): 设置首页账号卡片与 GitHub 头像展示 (#537)\n- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）\n- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）",
+    "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.12.262"
   },
   "history": [
+    {
+      "versionName": "0.12.261",
+      "versionCode": 430,
+      "tag": "v0.12.261",
+      "date": "2027-01-02",
+      "title": "v0.12.261 —— feat(anur): 模块仓库页签增加开发者入口——写一个模块 / 投稿我的模块 (#535)",
+      "notes": [
+        "- feat(anur): 模块仓库页签增加开发者入口——写一个模块 / 投稿我的模块 (#535)",
+        "- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）",
+        "- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）"
+      ],
+      "markdown": "- feat(anur): 模块仓库页签增加开发者入口——写一个模块 / 投稿我的模块 (#535)\n- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）\n- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）",
+      "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.12.261"
+    },
     {
       "versionName": "0.12.260",
       "versionCode": 429,
@@ -288,20 +302,6 @@
       ],
       "markdown": "- feat(github): GitHub 登录 + 设置反馈自动开 Issue + 更新后作者公告→更新日志（含第二轮审查修复）\n- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）\n- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）",
       "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.12.242"
-    },
-    {
-      "versionName": "0.12.241",
-      "versionCode": 410,
-      "tag": "v0.12.241",
-      "date": "2027-01-01",
-      "title": "v0.12.241 —— feat(filemgr): 文件管理器重塑——多选批处理/网格排序/压缩解压/哈希/存储分析/自定义书签",
-      "notes": [
-        "- feat(filemgr): 文件管理器重塑——多选批处理/网格排序/压缩解压/哈希/存储分析/自定义书签",
-        "- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）",
-        "- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）"
-      ],
-      "markdown": "- feat(filemgr): 文件管理器重塑——多选批处理/网格排序/压缩解压/哈希/存储分析/自定义书签\n- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）\n- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）",
-      "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.12.241"
     }
   ]
 }
