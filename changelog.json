@@ -1,22 +1,36 @@
 {
   "schema": "abyss-changelog-v1",
-  "generatedAt": "2027-01-02T14:23:51Z",
+  "generatedAt": "2027-01-02T14:32:57Z",
   "latest": {
-    "versionName": "0.12.267",
-    "versionCode": 436,
-    "tag": "v0.12.267",
+    "versionName": "0.12.268",
+    "versionCode": 437,
+    "tag": "v0.12.268",
     "date": "2027-01-02",
-    "title": "v0.12.267 —— fix(fg2): 第七轮复审 P3 处置——形状自测真实触发、F5-2/F5-7 接线自测、F5-6 继承正例、写盘失败人话错误",
+    "title": "v0.12.268 —— docs(m7): 收尾审计与决策编号修正——DL-032 撞号修正（M7 保留 DL-032，anurjs 第三批改登 DL-034）、M7 决策条目按合并事实更正、第五～八轮独立复审归档",
     "notes": [
-      "- fix(fg2): 第七轮复审 P3 处置——形状自测真实触发、F5-2/F5-7 接线自测、F5-6 继承正例、写盘失败人话错误",
-      "- fix(fg2): 第六轮增量复审修正——判定先于写盘、部分缓存来源告警、悬空链接不跟随、报告渲染拆出",
-      "- fix(fg2): 第五轮独立复审修正——基线缺席 / 空洞扫描 / 索引为空 fail-closed、索引键↔POM 坐标绑定、dex 头校验",
-      "- fix(fg2): FG-2 字节扫描器 1.3——第五～七轮独立复审修正（基线缺席 / 空洞扫描 / 缓存来源 fail-closed、索引键↔POM 坐标绑定）"
+      "- docs(m7): 收尾审计与决策编号修正——DL-032 撞号修正（M7 保留 DL-032，anurjs 第三批改登 DL-034）、M7 决策条目按合并事实更正、第五～八轮独立复审归档",
+      "- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）",
+      "- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）"
     ],
-    "markdown": "- fix(fg2): 第七轮复审 P3 处置——形状自测真实触发、F5-2/F5-7 接线自测、F5-6 继承正例、写盘失败人话错误\n- fix(fg2): 第六轮增量复审修正——判定先于写盘、部分缓存来源告警、悬空链接不跟随、报告渲染拆出\n- fix(fg2): 第五轮独立复审修正——基线缺席 / 空洞扫描 / 索引为空 fail-closed、索引键↔POM 坐标绑定、dex 头校验\n- fix(fg2): FG-2 字节扫描器 1.3——第五～七轮独立复审修正（基线缺席 / 空洞扫描 / 缓存来源 fail-closed、索引键↔POM 坐标绑定）",
-    "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.12.267"
+    "markdown": "- docs(m7): 收尾审计与决策编号修正——DL-032 撞号修正（M7 保留 DL-032，anurjs 第三批改登 DL-034）、M7 决策条目按合并事实更正、第五～八轮独立复审归档\n- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）\n- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）",
+    "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.12.268"
   },
   "history": [
+    {
+      "versionName": "0.12.267",
+      "versionCode": 436,
+      "tag": "v0.12.267",
+      "date": "2027-01-02",
+      "title": "v0.12.267 —— fix(fg2): 第七轮复审 P3 处置——形状自测真实触发、F5-2/F5-7 接线自测、F5-6 继承正例、写盘失败人话错误",
+      "notes": [
+        "- fix(fg2): 第七轮复审 P3 处置——形状自测真实触发、F5-2/F5-7 接线自测、F5-6 继承正例、写盘失败人话错误",
+        "- fix(fg2): 第六轮增量复审修正——判定先于写盘、部分缓存来源告警、悬空链接不跟随、报告渲染拆出",
+        "- fix(fg2): 第五轮独立复审修正——基线缺席 / 空洞扫描 / 索引为空 fail-closed、索引键↔POM 坐标绑定、dex 头校验",
+        "- fix(fg2): FG-2 字节扫描器 1.3——第五～七轮独立复审修正（基线缺席 / 空洞扫描 / 缓存来源 fail-closed、索引键↔POM 坐标绑定）"
+      ],
+      "markdown": "- fix(fg2): 第七轮复审 P3 处置——形状自测真实触发、F5-2/F5-7 接线自测、F5-6 继承正例、写盘失败人话错误\n- fix(fg2): 第六轮增量复审修正——判定先于写盘、部分缓存来源告警、悬空链接不跟随、报告渲染拆出\n- fix(fg2): 第五轮独立复审修正——基线缺席 / 空洞扫描 / 索引为空 fail-closed、索引键↔POM 坐标绑定、dex 头校验\n- fix(fg2): FG-2 字节扫描器 1.3——第五～七轮独立复审修正（基线缺席 / 空洞扫描 / 缓存来源 fail-closed、索引键↔POM 坐标绑定）",
+      "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.12.267"
+    },
     {
       "versionName": "0.12.266",
       "versionCode": 435,
@@ -287,20 +301,6 @@
       ],
       "markdown": "- test(nexus): 前奏阶段改为无缓冲读，重配对后等待有效连接端口\n- docs(handover): 登记内置特权无线自连矩阵与 Binder 交接批次的状态与待办\n- fix(nexus): 停用时先回复 Binder 事务再退出，仪器化假设备补 STLS 回包与 shell v2 长度字段\n- docs(nexus): ADR-027 Binder 经宿主 Provider 交接与启动脚本形态，进度补 B14–B17\n- merge(main): 同步 main 至 v0.12.247\n- fix(nexus): 无线启动脚本不再让子壳等待常驻服务，就绪即判启动成功\n- fix(shell): 无线连接通道对真实 adbd 可用，Android 11–16 模拟器矩阵全链往返",
       "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.12.248"
-    },
-    {
-      "versionName": "0.12.247",
-      "versionCode": 416,
-      "tag": "v0.12.247",
-      "date": "2027-01-01",
-      "title": "v0.12.247 —— docs(handover): anurjs 模块仓库页签完善与随包自选模块——实施记录 / DL-030 / 状态快照 / 会话交接",
-      "notes": [
-        "- docs(handover): anurjs 模块仓库页签完善与随包自选模块——实施记录 / DL-030 / 状态快照 / 会话交接",
-        "- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）",
-        "- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）"
-      ],
-      "markdown": "- docs(handover): anurjs 模块仓库页签完善与随包自选模块——实施记录 / DL-030 / 状态快照 / 会话交接\n- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）\n- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）",
-      "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.12.247"
     }
   ]
 }
