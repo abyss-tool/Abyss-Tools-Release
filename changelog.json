@@ -1,21 +1,35 @@
 {
   "schema": "abyss-changelog-v1",
-  "generatedAt": "2027-01-02T10:48:32Z",
+  "generatedAt": "2027-01-02T11:11:49Z",
   "latest": {
-    "versionName": "0.12.256",
-    "versionCode": 425,
-    "tag": "v0.12.256",
+    "versionName": "0.12.257",
+    "versionCode": 426,
+    "tag": "v0.12.257",
     "date": "2027-01-02",
-    "title": "v0.12.256 —— feat(nexus): 状态卡识别 ShizuPosed 重构版 AbyssPosed，按其状态契约如实报告",
+    "title": "v0.12.257 —— feat(terminal): 终端长按网址可打开或复制",
     "notes": [
-      "- feat(nexus): 状态卡识别 ShizuPosed 重构版 AbyssPosed，按其状态契约如实报告",
+      "- feat(terminal): 终端长按网址可打开或复制",
       "- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）",
       "- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）"
     ],
-    "markdown": "- feat(nexus): 状态卡识别 ShizuPosed 重构版 AbyssPosed，按其状态契约如实报告\n- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）\n- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）",
-    "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.12.256"
+    "markdown": "- feat(terminal): 终端长按网址可打开或复制\n- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）\n- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）",
+    "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.12.257"
   },
   "history": [
+    {
+      "versionName": "0.12.256",
+      "versionCode": 425,
+      "tag": "v0.12.256",
+      "date": "2027-01-02",
+      "title": "v0.12.256 —— feat(nexus): 状态卡识别 ShizuPosed 重构版 AbyssPosed，按其状态契约如实报告",
+      "notes": [
+        "- feat(nexus): 状态卡识别 ShizuPosed 重构版 AbyssPosed，按其状态契约如实报告",
+        "- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）",
+        "- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）"
+      ],
+      "markdown": "- feat(nexus): 状态卡识别 ShizuPosed 重构版 AbyssPosed，按其状态契约如实报告\n- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）\n- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）",
+      "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.12.256"
+    },
     {
       "versionName": "0.12.255",
       "versionCode": 424,
@@ -291,20 +305,6 @@
       ],
       "markdown": "- fix(review): 修复深度审查问题 #462 #463 #464 #465 #466 #467 #468\n- fix(app): PagingShellRoot 装配点沿用 ServiceRegistry 取设置仓储\n- fix(disguise): 机型选择弹层按仓库纪律显式 OptIn 实验 API\n- fix(theme): 动态取色派生色板在 Composable 侧派生；清理拆分底栏重复导入\n- fix(glass): 夜间液态玻璃去塑料感 —— 深色膜中心清透 / 冷调膜色 / 亮度更高的 rim 与饱和增益\n- feat(theme): 主题完全隔离架构 + 主题中心汇聚页 + 机型伪装 / 插件页重做",
       "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.12.237"
-    },
-    {
-      "versionName": "0.12.236",
-      "versionCode": 405,
-      "tag": "v0.12.236",
-      "date": "2027-01-01",
-      "title": "v0.12.236 —— test(downloader): 配额清理断言前等待 IO 侧清理落定（修 CI 时序抖动：超配额时完成即按 LRU 清理最久未用的旧完成件）",
-      "notes": [
-        "- test(downloader): 配额清理断言前等待 IO 侧清理落定（修 CI 时序抖动：超配额时完成即按 LRU 清理最久未用的旧完成件）",
-        "- feat(downloader): 下载目录容量配额与 LRU 清理（N-DL-007）+ 恢复 N-DL-006 安装衔接",
-        "- feat(downloader): 容量配额与 LRU 清理（N-DL-007）+ 恢复 N-DL-006 安装衔接"
-      ],
-      "markdown": "- test(downloader): 配额清理断言前等待 IO 侧清理落定（修 CI 时序抖动：超配额时完成即按 LRU 清理最久未用的旧完成件）\n- feat(downloader): 下载目录容量配额与 LRU 清理（N-DL-007）+ 恢复 N-DL-006 安装衔接\n- feat(downloader): 容量配额与 LRU 清理（N-DL-007）+ 恢复 N-DL-006 安装衔接",
-      "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.12.236"
     }
   ]
 }
