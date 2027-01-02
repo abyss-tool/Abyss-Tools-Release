@@ -1,21 +1,35 @@
 {
   "schema": "abyss-changelog-v1",
-  "generatedAt": "2027-01-02T07:25:49Z",
+  "generatedAt": "2027-01-02T08:32:07Z",
   "latest": {
-    "versionName": "0.12.251",
-    "versionCode": 420,
-    "tag": "v0.12.251",
+    "versionName": "0.12.252",
+    "versionCode": 421,
+    "tag": "v0.12.252",
     "date": "2027-01-02",
-    "title": "v0.12.251 —— chore(ci): bump actions/setup-python from 5 to 7",
+    "title": "v0.12.252 —— feat(anur): 第二批官方随包模块——提示音与震动试听 / 猜数字 / 开发者状态速查 / 应用版本速查 (#528)",
     "notes": [
-      "- chore(ci): bump actions/setup-python from 5 to 7",
+      "- feat(anur): 第二批官方随包模块——提示音与震动试听 / 猜数字 / 开发者状态速查 / 应用版本速查 (#528)",
       "- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）",
       "- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）"
     ],
-    "markdown": "- chore(ci): bump actions/setup-python from 5 to 7\n- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）\n- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）",
-    "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.12.251"
+    "markdown": "- feat(anur): 第二批官方随包模块——提示音与震动试听 / 猜数字 / 开发者状态速查 / 应用版本速查 (#528)\n- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）\n- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）",
+    "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.12.252"
   },
   "history": [
+    {
+      "versionName": "0.12.251",
+      "versionCode": 420,
+      "tag": "v0.12.251",
+      "date": "2027-01-02",
+      "title": "v0.12.251 —— chore(ci): bump actions/setup-python from 5 to 7",
+      "notes": [
+        "- chore(ci): bump actions/setup-python from 5 to 7",
+        "- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）",
+        "- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）"
+      ],
+      "markdown": "- chore(ci): bump actions/setup-python from 5 to 7\n- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）\n- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）",
+      "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.12.251"
+    },
     {
       "versionName": "0.12.250",
       "versionCode": 419,
@@ -292,23 +306,6 @@
       ],
       "markdown": "- feat(agent): AppFunctions 代理工具提供者；取消「以受限模式进入」并按 AOSP 真实语法修正臆造命令\n- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）\n- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）",
       "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.12.232"
-    },
-    {
-      "versionName": "0.12.231",
-      "versionCode": 400,
-      "tag": "v0.12.231",
-      "date": "2027-01-01",
-      "title": "v0.12.231 —— fix(privilege): M7 合并后核查修复——SPAKE2 对齐 BoringSSL、无线启动设备端直跑与撤销配对闭环 (#491)",
-      "notes": [
-        "- fix(privilege): M7 合并后核查修复——SPAKE2 对齐 BoringSSL、无线启动设备端直跑与撤销配对闭环 (#491)",
-        "- feat(privilege): 无线通道撤销配对闭环——断开删钥、重新连接须重新配对（M7 C5-D）",
-        "- test(shell): 协议流确定性 fuzz 与无密钥伪造对端完整性拒绝（M7 C1-D）",
-        "- fix(app): 无线路线启动命令设备端直跑 app_process——去掉误用的 adb 前缀",
-        "- fix(shell): TLS 服务端验签 fail-closed 收口 + 密钥落盘权限窗口消除 + 损坏凭据回归",
-        "- fix(shell): SPAKE2 密码标量对齐 BoringSSL 全 64 字节摘要约减——修复对真机 adbd 配对必然失败"
-      ],
-      "markdown": "- fix(privilege): M7 合并后核查修复——SPAKE2 对齐 BoringSSL、无线启动设备端直跑与撤销配对闭环 (#491)\n- feat(privilege): 无线通道撤销配对闭环——断开删钥、重新连接须重新配对（M7 C5-D）\n- test(shell): 协议流确定性 fuzz 与无密钥伪造对端完整性拒绝（M7 C1-D）\n- fix(app): 无线路线启动命令设备端直跑 app_process——去掉误用的 adb 前缀\n- fix(shell): TLS 服务端验签 fail-closed 收口 + 密钥落盘权限窗口消除 + 损坏凭据回归\n- fix(shell): SPAKE2 密码标量对齐 BoringSSL 全 64 字节摘要约减——修复对真机 adbd 配对必然失败",
-      "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.12.231"
     }
   ]
 }
