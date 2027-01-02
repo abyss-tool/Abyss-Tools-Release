@@ -1,21 +1,35 @@
 {
   "schema": "abyss-changelog-v1",
-  "generatedAt": "2027-01-02T15:53:36Z",
+  "generatedAt": "2027-01-02T16:04:15Z",
   "latest": {
-    "versionName": "0.12.271",
-    "versionCode": 440,
-    "tag": "v0.12.271",
+    "versionName": "0.12.272",
+    "versionCode": 441,
+    "tag": "v0.12.272",
     "date": "2027-01-02",
-    "title": "v0.12.271 —— feat(ui): 全仓状态徽章可见化收尾并退役 dot-only StatusChip (#550)",
+    "title": "v0.12.272 —— feat(ui): 全仓裸进度条收口 AbyssWavyProgress 并统一波浪语言 (#551)",
     "notes": [
-      "- feat(ui): 全仓状态徽章可见化收尾并退役 dot-only StatusChip (#550)",
+      "- feat(ui): 全仓裸进度条收口 AbyssWavyProgress 并统一波浪语言 (#551)",
       "- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）",
       "- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）"
     ],
-    "markdown": "- feat(ui): 全仓状态徽章可见化收尾并退役 dot-only StatusChip (#550)\n- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）\n- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）",
-    "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.12.271"
+    "markdown": "- feat(ui): 全仓裸进度条收口 AbyssWavyProgress 并统一波浪语言 (#551)\n- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）\n- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）",
+    "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.12.272"
   },
   "history": [
+    {
+      "versionName": "0.12.271",
+      "versionCode": 440,
+      "tag": "v0.12.271",
+      "date": "2027-01-02",
+      "title": "v0.12.271 —— feat(ui): 全仓状态徽章可见化收尾并退役 dot-only StatusChip (#550)",
+      "notes": [
+        "- feat(ui): 全仓状态徽章可见化收尾并退役 dot-only StatusChip (#550)",
+        "- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）",
+        "- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）"
+      ],
+      "markdown": "- feat(ui): 全仓状态徽章可见化收尾并退役 dot-only StatusChip (#550)\n- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）\n- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）",
+      "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.12.271"
+    },
     {
       "versionName": "0.12.270",
       "versionCode": 439,
@@ -283,20 +297,6 @@
       ],
       "markdown": "- feat(anur): 第二批官方随包模块——提示音与震动试听 / 猜数字 / 开发者状态速查 / 应用版本速查 (#528)\n- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）\n- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）",
       "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.12.252"
-    },
-    {
-      "versionName": "0.12.251",
-      "versionCode": 420,
-      "tag": "v0.12.251",
-      "date": "2027-01-02",
-      "title": "v0.12.251 —— chore(ci): bump actions/setup-python from 5 to 7",
-      "notes": [
-        "- chore(ci): bump actions/setup-python from 5 to 7",
-        "- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）",
-        "- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）"
-      ],
-      "markdown": "- chore(ci): bump actions/setup-python from 5 to 7\n- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）\n- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）",
-      "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.12.251"
     }
   ]
 }
