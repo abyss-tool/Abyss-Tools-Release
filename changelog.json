@@ -1,21 +1,36 @@
 {
   "schema": "abyss-changelog-v1",
-  "generatedAt": "2027-01-02T09:40:57Z",
+  "generatedAt": "2027-01-02T10:40:49Z",
   "latest": {
-    "versionName": "0.12.254",
-    "versionCode": 423,
-    "tag": "v0.12.254",
+    "versionName": "0.12.255",
+    "versionCode": 424,
+    "tag": "v0.12.255",
     "date": "2027-01-02",
-    "title": "v0.12.254 —— docs(anur): anurjs 生态落地与第二批官方模块——实施记录 / DL-031 / 规格与验收同步 / 交接 (#529)",
+    "title": "v0.12.255 —— fix(tools): 增量复审 N1～N3——清空 poms/ 不跟随符号链接、非字符串 file 记入被拒、索引为空且全靠缓存时告警",
     "notes": [
-      "- docs(anur): anurjs 生态落地与第二批官方模块——实施记录 / DL-031 / 规格与验收同步 / 交接 (#529)",
-      "- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）",
-      "- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）"
+      "- fix(tools): 增量复审 N1～N3——清空 poms/ 不跟随符号链接、非字符串 file 记入被拒、索引为空且全靠缓存时告警",
+      "- fix(tools): 独立复审 R1～R6——许可证据被拒不回退缓存并 FAIL、路径校验、抓取失败如实登记、许可模块拆出",
+      "- chore(readme): 刷新仓库指标卡 [skip ci]",
+      "- feat(m7): M7-PROD-GATE 第 1 批——FG-2 实产物字节扫描器、真机执行器 ADR-027 修复、FG-1/2/4 技术材料与签名审批清单"
     ],
-    "markdown": "- docs(anur): anurjs 生态落地与第二批官方模块——实施记录 / DL-031 / 规格与验收同步 / 交接 (#529)\n- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）\n- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）",
-    "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.12.254"
+    "markdown": "- fix(tools): 增量复审 N1～N3——清空 poms/ 不跟随符号链接、非字符串 file 记入被拒、索引为空且全靠缓存时告警\n- fix(tools): 独立复审 R1～R6——许可证据被拒不回退缓存并 FAIL、路径校验、抓取失败如实登记、许可模块拆出\n- chore(readme): 刷新仓库指标卡 [skip ci]\n- feat(m7): M7-PROD-GATE 第 1 批——FG-2 实产物字节扫描器、真机执行器 ADR-027 修复、FG-1/2/4 技术材料与签名审批清单",
+    "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.12.255"
   },
   "history": [
+    {
+      "versionName": "0.12.254",
+      "versionCode": 423,
+      "tag": "v0.12.254",
+      "date": "2027-01-02",
+      "title": "v0.12.254 —— docs(anur): anurjs 生态落地与第二批官方模块——实施记录 / DL-031 / 规格与验收同步 / 交接 (#529)",
+      "notes": [
+        "- docs(anur): anurjs 生态落地与第二批官方模块——实施记录 / DL-031 / 规格与验收同步 / 交接 (#529)",
+        "- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）",
+        "- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）"
+      ],
+      "markdown": "- docs(anur): anurjs 生态落地与第二批官方模块——实施记录 / DL-031 / 规格与验收同步 / 交接 (#529)\n- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）\n- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）",
+      "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.12.254"
+    },
     {
       "versionName": "0.12.253",
       "versionCode": 422,
@@ -291,20 +306,6 @@
       ],
       "markdown": "- docs(handover): 深渊图标集与组件层动效归档——实施记录 / 会话交接 / 索引登记 / CURRENT_STATE 开放 PR 表\n- feat(designsystem): 组件层动效——状态色交叉淡入 / 错误态呼吸 / 三态占位件入场 / 主题底栏选中过渡\n- feat(designsystem): 深渊图标集——111 枚自绘矢量替换 Material 别名，50 个工具各有专属图标\n- feat(designsystem): 深渊图标集与组件层动效升级——自绘图标 / 专属工具图标 / 弹簧微交互",
       "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.12.235"
-    },
-    {
-      "versionName": "0.12.234",
-      "versionCode": 403,
-      "tag": "v0.12.234",
-      "date": "2027-01-01",
-      "title": "v0.12.234 —— fix(disguise): 第二轮真实性审计——修正模拟位置授权写法、音量回读解析与伪装套件的状态结论",
-      "notes": [
-        "- fix(disguise): 第二轮真实性审计——修正模拟位置授权写法、音量回读解析与伪装套件的状态结论",
-        "- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）",
-        "- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）"
-      ],
-      "markdown": "- fix(disguise): 第二轮真实性审计——修正模拟位置授权写法、音量回读解析与伪装套件的状态结论\n- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）\n- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）",
-      "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.12.234"
     }
   ]
 }
