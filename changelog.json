@@ -1,21 +1,35 @@
 {
   "schema": "abyss-changelog-v1",
-  "generatedAt": "2027-01-02T11:11:49Z",
+  "generatedAt": "2027-01-02T11:26:04Z",
   "latest": {
-    "versionName": "0.12.257",
-    "versionCode": 426,
-    "tag": "v0.12.257",
+    "versionName": "0.12.258",
+    "versionCode": 427,
+    "tag": "v0.12.258",
     "date": "2027-01-02",
-    "title": "v0.12.257 —— feat(terminal): 终端长按网址可打开或复制",
+    "title": "v0.12.258 —— chore(fg2): 许可基线审阅更新——Dhizuku-API 2.8.0→2.9.0（负责人 #514 Dependabot 递增；MIT 不变）",
     "notes": [
-      "- feat(terminal): 终端长按网址可打开或复制",
-      "- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）",
-      "- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）"
+      "- chore(fg2): 许可基线审阅更新——Dhizuku-API 2.8.0→2.9.0（负责人 #514 Dependabot 递增；MIT 不变）",
+      "- ci(fg2): 新增 Cleanroom bytescan (FG-2) 作业——release APK 字节归属与许可基线自动复查",
+      "- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）"
     ],
-    "markdown": "- feat(terminal): 终端长按网址可打开或复制\n- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）\n- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）",
-    "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.12.257"
+    "markdown": "- chore(fg2): 许可基线审阅更新——Dhizuku-API 2.8.0→2.9.0（负责人 #514 Dependabot 递增；MIT 不变）\n- ci(fg2): 新增 Cleanroom bytescan (FG-2) 作业——release APK 字节归属与许可基线自动复查\n- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）",
+    "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.12.258"
   },
   "history": [
+    {
+      "versionName": "0.12.257",
+      "versionCode": 426,
+      "tag": "v0.12.257",
+      "date": "2027-01-02",
+      "title": "v0.12.257 —— feat(terminal): 终端长按网址可打开或复制",
+      "notes": [
+        "- feat(terminal): 终端长按网址可打开或复制",
+        "- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）",
+        "- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）"
+      ],
+      "markdown": "- feat(terminal): 终端长按网址可打开或复制\n- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）\n- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）",
+      "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.12.257"
+    },
     {
       "versionName": "0.12.256",
       "versionCode": 425,
@@ -288,23 +302,6 @@
       ],
       "markdown": "- ci(anur): 新增 Sign Anur Registry 工作流——为模块仓库 registry.json 产出 detached 签名 (#507)\n- fix(designsystem): 删除 ThemeBottomBars 里重复的 NavGlyph 副本，修复 main 编译失败 (#500)\n- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）",
       "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.12.238"
-    },
-    {
-      "versionName": "0.12.237",
-      "versionCode": 406,
-      "tag": "v0.12.237",
-      "date": "2027-01-01",
-      "title": "v0.12.237 —— fix(review): 修复深度审查问题 #462 #463 #464 #465 #466 #467 #468",
-      "notes": [
-        "- fix(review): 修复深度审查问题 #462 #463 #464 #465 #466 #467 #468",
-        "- fix(app): PagingShellRoot 装配点沿用 ServiceRegistry 取设置仓储",
-        "- fix(disguise): 机型选择弹层按仓库纪律显式 OptIn 实验 API",
-        "- fix(theme): 动态取色派生色板在 Composable 侧派生；清理拆分底栏重复导入",
-        "- fix(glass): 夜间液态玻璃去塑料感 —— 深色膜中心清透 / 冷调膜色 / 亮度更高的 rim 与饱和增益",
-        "- feat(theme): 主题完全隔离架构 + 主题中心汇聚页 + 机型伪装 / 插件页重做"
-      ],
-      "markdown": "- fix(review): 修复深度审查问题 #462 #463 #464 #465 #466 #467 #468\n- fix(app): PagingShellRoot 装配点沿用 ServiceRegistry 取设置仓储\n- fix(disguise): 机型选择弹层按仓库纪律显式 OptIn 实验 API\n- fix(theme): 动态取色派生色板在 Composable 侧派生；清理拆分底栏重复导入\n- fix(glass): 夜间液态玻璃去塑料感 —— 深色膜中心清透 / 冷调膜色 / 亮度更高的 rim 与饱和增益\n- feat(theme): 主题完全隔离架构 + 主题中心汇聚页 + 机型伪装 / 插件页重做",
-      "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.12.237"
     }
   ]
 }
