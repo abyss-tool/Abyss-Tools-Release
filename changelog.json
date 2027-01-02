@@ -1,21 +1,35 @@
 {
   "schema": "abyss-changelog-v1",
-  "generatedAt": "2027-01-02T12:49:03Z",
+  "generatedAt": "2027-01-02T13:04:39Z",
   "latest": {
-    "versionName": "0.12.264",
-    "versionCode": 433,
-    "tag": "v0.12.264",
+    "versionName": "0.12.265",
+    "versionCode": 434,
+    "tag": "v0.12.265",
     "date": "2027-01-02",
-    "title": "v0.12.264 —— feat(ui): 液态玻璃导航栏实验版重设计（光学算法 / 全新液滴动效 / 图标透镜 / 外观档）+ 独立设置页 + 初始主题强调色",
+    "title": "v0.12.265 —— feat(ui): 设置首页分组与账号卡片视觉精修 (#539)",
     "notes": [
-      "- feat(ui): 液态玻璃导航栏实验版重设计（光学算法 / 全新液滴动效 / 图标透镜 / 外观档）+ 独立设置页 + 初始主题强调色",
+      "- feat(ui): 设置首页分组与账号卡片视觉精修 (#539)",
       "- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）",
       "- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）"
     ],
-    "markdown": "- feat(ui): 液态玻璃导航栏实验版重设计（光学算法 / 全新液滴动效 / 图标透镜 / 外观档）+ 独立设置页 + 初始主题强调色\n- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）\n- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）",
-    "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.12.264"
+    "markdown": "- feat(ui): 设置首页分组与账号卡片视觉精修 (#539)\n- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）\n- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）",
+    "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.12.265"
   },
   "history": [
+    {
+      "versionName": "0.12.264",
+      "versionCode": 433,
+      "tag": "v0.12.264",
+      "date": "2027-01-02",
+      "title": "v0.12.264 —— feat(ui): 液态玻璃导航栏实验版重设计（光学算法 / 全新液滴动效 / 图标透镜 / 外观档）+ 独立设置页 + 初始主题强调色",
+      "notes": [
+        "- feat(ui): 液态玻璃导航栏实验版重设计（光学算法 / 全新液滴动效 / 图标透镜 / 外观档）+ 独立设置页 + 初始主题强调色",
+        "- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）",
+        "- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）"
+      ],
+      "markdown": "- feat(ui): 液态玻璃导航栏实验版重设计（光学算法 / 全新液滴动效 / 图标透镜 / 外观档）+ 独立设置页 + 初始主题强调色\n- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）\n- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）",
+      "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.12.264"
+    },
     {
       "versionName": "0.12.263",
       "versionCode": 432,
@@ -287,21 +301,6 @@
       ],
       "markdown": "- chore(auth): 填入 GitHub OAuth App Client ID\n- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）\n- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）",
       "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.12.245"
-    },
-    {
-      "versionName": "0.12.244",
-      "versionCode": 413,
-      "tag": "v0.12.244",
-      "date": "2027-01-01",
-      "title": "v0.12.244 —— Merge commit '08592ca9'：并入 PR #497 合并后的协议与密钥修正",
-      "notes": [
-        "- Merge commit '08592ca9'：并入 PR #497 合并后的协议与密钥修正",
-        "- chore(docs): 登记 N-DL-006 / N-DL-007 规格并清理重复导入",
-        "- Merge commit 046945d3：恢复被改写掉的 PR #385 与 #497",
-        "- fix(repo): 恢复被改写掉的 PR #385 与 #497（下载配额、AndroidKeyStore 配对密钥迁移）"
-      ],
-      "markdown": "- Merge commit '08592ca9'：并入 PR #497 合并后的协议与密钥修正\n- chore(docs): 登记 N-DL-006 / N-DL-007 规格并清理重复导入\n- Merge commit 046945d3：恢复被改写掉的 PR #385 与 #497\n- fix(repo): 恢复被改写掉的 PR #385 与 #497（下载配额、AndroidKeyStore 配对密钥迁移）",
-      "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.12.244"
     }
   ]
 }
