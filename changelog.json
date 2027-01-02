@@ -1,21 +1,35 @@
 {
   "schema": "abyss-changelog-v1",
-  "generatedAt": "2027-01-02T14:43:33Z",
+  "generatedAt": "2027-01-02T15:19:41Z",
   "latest": {
-    "versionName": "0.12.269",
-    "versionCode": 438,
-    "tag": "v0.12.269",
+    "versionName": "0.12.270",
+    "versionCode": 439,
+    "tag": "v0.12.270",
     "date": "2027-01-02",
-    "title": "v0.12.269 —— feat(ui): 反馈页卡片化重做与账号状态引导 (#541)",
+    "title": "v0.12.270 —— feat(ui): 设置子页状态徽章全量可见化并修复壁纸帧率文案 (#548)",
     "notes": [
-      "- feat(ui): 反馈页卡片化重做与账号状态引导 (#541)",
+      "- feat(ui): 设置子页状态徽章全量可见化并修复壁纸帧率文案 (#548)",
       "- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）",
       "- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）"
     ],
-    "markdown": "- feat(ui): 反馈页卡片化重做与账号状态引导 (#541)\n- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）\n- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）",
-    "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.12.269"
+    "markdown": "- feat(ui): 设置子页状态徽章全量可见化并修复壁纸帧率文案 (#548)\n- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）\n- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）",
+    "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.12.270"
   },
   "history": [
+    {
+      "versionName": "0.12.269",
+      "versionCode": 438,
+      "tag": "v0.12.269",
+      "date": "2027-01-02",
+      "title": "v0.12.269 —— feat(ui): 反馈页卡片化重做与账号状态引导 (#541)",
+      "notes": [
+        "- feat(ui): 反馈页卡片化重做与账号状态引导 (#541)",
+        "- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）",
+        "- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）"
+      ],
+      "markdown": "- feat(ui): 反馈页卡片化重做与账号状态引导 (#541)\n- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）\n- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）",
+      "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.12.269"
+    },
     {
       "versionName": "0.12.268",
       "versionCode": 437,
@@ -283,20 +297,6 @@
       ],
       "markdown": "- docs(m7): DL-029 实施档案入库——模拟器矩阵报告终稿、AndroidKeyStore 设计与实施报告、密码学独立复审、FG 签署材料、真机执行包\n- docs(handover): 登记 DL-029 终态——#518 已合并、#522 协议安全收尾合并，交接文档同步 GitHub 实况\n- docs(handover): DL-029 终态登记与实施档案入库——#518 已合并、#522 协议安全收尾、交接文档同步",
       "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.12.250"
-    },
-    {
-      "versionName": "0.12.249",
-      "versionCode": 418,
-      "tag": "v0.12.249",
-      "date": "2027-01-02",
-      "title": "v0.12.249 —— test(shell): 独立复审 P3 收口——前奏精确读钉子、版本前向兼容正例、假设备负例逐项断言原因",
-      "notes": [
-        "- test(shell): 独立复审 P3 收口——前奏精确读钉子、版本前向兼容正例、假设备负例逐项断言原因",
-        "- test(app): 模拟器假设备逐字段验证客户端 STLS，不再只看 command",
-        "- fix(shell): 入站 ADB 帧严格校验 magic 与长度上限，STLS 全字段核对——DL-029 合并后协议安全收尾"
-      ],
-      "markdown": "- test(shell): 独立复审 P3 收口——前奏精确读钉子、版本前向兼容正例、假设备负例逐项断言原因\n- test(app): 模拟器假设备逐字段验证客户端 STLS，不再只看 command\n- fix(shell): 入站 ADB 帧严格校验 magic 与长度上限，STLS 全字段核对——DL-029 合并后协议安全收尾",
-      "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.12.249"
     }
   ]
 }
