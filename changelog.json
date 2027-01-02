@@ -1,21 +1,35 @@
 {
   "schema": "abyss-changelog-v1",
-  "generatedAt": "2027-01-02T12:17:16Z",
+  "generatedAt": "2027-01-02T12:26:24Z",
   "latest": {
-    "versionName": "0.12.262",
-    "versionCode": 431,
-    "tag": "v0.12.262",
+    "versionName": "0.12.263",
+    "versionCode": 432,
+    "tag": "v0.12.263",
     "date": "2027-01-02",
-    "title": "v0.12.262 —— feat(ui): 设置首页账号卡片与 GitHub 头像展示 (#537)",
+    "title": "v0.12.263 —— docs(anur): anurjs 生态产品化——实施记录 / DL-032 / 规格与验收同步 / 仓库矩阵 / 交接 (#538)",
     "notes": [
-      "- feat(ui): 设置首页账号卡片与 GitHub 头像展示 (#537)",
+      "- docs(anur): anurjs 生态产品化——实施记录 / DL-032 / 规格与验收同步 / 仓库矩阵 / 交接 (#538)",
       "- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）",
       "- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）"
     ],
-    "markdown": "- feat(ui): 设置首页账号卡片与 GitHub 头像展示 (#537)\n- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）\n- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）",
-    "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.12.262"
+    "markdown": "- docs(anur): anurjs 生态产品化——实施记录 / DL-032 / 规格与验收同步 / 仓库矩阵 / 交接 (#538)\n- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）\n- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）",
+    "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.12.263"
   },
   "history": [
+    {
+      "versionName": "0.12.262",
+      "versionCode": 431,
+      "tag": "v0.12.262",
+      "date": "2027-01-02",
+      "title": "v0.12.262 —— feat(ui): 设置首页账号卡片与 GitHub 头像展示 (#537)",
+      "notes": [
+        "- feat(ui): 设置首页账号卡片与 GitHub 头像展示 (#537)",
+        "- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）",
+        "- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）"
+      ],
+      "markdown": "- feat(ui): 设置首页账号卡片与 GitHub 头像展示 (#537)\n- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）\n- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）",
+      "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.12.262"
+    },
     {
       "versionName": "0.12.261",
       "versionCode": 430,
@@ -288,20 +302,6 @@
       ],
       "markdown": "- feat(ui): 更新页显式补丁/整包双选与加粗下载进度条\n- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）\n- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）",
       "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.12.243"
-    },
-    {
-      "versionName": "0.12.242",
-      "versionCode": 411,
-      "tag": "v0.12.242",
-      "date": "2027-01-01",
-      "title": "v0.12.242 —— feat(github): GitHub 登录 + 设置反馈自动开 Issue + 更新后作者公告→更新日志（含第二轮审查修复）",
-      "notes": [
-        "- feat(github): GitHub 登录 + 设置反馈自动开 Issue + 更新后作者公告→更新日志（含第二轮审查修复）",
-        "- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）",
-        "- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）"
-      ],
-      "markdown": "- feat(github): GitHub 登录 + 设置反馈自动开 Issue + 更新后作者公告→更新日志（含第二轮审查修复）\n- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）\n- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）",
-      "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools-Release/releases/tag/v0.12.242"
     }
   ]
 }
